@@ -8,10 +8,18 @@
 ///
 /// Quy tắc:
 /// - Map: lấy từng khoá của bản gốc, nếu bản dịch có khoá đó thì gộp đệ quy.
+/// - Field cấu trúc (số, bool, id/url/pic/cid/sort...) luôn lấy bản gốc:
+///   bản dịch là file chép từ zh nên giá trị cũ của nó không được đè dữ liệu
+///   zh mới (ảnh, thứ tự, rarity...).
 /// - List các object có `id` hoặc `key`: ghép theo id (thứ tự theo bản gốc).
-/// - List khác: cùng độ dài thì ghép theo vị trí, khác độ dài thì dùng bản dịch
-///   (nếu bản dịch không rỗng).
+/// - List khác: ghép theo vị trí tới hết phần chung, phần gốc thừa giữ nguyên
+///   (zh thêm mục mới không bị mất), phần dịch thừa bỏ (đã cũ).
 /// - Chuỗi rỗng / null trong bản dịch ⇒ dùng bản gốc (chưa dịch).
+const Set<String> _structuralKeys = {
+  'id', 'url', 'pic', 'icon', 'cover', 'pc', 'mobile', 'cid', 'sort',
+  'attr_id', 'role_id', 'team_id', 'rarity_level', 'belong_hero',
+  'type', 'en_name', 'field', 'key',
+};
 dynamic mergeTranslated(dynamic base, dynamic tr, [dynamic orig]) {
   if (tr == null) return base;
   if (base == null) return tr;
@@ -20,16 +28,22 @@ dynamic mergeTranslated(dynamic base, dynamic tr, [dynamic orig]) {
     final out = <String, dynamic>{};
     base.forEach((k, v) {
       final key = k.toString();
-      out[key] = tr.containsKey(k) ? mergeTranslated(v, tr[k], o?[k]) : v;
+      if (_structuralKeys.contains(key) || v is num || v is bool) {
+        out[key] = v;
+      } else {
+        out[key] = tr.containsKey(k) ? mergeTranslated(v, tr[k], o?[k]) : v;
+      }
     });
     tr.forEach((k, v) {
       final key = k.toString();
-      if (!out.containsKey(key)) out[key] = v;
+      // Khoá chỉ có ở bản dịch: giữ (vd name_zh), trừ field cấu trúc đã bị
+      // zh bỏ đi thì không hồi sinh giá trị cũ.
+      if (!out.containsKey(key) && !_structuralKeys.contains(key)) out[key] = v;
     });
     return out;
   }
   if (base is List && tr is List) {
-    if (tr.isEmpty) return base;
+    if (base.isEmpty || tr.isEmpty) return base;
     final o = orig is List ? orig : null;
     final idKey = _commonIdKey(base, tr);
     if (idKey != null) {
@@ -48,14 +62,14 @@ dynamic mergeTranslated(dynamic base, dynamic tr, [dynamic orig]) {
           mergeTranslated(e, byId['${(e as Map)[idKey]}'], origById['${e[idKey]}']),
       ];
     }
-    if (base.length == tr.length) {
-      return [
-        for (var i = 0; i < base.length; i++)
-          mergeTranslated(base[i], tr[i], o != null && i < o.length ? o[i] : null),
-      ];
-    }
-    return tr;
+    return [
+      for (var i = 0; i < base.length; i++)
+        i < tr.length
+            ? mergeTranslated(base[i], tr[i], o != null && i < o.length ? o[i] : null)
+            : base[i],
+    ];
   }
+  if (base is num || base is bool) return base;
   if (tr is String) {
     if (tr.trim().isEmpty) return base;
     if (orig is String && tr == orig) return base; // chép nguyên từ zh ⇒ chưa dịch
