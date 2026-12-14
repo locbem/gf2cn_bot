@@ -16,7 +16,7 @@
   "weapon": "Styler SMG",
   "model": "SSD-62D",
   "ammo_model": "SMG",
-  "desc": "Thành viên Đội 2 của 404, là hỗ trợ kỹ thuật mạnh mẽ trong đội. Nhút nhát sợ chuyện là ấn tượng đầu tiên dễ để lại, nhưng chính sự có trách nhiệm đến cùng mới là yếu tố quyết định giúp cô trở thành một thành viên của 404. Luôn tìm kiếm cảm giác an toàn, ngoài việc không ngừng trau dồi kỹ thuật, cô còn cố gắng khắc phục khuyết điểm của mình. Hay là xoa đầu chú mèo con hướng nội này, khích lệ cô một chút nhé?",
+  "desc": "Cô là một thành viên của Đội B thuộc H.I.D.E. 404, chuyên cung cấp sự hỗ trợ kỹ thuật mạnh mẽ. Tuy thoạt nhìn có vẻ nhút nhát và rụt rè, nhưng chính khả năng luôn theo đuổi sự việc đến cùng là một yếu tố quan trọng giúp cô trở thành một mảnh ghép của 404. Dù luôn ưu tiên sự an toàn, cô vẫn không ngừng rèn luyện kỹ năng chuyên môn và nỗ lực vượt qua những điểm yếu của bản thân. Sao không thử động viên cô mèo con này bằng một cái xoa đầu nhỉ?",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1764345131741.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1764561903634.png"
@@ -36,26 +36,26 @@
   "skills": [
     {
       "name": "Đánh thường·Tấn Công Nhắm Mục Tiêu",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545062284.png\"></p>\n</td>\n<td>\n<p>Tấn Công Nhắm Mục Tiêu Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052414828.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545062284.png\"></p>\n</td>\n<td>\n<p>Tấn Công Định Hướng Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052414828.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Khuếch Đại Diện Rộng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545098293.png\"></p>\n</td>\n<td>\n<p>Tăng Cường Diện Rộng Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052425959.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 đồng minh trong bán kính 6 ô xung quanh, gây Tiến Trình Ưu Tiên lên chúng, duy trì 2 hiệp lớn, đồng thời kéo dài Tiến Trình Ưu Tiên của mọi đồng minh thêm 1 hiệp lớn. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Nếu mục tiêu đã mang Tiến Trình Ưu Tiên, bản thân hồi 3 điểm Infection Index. Kỹ năng này dùng tối đa 1 lần mỗi hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545098293.png\"></p>\n</td>\n<td>\n<p>Khuếch Đại Diện Rộng Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052425959.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu đồng minh trong phạm vi 6 ô xung quanh, áp dụng Tiến Trình Ưu Tiên cho mục tiêu, kéo dài 2 hiệp lớn, đồng thời kéo dài Tiến Trình Ưu Tiên mà mọi đơn vị đồng minh đang mang thêm 1 hiệp lớn. Sau khi dùng kỹ năng nhận Chỉ lệnh thêm. Nếu mục tiêu đã mang Tiến Trình Ưu Tiên, bản thân hồi 3 điểm Infection Index. Kỹ năng này mỗi lượt dùng tối đa 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Lấy Độc Trị Độc",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545114722.png\"></p>\n</td>\n<td>\n<p>Lấy Độc Trị Độc Lv.1</p>\n<p>Chủ động / Diện rộng / Debuff / Di chuyển</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052437006.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong bán kính 6 ô xung quanh, gây 90% Tấn công sát thương Corrosion diện rộng, đẩy lùi 3 ô và gây 2 tầng Chương Trình Diệt Virus.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545114722.png\"></p>\n</td>\n<td>\n<p>Lấy Độc Trị Độc Lv.1</p>\n<p>Chủ động / Diện Rộng / Debuff / Chuyển vị</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052437006.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Corrosion diện rộng bằng 90% Tấn Công, đẩy lùi 3 ô và áp dụng 2 tầng Chương Trình Truy Diệt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng·Cú Đấm Mạng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545127002.png\"></p>\n</td>\n<td>\n<p>Đấm Mạng Lv.1</p>\n<p>Quyết thắng/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052446376.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong bán kính 6 ô xung quanh, gây 90% Tấn công sát thương Corrosion diện rộng. Khi số T-Doll đồng minh mang Tiến Trình Ưu Tiên trên sân lớn hơn 2, sát thương của Chương Trình Diệt Virus tăng 30%, duy trì 1 hiệp lớn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3 Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545127002.png\"></p>\n</td>\n<td>\n<p>Trọng Quyền Mạng Lv.1</p>\n<p>Quyết thắng/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052446376.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Corrosion diện rộng bằng 90% Tấn Công. Khi số T-Doll đồng minh trên sân mang Tiến Trình Ưu Tiên lớn hơn 2, sát thương Chương Trình Truy Diệt gây ra tăng 30%, kéo dài 1 hiệp lớn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3  Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Virus Macro",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545140577.png\"></p>\n</td>\n<td>\n<p>Macro Virus Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052461316.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sau khi tấn công chủ động, bản thân hồi 2 điểm Infection Index. Khi dùng kỹ năng Quyết thắng, mỗi 1 điểm Infection Index tiêu hao, kích hoạt 1 lần hiệu ứng Tiến Trình Ưu Tiên.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545140577.png\"></p>\n</td>\n<td>\n<p>Macro Virus Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052461316.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sau khi tấn công chủ động, bản thân hồi 2 điểm Infection Index. Dùng kỹ năng tất sát, mỗi 1 điểm Infection Index tiêu hao, kích hoạt 1 lần hiệu ứng của Tiến Trình Ưu Tiên.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Tăng Cường Diện Rộng Lv.2</strong></td>\n<td style=\"text-align: center\">Infection Index tiêu hao giảm <span style=\"color: #ff9900\">1 điểm</span>, số lần dùng mỗi hiệp tăng 1.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây Tiến Trình Ưu Tiên lên chúng, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn, đồng thời kéo dài Tiến Trình Ưu Tiên của mọi đồng minh thêm 1 hiệp lớn. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Nếu mục tiêu đã mang Tiến Trình Ưu Tiên, bản thân hồi <span style=\"color: #ff9900\">3 điểm</span> Infection Index. Kỹ năng này dùng tối đa 2 lần mỗi hiệp.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 2</strong></td>\n<td><strong>Đấm Mạng Lv.2</strong></td>\n<td>Khi Infection Index đang có lớn hơn <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao toàn bộ Infection Index; mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tiêu hao thêm, hệ số sát thương tăng <span style=\"color: #ff9900\">20%</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Corrosion diện rộng. Khi Infection Index đang có lớn hơn <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao toàn bộ Infection Index; mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tiêu hao thêm, hệ số sát thương tăng <span style=\"color: #ff9900\">20%</span>. Khi số T-Doll đồng minh mang Tiến Trình Ưu Tiên trên sân lớn hơn <span style=\"color: #ff9900\">2</span>, sát thương của Chương Trình Diệt Virus tăng <span style=\"color: #ff9900\">30%</span>, duy trì 1 hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Macro Virus Lv.2</strong></td>\n<td>Mỗi 1 lần kích hoạt hiệu ứng Tiến Trình Ưu Tiên, Tấn công và sát thương chí mạng của bản thân tăng <span style=\"color: #ff9900\">3%</span>, tối đa tăng <span style=\"color: #ff9900\">15%</span>.</td>\n<td>Sau khi tấn công chủ động, bản thân hồi <span style=\"color: #ff9900\">2 điểm</span> Infection Index.<br>Khi dùng kỹ năng Quyết thắng, mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tiêu hao, kích hoạt 1 lần hiệu ứng Tiến Trình Ưu Tiên.<br>Mỗi 1 lần kích hoạt hiệu ứng Tiến Trình Ưu Tiên, Tấn công và sát thương chí mạng của bản thân tăng <span style=\"color: #ff9900\">3%</span>, tối đa tăng <span style=\"color: #ff9900\">15%</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 4</strong></td>\n<td><strong>Lấy Độc Trị Độc Lv.2</strong></td>\n<td>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>.<br>Hiệu ứng mới của Chương Trình Diệt Virus: sau khi người mang chết, chuyển số tầng hiệu ứng này sang một đồng minh ngẫu nhiên.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong bán kính 6 ô xung quanh, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Corrosion diện rộng, đẩy lùi 3 ô và gây <span style=\"color: #ff9900\">2 tầng</span> Chương Trình Diệt Virus.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Đấm Mạng Lv.3</strong></td>\n<td>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>.<br>Hiệu ứng mới: khi trên sân có T-Doll đồng minh mang Tiến Trình Ưu Tiên, hệ số sát thương của kỹ năng này nhân đôi.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong bán kính 6 ô xung quanh, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Corrosion diện rộng. Khi Infection Index đang có lớn hơn <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao toàn bộ Infection Index; mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tiêu hao thêm, hệ số sát thương tăng <span style=\"color: #ff9900\">20%</span>. Khi trên sân có T-Doll đồng minh mang Tiến Trình Ưu Tiên, hệ số sát thương của kỹ năng này nhân đôi. Khi số T-Doll đồng minh mang Tiến Trình Ưu Tiên trên sân lớn hơn <span style=\"color: #ff9900\">2</span>, sát thương của Chương Trình Diệt Virus tăng <span style=\"color: #ff9900\">30%</span>, duy trì 1 hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Lấy Độc Trị Độc Lv.3</strong></td>\n<td>Hiệu ứng Chương Trình Diệt Virus đổi: khi có hiệu lực tiêu hao <span style=\"color: #ff9900\">70%</span> số tầng (làm tròn lên), hệ số sát thương mỗi tầng tăng lên <span style=\"color: #ff9900\">30%</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong bán kính 6 ô xung quanh, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Corrosion diện rộng, đẩy lùi 3 ô và gây <span style=\"color: #ff9900\">2 tầng</span> Chương Trình Diệt Virus.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Khuếch Đại Diện Rộng Lv.2</td>\n<td style=\"text-align: center\">Tiêu hao Chỉ Số Nhiên Liệu giảm <span style=\"color:#f26c1c\">1 điểm</span>, lượt có thể dùng mỗi hiệp tăng <span style=\"color:#f26c1c\">1 lần</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh trong phạm vi 6 ô xung quanh, áp dụng Tiến Trình Ưu Tiên cho mục tiêu, kéo dài 2 hiệp lớn, đồng thời kéo dài Tiến Trình Ưu Tiên mà mọi đơn vị đồng minh đang mang thêm 1 hiệp lớn. Sau khi dùng kỹ năng nhận Chỉ lệnh thêm. Nếu mục tiêu đã mang Tiến Trình Ưu Tiên, bản thân hồi 3 điểm Infection Index. Kỹ năng này mỗi lượt dùng tối đa 2 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-2</td>\n<td>Trọng Quyền Mạng Lv.2</td>\n<td>Khi Chỉ Số Nhiên Liệu có lớn hơn <span style=\"color:#f26c1c\">3 điểm</span>, tiêu hao toàn bộ Chỉ Số Nhiên Liệu, cứ tiêu hao thêm <span style=\"color:#f26c1c\">1 điểm</span> Chỉ Số Nhiên Liệu, hệ số Sát Thương tăng <span style=\"color:#f26c1c\">20%</span>.</td>\n<td>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Corrosion diện rộng bằng 90% Tấn Công. Khi Infection Index đang có lớn hơn 3 điểm, tiêu hao toàn bộ Infection Index, mỗi 1 điểm Infection Index tiêu hao thêm, hệ số sát thương tăng 20%. Khi số T-Doll đồng minh trên sân mang Tiến Trình Ưu Tiên lớn hơn 2, sát thương Chương Trình Truy Diệt gây ra tăng 30%, kéo dài 1 hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Macro Virus Lv.2</td>\n<td>Mỗi 1 lần kích hoạt hiệu ứng của Tiến Trình Ưu Tiên, Tấn Công và Sát Thương Bạo Kích của bản thân tăng 3%, tăng tối đa 15%.</td>\n<td>Sau khi tấn công chủ động, bản thân hồi 2 điểm Infection Index. Dùng kỹ năng tất sát, mỗi 1 điểm Infection Index tiêu hao, kích hoạt 1 lần hiệu ứng của Tiến Trình Ưu Tiên. Mỗi 1 lần kích hoạt hiệu ứng của Tiến Trình Ưu Tiên, Tấn Công và Sát Thương Bạo Kích của bản thân tăng 3%, tăng tối đa 15%.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-4</td>\n<td>Lấy Độc Trị Độc Lv.2</td>\n<td>Hệ số sát thương tăng lên 120%. Hiệu ứng Chương Trình Truy Diệt có thêm: sau khi người mang tử vong, chuyển số tầng hiệu ứng này sang đơn vị đồng minh ngẫu nhiên.</td>\n<td>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương Corrosion diện rộng bằng 120% Tấn Công, đẩy lùi 3 ô và áp dụng 2 tầng Chương Trình Truy Sát.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Trọng Quyền Mạng Lv.3</td>\n<td>Hệ số sát thương tăng lên 120%. Có thêm hiệu ứng: khi trên sân có T-Doll đồng minh mang Tiến Trình Ưu Tiên, hệ số sát thương của kỹ năng này tăng gấp đôi.</td>\n<td>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Corrosion diện rộng bằng 120% Tấn Công. Khi Infection Index đang có lớn hơn 3 điểm, tiêu hao toàn bộ Infection Index, mỗi 1 điểm Infection Index tiêu hao thêm, hệ số sát thương tăng 20%. Khi trên sân có T-Doll đồng minh mang Tiến Trình Ưu Tiên, hệ số sát thương của kỹ năng này tăng gấp đôi. Khi số T-Doll đồng minh trên sân mang Tiến Trình Ưu Tiên lớn hơn 2, sát thương Chương Trình Truy Diệt gây ra tăng 30%, kéo dài 1 hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Lấy Độc Trị Độc Lv.3</td>\n<td>Hiệu ứng Chương Trình Truy Diệt được sửa: khi có hiệu lực tiêu hao 70% số tầng (làm tròn lên), hệ số sát thương mỗi tầng tăng lên 30%.</td>\n<td>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương Corrosion diện rộng bằng 120% Tấn Công, đẩy lùi 3 ô và áp dụng 2 tầng Chương Trình Truy Sát.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -63,30 +63,30 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545172231.png\"></td>\n<td>\n<h2>Fixed Key · Trạm Gốc Di Động</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Tăng Cường Diện Rộng, nhận thêm 6 ô di chuyển.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545172231.png\"></td>\n<td>\n<h2>Fixed Key-Trạm Di Chuyển</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Khuếch Đại Diện Rộng nhận Thêm Di Chuyển 6 ô.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545194482.png\"></td>\n<td>\n<h2>Fixed Key · Độ Chế Bạo Lực</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi gây Chương Trình Diệt Virus, gây thêm Thoái Hóa lên mục tiêu, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545194482.png\"></td>\n<td>\n<h2>Fixed Key-Cải Tạo Bạo Lực</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi áp dụng Chương Trình Truy Diệt, áp dụng thêm Thoái Hành cho mục tiêu, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545206555.png\"></td>\n<td>\n<h2>Fixed Key · Chuẩn Bị Nhiều Tay</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi bản thân kết thúc hành động, đồng minh mang Tiến Trình Ưu Tiên nhận Tăng di chuyển II, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545206555.png\"></td>\n<td>\n<h2>Fixed Key-Chuẩn Bị Nhiều Phương Án</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi bản thân kết thúc hành động, đơn vị đồng minh mang Tiến Trình Ưu Tiên nhận Tăng Di Chuyển II, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545219228.png\"></td>\n<td>\n<h2>Fixed Key · Sức Mạnh Đồng Đội</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Cứ mỗi 1 đồng minh mang Tiến Trình Ưu Tiên trên sân, hệ số sát thương mỗi tầng Chương Trình Diệt Virus khi có hiệu lực tăng 2%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545219228.png\"></td>\n<td>\n<h2>Fixed Key-Sức Mạnh Đồng Hành</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trên sân mỗi khi có 1 đơn vị đồng minh mang Tiến Trình Ưu Tiên, hệ số sát thương khi mỗi tầng Chương Trình Truy Diệt có hiệu lực tăng 2%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545232744.png\"></td>\n<td>\n<h2>Fixed Key · Ngưng Tụ Dũng Khí</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Tăng Cường Diện Rộng lên T-Doll đồng minh mang Tiến Trình Ưu Tiên, tỉ lệ chí mạng bản thân tăng 20%, duy trì 1 hiệp lớn.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545232744.png\"></td>\n<td>\n<h2>Fixed Key-Ngưng Tụ Dũng Khí</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Khuếch Đại Diện Rộng lên T-Doll đồng minh mang Tiến Trình Ưu Tiên, Tỷ lệ Bạo Kích của bản thân tăng 20%, kéo dài 1 hiệp lớn.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545245319.png\"></td>\n<td>\n<h2>Fixed Key · Lắng Nghe Từ Xa</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Tầm bắn của kỹ năng chủ động và đánh thường tăng 2 ô.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545257442.png\"></td>\n<td>\n<h2>Common Key · Kỹ Thuật Đáng Tin</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1765094943288.png\" width=\"20\"></sub>Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sau khi gây debuff, sát thương gây ra tăng 10%, duy trì 1 hiệp lớn.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
@@ -97,7 +97,7 @@
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">Vanguard*4 Sentinel*2</td>\n<td style=\"text-align: center\">Sát thương lên kẻ địch có debuff loại Corrosion tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">Bulwark*1 Vanguard*6 Sentinel*3</td>\n<td style=\"text-align: center\">Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">Bulwark*2 Vanguard*7 Sentinel*5</td>\n<td style=\"text-align: center\">Sát thương Corrosion gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">Bulwark*3 Vanguard*9 Sentinel*6</td>\n<td style=\"text-align: center\">Sát thương lên kẻ địch có HP ≤ 50% tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">Bulwark*4 Vanguard*13 Sentinel*6</td>\n<td style=\"text-align: center\">Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">Bulwark*5 Vanguard*15 Sentinel*9</td>\n<td style=\"text-align: center\">Khi đòn tấn công chỉ trúng 1 kẻ địch, sát thương gây ra tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1765007670099.png\"></td>\n<td>\n<h1><strong>Antinomy &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10493\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Tiểu liên/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Súng tiểu liên hiệu năng cao được cấp cho Harpsy, lấy Styler SMG làm nguyên mẫu, phối hợp với thiết kế riêng của Harpsy, tăng mạnh độ chính xác. Dù ở mặt phẳng nào, cũng không để kẻ địch thoát thân. Công thủ đều được, vô địch thiên hạ.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; Thành viên Đội 2 của 404, là hỗ trợ kỹ thuật mạnh mẽ trong đội. Nhút nhát sợ chuyện là ấn tượng đầu tiên dễ để lại, nhưng chính sự có trách nhiệm đến cùng mới là yếu tố quyết định giúp cô trở thành một thành viên của 404. Luôn tìm kiếm cảm giác an toàn, ngoài việc không ngừng trau dồi kỹ thuật, cô còn cố gắng khắc phục khuyết điểm của mình. Hay là xoa đầu chú mèo con hướng nội này, khích lệ cô một chút nhé?</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Cô là một thành viên của Đội B thuộc H.I.D.E. 404, chuyên cung cấp sự hỗ trợ kỹ thuật mạnh mẽ. Tuy thoạt nhìn có vẻ nhút nhát và rụt rè, nhưng chính khả năng luôn theo đuổi sự việc đến cùng là một yếu tố quan trọng giúp cô trở thành một mảnh ghép của 404. Dù luôn ưu tiên sự an toàn, cô vẫn không ngừng rèn luyện kỹ năng chuyên môn và nỗ lực vượt qua những điểm yếu của bản thân. Sao không thử động viên cô mèo con này bằng một cái xoa đầu nhỉ?",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -118,7 +118,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221427305.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221450670.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221450648.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221450668.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221450672.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221450680.png\"></p>"
     },
     {
@@ -129,128 +129,128 @@
   "voices": [
     {
       "id": 1515,
-      "title": "Thường ngày-01",
-      "text": "Á! Nhột quá! Chỉ huy, xin, xin đừng chạm vào tai em... Nhưng... xoa đầu thì được ạ...",
+      "title": "Nhật ký-01",
+      "text": "Á! Nhột quá! Chỉ Huy, đừng chạm tai tôi… nhưng… xoa đầu thì được…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Daily_001.wav"
     },
     {
       "id": 1516,
-      "title": "Thường ngày-02",
-      "text": "Đuôi còn phải gắn thêm bộ khuếch đại tín hiệu nữa... ưm... không tương thích lắm với kiểu dáng hiện tại... hay là... đổi một bộ trang bị nhỉ?",
+      "title": "Nhật ký-02",
+      "text": "Trên đuôi phải lắp thêm một thiết bị tăng cường tín hiệu nữa... ồ... không tương thích với tạo hình hiện tại... có lẽ... nên đổi một bộ trang bị khác?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Daily_002.wav"
     },
     {
       "id": 1517,
-      "title": "Thường ngày-03",
-      "text": "Chỉ, Chỉ huy! Cái đó... máy quét lần trước nói, em sửa xong rồi ạ... xin, xin hãy thử xem!",
+      "title": "Nhật ký-03",
+      "text": "Chỉ... Chỉ Huy! Cái đó... cái máy quét nói lần trước, ta đã sửa xong rồi... xin, hãy dùng thử xem sao!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Daily_003.wav"
     },
     {
       "id": 1518,
-      "title": "Thường ngày-04",
-      "text": "Một, một mình xuất chiến? Không được không được, tuyệt đối không được... hu... ít nhất... ít nhất cho em đi cùng Welrod...",
+      "title": "Nhật ký-04",
+      "text": "Một, một mình xuất chiến? Không được, tuyệt đối không được... ư... ít nhất... hãy để ta đi theo Welrod...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Daily_004.wav"
     },
     {
       "id": 1519,
-      "title": "Thường ngày-05",
-      "text": "Hồi hộp quá hồi hộp quá, chiều nay có buổi tổng kết với Klukai và mọi người! Tuy dạo này em không làm sai gì, nhưng vẫn hồi hộp lắm... hu...",
+      "title": "Nhật ký-05",
+      "text": "Căng thẳng quá, chiều nay có buổi họp rút kinh nghiệm với bọn Klukai! Ta không làm sai chuyện gì, nhưng vẫn thấy căng thẳng... hu...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Daily_005.wav"
     },
     {
       "id": 1520,
-      "title": "Nâng cấp-01",
-      "text": "Là... không hài lòng về em sao?",
+      "title": "Thăng cấp-01",
+      "text": "Là... không hài lòng với ta sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Up_001.wav"
     },
     {
       "id": 1521,
-      "title": "Nâng cấp-02",
-      "text": "Ơ, là linh kiện mới sao?",
+      "title": "Thăng cấp-02",
+      "text": "Hả, là linh kiện mới ư?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Up_002.wav"
     },
     {
       "id": 1522,
-      "title": "Nâng cấp-03",
-      "text": "Em có... mạnh lên không?",
+      "title": "Thăng cấp-03",
+      "text": "Ta có... trở nên mạnh hơn không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Up_003.wav"
     },
     {
       "id": 1523,
-      "title": "Nâng cấp-04",
-      "text": "Có thêm dũng khí rồi...",
+      "title": "Thăng cấp-04",
+      "text": "Đã có dũng khí hơn rồi...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Up_004.wav"
     },
     {
       "id": 1524,
-      "title": "Nâng cấp-05",
-      "text": "Sẽ theo kịp Welrod chứ?",
+      "title": "Thăng cấp-05",
+      "text": "Sẽ đuổi kịp Welrod chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Up_005.wav"
     },
     {
       "id": 1525,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium...",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Title_001.wav"
     },
     {
       "id": 1526,
       "title": "Đăng nhập",
-      "text": "A! Xin, xin đừng đột nhiên xuất hiện chứ... không phải, em không, không có ý không hoan nghênh Chỉ huy...",
+      "text": "A! Xin, đừng đột nhiên xuất hiện như thế... ta, không phải, không có ý không hoan nghênh Chỉ Huy đâu...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Login_001.wav"
     },
     {
       "id": 1527,
       "title": "Tâm sự-01",
-      "text": "Chỉ cần không ra ngoài, thì sẽ không... xảy ra mâu thuẫn với người khác nhỉ... A, Chỉ huy thì chắc... không sao đâu...",
+      "text": "Chỉ cần không ra ngoài, sẽ không gây mâu thuẫn với người khác nữa… À, nếu là Chỉ Huy thì… chắc là không sao…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Friendliness_001.wav"
     },
     {
       "id": 1528,
       "title": "Tâm sự-02",
-      "text": "Hóa trang sao, sao lại là tật lạ chứ! Chỉ huy thấy kỳ lạ sao?",
+      "text": "Cải trang sao lại là dở hơi được! Chỉ Huy thấy kỳ lạ sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Friendliness_002.wav"
     },
     {
       "id": 1529,
       "title": "Tâm sự-03",
-      "text": "Dù em thường chi tiêu quá mức... cũng không sao ạ? Oa... Chỉ huy thông cảm được, thật tốt quá...",
+      "text": "Dù ta thường xuyên chi tiêu quá mức... cũng không sao chứ? Oa... Chỉ Huy có thể thấu hiểu, thật là tốt...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Friendliness_003.wav"
     },
     {
       "id": 1530,
       "title": "Tâm sự-04",
-      "text": "Chỉ, Chỉ huy! Anh... có phải quên gì không ạ... ý em là, chuyện đã hứa trước đó... xoa đầu... hu...",
+      "text": "Chỉ... Chỉ Huy! Ngài... có phải đã quên chuyện gì không... ý tôi là, chuyện đã hứa trước đây... xoa đầu... Hu...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Friendliness_004.wav"
     },
     {
       "id": 1531,
       "title": "Tâm sự-05",
-      "text": "Trò chuyện với Chỉ huy rất, rất vui ạ... em rất thí... thí... hu... dù đã luyện bao nhiêu lần, vẫn không nói ra được... Hự! Chỉ huy! Anh xuất hiện từ bao giờ vậy?",
+      "text": "Trò chuyện với Chỉ Huy tôi... rất vui... tôi rất... thích... thích... ư... dù đã luyện bao nhiêu lần, vẫn không nói nên lời... á! Chỉ Huy! Ngài xuất hiện từ bao giờ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Friendliness_005.wav"
     },
     {
       "id": 1532,
       "title": "Tâm sự-06",
-      "text": "Dạo này, so với ở trong phòng sửa chữa, em hình như... thích ở cạnh Chỉ huy hơn... A, không, không cần lo! Em sẽ hoàn thành công việc đàng hoàng!",
+      "text": "Gần đây, so với việc ở trong phòng bảo trì, tôi... thích ở bên cạnh Chỉ Huy hơn... a, không, không cần lo! Tôi sẽ hoàn thành tốt công việc!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Friendliness_006.wav"
     },
     {
       "id": 1533,
       "title": "Tâm sự-07",
-      "text": "Thật kỳ diệu, từ khi gặp Chỉ huy, em không còn hay khóc nữa... Chỉ huy, sau này... em có thể tiếp tục nương tựa vào anh không?",
+      "text": "Từ sau khi gặp gỡ Chỉ Huy, tôi không còn hay khóc... Chỉ Huy, sau này... tôi có thể tiếp tục dựa vào ngài không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Friendliness_007.wav"
     },
     {
       "id": 1534,
       "title": "Tâm sự-08",
-      "text": "Sau này việc hóa trang... Chỉ huy có thể giúp em quyết định không? Như vậy... mỗi ngày em đều sẽ là dáng vẻ... Chỉ huy thích nhỉ?",
+      "text": "Sau này cải trang... Chỉ Huy quyết định giúp ta nhé? Nếu vậy... mỗi ngày của ta, đều sẽ là dáng vẻ Chỉ Huy... yêu thích?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Friendliness_008.wav"
     },
     {
       "id": 1536,
       "title": "Vào đội",
-      "text": "Hù, bộ cải tạo mới đại công cáo thành... Híííí đừng túm đuôi em! Là, là Chỉ huy ạ?",
+      "text": "Phù, bộ linh kiện cải tiến mới đã đại công cáo thành... Á á á đừng có nắm đuôi ta! Là, là Chỉ Huy sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -258,13 +258,13 @@
     {
       "id": 949,
       "title": "Ngữ khí-01",
-      "text": "Á, là Chỉ huy... có, có đồ nào cần em sửa không ạ?",
+      "text": "Dạ, là Chỉ Huy... có, có món đồ gì cần ta sửa không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Tone_Positive_001.wav"
     },
     {
       "id": 950,
       "title": "Ngữ khí-02",
-      "text": "Không được sợ!",
+      "text": "Không được sợ hãi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Tone_Positive_002.wav"
     },
     {
@@ -276,19 +276,19 @@
     {
       "id": 952,
       "title": "Ngữ khí-04",
-      "text": "Hả?",
+      "text": "Ơ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Tone_Positive_004.wav"
     },
     {
       "id": 953,
       "title": "Ngữ khí-05",
-      "text": "Rõ, rõ!",
+      "text": "Đã, đã rõ!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Tone_Positive_005.wav"
     },
     {
       "id": 954,
       "title": "Ngữ khí-06",
-      "text": "Em, em sao?",
+      "text": "Tôi... tôi sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Tone_Positive_006.wav"
     },
     {
@@ -300,7 +300,7 @@
     {
       "id": 956,
       "title": "Ngữ khí-08",
-      "text": "Hu——không muốn!",
+      "text": "Hu——đừng!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Series_Tone_Negative_001.wav"
     },
     {
@@ -318,13 +318,13 @@
     {
       "id": 959,
       "title": "Kỹ năng-01",
-      "text": "Sẽ hơi đau đấy...",
+      "text": "Sẽ hơi đau một chút...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Skill_001.wav"
     },
     {
       "id": 960,
       "title": "Kỹ năng-02",
-      "text": "Đừng lại gần!",
+      "text": "Đừng qua đây!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Skill_002.wav"
     },
     {
@@ -336,31 +336,31 @@
     {
       "id": 966,
       "title": "Kỹ năng-04",
-      "text": "Thế này!",
+      "text": "Chính là thế này!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Passive_SSR_001.wav"
     },
     {
       "id": 965,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Em nhất định làm được!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Ta nhất định có thể làm!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 962,
-      "title": "Hạ gục",
-      "text": "Xử xong rồi!",
+      "title": "Diệt",
+      "text": "Tiêu diệt rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Kill_001.wav"
     },
     {
       "id": 963,
       "title": "Kết thúc trận-Thắng",
-      "text": "Tốt quá... có thể về phòng sửa chữa rồi...",
+      "text": "Tốt quá... có thể quay về phòng bảo trì...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Win_001.wav"
     },
     {
       "id": 964,
       "title": "Kết thúc trận-Thua",
-      "text": "Hu... xin lỗi... tại em quá nhát gan...",
+      "text": "Hu... xin lỗi... đều tại ta quá nhát gan...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Harpsy_Single_Lose_001.wav"
     }
   ]

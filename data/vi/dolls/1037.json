@@ -16,7 +16,7 @@
   "weapon": "Pluma Edge",
   "model": "SSD-62G",
   "ammo_model": "Blade",
-  "desc": "T-Doll mang lý tưởng lớn lao. Tính cách quả cảm và khả năng hành động siêu việt khiến đồng đội tụ họp quanh cô. Nhưng gánh đầy kỳ vọng, đôi khi cô cũng mong được trong một góc yên tĩnh đặt gánh nặng xuống, nghỉ ngơi chốc lát.",
+  "desc": "Một Doll mang trong mình những hoài bão lớn lao. Cô thu hút bạn bè đến với mình bằng tính cách táo bạo và sự quyết đoán mạnh mẽ. Tuy nhiên, đôi khi cô vẫn khao khát một góc yên tĩnh để trút bỏ gánh nặng và nghỉ ngơi.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/乌尔丽德pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/乌尔丽德移动端.png"
@@ -36,26 +36,30 @@
   "skills": [
     {
       "name": "Đánh thường · Bắn Tuần Canh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591605926.png\"></p>\n</td>\n<td>\n<p>Bắn Canh Gác Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429570487.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591605926.png\"></p>\n</td>\n<td>\n<p>Bắn Cảnh Giới Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429570487.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 5 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Tầm Nhìn Thợ Săn",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591653769.png\"></p>\n</td>\n<td>\n<p>Tầm Nhìn Thợ Săn Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Cận chiến/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429636557.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 1 ô</span> xung quanh, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Physical cận chiến, và nhận <span style=\"color: #ff9900\">6 ô</span> di chuyển thêm. Nếu chưa hạ gục, gây Dấu Con Mồi lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591653769.png\"></p>\n</td>\n<td>\n<p>Tầm Nhìn Thợ Săn Lv.1</p>\n<p>Chủ động / Chuẩn xác / Cận chiến / Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429636557.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 1 ô xung quanh, gây cho nó sát thương Physical cận chiến bằng 120% Tấn Công, đồng thời nhận thêm 6 ô di chuyển. Nếu không hạ gục, áp dụng Dấu Ấn Con Mồi cho nó, kéo dài 2 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Liên Hoàn Xoay Lưỡi Dao",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591680932.png\"></p>\n</td>\n<td>\n<p>Lưỡi Dao Xoay Liên Hoàn Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Cận chiến</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429712692.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 1 ô</span> xung quanh, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Physical cận chiến, sau khi tấn công nhận Liên Xoay.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 1 Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591680932.png\"></p>\n</td>\n<td>\n<p>Lưỡi Dao Xoay Liên Hoàn Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Cận Chiến</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429712692.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 1 ô xung quanh, gây cho nó sát thương Physical cận chiến bằng 90% Tấn Công, sau khi tấn công nhận Liên Xoay.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 1  Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Truy Săn Ẩn Tích",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591699180.png\"></p>\n</td>\n<td>\n<p>Săn Đuổi Ẩn Tích Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu/Cận chiến</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429782412.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô trong phạm vi chữ thập <span style=\"color: #ff9900\">5 ô</span>, hạ xuống ô đó, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Physical cận chiến lên <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch có HP cao nhất trong <span style=\"color: #ff9900\">bán kính 1 ô</span> xung quanh. Tiêu hao toàn bộ Thiên Phú Thợ Săn, cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> tiêu hao, sát thương gây ra của đòn này tăng <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">30%</span>; Nếu Thiên Phú Thợ Săn từ <span style=\"color: #ff9900\">2 tầng</span> trở lên, nhận <span style=\"color: #ff9900\">2 tầng</span> Ngụy Trang, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591699180.png\"></p>\n</td>\n<td>\n<p>Ẩn Tung Truy Săn Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu/Cận Chiến</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429782412.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong phạm vi hình chữ thập 5 ô, đáp xuống ô địa hình đó, gây sát thương Physical cận chiến bằng 180% Tấn Công cho 1 mục tiêu địch có máu cao nhất trong phạm vi 1 ô xung quanh. Tiêu hao toàn bộ Thiên Phú Thợ Săn, mỗi tầng tiêu hao, sát thương của đòn tấn công này tăng 10%, tối đa tăng 30%; nếu Thiên Phú Thợ Săn từ 2 tầng trở lên, nhận 2 tầng Ngụy Trang, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Ngụy Trang Quang Học",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591827399.png\"></p>\n</td>\n<td>\n<p>Ngụy Trang Quang Học Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429840179.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sau khi tấn công chủ động nhận <span style=\"color: #ff9900\">1 tầng</span> Thiên Phú Thợ Săn và <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Khi đơn vị kẻ địch kết thúc hành động, nếu HP của Ullrid thấp hơn <span style=\"color: #ff9900\">30%</span>, nhận <span style=\"color: #ff9900\">1 tầng</span> Ngụy Trang, duy trì <span style=\"color: #ff9900\">1 hiệp</span>, hồi chiêu <span style=\"color: #ff9900\">3 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591827399.png\"></p>\n</td>\n<td>\n<p>Ngụy Trang Quang Học Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429840179.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sau khi chủ động tấn công, nhận 1 tầng Thiên Phú Thợ Săn và 1 điểm Infection Index. Khi đơn vị địch kết thúc hành động, nếu máu của Ullrid thấp hơn 30%, nhận 1 tầng Ngụy Trang, kéo dài 1 lượt, hồi chiêu 3 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Trảm Vực·Kẻ Truy Săn",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791859207618.png\"></p>\n</td>\n<td>\n<p>Kẻ Truy Săn Lv.1</p>\n<p>Bị động / Vùng Trảm</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1791860284036.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sau khi dùng kỹ năng chủ động, nhận 1 điểm Chỉ Số Thông Thấu. Khi hạ gục, nhận 2 điểm Chỉ Số Thông Thấu.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Lưỡi Dao Xoay Liên Hoàn Lv.2</strong></td>\n<td style=\"text-align: center\">Trong một lần hành động, nếu tấn công cùng một mục tiêu, sát thương gây ra tăng <span style=\"color: #ff9900\">30%</span>. Hiệu ứng Liên Xoay được nâng cao, khi tấn công bỏ qua giảm sát thương của vật cản.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 1 ô</span> xung quanh, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Physical cận chiến, sau khi tấn công nhận Liên Xoay. Trong một lần hành động, nếu tấn công cùng một mục tiêu, sát thương gây ra tăng <span style=\"color: #ff9900\">30%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Ngụy Trang Quang Học Lv.2</strong></td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, cứ mỗi <span style=\"color: #ff9900\">1</span> mục tiêu đồng minh (không gồm bản thân), bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Thiên Phú Thợ Săn và <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, cứ mỗi 1 mục tiêu đồng minh (không gồm bản thân), bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Thiên Phú Thợ Săn và <span style=\"color: #ff9900\">1 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>. Sau khi tấn công chủ động nhận <span style=\"color: #ff9900\">1 tầng</span> Thiên Phú Thợ Săn và <span style=\"color: #ff9900\">1 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>. Khi đơn vị kẻ địch kết thúc hành động, nếu HP của Ullrid thấp hơn <span style=\"color: #ff9900\">30%</span>, nhận <span style=\"color: #ff9900\">1 tầng</span> Ngụy Trang, duy trì <span style=\"color: #ff9900\">1 hiệp</span>, hồi chiêu <span style=\"color: #ff9900\">3 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Tầm Nhìn Thợ Săn Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu chưa hạ gục, gây thêm Giảm di chuyển II lên mục tiêu kẻ địch, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi Ullrid bị mục tiêu có Dấu Con Mồi tấn công, sát thương nhận vào giảm.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 1 ô</span> xung quanh, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Physical cận chiến, và nhận <span style=\"color: #ff9900\">6 ô</span> di chuyển thêm. Nếu chưa hạ gục, gây Dấu Con Mồi và Giảm di chuyển II lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi Ullrid bị mục tiêu có Dấu Con Mồi tấn công, sát thương nhận vào giảm <span style=\"color: #ff9900\">20%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Săn Đuổi Ẩn Tích Lv.2</strong></td>\n<td style=\"text-align: center\">Tầm bắn tăng <span style=\"color: #ff9900\">2 ô</span>; Tiêu hao Thiên Phú Thợ Săn, giới hạn sát thương gây ra tăng lên <span style=\"color: #ff9900\">60%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô trong phạm vi chữ thập <span style=\"color: #ff9900\">7 ô</span>, hạ xuống ô đó, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Physical cận chiến lên 1 mục tiêu kẻ địch có HP cao nhất trong <span style=\"color: #ff9900\">bán kính 1 ô</span> xung quanh. Tiêu hao toàn bộ Thiên Phú Thợ Săn, cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> tiêu hao, sát thương gây ra của đòn này tăng <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">60%</span>; Nếu Thiên Phú Thợ Săn từ <span style=\"color: #ff9900\">2 tầng</span> trở lên, nhận <span style=\"color: #ff9900\">2 tầng</span> Ngụy Trang, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Ngụy Trang Quang Học Lv.3</strong></td>\n<td style=\"text-align: center\">Trước khi tấn công, nếu di chuyển từ <span style=\"color: #ff9900\">2 ô</span> trở lên, Tấn công tăng <span style=\"color: #ff9900\">20%</span>; HP của Ullrid thấp hơn <span style=\"color: #ff9900\">50%</span> là có thể nhận Ngụy Trang, và hồi chiêu giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, cứ mỗi 1 mục tiêu đồng minh (không gồm bản thân), bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Thiên Phú Thợ Săn và <span style=\"color: #ff9900\">1 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>. Sau khi tấn công chủ động nhận <span style=\"color: #ff9900\">1 tầng</span> Thiên Phú Thợ Săn và <span style=\"color: #ff9900\">1 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>. Trước khi tấn công, nếu di chuyển từ <span style=\"color: #ff9900\">2 ô</span> trở lên, Tấn công tăng <span style=\"color: #ff9900\">20%</span>. Khi đơn vị kẻ địch kết thúc hành động, nếu HP của Ullrid thấp hơn <span style=\"color: #ff9900\">50%</span>, nhận <span style=\"color: #ff9900\">1 tầng</span> Ngụy Trang, duy trì <span style=\"color: #ff9900\">1 hiệp</span>, hồi chiêu <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Săn Đuổi Ẩn Tích Lv.3</strong></td>\n<td style=\"text-align: center\">Trước khi tấn công, cứ mỗi <span style=\"color: #ff9900\">2%</span> HP mục tiêu hao hụt, Tấn công bản thân tăng <span style=\"color: #ff9900\">1%</span>. Nếu hạ gục, sát thương gây ra của lần tấn công chủ động kế tiếp tăng <span style=\"color: #ff9900\">30%</span>. Nếu Thiên Phú Thợ Săn từ <span style=\"color: #ff9900\">2 tầng</span> trở lên, nhận <span style=\"color: #ff9900\">1 tầng</span> Ngụy Trang, hiệu ứng Ngụy Trang được nâng cao, không bị tiêu hao sau khi nhận sát thương.</td>\n<td style=\"text-align: center\">Chọn 1 ô trong phạm vi chữ thập <span style=\"color: #ff9900\">7 ô</span>, hạ xuống ô đó, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Physical cận chiến lên 1 mục tiêu kẻ địch có HP cao nhất trong <span style=\"color: #ff9900\">bán kính 1 ô</span> xung quanh. Cứ mỗi <span style=\"color: #ff9900\">2%</span> HP mục tiêu kẻ địch hao hụt, Tấn công của bản thân trong đòn này tăng <span style=\"color: #ff9900\">1%</span>. Nếu hạ gục, sát thương gây ra của lần tấn công chủ động kế tiếp tăng <span style=\"color: #ff9900\">30%</span>. Tiêu hao toàn bộ Thiên Phú Thợ Săn, cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> tiêu hao, sát thương gây ra của đòn này tăng <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">60%</span>; Nếu Thiên Phú Thợ Săn từ <span style=\"color: #ff9900\">2 tầng</span> trở lên, nhận <span style=\"color: #ff9900\">1 tầng</span> Ngụy Trang, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Lưỡi Dao Xoay Liên Hoàn Lv.2</td>\n<td style=\"text-align: center\">Trong một lần hành động, nếu tấn công cùng một mục tiêu, sát thương gây ra tăng 30%. Hiệu ứng Liên Xoay được tăng cường, khi tấn công bỏ qua giảm sát thương của vật chắn.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 1 ô xung quanh, gây cho nó sát thương Physical cận chiến bằng 90% Tấn Công, sau khi tấn công nhận Liên Xoay. Trong một lần hành động, nếu tấn công cùng một mục tiêu, sát thương gây ra tăng 30%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Ngụy Trang Quang Học Lv.2</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, mỗi khi tồn tại 1 mục tiêu đồng minh (không bao gồm bản thân), bản thân nhận 1 tầng Thiên Phú Thợ Săn và 1 điểm Infection Index.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, mỗi khi tồn tại 1 mục tiêu đồng minh (không bao gồm bản thân), bản thân nhận 1 tầng Thiên Phú Thợ Săn và 1 điểm Infection Index. Sau khi chủ động tấn công, nhận 1 tầng Thiên Phú Thợ Săn và 1 điểm Infection Index. Khi đơn vị địch kết thúc hành động, nếu máu của Ullrid thấp hơn 30%, nhận 1 tầng Ngụy Trang, kéo dài 1 lượt, hồi chiêu 3 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Tầm Nhìn Thợ Săn Lv.2</td>\n<td style=\"text-align: center\">Nếu không hạ gục, áp dụng thêm Giảm Di Chuyển II cho mục tiêu địch, kéo dài 2 lượt. Khi Ullrid bị mục tiêu có Dấu Ấn Con Mồi tấn công, sát thương phải chịu giảm.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 1 ô xung quanh, gây cho nó sát thương Physical cận chiến bằng 120% Tấn Công, đồng thời nhận thêm 6 ô di chuyển. Nếu không hạ gục, áp dụng Dấu Ấn Con Mồi và Giảm Di Chuyển II cho nó, kéo dài 2 lượt. Khi Ullrid bị mục tiêu có Dấu Ấn Con Mồi tấn công, sát thương phải chịu giảm 20%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Ẩn Tung Truy Săn Lv.2</td>\n<td style=\"text-align: center\">Tầm bắn tăng 2 ô; tiêu hao Thiên Phú Thợ Săn, giới hạn trên của sát thương gây ra tăng lên 60%.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong phạm vi hình chữ thập 7 ô, đáp xuống ô địa hình đó, gây sát thương Physical cận chiến bằng 180% Tấn Công cho 1 mục tiêu địch có máu cao nhất trong phạm vi 1 ô xung quanh. Tiêu hao toàn bộ Thiên Phú Thợ Săn, mỗi tầng tiêu hao, sát thương của đòn tấn công này tăng 10%, tối đa tăng 60%; nếu Thiên Phú Thợ Săn từ 2 tầng trở lên, nhận 2 tầng Ngụy Trang, kéo dài 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Ngụy Trang Quang Học Lv.3</td>\n<td style=\"text-align: center\">Trước khi tấn công, nếu di chuyển từ 2 ô trở lên, Tấn Công tăng 20%; máu của Ullrid thấp hơn 50% là có thể nhận Ngụy Trang, đồng thời thời gian hồi chiêu giảm 1 lượt.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, mỗi khi tồn tại 1 mục tiêu đồng minh (không bao gồm bản thân), bản thân nhận 1 tầng Thiên Phú Thợ Săn và 1 điểm Infection Index. Sau khi chủ động tấn công, nhận 1 tầng Thiên Phú Thợ Săn và 1 điểm Infection Index. Trước khi tấn công, nếu di chuyển từ 2 ô trở lên, Tấn Công tăng 20%. Khi đơn vị địch kết thúc hành động, nếu máu của Ullrid thấp hơn 50%, nhận 1 tầng Ngụy Trang, kéo dài 1 lượt, hồi chiêu 2 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Ẩn Tung Truy Săn Lv.3</td>\n<td style=\"text-align: center\">Trước khi tấn công, mỗi 2% máu mục tiêu tổn thất, Tấn Công của bản thân tăng 1%. Nếu hạ gục, sát thương của đòn tấn công chủ động tiếp theo tăng 30%. Nếu Thiên Phú Thợ Săn từ 2 tầng trở lên, nhận 1 tầng Ngụy Trang, hiệu ứng Ngụy Trang được tăng cường, sau khi chịu sát thương sẽ không bị tiêu hao.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong phạm vi hình chữ thập 7 ô, đáp xuống ô địa hình đó, gây sát thương Physical cận chiến bằng 180% Tấn Công cho 1 mục tiêu địch có máu cao nhất trong phạm vi 1 ô xung quanh. Mỗi 2% máu mục tiêu địch tổn thất, Tấn Công của bản thân trong đòn tấn công này tăng 1%. Nếu hạ gục, sát thương của đòn tấn công chủ động tiếp theo tăng 30%. Tiêu hao toàn bộ Thiên Phú Thợ Săn, mỗi tầng tiêu hao, sát thương của đòn tấn công này tăng 10%, tối đa tăng 60%; nếu Thiên Phú Thợ Săn từ 2 tầng trở lên, nhận 1 tầng Ngụy Trang, kéo dài 1 lượt.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -83,21 +87,21 @@
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591992691.png\"></td>\n<td>\n<h2>Fixed Key·Nhạy Bén Của Thợ Săn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi tạo khắc chế, bản thân nhận Tăng tấn công I, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591992691.png\"></td>\n<td>\n<h2>Fixed Key-Thợ Săn Nhạy Bén</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi tạo khắc chế, bản thân nhận Tăng Tấn Công I, kéo dài 2 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784592019792.png\"></td>\n<td>\n<h2>Common Key·Xé Toạc Vết Thương</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764430193259.png\" width=\"20\"></sub>Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Trước khi tấn công, nếu HP mục tiêu kẻ địch chưa đầy, sát thương gây cho nó tăng 7%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784592034146.png\"></td>\n<td>\n<h2>Expansion Key·Truy Kích Quyết Tuyệt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>[Bậc <span style=\"color: #ff9900\">1</span>] Sau khi dùng kỹ năng chủ động Lưỡi Dao Xoay Liên Hoàn, nếu chưa hạ gục mục tiêu kẻ địch, tấn công thêm 1 lần 90% Tấn công sát thương Physical và 1 điểm sát thương ổn định lên nó, và sát thương gây ra của đòn này tăng 30%. Mỗi hiệp kích hoạt tối đa 3 lần.</p>\n<p>Trước khi dùng kỹ năng chủ động Lưỡi Dao Xoay Liên Hoàn, gây Dấu Con Mồi lên mục tiêu, sau kỹ năng hồi chiêu của kỹ năng Quyết thắng Săn Đuổi Ẩn Tích giảm 1 hiệp. Nếu trúng liên tiếp cùng một mục tiêu kẻ địch, hồi 1 điểm Infection Index cho bản thân. Mỗi hiệp lớn kích hoạt tối đa 1 lần. Trước khi tung kỹ năng Quyết thắng Săn Đuổi Ẩn Tích, bản thân nhận đầy tầng Thiên Phú Thợ Săn. Thêm hiệu ứng mới cho Thiên Phú Thợ Săn: nếu tỉ lệ chí mạng bản thân lớn hơn 100%, cứ mỗi 1% tỉ lệ chí mạng dư, sát thương chí mạng tăng 0.3%. Sát thương cận chiến của mọi đơn vị đồng minh tăng 10%; Cứ mỗi 1 tầng Thiên Phú Thợ Săn tiêu hao, hồi 1 điểm Infection Index cho bản thân. Thêm hiệu ứng mới cho Dấu Con Mồi: người mang nhận Vết Rách.</p>\n<p><span style=\"color: #ff9900\">Thêm hiệu ứng mới cho Thiên Phú Thợ Săn: nếu tỉ lệ chí mạng bản thân lớn hơn 100%, cứ mỗi 1% tỉ lệ chí mạng dư, sát thương chí mạng tăng 0.3%. Sát thương cận chiến của mọi đơn vị đồng minh tăng 10%; cứ mỗi 1 tầng Thiên Phú Thợ Săn tiêu hao, hồi 1 điểm Infection Index cho bản thân.</span></p>\n<p><span style=\"color: #ff9900\">Thêm hiệu ứng mới cho Dấu Con Mồi: người mang nhận Vết Rách.</span></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784592034146.png\"></td>\n<td>\n<h2>Expansion Key · Truy Kích Quyết Liệt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Lưỡi Dao Xoay Liên Hoàn, nếu không hạ gục mục tiêu địch, gây thêm cho nó 1 lần sát thương Physical bằng 90% Tấn Công và 1 điểm sát thương Ổn Định, đồng thời sát thương của đòn tấn công này tăng 30%. Mỗi lượt kích hoạt tối đa 3 lần.</p>\n<p>Trước khi dùng kỹ năng chủ động Lưỡi Dao Xoay Liên Hoàn, áp dụng Dấu Ấn Con Mồi cho mục tiêu, sau kỹ năng, thời gian hồi chiêu của kỹ năng tất sát Ẩn Tung Truy Săn giảm 1 lượt. Nếu trúng liên tiếp cùng một mục tiêu địch, hồi cho bản thân 1 điểm Infection Index. Mỗi hiệp lớn kích hoạt tối đa 1 lần. Trước khi tung kỹ năng tất sát Ẩn Tung Truy Săn, bản thân nhận Thiên Phú Thợ Săn đầy tầng. Hiệu ứng Thiên Phú Thợ Săn được bổ sung, nếu Tỷ lệ Bạo Kích của bản thân lớn hơn 100%, mỗi 1% Tỷ lệ Bạo Kích dư thêm, Sát Thương Bạo Kích tăng 0.3%. Sát thương cận chiến do mọi đơn vị đồng minh gây ra tăng 10%; mỗi tầng Thiên Phú Thợ Săn tiêu hao, hồi cho bản thân 1 điểm Infection Index. Hiệu ứng Dấu Ấn Con Mồi được bổ sung, người sở hữu nhận Vết Thương Xé Rách.</p>\n<p>Hiệu ứng Thiên Phú Thợ Săn được bổ sung, nếu Tỷ lệ Bạo Kích của bản thân lớn hơn 100%, mỗi 1% Tỷ lệ Bạo Kích dư thêm, Sát Thương Bạo Kích tăng 0.3%. Sát thương cận chiến do mọi đơn vị đồng minh gây ra tăng 10%; mỗi tầng Thiên Phú Thợ Săn tiêu hao, hồi cho bản thân 1 điểm Infection Index.</p>\n<p>Hiệu ứng Dấu Ấn Con Mồi được bổ sung, người sở hữu nhận Vết Thương Xé Rách.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*5 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi tấn công chủ động liên tiếp cùng một mục tiêu kẻ địch trong hiệp này, sát thương chí mạng tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*8 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*9 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*11 Sentinel*6&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch có HP từ 50% trở xuống tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*15 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*18 Sentinel*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây lên đơn vị kẻ địch trong bán kính 3 ô quanh bản thân tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763991040283.png\"></td>\n<td>\n<h1><strong>Rectrix &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10373\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Blade/Cận chiến</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Vũ khí cận chiến hiệu năng cao được cấp cho Ullrid, chọn thép tốt, rèn tinh xảo, điểm xuyết họa tiết hoa giản dị, khiến tổng thể vũ khí sắc bén mà không kém phần linh hoạt.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Mua sắm định hướng</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=5905&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1718615235940.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=5124&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1718334905973.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=2252&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1717731358535.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=1626&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1717731276989.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p> &nbsp; T-Doll mang lý tưởng lớn lao. Tính cách quả cảm và khả năng hành động siêu việt khiến đồng đội tụ họp quanh cô. Nhưng gánh đầy kỳ vọng, đôi khi cô cũng mong được trong một góc yên tĩnh đặt gánh nặng xuống, nghỉ ngơi chốc lát.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll mang trong mình những hoài bão lớn lao. Cô thu hút bạn bè đến với mình bằng tính cách táo bạo và sự quyết đoán mạnh mẽ. Tuy nhiên, đôi khi cô vẫn khao khát một góc yên tĩnh để trút bỏ gánh nặng và nghỉ ngơi.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -118,7 +122,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778294705439.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778294744937.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294744902.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294744879.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294744930.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294744942.png\"></p>"
     },
     {
@@ -129,128 +133,128 @@
   "voices": [
     {
       "id": 1416,
-      "title": "Thường ngày-01",
-      "text": "Ngay cả Littara cũng nói, kiểu dáng của Krolik rất hiếm gặp. Không hổ là Chỉ huy, thu nạp được nhiều T-Doll mỗi người một vẻ như vậy.",
+      "title": "Nhật ký-01",
+      "text": "Đến Littara cũng nói tạo hình của Krolik rất hiếm thấy. Không hổ là Chỉ Huy, có thể thu nhận được nhiều Doll đặc biệt như vậy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Daily_002.wav"
     },
     {
       "id": 1419,
-      "title": "Thường ngày-02",
-      "text": "Trước đây tôi nghe Suomi kể không ít chuyện về Chỉ huy, tôi tin đánh giá của cô ấy về anh, cũng tin anh khác với những con người kia.",
+      "title": "Nhật ký-02",
+      "text": "Trước đây tôi đã nghe không ít chuyện về Chỉ Huy từ chỗ Suomi, tin rằng ngài không giống với những con người kia.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Daily_005.wav"
     },
     {
       "id": 1420,
-      "title": "Thường ngày-03",
-      "text": "Thật ra tôi không có ác ý với con người, tôi biết con người có người tốt người xấu. Nhưng phân biệt thế nào……tôi vẫn phải tiếp tục học hỏi.",
+      "title": "Nhật ký-03",
+      "text": "Thực ra ta không có địch ý với nhân loại, con người có người tốt kẻ xấu. Nhưng làm sao để phân biệt... ta còn phải tiếp tục học hỏi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Daily_006.wav"
     },
     {
       "id": 1423,
-      "title": "Thường ngày-04",
-      "text": "Phương án phân chia này hợp lý không……có lẽ tôi nên hỏi ý kiến của Littara……",
+      "title": "Nhật ký-04",
+      "text": "Phương án phân bổ thế này có hợp lý không... có lẽ ta nên hỏi ý kiến của Littara...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Daily_009.wav"
     },
     {
       "id": 1424,
-      "title": "Thường ngày-05",
-      "text": "Cách thư giãn? Hỏi tôi là đúng người rồi, tôi giới thiệu \"Máy Chiết Xuất Linh Hồn\", là đạo cụ giải tỏa căng thẳng rất hữu dụng đó.",
+      "title": "Nhật ký-05",
+      "text": "Cách thư giãn ư? Hỏi tôi là đúng người rồi, tôi đề xuất cho ngài “Máy trích xuất linh hồn”, là một đạo cụ giảm áp lực rất hữu dụng.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Daily_010.wav"
     },
     {
       "id": 1426,
-      "title": "Nâng cấp-01",
-      "text": "Tiếp tục cố gắng.",
+      "title": "Thăng cấp-01",
+      "text": "Tiếp tục nỗ lực.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Up_002.wav"
     },
     {
       "id": 1427,
-      "title": "Nâng cấp-02",
+      "title": "Thăng cấp-02",
       "text": "Kinh nghiệm rất hữu ích.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Up_003.wav"
     },
     {
       "id": 1428,
-      "title": "Nâng cấp-03",
-      "text": "Trưởng thành hơn một chút……",
+      "title": "Thăng cấp-03",
+      "text": "Đã trưởng thành hơn một chút rồi...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Up_004.wav"
     },
     {
       "id": 1430,
-      "title": "Nâng cấp-04",
-      "text": "Đã quyết định thì phải hành động.",
+      "title": "Thăng cấp-04",
+      "text": "Đã quyết định thì phải bắt tay hành động.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Up_006.wav"
     },
     {
       "id": 1431,
-      "title": "Nâng cấp-05",
-      "text": "Cảm giác thoải mái.",
+      "title": "Thăng cấp-05",
+      "text": "Cảm giác thật nhẹ nhõm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Series_Up_007.wav"
     },
     {
       "id": 1433,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Title_001.wav"
     },
     {
       "id": 1434,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, có việc gì cần tôi giúp không? Cứ nói.",
+      "text": "Chỉ Huy, có việc gì cần ta giúp không? Cứ việc nói.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Login_001.wav"
     },
     {
       "id": 1436,
       "title": "Tâm sự-01",
-      "text": "Trước khi lên Elmo, tôi có chút lo lắng, nhưng sau khi ở bên Chỉ huy, những bất an ấy đều tan biến.",
+      "text": "Trước khi lên Elmo tôi hơi lo, nhưng ở cạnh Chỉ Huy thì hết rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Friendliness_003.wav"
     },
     {
       "id": 1438,
       "title": "Tâm sự-02",
-      "text": "Là người lãnh đạo, tôi còn nhiều thiếu sót, nếu có thể lấy anh làm mục tiêu học tập……Chỉ huy, sao anh lại cười? Tôi nghiêm túc mà……",
+      "text": "Với tư cách là người lãnh đạo, nếu có thể lấy ngài làm mục tiêu học tập... Chỉ Huy, sao ngài lại cười rồi? Tôi nói nghiêm túc đấy...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Friendliness_005.wav"
     },
     {
       "id": 1439,
       "title": "Tâm sự-03",
-      "text": "A, thích thật……mấy tấm xốp hơi này, lốp bốp, lốp bốp……Chỉ huy cần không? Có thể khiến anh thư giãn ngay lập tức đó.",
+      "text": "A, thật tốt quá... Những tấm xốp bong bóng này, lách tách... Chỉ Huy có cần không? Có thể khiến ngài cảm thấy nhẹ nhõm ngay tức khắc đấy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Friendliness_006.wav"
     },
     {
       "id": 1440,
       "title": "Tâm sự-04",
-      "text": "Tôi thích nghe nhạc không lời, tuy hay bị người khác bảo gu đơn điệu, nhưng chúng giúp tâm trí tôi bình lặng……Chỉ huy muốn thử không?",
+      "text": "Tôi thích nghe nhạc không lời, tuy luôn bị người khác nói là gu đơn điệu, nhưng chúng khiến tâm trí tôi bình tĩnh... Chỉ Huy có muốn thử không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Friendliness_007.wav"
     },
     {
       "id": 1442,
       "title": "Tâm sự-05",
-      "text": "Cây cung cơ khí này là thứ tôi trân quý nhất, mỗi lần giương cung, tôi đều nhớ lại những kỷ niệm xưa. Chỉ huy cũng muốn thử sao? Để tôi dạy anh……Ừm……hình như anh hơi căng thẳng, là do tôi đứng quá gần sao?",
+      "text": "Cây cung cơ khí này là thứ tôi trân trọng nhất, khiến tôi nhớ lại những hồi ức trước kia. Chỉ Huy cũng muốn thử sao? Để tôi dạy ngài nhé... ừm... ngài có chút căng thẳng, là do tôi đứng gần quá sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Friendliness_009.wav"
     },
     {
       "id": 1443,
       "title": "Tâm sự-06",
-      "text": "Đối diện các T-Doll, Chỉ huy cũng có lúc khó mở lời nhỉ? Tốt quá……tôi cũng vậy. Quả nhiên chúng ta có thể thấu hiểu nhau.",
+      "text": "Đối mặt với các Doll, Chỉ Huy cũng sẽ có những lúc khó mở lời?...Tôi cũng vậy. Quả nhiên chúng ta có thể thấu hiểu nhau.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Friendliness_010.wav"
     },
     {
       "id": 1445,
       "title": "Tâm sự-07",
-      "text": "Nhiều T-Doll gặp bất hạnh vì phe sở hữu tồi tệ, nếu con người ai cũng như Chỉ huy thì tốt biết mấy……Thế giới sẽ diệt vong? Sao có thể, con người như anh chỉ khiến thế giới tốt đẹp hơn thôi chứ?",
+      "text": "Rất nhiều Doll vì gặp phải đơn vị chủ quản tồi tệ mà gặp bất hạnh, giá mà tất cả con người đều như Chỉ Huy... thế giới sẽ hủy diệt sao? Sao có thể, những người như ngài chỉ khiến thế giới này trở nên tốt đẹp hơn thôi chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Friendliness_012.wav"
     },
     {
       "id": 1446,
       "title": "Tâm sự-08",
-      "text": "Chỉ huy, cái này tặng anh. Tôi ngày xưa giống như mũi tên này, tưởng rằng rời dây cung bay thật xa mới là tự do. Nhưng tự do nghĩa là có quyền lựa chọn, bây giờ……tôi mong được nằm trong tay xạ thủ hơn.",
+      "text": "Chỉ Huy, cái này tặng ngài. Trước đây tôi cũng giống mũi tên này, cứ nghĩ rời dây cung bay đi thật xa mới là tự do. Nhưng tự do có nghĩa là có quyền lựa chọn, và giờ đây... tôi lại mong mình được nằm trong tay người thiện xạ hơn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Friendliness_013.wav"
     },
     {
       "id": 1448,
       "title": "Vào đội",
-      "text": "Chỉ huy, xin hãy chỉ hướng cho mũi tên của tôi.",
+      "text": "Chỉ Huy, hãy chỉ dẫn phương hướng cho mũi tên của ta.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/UllridCV/VO_Ullrid_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -264,7 +268,7 @@
     {
       "id": 861,
       "title": "Ngữ khí-02",
-      "text": "Con mồi ở gần đây.",
+      "text": "Con mồi đang ở ngay gần đây.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765866771527.wav"
     },
     {
@@ -282,13 +286,13 @@
     {
       "id": 864,
       "title": "Ngữ khí-05",
-      "text": "Mười điểm.",
+      "text": "Mười vòng.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765866839540.wav"
     },
     {
       "id": 865,
       "title": "Ngữ khí-06",
-      "text": "Bắt đầu săn.",
+      "text": "Bắt đầu săn bắn.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765866856970.wav"
     },
     {
@@ -300,7 +304,7 @@
     {
       "id": 867,
       "title": "Ngữ khí-08",
-      "text": "Ẩn thân.",
+      "text": "Ẩn nấp thân hình.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765866889361.wav"
     },
     {
@@ -312,36 +316,36 @@
     {
       "id": 869,
       "title": "Ngữ khí-10",
-      "text": "Suỵt, nhỏ tiếng thôi.",
+      "text": "Suỵt, nhỏ tiếng chút thôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765866924751.wav"
     },
     {
       "id": 870,
       "title": "Kỹ năng-01",
-      "text": "Đừng chớp mắt, kẻo không thấy tôi.",
+      "text": "Đừng chớp mắt, ngươi sẽ không thấy ta đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765866980471.wav"
     },
     {
       "id": 871,
       "title": "Kỹ năng-02",
-      "text": "Hãy tin vào độ chuẩn của tôi.",
+      "text": "Hãy tin vào độ chính xác của ta.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765867010157.wav"
     },
     {
       "id": 872,
       "title": "Kỹ năng-03",
-      "text": "Mũi tên tự do, không bao giờ trượt!",
+      "text": "Mũi tên tự do, chưa từng bắn trượt!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765867212880.wav"
     },
     {
       "id": 876,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Mũi tên chung kết!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Mũi tên kết thúc!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765867323437.wav"
     },
     {
       "id": 873,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Ngã xuống đi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765867236333.wav"
     },
@@ -354,7 +358,7 @@
     {
       "id": 875,
       "title": "Kết thúc trận-Thua",
-      "text": "Kích hoạt ngụy trang quang học! Xin lỗi……là sai sót của tôi, tôi sẽ chịu trách nhiệm……",
+      "text": "Khởi động nguỵ trang quang học! Xin lỗi... đây là sơ suất của ta, ta sẽ chịu trách nhiệm...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765867290141.wav"
     }
   ]

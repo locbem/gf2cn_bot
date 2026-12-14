@@ -16,7 +16,7 @@
   "weapon": "Suomi",
   "model": "SSD-62D",
   "ammo_model": "SMG",
-  "desc": "T-Doll đáng yêu, lương thiện, chăm chỉ và giàu tinh thần sứ mệnh. Cô sẽ dũng cảm lên đường vì đồng đội trong cộng đồng, cũng sẽ phiêu bạt để tìm người mình trân quý. Cứ yên tâm giao việc cho cô, cô sẽ không bao giờ phụ lòng tin và sứ mệnh.",
+  "desc": "Một Doll dễ thương, có trách nhiệm và tốt bụng, sẵn sàng làm mọi cách để hoàn thành nhiệm vụ. Cô can đảm tiến lên vì những đồng đội trong Cộng Đồng, đồng thời chu du khắp các vùng đất để tìm kiếm những người mình trân quý. Bạn không cần lo lắng khi giao việc cho cô, vì cô sẽ không bao giờ làm bạn thất vọng và luôn hoàn thành xuất sắc mọi yêu cầu.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/索米pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/索米移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 20,
       "name": "Linh Hải Du Quang",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/索米pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Suomipc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/索米移动.png"
     },
     {
@@ -49,26 +49,26 @@
   "skills": [
     {
       "name": "Đánh thường · Đạn Bay Hoa Băng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590190406.png\"></p>\n</td>\n<td>\n<p>Phi Đạn Hoa Băng Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427693888.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590190406.png\"></p>\n</td>\n<td>\n<p>Tên Lửa Hoa Băng Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427693888.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Chế Tài Mùa Đông Khắc Nghiệt",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590213707.png\"></p>\n</td>\n<td>\n<p>Chế Tài Đông Giá Lv.1</p>\n<p>Chủ động/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427758235.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Freeze. Tỉ lệ chí mạng của kỹ năng này giảm <span style=\"color: #ff9900\">100%</span>, gây thêm sát thương cố định bằng <span style=\"color: #ff9900\">50%</span> Phòng thủ. Mỗi đồng minh khác trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590213707.png\"></p>\n</td>\n<td>\n<p>Trừng Phạt Đông Giá Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427758235.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây <span style=\"color:#42cce0\">Sát Thương Freeze</span> bằng <span style=\"color:#f26c1c\">100%</span> Tấn Công. TL Bạo Kích của KN này giảm <span style=\"color:#f26c1c\">100%</span>, gây thêm Sát Thương cố định bằng <span style=\"color:#f26c1c\">50%</span> Phòng Thủ. Với mỗi đơn vị đồng minh khác <span style=\"color:#f26c1c\">trong phạm vi 6 ô</span>, Sát Thương Ổn Định gây ra tăng <span style=\"color:#f26c1c\">1</span> điểm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Tuyết Lành Báo Ân",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590229528.png\"></p>\n</td>\n<td>\n<p>Tuyết Lành Báo Ân Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427842891.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu đồng minh (không gồm bản thân) trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây Khiên Băng duy trì <span style=\"color: #ff9900\">2 hiệp</span>, lượng hấp thụ của Khiên Băng bằng <span style=\"color: #ff9900\">130%</span> Tấn công ban đầu của Suomi, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu. Và hồi <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định. Mỗi kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh mục tiêu đồng minh, gây <span style=\"color: #ff9900\">1 tầng</span> Chi Viện Phòng Vệ cho mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590229528.png\"></p>\n</td>\n<td>\n<p>Tuyết Lành Báo Ơn Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427842891.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu đồng minh trong phạm vi 6 ô xung quanh (không bao gồm bản thân), áp dụng Khiên Băng Giá cho nó, kéo dài 2 lượt, lượng hấp thụ của Khiên Băng Giá bằng 130% Tấn Công ban đầu của Suomi, tối đa không vượt quá 100% máu tối đa của mục tiêu. Đồng thời hồi 2 điểm Chỉ số Ổn Định. Mỗi đơn vị địch trong phạm vi 5 ô xung quanh mục tiêu đồng minh, áp dụng cho nó 1 tầng Hỗ Trợ Phòng Vệ, kéo dài 2 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Minh Quang Vùng Tuyết",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590247057.png\"></p>\n</td>\n<td>\n<p>Minh Quang Tuyết Vực Lv.1</p>\n<p>Quyết thắng/Ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427979535.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô trống trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây sát thương cố định bằng <span style=\"color: #ff9900\">50%</span> Phòng thủ lên mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> xung quanh, và gây <span style=\"color: #ff9900\">2 tầng</span> Tuyết Lở.<br>Hồi <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho toàn thể đồng minh, xua tan <span style=\"color: #ff9900\">1</span> debuff, gỡ hiệu ứng khiêu khích. Và gây Khiên Băng duy trì <span style=\"color: #ff9900\">3 hiệp</span> cùng <span style=\"color: #ff9900\">1 tầng</span> Pháo Đài Băng Tuyết, lượng hấp thụ của Khiên Băng bằng <span style=\"color: #ff9900\">100%</span> Tấn công ban đầu của Suomi, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu.<br>Sau kỹ năng, tạo ô Sương Giá trong phạm vi hình bông tuyết bán kính <span style=\"color: #ff9900\">3 ô</span> quanh ô đã chọn, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590247057.png\"></p>\n</td>\n<td>\n<p>Ánh Sáng Vùng Tuyết Lv.1</p>\n<p>Quyết thắng/ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427979535.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong phạm vi 6 ô xung quanh, gây sát thương cố định bằng 50% Phòng Thủ cho mọi mục tiêu địch trong phạm vi 3 ô xung quanh, đồng thời áp dụng 2 tầng Tuyết Lở. Hồi cho toàn bộ đơn vị đồng minh 2 điểm Chỉ số Ổn Định, giải trừ 1 hiệu ứng debuff, gỡ bỏ hiệu ứng Khiêu Khích. Đồng thời áp dụng Khiên Băng Giá kéo dài 3 lượt và 1 tầng Pháo Đài Băng Tuyết, lượng hấp thụ của Khiên Băng Giá bằng 100% Tấn Công ban đầu của Suomi, tối đa không vượt quá 100% máu tối đa của mục tiêu. Sau kỹ năng, tạo ô địa hình đóng băng trong phạm vi hình bông tuyết phạm vi 3 ô xung quanh ô địa hình đã chọn, kéo dài 3 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Nguồn Nhiệt Ấm Áp",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590266209.png\"></p>\n</td>\n<td>\n<p>Nguồn Nhiệt Ấm Áp Lv.1</p>\n<p>Bị động/Hồi máu/Chi viện</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428050474.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, hồi lượng HP bằng <span style=\"color: #ff9900\">5%</span> HP tối đa của Suomi cho các đồng minh khác trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân; nếu HP mục tiêu thấp hơn <span style=\"color: #ff9900\">50%</span> thì nâng lên <span style=\"color: #ff9900\">10%</span>.<br>Khi đồng minh (không gồm bản thân) tung đánh thường hoặc kỹ năng, Suomi gây <span style=\"color: #ff9900\">1 tầng</span> Tuyết Lở lên một kẻ địch ngẫu nhiên trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân.<br>Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên chi viện hành động <span style=\"color: #ff9900\">1 lần</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, đồng thời gây Tăng Sát Thương Chí Mạng I cho đồng minh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>. Khi HP bản thân lớn hơn <span style=\"color: #ff9900\">80%</span>, nhận Bước Tuyết Nhanh.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590266209.png\"></p>\n</td>\n<td>\n<p>Nguồn Nhiệt Ấm Áp Lv.1</p>\n<p>Bị động/Trị Liệu/Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428050474.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi kết thúc hành động, nhận 2 điểm Infection Index, hồi cho các đơn vị đồng minh khác trong phạm vi 6 ô xung quanh bản thân lượng máu bằng 5% máu tối đa của Suomi, nếu máu của mục tiêu thấp hơn 50%, tăng lên 10%. Khi đơn vị đồng minh (không bao gồm bản thân) tung đòn đánh thường hoặc kỹ năng, Suomi áp dụng 1 tầng Tuyết Lở cho một mục tiêu địch ngẫu nhiên trong phạm vi 6 ô xung quanh bản thân. Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời áp dụng Tăng Sát Thương Bạo Kích I cho đơn vị đồng minh, kéo dài 2 lượt. Mỗi lượt kích hoạt tối đa 2 lần. Khi máu của bản thân lớn hơn 80%, nhận Bước Tuyết Bay Nhanh.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Minh Quang Tuyết Vực Lv.2</strong></td>\n<td style=\"text-align: center\">Số tầng Tuyết Lở gây ra tăng <span style=\"color: #ff9900\">1 tầng</span>. Hồi lượng HP bằng <span style=\"color: #ff9900\">30%</span> HP tối đa của Suomi cho toàn thể đồng minh, Chỉ số ổn định hồi phục tăng <span style=\"color: #ff9900\">4 điểm</span>. Mọi đồng minh (không gồm bản thân) nhận thêm <span style=\"color: #ff9900\">1 tầng</span> Pháo Đài Băng Tuyết. Nếu đồng minh đầy HP trước khi được hồi máu, gây thêm 1 tầng Yểm Hộ và Hồi Phục Liên Tục I duy trì <span style=\"color: #ff9900\">3 hiệp</span> cho mục tiêu.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> ô trống trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây sát thương cố định bằng <span style=\"color: #ff9900\">50%</span> Phòng thủ lên mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> xung quanh, và gây <span style=\"color: #ff9900\">3 tầng</span> Tuyết Lở. Hồi lượng HP bằng <span style=\"color: #ff9900\">30%</span> HP tối đa của Suomi và <span style=\"color: #ff9900\">6 điểm</span> Chỉ số ổn định cho toàn thể đồng minh, xua tan 1 debuff, gỡ hiệu ứng khiêu khích. Và gây Khiên Băng duy trì <span style=\"color: #ff9900\">3 hiệp</span> cùng <span style=\"color: #ff9900\">1 tầng</span> Pháo Đài Băng Tuyết, số tầng Pháo Đài Băng Tuyết gây cho đồng minh ngoài bản thân tăng <span style=\"color: #ff9900\">1 tầng</span>, lượng hấp thụ của Khiên Băng bằng <span style=\"color: #ff9900\">100%</span> Tấn công ban đầu của Suomi, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu. Nếu đồng minh đầy HP trước khi được hồi máu, gây thêm <span style=\"color: #ff9900\">1 tầng</span> Yểm Hộ và Hồi Phục Liên Tục I duy trì <span style=\"color: #ff9900\">3 hiệp</span> cho mục tiêu. Sau kỹ năng, tạo ô Sương Giá trong phạm vi hình bông tuyết <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh ô đã chọn, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Nguồn Nhiệt Ấm Áp Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu đồng minh có Khiên Băng, gây Minh Quang Hộ Vệ cho họ. Hiệu quả Bước Tuyết Nhanh được nâng cao, khoảng cách chi viện tăng <span style=\"color: #ff9900\">2 ô</span>.</td>\n<td style=\"text-align: center\">Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, hồi lượng HP bằng <span style=\"color: #ff9900\">5%</span> HP tối đa của Suomi cho các đồng minh khác trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân; nếu HP mục tiêu thấp hơn <span style=\"color: #ff9900\">50%</span> thì nâng lên <span style=\"color: #ff9900\">10%</span>. Nếu đồng minh có Khiên Băng, gây Minh Quang Hộ Vệ cho họ. Khi đồng minh (không gồm bản thân) tung đánh thường hoặc kỹ năng, Suomi gây <span style=\"color: #ff9900\">1 tầng</span> Tuyết Lở lên một kẻ địch ngẫu nhiên trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân. Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên chi viện hành động <span style=\"color: #ff9900\">1 lần</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, đồng thời gây Tăng Sát Thương Chí Mạng I cho đồng minh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>. Khi HP bản thân lớn hơn <span style=\"color: #ff9900\">80%</span>, nhận Bước Tuyết Nhanh.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Tuyết Lành Báo Ân Lv.2</strong></td>\n<td style=\"text-align: center\">Gây Hồi Phục Khi Bị Đánh I cho mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Nếu kẻ địch xung quanh là đơn vị cỡ lớn, gây thêm <span style=\"color: #ff9900\">1 tầng</span> Chi Viện Phòng Vệ.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh (không gồm bản thân) trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây Khiên Băng và Hồi Phục Khi Bị Đánh I duy trì <span style=\"color: #ff9900\">2 hiệp</span>, lượng hấp thụ của Khiên Băng bằng <span style=\"color: #ff9900\">130%</span> Tấn công ban đầu của Suomi, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu. Và hồi <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định. Mỗi kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh mục tiêu đồng minh, gây <span style=\"color: #ff9900\">1 tầng</span> Chi Viện Phòng Vệ cho mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>; nếu là đơn vị cỡ lớn thì gây thêm <span style=\"color: #ff9900\">1 tầng</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Chế Tài Đông Giá Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu gây Sụp Đổ Ổn Định, sát thương cố định tăng lên <span style=\"color: #ff9900\">125%</span> Phòng thủ.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Freeze. Tỉ lệ chí mạng của kỹ năng này giảm <span style=\"color: #ff9900\">100%</span>, gây thêm sát thương cố định bằng <span style=\"color: #ff9900\">50%</span> Phòng thủ; nếu gây Sụp Đổ Ổn Định, sát thương cố định tăng lên <span style=\"color: #ff9900\">125%</span> Phòng thủ. Mỗi đồng minh khác trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Nguồn Nhiệt Ấm Áp Lv.3</strong></td>\n<td style=\"text-align: center\">Hiệu ứng Minh Quang Hộ Vệ bổ sung: khi bị tấn công, nếu Khiên Băng chưa bị phá, gây <span style=\"color: #ff9900\">1 điểm</span> sát thương ổn định cố định lên kẻ tấn công. Số lần kích hoạt chi viện hành động mỗi hiệp tăng <span style=\"color: #ff9900\">1 lần</span>, và hồi <span style=\"color: #ff9900\">1 điểm</span> Chỉ số ổn định cho các đồng minh khác trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân.</td>\n<td style=\"text-align: center\">Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, hồi lượng HP bằng <span style=\"color: #ff9900\">5%</span> HP tối đa của Suomi cho các đồng minh khác trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân; nếu HP mục tiêu thấp hơn <span style=\"color: #ff9900\">50%</span> thì nâng lên <span style=\"color: #ff9900\">10%</span>. Nếu đồng minh có Khiên Băng, gây Minh Quang Hộ Vệ cho họ. Khi đồng minh (không gồm bản thân) tung đánh thường hoặc kỹ năng, Suomi gây <span style=\"color: #ff9900\">1 tầng</span> Tuyết Lở lên một kẻ địch ngẫu nhiên trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân. Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên chi viện hành động <span style=\"color: #ff9900\">1 lần</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, gây Tăng Sát Thương Chí Mạng I cho đồng minh duy trì <span style=\"color: #ff9900\">2 hiệp</span>, và hồi <span style=\"color: #ff9900\">1 điểm</span> Chỉ số ổn định cho các đồng minh khác trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân. Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>. Khi HP bản thân lớn hơn <span style=\"color: #ff9900\">80%</span>, nhận Bước Tuyết Nhanh.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Minh Quang Tuyết Vực Lv.3</strong></td>\n<td style=\"text-align: center\">Gây Tăng Phòng Thủ II duy trì <span style=\"color: #ff9900\">3 hiệp</span> cho toàn thể đồng minh, số debuff xua tan tăng <span style=\"color: #ff9900\">2</span>, đồng thời gỡ Né Tránh, Dẫn Dụ, Choáng. Lượng HP hồi phục tăng lên <span style=\"color: #ff9900\">50%</span> HP tối đa của Suomi, phạm vi Sương Giá quanh ô đã chọn mở rộng <span style=\"color: #ff9900\">1 ô</span>. Hiệu quả tạo khiên tăng <span style=\"color: #ff9900\">30%</span>, tối đa không quá <span style=\"color: #ff9900\">150%</span> HP tối đa của mục tiêu.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây sát thương cố định bằng <span style=\"color: #ff9900\">50%</span> Phòng thủ lên mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> xung quanh, và gây <span style=\"color: #ff9900\">3 tầng</span> Tuyết Lở. Hồi lượng HP bằng <span style=\"color: #ff9900\">50%</span> HP tối đa của Suomi và <span style=\"color: #ff9900\">6 điểm</span> Chỉ số ổn định cho toàn thể đồng minh, xua tan <span style=\"color: #ff9900\">3</span> debuff, gỡ hiệu ứng khiêu khích, Né Tránh, Dẫn Dụ, Choáng. Và gây Khiên Băng, Tăng Phòng Thủ II duy trì <span style=\"color: #ff9900\">3 hiệp</span> cùng <span style=\"color: #ff9900\">1 tầng</span> Pháo Đài Băng Tuyết, số tầng Pháo Đài Băng Tuyết gây cho đồng minh ngoài bản thân tăng <span style=\"color: #ff9900\">1 tầng</span>, lượng hấp thụ của Khiên Băng bằng <span style=\"color: #ff9900\">100%</span> Tấn công ban đầu của Suomi, hiệu quả tạo khiên tăng <span style=\"color: #ff9900\">30%</span>, tối đa không quá <span style=\"color: #ff9900\">150%</span> HP tối đa của mục tiêu. Nếu đồng minh đầy HP trước khi được hồi máu, gây thêm <span style=\"color: #ff9900\">1 tầng</span> Yểm Hộ và Hồi Phục Liên Tục I duy trì <span style=\"color: #ff9900\">3 hiệp</span> cho mục tiêu. Sau kỹ năng, tạo ô Sương Giá trong phạm vi hình bông tuyết <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh ô đã chọn, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Ánh Sáng Vùng Tuyết Lv.2</td>\n<td style=\"text-align: center\">Số tầng Tuyết Lở áp dụng tăng 1 tầng. Hồi cho toàn bộ đơn vị đồng minh lượng máu bằng 30% máu tối đa của Suomi, Chỉ số Ổn Định hồi tăng 4 điểm. Mọi đơn vị đồng minh (không bao gồm bản thân) nhận thêm 1 tầng Pháo Đài Băng Tuyết. Nếu đơn vị đồng minh đầy máu trước khi hồi, áp dụng thêm cho mục tiêu 1 tầng Yểm Hộ và Hồi Phục Liên Tục I kéo dài 3 lượt.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong phạm vi 6 ô xung quanh, gây sát thương cố định bằng 50% Phòng Thủ cho mọi mục tiêu địch trong phạm vi 3 ô xung quanh, đồng thời áp dụng 3 tầng Tuyết Lở. Hồi cho toàn bộ đơn vị đồng minh lượng máu bằng 30% máu tối đa của Suomi, 6 điểm Chỉ số Ổn Định, giải trừ 1 hiệu ứng debuff, gỡ bỏ hiệu ứng Khiêu Khích. Đồng thời áp dụng Khiên Băng Giá kéo dài 3 lượt và 1 tầng Pháo Đài Băng Tuyết, Pháo Đài Băng Tuyết áp dụng cho đơn vị đồng minh ngoài bản thân tăng 1 tầng, lượng hấp thụ của Khiên Băng Giá bằng 100% Tấn Công ban đầu của Suomi, tối đa không vượt quá 100% máu tối đa của mục tiêu. Nếu đơn vị đồng minh đầy máu trước khi hồi, áp dụng thêm cho mục tiêu 1 tầng Yểm Hộ và Hồi Phục Liên Tục I kéo dài 3 lượt. Sau kỹ năng, tạo ô địa hình đóng băng trong phạm vi hình bông tuyết phạm vi 3 ô xung quanh ô địa hình đã chọn, kéo dài 3 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Nguồn Nhiệt Ấm Áp Lv.2</td>\n<td style=\"text-align: center\">Nếu đơn vị đồng minh có Khiên Băng Giá, áp dụng Ánh Sáng Bảo Hộ cho nó. Hiệu ứng Bước Tuyết Bay Nhanh được tăng cường, khoảng cách hỗ trợ tăng 2 ô.</td>\n<td style=\"text-align: center\">Khi kết thúc hành động, nhận 2 điểm Infection Index, hồi cho các đơn vị đồng minh khác trong phạm vi 6 ô xung quanh bản thân lượng máu bằng 5% máu tối đa của Suomi, nếu máu của mục tiêu thấp hơn 50%, tăng lên 10%. Nếu đơn vị đồng minh có Khiên Băng Giá, áp dụng Ánh Sáng Bảo Hộ cho nó. Khi đơn vị đồng minh (không bao gồm bản thân) tung đòn đánh thường hoặc kỹ năng, Suomi áp dụng 1 tầng Tuyết Lở cho một mục tiêu địch ngẫu nhiên trong phạm vi 6 ô xung quanh bản thân. Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời áp dụng Tăng Sát Thương Bạo Kích I cho đơn vị đồng minh, kéo dài 2 lượt. Mỗi lượt kích hoạt tối đa 2 lần. Khi máu của bản thân lớn hơn 80%, nhận Bước Tuyết Bay Nhanh.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Tuyết Lành Báo Ơn Lv.2</td>\n<td style=\"text-align: center\">Áp dụng Hồi Phục Khi Bị Đánh I cho mục tiêu, kéo dài 2 lượt. Nếu đơn vị địch xung quanh là đơn vị lớn, áp dụng thêm 1 tầng Hỗ Trợ Phòng Vệ.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh trong phạm vi 6 ô xung quanh (không bao gồm bản thân), áp dụng Khiên Băng Giá và Hồi Phục Khi Bị Đánh I cho nó, kéo dài 2 lượt, lượng hấp thụ của Khiên Băng Giá bằng 130% Tấn Công ban đầu của Suomi, tối đa không vượt quá 100% máu tối đa của mục tiêu. Đồng thời hồi 2 điểm Chỉ số Ổn Định. Mỗi đơn vị địch trong phạm vi 5 ô xung quanh mục tiêu đồng minh, áp dụng cho nó 1 tầng Hỗ Trợ Phòng Vệ, kéo dài 2 lượt, nếu là đơn vị lớn, áp dụng thêm 1 tầng.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Trừng Phạt Đông Giá Lv.2</td>\n<td style=\"text-align: center\">Nếu gây Sụp Đổ Ổn Định, Sát Thương cố định tăng lên bằng <span style=\"color:#f26c1c\">125%</span> Phòng Thủ.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây <span style=\"color:#42cce0\">Sát Thương Freeze</span> bằng <span style=\"color:#f26c1c\">100%</span> Tấn Công. TL Bạo Kích của kỹ năng này giảm <span style=\"color:#f26c1c\">100%</span>, gây thêm Sát Thương cố định bằng <span style=\"color:#f26c1c\">50%</span> Phòng Thủ. Nếu gây ra Sụp Đổ Ổn Định, Sát Thương cố định tăng lên <span style=\"color:#f26c1c\">125%</span> Phòng Thủ. Với mỗi đồng minh khác <span style=\"color:#f26c1c\">trong phạm vi 6 ô</span>, Sát Thương Ổn Định gây ra tăng <span style=\"color:#f26c1c\">1</span> điểm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Nguồn Nhiệt Ấm Áp Lv.3</td>\n<td style=\"text-align: center\">Hiệu ứng Ánh Sáng Bảo Hộ được bổ sung, khi bị tấn công, nếu Khiên Băng Giá chưa bị phá vỡ, gây cho kẻ tấn công 1 điểm sát thương Ổn Định cố định. Số lần kích hoạt Hỗ Trợ Hành Động mỗi lượt tăng 1 lần, đồng thời hồi 1 điểm Chỉ số Ổn Định cho các đơn vị đồng minh khác trong phạm vi 4 ô xung quanh bản thân.</td>\n<td style=\"text-align: center\">Khi kết thúc hành động, nhận 2 điểm Infection Index, hồi cho các đơn vị đồng minh khác trong phạm vi 6 ô xung quanh bản thân lượng máu bằng 5% máu tối đa của Suomi, nếu máu của mục tiêu thấp hơn 50%, tăng lên 10%. Nếu đơn vị đồng minh có Khiên Băng Giá, áp dụng Ánh Sáng Bảo Hộ cho nó. Khi đơn vị đồng minh (không bao gồm bản thân) tung đòn đánh thường hoặc kỹ năng, Suomi áp dụng 1 tầng Tuyết Lở cho một mục tiêu địch ngẫu nhiên trong phạm vi 6 ô xung quanh bản thân. Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, áp dụng Tăng Sát Thương Bạo Kích I cho đơn vị đồng minh, kéo dài 2 lượt, đồng thời hồi 1 điểm Chỉ số Ổn Định cho các đơn vị đồng minh khác trong phạm vi 4 ô xung quanh bản thân. Mỗi lượt kích hoạt tối đa 3 lần. Khi máu của bản thân lớn hơn 80%, nhận Bước Tuyết Bay Nhanh.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Ánh Sáng Vùng Tuyết Lv.3</td>\n<td style=\"text-align: center\">Áp dụng Tăng Phòng Thủ II cho toàn bộ đơn vị đồng minh, kéo dài 3 lượt, số hiệu ứng debuff giải trừ tăng 2, đồng thời gỡ bỏ Né Tránh, Dẫn Dụ, Choáng. Lượng máu hồi tăng lên 50% máu tối đa của Suomi, phạm vi tạo đóng băng xung quanh ô địa hình đã chọn tăng 1 ô. Hiệu ứng áp dụng khiên tăng 30%, tối đa không vượt quá 150% máu tối đa của mục tiêu.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong phạm vi 6 ô xung quanh, gây sát thương cố định bằng 50% Phòng Thủ cho mọi mục tiêu địch trong phạm vi 3 ô xung quanh, đồng thời áp dụng 3 tầng Tuyết Lở. Hồi cho toàn bộ đơn vị đồng minh lượng máu bằng 50% máu tối đa của Suomi, 6 điểm Chỉ số Ổn Định, giải trừ 3 hiệu ứng debuff, gỡ bỏ hiệu ứng Khiêu Khích, Né Tránh, Dẫn Dụ, Choáng. Đồng thời áp dụng Khiên Băng Giá, Tăng Phòng Thủ II kéo dài 3 lượt và 1 tầng Pháo Đài Băng Tuyết, Pháo Đài Băng Tuyết áp dụng cho đơn vị đồng minh ngoài bản thân tăng 1 tầng, lượng hấp thụ của Khiên Băng Giá bằng 100% Tấn Công ban đầu của Suomi, hiệu ứng áp dụng khiên tăng 30%, tối đa không vượt quá 150% máu tối đa của mục tiêu. Nếu đơn vị đồng minh đầy máu trước khi hồi, áp dụng thêm cho mục tiêu 1 tầng Yểm Hộ và Hồi Phục Liên Tục I kéo dài 3 lượt. Sau kỹ năng, tạo ô địa hình đóng băng trong phạm vi hình bông tuyết phạm vi 4 ô xung quanh ô địa hình đã chọn, kéo dài 3 lượt.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -92,25 +92,25 @@
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590368489.png\"></td>\n<td>\n<h2>Fixed Key · Không Thể Gục Ngã</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bị gây Choáng, Khiêu khích, Tê liệt, lập tức xua tan hiệu ứng đó và miễn nhiễm Choáng, Khiêu khích, Tê liệt trong một hiệp, đồng thời bản thân nhận Khiên Băng duy trì 3 hiệp, lượng hấp thụ của Khiên Băng bằng 60% Tấn công ban đầu, tối đa không quá 100% HP tối đa. Mỗi trận chiến kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590368489.png\"></td>\n<td>\n<h2>Fixed Key-Không Được Gục Ngã</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bị áp dụng Choáng, Khiêu Khích, Tê Liệt, lập tức giải trừ hiệu ứng đó, đồng thời trong một lượt miễn nhiễm Choáng, Khiêu Khích, Tê Liệt, đồng thời bản thân nhận Khiên Băng Giá, kéo dài 3 lượt, lượng hấp thụ của Khiên Băng Giá bằng 60% Tấn Công ban đầu, tối đa không vượt quá 100% máu tối đa. Mỗi trận chiến kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590385950.png\"></td>\n<td>\n<h2>Fixed Key · Đang Hậu Cần</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kết thúc hành động, nếu Chỉ số ổn định của bản thân lớn hơn 0, hồi lượng HP bằng 10% HP tối đa và 1 điểm Chỉ số ổn định.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590406260.png\"></td>\n<td>\n<h2>Common Key · Phù Hộ Của Sứ Mệnh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi HP thấp hơn 80%, hồi lượng HP bằng 15% HP tối đa cho bản thân, và nhận Tăng Phòng Thủ III duy trì 2 hiệp. Mỗi trận chiến kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590406260.png\"></td>\n<td>\n<h2>Khoá Chung-Gia Hộ Sứ Mệnh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi máu thấp hơn 80%, hồi cho bản thân lượng máu bằng 15% máu tối đa, đồng thời nhận Tăng Phòng Thủ III, kéo dài 2 lượt. Mỗi trận chiến kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590429803.png\"></td>\n<td>\n<h2>Expansion Key · Edelweiss Rock</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương do chi viện hành động gây ra đổi thành sát thương Freeze. Khi đồng minh có Khiên Băng, sát thương Freeze gây ra tăng 15%, khi bắt đầu hiệp hồi 4 điểm Chỉ số ổn định. Trước khi đồng minh tấn công, nếu chưa có Khiên Băng, Suomi lập tức gây Khiên Băng duy trì 2 hiệp, lượng hấp thụ bằng 60% Tấn công ban đầu của Suomi, tối đa không quá 100% HP tối đa của mục tiêu. Khi dùng kỹ năng Quyết thắng Minh Quang Tuyết Vực, gây Đóng Băng lên mục tiêu kẻ địch duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590429803.png\"></td>\n<td>\n<h2>Expansion Key · Hoa Nhung Tuyết Rock</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương do Hỗ Trợ Hành Động gây ra chuyển thành sát thương Freeze. Khi đơn vị đồng minh có Khiên Băng Giá, sát thương Freeze gây ra tăng 15%, khi bắt đầu lượt hồi 4 điểm Chỉ số Ổn Định. Trước khi đơn vị đồng minh tấn công, nếu không có Khiên Băng Giá, Suomi lập tức áp dụng Khiên Băng Giá cho nó, kéo dài 2 lượt, lượng hấp thụ bằng 60% Tấn Công ban đầu của Suomi, tối đa không vượt quá 100% máu tối đa của mục tiêu. Khi dùng kỹ năng tất sát Ánh Sáng Vùng Tuyết, áp dụng Đóng Băng cho mục tiêu địch, kéo dài 2 lượt.</p>\n<p>Phòng Thủ của bản thân tăng 40%, sát thương phải chịu giảm 50%. Khi kết thúc hành động, nhận 2 điểm Infection Index. Khi T-Doll đồng minh hệ Freeze chịu sát thương chí tử, áp dụng Khiên Vùng Tuyết cho nó, kéo dài 1 hiệp lớn, giải trừ mọi hiệu ứng debuff đồng thời gỡ bỏ hiệu ứng Khiêu Khích, Né Tránh, Choáng và Dẫn Dụ; khi bắt đầu chiến đấu, mỗi T-Doll đồng minh hệ Freeze trên sân, số lần kích hoạt tăng 1 lần, mỗi trận chiến kích hoạt tối đa 5 lần. Sau khi dùng kỹ năng tất sát Ánh Sáng Vùng Tuyết, áp dụng Hoa Nhung Tuyết cho mục tiêu địch, kéo dài 2 lượt. Khi bắt đầu chiến đấu, mỗi T-Doll đồng minh hệ Freeze trên sân, sau khi dùng kỹ năng tất sát Ánh Sáng Vùng Tuyết, áp dụng 1 tầng Hỗ Trợ Phòng Vệ cho mọi T-Doll đồng minh hệ Freeze, bản thân nhận 1 tầng Pháo Đài Băng Tuyết.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Support*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Phòng thủ của mọi đồng minh có Khiên Băng tăng 5%, không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Support*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Support*9 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Freeze gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*11 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*7 Support*15 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*8 Support*18 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Hiệu quả tạo khiên của bản thân tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763990681685.png\"></td>\n<td>\n<h1><strong>Sứ Mệnh Vô Ngôn &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10393\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Tiểu liên/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng tiểu liên hiệu năng cao được cấp cho Suomi, lấy Suomi làm nguyên mẫu, thân súng nhẹ hơn, uy lực cũng được nâng thêm để thích ứng mọi tình huống chiến đấu phức tạp. Nắm chặt khẩu súng này, Suomi sẽ hoàn thành mọi sứ mệnh.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=9628&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1720061275542.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=9354&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1719824601038.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=9363&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1719824625922.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=8632&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1719473613090.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p> &nbsp; T-Doll đáng yêu, lương thiện, chăm chỉ và giàu tinh thần sứ mệnh. Cô sẽ dũng cảm lên đường vì đồng đội trong cộng đồng, cũng sẽ phiêu bạt để tìm người mình trân quý. Cứ yên tâm giao việc cho cô, cô sẽ không bao giờ phụ lòng tin và sứ mệnh.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll dễ thương, có trách nhiệm và tốt bụng, sẵn sàng làm mọi cách để hoàn thành nhiệm vụ. Cô can đảm tiến lên vì những đồng đội trong Cộng Đồng, đồng thời chu du khắp các vùng đất để tìm kiếm những người mình trân quý. Bạn không cần lo lắng khi giao việc cho cô, vì cô sẽ không bao giờ làm bạn thất vọng và luôn hoàn thành xuất sắc mọi yêu cầu.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -131,7 +131,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778294442987.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294442868.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294442988.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778294484872.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294484896.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294484838.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294484857.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294484854.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294484834.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294484856.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294484906.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294484870.png\"></p>"
     },
     {
@@ -146,128 +146,128 @@
   "voices": [
     {
       "id": 1253,
-      "title": "Thường ngày-01",
-      "text": "Chỉ huy, về vấn đề nâng cao hiệu suất sử dụng kho hàng lần trước……tôi đã lập quy hoạch khu vực chi tiết, mời anh xem qua.",
+      "title": "Nhật ký-01",
+      "text": "Chỉ Huy, về chuyện nâng hiệu suất sử dụng kho lần trước… tôi đã làm quy hoạch chi tiết, mời ngài xem qua.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Daily_001.wav"
     },
     {
       "id": 1257,
-      "title": "Thường ngày-02",
-      "text": "Khi phân công nhiệm vụ không cần quá lo cho tôi, Chỉ huy. Tuy tôi vẫn chưa quen nơi đông người……nhưng chỉ cần để hoàn thành nhiệm vụ, tôi có thể vượt qua!",
+      "title": "Nhật ký-02",
+      "text": "Khi phân công nhiệm vụ không cần quá câu nệ ta đâu, Chỉ Huy. Mặc dù ta vẫn chưa quen lắm với những nơi đông người... nhưng chỉ cần là để hoàn thành nhiệm vụ, ta có thể khắc phục!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Daily_005.wav"
     },
     {
       "id": 1258,
-      "title": "Thường ngày-03",
-      "text": "Thứ tôi thích sao? Ừm……dạo này tôi đang xem lại các tác phẩm kinh điển của Con Của Thần Chết, Chỉ huy biết họ không? Ừm……sao vẻ mặt anh hơi lạ vậy?",
+      "title": "Nhật ký-03",
+      "text": "Thứ yêu thích sao? Ưm... gần đây tôi đang xem lại những tác phẩm kinh điển của Con Của Tử Thần, Chỉ Huy có biết họ không? Ưm... biểu cảm của ngài sao lạ thế?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Daily_006.wav"
     },
     {
       "id": 1260,
-      "title": "Thường ngày-04",
+      "title": "Nhật ký-04",
       "text": "Đội trưởng Groza nói sẽ đặt may riêng cho mọi người trang phục mặc khi hoạt động trong xe căn cứ, nếu được, tôi hy vọng chất liệu mềm một chút.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Daily_008.wav"
     },
     {
       "id": 1262,
-      "title": "Thường ngày-05",
-      "text": "Cô Mayling dạo này có vẻ vất vả, ừm……trước đây tôi từng làm đủ việc vặt ở vùng ô nhiễm, nếu là công việc sửa chữa đơn giản, tôi cũng có thể san sẻ giúp cô ấy nhỉ?",
+      "title": "Nhật ký-05",
+      "text": "Tiểu thư Mayling dạo này rất vất vả, ưm... trước đây ta từng làm đủ loại việc vặt ở Vùng Ô Nhiễm, nếu là việc bảo trì đơn giản, ta có thể giúp cô ấy chia sẻ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Daily_010.wav"
     },
     {
       "id": 1263,
-      "title": "Nâng cấp-01",
-      "text": "Ừm, thành quả huấn luyện rõ rệt.",
+      "title": "Thăng cấp-01",
+      "text": "Ừm, thành quả huấn luyện rất rõ rệt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Up_001.wav"
     },
     {
       "id": 1266,
-      "title": "Nâng cấp-02",
-      "text": "Tôi đã khác trước rồi.",
+      "title": "Thăng cấp-02",
+      "text": "Ta đã không còn giống như trước kia nữa rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Up_004.wav"
     },
     {
       "id": 1267,
-      "title": "Nâng cấp-03",
-      "text": "Ừm, còn phải cố gắng hơn nữa.",
+      "title": "Thăng cấp-03",
+      "text": "Ừm, phải cố gắng hơn nữa.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Up_005.wav"
     },
     {
       "id": 1269,
-      "title": "Nâng cấp-04",
-      "text": "Tôi muốn bảo vệ mọi người.",
+      "title": "Thăng cấp-04",
+      "text": "Ta muốn bảo vệ mọi người.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Up_007.wav"
     },
     {
       "id": 1270,
-      "title": "Nâng cấp-05",
-      "text": "Kế hoạch huấn luyện cũng phải cải tiến.",
+      "title": "Thăng cấp-05",
+      "text": "Kế hoạch huấn luyện cũng cần phải cải tiến.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Up_008.wav"
     },
     {
       "id": 1271,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Title_001.wav"
     },
     {
       "id": 1272,
       "title": "Đăng nhập",
-      "text": "Hôm nay cũng làm phiền anh rồi, Chỉ huy.",
+      "text": "Hôm nay cũng nhờ ngài rồi, Chỉ Huy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Login_001.wav"
     },
     {
       "id": 1273,
       "title": "Tâm sự-01",
-      "text": "Buổi huấn luyện hôm nay vẫn chưa xong, Chỉ huy, xin anh chờ một lát được không?",
+      "text": "Huấn luyện hôm nay vẫn chưa hoàn thành, Chỉ Huy, xin ngài chờ một chút được không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Friendliness_001.wav"
     },
     {
       "id": 1274,
       "title": "Tâm sự-02",
-      "text": "Hà……hết giờ huấn luyện, để anh đợi lâu rồi Chỉ huy. Ừm……anh giúp tôi xem kế hoạch huấn luyện này còn chỗ nào cần cải tiến không?",
+      "text": "Phù... thời gian huấn luyện kết thúc, để Chỉ Huy phải đợi lâu.... ngài giúp tôi xem qua bản kế hoạch huấn luyện này còn chỗ nào cần cải tiến không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Friendliness_002.wav"
     },
     {
       "id": 1276,
       "title": "Tâm sự-03",
-      "text": "C-Chỉ huy, vừa rồi tôi lỡ gửi nhật ký tâm trí cùng báo cáo nhiệm vụ cho anh, xin anh nhất định……không, bắt buộc phải xóa đi! ——Hả? Tôi……tôi không viết gì, không, không có gì đáng xem đâu!",
+      "text": "Chỉ... Chỉ Huy, tôi vừa nãy đã gửi nhầm Hồ Sơ Tâm Trí cùng với báo cáo nhiệm vụ cho ngài, nhờ ngài nhất định phải xóa đi!... Ế? Tôi... tôi không có viết gì cả, không, không có gì đáng xem đâu mà...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Friendliness_004.wav"
     },
     {
       "id": 1278,
       "title": "Tâm sự-04",
-      "text": "Ừm……cảm giác có nhiều người đang nhìn tôi, C-Chỉ huy, mình đến chỗ ít người hơn một chút được không?",
+      "text": "Ư... cảm giác có rất nhiều người đang nhìn ta, Chỉ Huy, chúng ta có thể đến nơi nào ít người một chút được không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Friendliness_006.wav"
     },
     {
       "id": 1281,
       "title": "Tâm sự-05",
-      "text": "Chỉ huy hình như không giống trước đây, hả? Cụ thể là chỗ nào? Ừm……tôi, tôi cũng không nói rõ được……",
+      "text": "Chỉ Huy hình như hơi khác so với trước đây, ế? Cụ thể là ở đâu ư? Ưm... ta, ta cũng không nói rõ ra được...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Friendliness_009.wav"
     },
     {
       "id": 1280,
       "title": "Tâm sự-06",
-      "text": "Chỉ huy, có phải tôi cần nâng cấp hệ thống không? Dạo này hình như thường ở trạng thái nhiệt độ cao, chính là, khi đối diện với Chỉ huy……",
+      "text": "Chỉ Huy, có phải ta cần tiến hành nâng cấp hệ thống? Gần đây thường xuyên ở trạng thái nhiệt độ cao, những lúc đối diện với Chỉ Huy ấy...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Friendliness_008.wav"
     },
     {
       "id": 1282,
       "title": "Tâm sự-07",
-      "text": "Khi được người khác khen dễ thương, nên phản ứng thế nào nhỉ? ——Hả? Mỉm cười và cảm ơn……vậy là được sao? Là……là vậy à, vậy, cảm ơn anh, Chỉ huy.",
+      "text": "Khi được người khác khen đáng yêu thì nên phản ứng thế nào đây?——Ế? Mỉm cười và cảm ơn... như vậy là được rồi sao? Là... là như vậy à, cảm ơn ngài, Chỉ Huy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Friendliness_010.wav"
     },
     {
       "id": 1285,
       "title": "Tâm sự-08",
-      "text": "Chỉ huy, lúc không có nhiệm vụ, tôi có thể đến tìm anh không? Không phải chuyện quan trọng gì, chỉ là muốn trò chuyện với anh nhiều hơn……ở bên cạnh Chỉ huy, cảm giác rất yên tâm. A-anh cũng có cảm giác này không?",
+      "text": "Chỉ Huy, những lúc không có nhiệm vụ, tôi có thể đến tìm ngài không?...Những lúc ở bên cạnh Chỉ Huy, cảm giác sẽ rất an tâm. Ngài, ngài cũng có cảm giác này chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Friendliness_013.wav"
     },
     {
       "id": 1287,
       "title": "Vào đội",
-      "text": "Hóa ra điểm cuối của bão tuyết……là bóng dáng của anh. Chỉ huy, rất vui được gặp lại anh. Suomi xin báo danh.",
+      "text": "Hóa ra nơi tận cùng của gió tuyết... là bóng dáng của ngài. Chỉ Huy, rất vui được tái ngộ. Suomi đến báo danh với ngài.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -275,13 +275,13 @@
     {
       "id": 762,
       "title": "Ngữ khí-01",
-      "text": "Vâng.",
+      "text": "Rõ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Tone_Positive_001.wav"
     },
     {
       "id": 763,
       "title": "Ngữ khí-02",
-      "text": "……Hả?",
+      "text": "…Ơ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Tone_Positive_002.wav"
     },
     {
@@ -293,13 +293,13 @@
     {
       "id": 765,
       "title": "Ngữ khí-04",
-      "text": "Ừm……",
+      "text": "Ừm...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Tone_Positive_004.wav"
     },
     {
       "id": 766,
       "title": "Ngữ khí-05",
-      "text": "Ừm……",
+      "text": "Cái đó……",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Tone_Positive_005.wav"
     },
     {
@@ -311,13 +311,13 @@
     {
       "id": 768,
       "title": "Ngữ khí-07",
-      "text": "Cảm ơn rất nhiều!",
+      "text": "Vô cùng cảm ơn!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Tone_Positive_007.wav"
     },
     {
       "id": 769,
       "title": "Ngữ khí-08",
-      "text": "Xin hãy ra lệnh.",
+      "text": "Xin ra lệnh.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Tone_Positive_008.wav"
     },
     {
@@ -329,55 +329,55 @@
     {
       "id": 771,
       "title": "Ngữ khí-10",
-      "text": "A ư……",
+      "text": "A ư...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Series_Tone_Positive_010.wav"
     },
     {
       "id": 774,
       "title": "Kỹ năng-01",
-      "text": "Đã vào vị trí, sẵn sàng bắn.",
+      "text": "Đã vào vị trí, chuẩn bị bắn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Skill_001.wav"
     },
     {
       "id": 775,
       "title": "Kỹ năng-02",
-      "text": "Chiến đấu là……sứ mệnh của tôi!",
+      "text": "Chiến đấu là… sứ mệnh của ta!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Skill_002.wav"
     },
     {
       "id": 776,
       "title": "Kỹ năng-03",
-      "text": "Anh đang nhìn đâu vậy?",
+      "text": "Ngài đang nhìn đâu thế?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Hit_001.wav"
     },
     {
       "id": 781,
       "title": "Kỹ năng-04",
-      "text": "Đừng coi thường tôi!",
+      "text": "Đừng có xem thường ta nha!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Passive_SSR_001.wav"
     },
     {
       "id": 780,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Tôi muốn……giúp mọi người!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Ta muốn... giúp đỡ mọi người!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 777,
-      "title": "Hạ gục",
-      "text": "Xử lý xong.",
+      "title": "Diệt",
+      "text": "Xử lý hoàn tất.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Kill_001.wav"
     },
     {
       "id": 778,
       "title": "Kết thúc trận-Thắng",
-      "text": "Thắng lợi như dự liệu. Ừm, có điều tôi cho rằng còn có thể hoàn hảo hơn……",
+      "text": "Thắng lợi đúng như dự liệu. Ưm, nhưng ta nghĩ vẫn có thể hoàn hảo hơn nữa...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Win_001.wav"
     },
     {
       "id": 779,
       "title": "Kết thúc trận-Thua",
-      "text": "Là sai sót của tôi……Chỉ huy, tôi sẽ viết bản kiểm điểm cẩn thận. Huấn luyện cũng phải gấp đôi……không, gấp ba!",
+      "text": "Là sơ suất của ta... Chỉ Huy, ta sẽ viết bản kiểm điểm. Huấn luyện cũng phải tăng gấp đôi... không, gấp ba!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SuomiCV/VO_Suomi_Single_Lose_001.wav"
     }
   ]

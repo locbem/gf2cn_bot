@@ -15,8 +15,8 @@
   "team": "POL-03 Cục quản lý trị an",
   "weapon": "Stechkin",
   "model": "SSD-62D",
-  "ammo_model": "HG",
-  "desc": "T-Doll có chấp niệm khác thường với việc kiếm tiền. Nỗ lực kiếm tiền rồi tiêu hết sạch, hành vi này chính là nguồn cảm giác an toàn của cô. Nhưng khoảng thời gian làm việc cùng những đồng đội đáng tin cậy cũng là báu vật của cô.",
+  "ammo_model": "Súng Lục",
+  "desc": "Một Doll có niềm say mê khác thường với việc kiếm tiền, cô tìm thấy cảm giác an toàn qua việc chăm chỉ kiếm tiền rồi tiêu hết sạch. Tuy nhiên, thời gian cô dành để làm việc cùng những đồng đội đáng tin cậy cũng chính là báu vật của cô.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/科谢尼娅pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/科谢尼娅移动端.png"
@@ -32,26 +32,26 @@
   "skills": [
     {
       "name": "Đánh thường · Ưu Đãi Giảm Giá",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595338833.png\"></p>\n</td>\n<td>\n<p>Giảm Giá Ưu Đãi Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473305972.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595338833.png\"></p>\n</td>\n<td>\n<p>Ưu Đãi Giảm Giá Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473305972.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Vòng Lặp Có Lợi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595356110.png\"></p>\n</td>\n<td>\n<p>Vòng Tuần Hoàn Có Lợi Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473379605.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">75%</span> Tấn công sát thương Physical, và gây <span style=\"color: #ff9900\">2 tầng</span> Vật Dễ Cháy. Nếu bản thân có từ <span style=\"color: #ff9900\">2</span> buff loại Burn trở lên, tấn công thêm một lần vào mục tiêu ban đầu, gây <span style=\"color: #ff9900\">75%</span> Tấn công sát thương Burn và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2 Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595356110.png\"></p>\n</td>\n<td>\n<p>Vòng Tuần Hoàn Có Lợi Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473379605.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương vật lý bằng 75% Tấn Công, đồng thời gây 2 tầng Vật Dễ Cháy. Nếu bản thân có từ 2 buff loại Burn trở lên, tấn công thêm mục tiêu ban đầu một lần, gây sát thương Burn bằng 75% Tấn Công và 2 điểm sát thương Ổn Định.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2  Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Cứu Viện Toàn Diện",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595374193.png\"></p>\n</td>\n<td>\n<p>Cứu Viện Toàn Diện Lv.1</p>\n<p>Chủ động/Hồi máu/Hồi ổn định/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473541316.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, hồi <span style=\"color: #ff9900\">130%</span> Tấn công HP, <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho họ, và gây <span style=\"color: #00ccff\">Heat Recovery</span>. Nếu sau khi hồi máu HP mục tiêu đầy, gây Hỏa Nhiệt Công Thế II lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595374193.png\"></p>\n</td>\n<td>\n<p>Cứu Viện Toàn Diện Lv.1</p>\n<p>Chủ động / Trị liệu / Hồi phục ổn định / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473541316.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu đồng minh trong phạm vi 6 ô xung quanh, hồi cho nó máu bằng 130% Tấn Công, 2 điểm Chỉ số ổn định, đồng thời gây Heat Recovery. Nếu sau khi hồi máu, máu của mục tiêu hồi đầy, thì gây Thế Công Nóng Bỏng II cho nó, kéo dài 2 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Bí Quyết Kiếm Tiền",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595389324.png\"></p>\n</td>\n<td>\n<p>Bí Quyết Kiếm Tiền Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473615258.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân nhận <span style=\"color: #00ccff\">Heat Recovery</span> và Hỏa Nhiệt Công Thế II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">160%</span> Tấn công sát thương Burn lên chúng.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595389324.png\"></p>\n</td>\n<td>\n<p>Bí Quyết Kiếm Tiền Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473615258.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân nhận Heat Recovery và Thế Công Nóng Bỏng II, kéo dài 2 lượt. Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương Burn bằng 160% Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Nhiệt Huyết Mua Sắm",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595401217.png\"></p>\n</td>\n<td>\n<p>Nhiệt Huyết Mua Sắm Lv.1</p>\n<p>Bị động/Support/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473673767.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, đồng thời gây Hỏa Nhiệt Công Thế II lên đơn vị đồng minh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>; Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>. Khi có <span style=\"color: #00ccff\">Heat Recovery</span>, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>. Khi kết thúc hành động, cứ mỗi <span style=\"color: #ff9900\">1</span> buff loại Burn đang có, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595401217.png\"></p>\n</td>\n<td>\n<p>Nhiệt Tình Mua Sắm Lv.1</p>\n<p>Bị động/Support/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764473673767.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi đơn vị địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương vật lý bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời gây Thế Công Nóng Bỏng II cho đơn vị đồng minh, kéo dài 2 lượt; mỗi lượt kích hoạt tối đa 1 lần. Khi có Heat Recovery, sát thương Ổn Định gây ra tăng 1 điểm. Khi kết thúc hành động, mỗi 1 buff loại Burn sở hữu, nhận 1 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Vòng Tuần Hoàn Có Lợi Lv.2</strong></td>\n<td style=\"text-align: center\">Sau lần tấn công đầu tiên gây <span style=\"color: #00ccff\">Overflow Fire</span>, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">75%</span> Tấn công sát thương Physical, và gây <span style=\"color: #ff9900\">2 tầng</span> Vật Dễ Cháy và <span style=\"color: #00ccff\">Overflow Fire</span>, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu bản thân có từ <span style=\"color: #ff9900\">2</span> buff loại Burn trở lên, tấn công thêm một lần vào mục tiêu ban đầu, gây <span style=\"color: #ff9900\">75%</span> Tấn công sát thương Burn và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Nhiệt Huyết Mua Sắm Lv.2</strong></td>\n<td style=\"text-align: center\">Khi có Hỏa Nhiệt Công Thế, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, đồng thời gây Hỏa Nhiệt Công Thế II lên đơn vị đồng minh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>; Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>. Khi có <span style=\"color: #00ccff\">Heat Recovery</span> hoặc Hỏa Nhiệt Công Thế, sát thương ổn định gây ra tăng lần lượt <span style=\"color: #ff9900\">1 điểm</span>. Khi kết thúc hành động, cứ mỗi <span style=\"color: #ff9900\">1</span> buff loại Burn đang có, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Bí Quyết Kiếm Tiền Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu tạo khắc chế, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>.</td>\n<td style=\"text-align: center\">Bản thân nhận <span style=\"color: #00ccff\">Heat Recovery</span> và Hỏa Nhiệt Công Thế II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">160%</span> Tấn công sát thương Burn lên chúng. Nếu tạo khắc chế, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Nhiệt Huyết Mua Sắm Lv.3</strong></td>\n<td style=\"text-align: center\">Giới hạn số lần chi viện hành động tăng <span style=\"color: #ff9900\">1 lần</span>.</td>\n<td style=\"text-align: center\">Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, đồng thời gây Hỏa Nhiệt Công Thế II lên đơn vị đồng minh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>; Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>. Khi có <span style=\"color: #00ccff\">Heat Recovery</span> hoặc Hỏa Nhiệt Công Thế, sát thương ổn định gây ra tăng lần lượt <span style=\"color: #ff9900\">1 điểm</span>. Khi kết thúc hành động, cứ mỗi <span style=\"color: #ff9900\">1</span> buff loại Burn đang có, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Cứu Viện Toàn Diện Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu sau khi hồi máu HP mục tiêu đầy, và trước khi hồi HP chưa đầy, hồi thêm <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho nó.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, hồi <span style=\"color: #ff9900\">130%</span> Tấn công HP, <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho họ, và gây <span style=\"color: #00ccff\">Heat Recovery</span>. Nếu sau khi hồi máu HP mục tiêu đầy, gây Hỏa Nhiệt Công Thế II lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>; Khi trước khi hồi HP chưa đầy và sau khi hồi đầy, hồi thêm <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho nó.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Bí Quyết Kiếm Tiền Lv.3</strong></td>\n<td style=\"text-align: center\">Tỉ lệ chí mạng lên mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span> tăng <span style=\"color: #ff9900\">100%</span>.</td>\n<td style=\"text-align: center\">Bản thân nhận <span style=\"color: #00ccff\">Heat Recovery</span> và Hỏa Nhiệt Công Thế II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">160%</span> Tấn công sát thương Burn lên chúng. Nếu tạo khắc chế, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>. Tỉ lệ chí mạng lên mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span> tăng <span style=\"color: #ff9900\">100%</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Vòng Tuần Hoàn Có Lợi Lv.2</td>\n<td style=\"text-align: center\">Sau đòn tấn công đầu tiên, gây Overflow Fire, kéo dài 1 lượt.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương vật lý bằng 75% Tấn Công, đồng thời gây 2 tầng Vật Dễ Cháy và Overflow Fire, kéo dài 1 lượt. Nếu bản thân có từ 2 buff loại Burn trở lên, tấn công thêm mục tiêu ban đầu một lần, gây sát thương Burn bằng 75% Tấn Công và 2 điểm sát thương Ổn Định.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Nhiệt Tình Mua Sắm Lv.2</td>\n<td style=\"text-align: center\">Khi có <span style=\"color:#3487e0\">Thế Công Rực Lửa</span>, Sát Thương Ổn Định gây ra tăng <span style=\"color:#f26c1c\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Khi đơn vị địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương vật lý bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời gây Thế Công Nóng Bỏng II cho đơn vị đồng minh, kéo dài 2 lượt; mỗi lượt kích hoạt tối đa 1 lần. Khi có Heat Recovery hoặc Thế Công Nóng Bỏng, sát thương Ổn Định gây ra mỗi loại tăng 1 điểm. Khi kết thúc hành động, mỗi 1 buff loại Burn sở hữu, nhận 1 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Bí Quyết Kiếm Tiền Lv.2</td>\n<td style=\"text-align: center\">Nếu tạo ra khắc chế, Sát Thương gây ra sẽ tăng <span style=\"color:#f26c1c\">20%</span>.</td>\n<td style=\"text-align: center\">Bản thân nhận Heat Recovery và Thế Công Rực Lửa II, kéo dài 2 lượt. Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương Burn bằng 160% Tấn Công. Nếu tạo khắc chế, sát thương gây ra tăng 20%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Nhiệt Huyết Mua Sắm Lv.3</td>\n<td style=\"text-align: center\">Giới hạn số lần Hỗ Trợ Hành Động tăng 1 lần.</td>\n<td style=\"text-align: center\">Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời áp dụng Thế Công Rực Lửa II cho đơn vị đồng minh, kéo dài 2 lượt; mỗi lượt kích hoạt tối đa 2 lần. Khi có Heat Recovery hoặc Thế Công Rực Lửa, sát thương Ổn Định gây ra lần lượt tăng 1 điểm. Khi kết thúc hành động, mỗi buff hệ Burn sở hữu nhận 1 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Cứu Viện Toàn Diện Lv.2</td>\n<td style=\"text-align: center\">Nếu trước khi trị liệu, HP của mục tiêu chưa đầy và sau khi trị liệu được hồi đầy, hồi phục thêm <span style=\"color:#f26c1c\">2 điểm</span> Chỉ Số Ổn Định.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh trong phạm vi 6 ô xung quanh, hồi cho nó lượng máu bằng 130% Tấn Công, 2 điểm Chỉ số Ổn Định, đồng thời áp dụng Heat Recovery. Nếu sau khi hồi máu, máu của mục tiêu đầy, áp dụng Thế Công Rực Lửa II cho nó, kéo dài 2 lượt; khi máu chưa đầy trước khi hồi và đầy sau khi hồi, hồi thêm cho nó 2 điểm Chỉ số Ổn Định.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Bí Quyết Kiếm Tiền Lv.3</td>\n<td style=\"text-align: center\">Tỷ lệ Bạo Kích đối với mục tiêu có Overflow Fire tăng 100%.</td>\n<td style=\"text-align: center\">Bản thân nhận Heat Recovery và Thế Công Rực Lửa II, kéo dài 2 lượt. Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương Burn bằng 160% Tấn Công. Nếu tạo khắc chế, sát thương gây ra tăng 20%. Tỷ lệ Bạo Kích đối với mục tiêu có Overflow Fire tăng 100%.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595577195.png\"></td>\n<td>\n<h2>Fixed Key·Trao Đổi Ngang Giá</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Vòng Tuần Hoàn Có Lợi, cứ mỗi 1 lần hạ gục, số lần chi viện hành động hiệp này tăng 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595577195.png\"></td>\n<td>\n<h2>Fixed Key-Trao Đổi Đồng Giá</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Vòng Tuần Hoàn Có Lợi, mỗi lần gây 1 lần hạ gục, số lần Hỗ Trợ Hành Động trong lượt này tăng 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
@@ -82,7 +82,7 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595635533.png\"></td>\n<td>\n<h2>Fixed Key·Chiến Lược Ưu Đãi</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu khi kết thúc hành động có <span style=\"color: #00ccff\">Heat Recovery</span>, nhận 1 điểm Infection Index.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595654955.png\"></td>\n<td>\n<h2>Common Key·Cháy Rực Hừng Hực</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764474027301.png\" width=\"20\"></sub>HP +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi gây buff loại Burn, có 50% tỉ lệ gây 1 buff lên mục tiêu, duy trì 1 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
@@ -93,7 +93,7 @@
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Support*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Cứ mỗi 1 lần bản thân gây sát thương Burn, sát thương Burn của mọi đơn vị đồng minh tăng 1%, tối đa tăng 3%. Không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Support*6 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Support*7 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Burn gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*9 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*13 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*9 Support*15 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi bắt đầu chiến đấu, 2 đồng minh có Tấn công ban đầu cao nhất nhận Tấn công tăng 3%, không cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763992558861.png\"></td>\n<td>\n<h1><strong>Stechkin &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10362\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng ngắn/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng có độ tương hợp cao với Ksenia, được cải tiến phần nào theo sở thích tác chiến của cô, thân súng nhẹ hơn, độ chuẩn xác cũng được nâng cao.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Mua sắm thường</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=253&amp;hash_flag=2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community.cdn.sunborngame.com/prod/image/1717560987570.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp;T-Doll có chấp niệm khác thường với việc kiếm tiền. Nỗ lực kiếm tiền rồi tiêu hết sạch, hành vi này chính là nguồn cảm giác an toàn của cô. Nhưng khoảng thời gian làm việc cùng những đồng đội đáng tin cậy cũng là báu vật của cô.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll có niềm say mê khác thường với việc kiếm tiền, cô tìm thấy cảm giác an toàn qua việc chăm chỉ kiếm tiền rồi tiêu hết sạch. Tuy nhiên, thời gian cô dành để làm việc cùng những đồng đội đáng tin cậy cũng chính là báu vật của cô.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -114,135 +114,135 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778310446685.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778310079784.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778309988931.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778309989053.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778310079907.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778310079948.png\"></p>"
     }
   ],
   "voices": [
     {
       "id": 428,
-      "title": "Thường ngày-01",
-      "text": "Công việc ngoài giờ? Đương nhiên được, nhưng phải có tiền tăng ca nhé~",
+      "title": "Nhật ký-01",
+      "text": "Làm thêm việc à? Tất nhiên là được, nhưng phải có tiền tăng ca đấy ~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Daily_003.wav"
     },
     {
       "id": 429,
-      "title": "Thường ngày-02",
-      "text": "Chỉ huy, cần phục vụ không? Yên tâm, trình độ của em không thua Centaureissi đâu, có điều, phải boa cho em nhé~",
+      "title": "Nhật ký-02",
+      "text": "Chỉ Huy, cần nhân viên phục vụ không? Yên tâm, trình độ của ta không thua kém Centaureissi, có điều, phải đưa tiền boa cho ta~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Daily_004.wav"
     },
     {
       "id": 431,
-      "title": "Thường ngày-03",
-      "text": "Tuy tiền bối Nagant hơi lải nhải, nhưng chị ấy cũng vì hậu bối mà thôi. À, anh hỏi \"kinh nghiệm chiến đấu\" của tiền bối? Thôi bỏ đi, nghe cho vui là được……",
+      "title": "Nhật ký-03",
+      "text": "Tuy tiền bối Nagant hơi lải nhải, nhưng cũng vì tốt cho hậu bối nên mới thế. À, ngài nói “kinh nghiệm chiến đấu” của tiền bối? Bỏ đi, nghe cho vui là được...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Daily_006.wav"
     },
     {
       "id": 432,
-      "title": "Thường ngày-04",
-      "text": "Tiền kiếm được phải tiêu ngay, đó là sự tôn trọng cơ bản với tiền, nếu không, tiền sẽ khóc đấy~",
+      "title": "Nhật ký-04",
+      "text": "Tiền kiếm được là phải tiêu ngay, đó là sự tôn trọng cơ bản dành cho đồng tiền, nếu không tiền sẽ khóc~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Daily_007.wav"
     },
     {
       "id": 426,
-      "title": "Thường ngày-05",
-      "text": "Việc còn lại để mai tính, Chỉ huy, có muốn đi mua sắm với em không?",
+      "title": "Nhật ký-05",
+      "text": "Công việc còn lại để mai tính, Chỉ Huy, đi mua sắm cùng ta không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Daily_001.wav"
     },
     {
       "id": 437,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Cảm ơn nha~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Up_002.wav"
     },
     {
       "id": 438,
-      "title": "Nâng cấp-02",
-      "text": "Kiếm bộn tiền thôi!",
+      "title": "Thăng cấp-02",
+      "text": "Kiếm nhiều tiền rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Up_003.wav"
     },
     {
       "id": 439,
-      "title": "Nâng cấp-03",
+      "title": "Thăng cấp-03",
       "text": "Tiền phải tiêu đúng chỗ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Up_004.wav"
     },
     {
       "id": 440,
-      "title": "Nâng cấp-04",
-      "text": "Tăng lương rồi à?",
+      "title": "Thăng cấp-04",
+      "text": "Tăng lương rồi?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Up_005.wav"
     },
     {
       "id": 441,
-      "title": "Nâng cấp-05",
-      "text": "An tâm hơn rồi!",
+      "title": "Thăng cấp-05",
+      "text": "Cảm thấy an toàn hơn!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Up_006.wav"
     },
     {
       "id": 444,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Title_001.wav"
     },
     {
       "id": 445,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, anh về rồi à? Em còn tưởng hôm nay được nghỉ chứ……",
+      "text": "Chỉ Huy, ngài về rồi sao? Tôi còn tưởng hôm nay được nghỉ phép chứ...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Login_001.wav"
     },
     {
       "id": 447,
       "title": "Tâm sự-01",
-      "text": "Kiếm tiền vất vả quá, anh biết việc nào lắm tiền ít việc không? Giới thiệu cho em với!",
+      "text": "Kiếm tiền vất vả quá, ngài có biết việc nào lương cao mà nhàn không? Giới thiệu cho tôi đi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Friendliness_002.wav"
     },
     {
       "id": 448,
       "title": "Tâm sự-02",
-      "text": "Lâu rồi không gặp, sao tình hình tài chính của Chỉ huy vẫn tệ thế. Không chịu khó kiếm tiền thì không được đâu, không thì đến Elmo cũng không đủ tiền sửa đó.",
+      "text": "Lâu rồi không gặp, tình trạng tài chính của Chỉ Huy sao tồi tệ. Phải nghiêm túc kiếm tiền, nếu không thì cả Elmo cũng không có tiền mà sửa.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Friendliness_003.wav"
     },
     {
       "id": 450,
       "title": "Tâm sự-03",
-      "text": "Trên Elmo có đồ gì không cần không? Chắc chắn có chứ? Giao cho em đi, để em bán lại biến phế phẩm thành vàng!",
+      "text": "Trên Elmo có thứ gì không cần thiết không? Nhất định là có nhỉ? Hay là giao chúng cho ta, ta mua đi bán lại biến rác thành bảo vật!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Friendliness_005.wav"
     },
     {
       "id": 451,
       "title": "Tâm sự-04",
-      "text": "Cửa hàng ở thành vệ tinh phần lớn giảm giá vào tối thứ Bảy hàng tuần, mẹo tiết kiệm chi tiêu này, người thường em không nói đâu nhé.",
+      "text": "Các Tiệm ở Thành Phố Vệ Tinh đa số đều giảm giá khuyến mãi vào tối thứ 7 hàng tuần, mẹo nhỏ tiết kiệm chi phí sinh hoạt này, người bình thường ta không nói cho đâu.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Friendliness_006.wav"
     },
     {
       "id": 452,
       "title": "Tâm sự-05",
-      "text": "Con người có tuổi vàng để kiếm tiền, T-Doll cũng vậy. Nên trước khi mẫu cũ đi, phải tranh thủ kiếm thật nhiều!",
+      "text": "Con người có độ tuổi vàng để kiếm tiền, Doll cũng vậy. Trước khi kiểu mẫu trở nên cũ kỹ, phải tranh thủ thời gian kiếm thêm nhiều hơn!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Friendliness_007.wav"
     },
     {
       "id": 458,
       "title": "Tâm sự-06",
-      "text": "Chỉ huy, mình đi mua sắm đi! Ây da, đừng lo chuyện tiền, dạo này em kiếm được kha khá, em mời~",
+      "text": "Chỉ Huy, chúng ta đi mua sắm nào! Ái chà, đừng lo lắng tiền bạc, gần đây tôi kiếm được khá lắm, tôi mời~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Friendliness_013.wav"
     },
     {
       "id": 456,
       "title": "Tâm sự-07",
-      "text": "Nghề thợ săn tiền thưởng đầy nguy hiểm, chi bằng theo em đến Khu Xanh làm nhân viên an ninh, vừa nhẹ nhàng vừa ổn định~ Chỉ huy thấy sao?",
+      "text": "Công việc của Thợ Săn Tiền Thưởng nguy hiểm, hay là cùng ta đến Vùng Xanh làm nhân viên an ninh, nhẹ nhàng ổn định~ Chỉ Huy, thấy sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Friendliness_011.wav"
     },
     {
       "id": 457,
       "title": "Tâm sự-08",
-      "text": "Oa——lương Chỉ huy trả chỉ có chút này thôi à——đùa thôi. Có điều, nếu Elmo không có Chỉ huy, biết đâu em đã đổi việc khác rồi~",
+      "text": "Oa——tiền lương Chỉ Huy đưa, chỉ bấy nhiêu sao——đùa thôi. Nếu trên Elmo không có Chỉ Huy, có khi ta đã đổi sang công việc khác~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Friendliness_012.wav"
     },
     {
       "id": 460,
       "title": "Vào đội",
-      "text": "Chủ thuê……là Chỉ huy? Vậy thì……em giảm giá thù lao cho anh, rồi mình ký hợp đồng thuê dài hạn nhé?",
+      "text": "Chủ thuê... là Chỉ Huy? Nếu vậy... thù lao sẽ giảm cho ngài, sau đó, chúng ta ký thỏa thuận thuê dài hạn được không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Obtain_SR_001.wav"
     }
   ],
@@ -256,13 +256,13 @@
     {
       "id": 270,
       "title": "Ngữ khí-02",
-      "text": "Nhận~",
+      "text": "Nhận lệnh~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Tone_Positive_001.wav"
     },
     {
       "id": 271,
       "title": "Ngữ khí-03",
-      "text": "Được rồi được rồi.",
+      "text": "Được được được.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Tone_Positive_002.wav"
     },
     {
@@ -274,13 +274,13 @@
     {
       "id": 273,
       "title": "Ngữ khí-05",
-      "text": "Có động tĩnh?",
+      "text": "Có chuyện à?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Tone_Positive_004.wav"
     },
     {
       "id": 274,
       "title": "Ngữ khí-06",
-      "text": "Đứng yên!",
+      "text": "Đừng cử động!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Tone_Positive_005.wav"
     },
     {
@@ -292,7 +292,7 @@
     {
       "id": 276,
       "title": "Ngữ khí-08",
-      "text": "Nghe theo anh.",
+      "text": "Nghe theo ngài.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Tone_Positive_007.wav"
     },
     {
@@ -304,49 +304,49 @@
     {
       "id": 278,
       "title": "Ngữ khí-10",
-      "text": "Phiền thật……",
+      "text": "Phiền phức thật...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Series_Tone_Positive_009.wav"
     },
     {
       "id": 282,
       "title": "Kỹ năng-01",
-      "text": "Kiếm tiền thật chẳng dễ chút nào.",
+      "text": "Kiếm tiền đúng là không dễ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Skill_001.wav"
     },
     {
       "id": 283,
       "title": "Kỹ năng-02",
-      "text": "Phải có tiền boa nhé!",
+      "text": "Phải có tiền boa đấy!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Skill_002.wav"
     },
     {
       "id": 284,
       "title": "Kỹ năng-03",
-      "text": "Mau kết thúc đi.",
+      "text": "Mau kết thúc thôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Hit_001.wav"
     },
     {
       "id": 288,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Tiền thưởng là của em!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Tiền thưởng, đã thuộc về ta!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Ultimate_SR_001.wav"
     },
     {
       "id": 285,
-      "title": "Hạ gục",
-      "text": "Nằm yên đó.",
+      "title": "Diệt",
+      "text": "Ngoan ngoãn nằm yên.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Kill_001.wav"
     },
     {
       "id": 286,
       "title": "Kết thúc trận-Thắng",
-      "text": "Công việc hoàn thành viên mãn! Mau về thôi, em không muốn lỡ giờ giảm giá của cửa hàng!",
+      "text": "Công việc hoàn thành viên mãn! Mau quay về, ta không muốn bỏ lỡ thời gian giảm giá của Tiệm!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Win_001.wav"
     },
     {
       "id": 287,
       "title": "Kết thúc trận-Thua",
-      "text": "A, tiền thưởng của em——thôi thôi, chỉ là trắc trở nhỏ, cơ hội kiếm tiền còn nhiều lắm!",
+      "text": "A, tiền thưởng của ta——Bỏ đi, thất bại nhỏ thôi mà, cơ hội kiếm tiền còn nhiều!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/KseniaCV/VO_Ksenia_Single_Lose_001.wav"
     }
   ]

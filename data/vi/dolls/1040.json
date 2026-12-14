@@ -16,7 +16,7 @@
   "weapon": "Súng Tiểu Liên PPSh",
   "model": "SSD-62G",
   "ammo_model": "SMG",
-  "desc": "T-Doll nhiệt tình không biết từ chối, tự học thành trợ thủ vạn năng để đáp ứng tốt mọi yêu cầu. Để bảo vệ mọi người, cô sẵn lòng cống hiến tất cả. Gặp khó khăn cứ thoải mái dựa vào cô, dù là chuyện gì, Papasha cũng nhất định làm được!",
+  "desc": "Một Doll ấm áp không biết cách nói \"không\", cô đã trở thành một trợ lý đa năng nhờ tự học để xử lý tốt mọi yêu cầu. Cô sẵn sàng cho đi tất cả để bảo vệ mọi người. Khi gặp khó khăn, đừng ngần ngại dựa vào cô ấy — bất kể là việc gì, Papasha cũng sẽ làm được!",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/波波沙pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/波波沙移动端.png"
@@ -36,26 +36,26 @@
   "skills": [
     {
       "name": "Đánh thường · Cảnh Cáo Trị An",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561676809.png\"></p>\n</td>\n<td>\n<p>Cảnh Báo Trị An Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764423830732.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">60%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561676809.png\"></p>\n</td>\n<td>\n<p>Cảnh Báo Trị An Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764423830732.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch trong <span style=\"color:#f26c1c\">phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">60%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Bảo Vệ Vinh Dự",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561704830.png\"></p>\n</td>\n<td>\n<p>Bảo Vệ Vinh Dự Lv.1</p>\n<p>Chủ động/Diện rộng/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764423896267.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical diện rộng lên mục tiêu đó và mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh nó. Nếu sau khi tấn công Chỉ số ổn định của mục tiêu đã chọn lớn hơn 0, Hộ Thành Vệ Sĩ nhận Dũng Khí Kháng Cự duy trì <span style=\"color: #ff9900\">3 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2 Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561704830.png\"></p>\n</td>\n<td>\n<p>Bảo Vệ Vinh Dự Lv.1</p>\n<p>Chủ động/diện rộng/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764423896267.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây sát thương Physical diện rộng bằng 80% Tấn Công cho nó và mọi mục tiêu địch trong phạm vi 1 ô xung quanh nó. Nếu sau khi tấn công, Chỉ số Ổn Định của mục tiêu đã chọn lớn hơn 0, Vệ Sĩ Hộ Thành nhận Dũng Khí Kháng Cự, kéo dài 3 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2  Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Đột Phá Ăn Ý",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561723851.png\"></p>\n</td>\n<td>\n<p>Đột Phá Ăn Ý Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Xua tan</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764423959041.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, xua tan <span style=\"color: #ff9900\">2</span> debuff của bản thân, gỡ mọi khống chế, Cấm lệnh và trạng thái Cứng Lạnh của Hộ Thành Vệ Sĩ. Hộ Thành Vệ Sĩ di chuyển đến ô đó, và gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical lên kẻ địch gần Papasha nhất, sát thương lên mục tiêu cỡ lớn tăng <span style=\"color: #ff9900\">50%</span>.<br>Sau khi tung kỹ năng này trong hiệp, Hộ Thành Vệ Sĩ không còn tự di chuyển.<br>Khi Hộ Thành Vệ Sĩ đang ở trạng thái chỉnh đốn thì không thể tung kỹ năng này.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561723851.png\"></p>\n</td>\n<td>\n<p>Phá Vây Ăn Ý Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Giải trừ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764423959041.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong phạm vi 6 ô xung quanh, giải trừ 2 hiệu ứng debuff của bản thân, gỡ bỏ mọi khống chế của Vệ Sĩ Hộ Thành, trạng thái Cấm lệnh và Cứng Lạnh. Vệ Sĩ Hộ Thành di chuyển đến ô địa hình đó, đồng thời gây sát thương Physical bằng 150% Tấn Công cho mục tiêu địch gần Papasha nhất, sát thương gây cho mục tiêu lớn tăng 50%. Sau khi tung kỹ năng này trong lượt này, Vệ Sĩ Hộ Thành không còn tự di chuyển. Khi Vệ Sĩ Hộ Thành ở trạng thái Chỉnh Đốn, kỹ năng này không thể tung.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Trái Tim Bảo Vệ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561741632.png\"></p>\n</td>\n<td>\n<p>Trái Tim Bảo Vệ Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764424019180.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical. Hộ Thành Vệ Sĩ nhận Ý Chí Kiên Trì duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Trước khi tấn công, cứ mỗi <span style=\"color: #ff9900\">1</span> buff bản thân có, Hộ Thành Vệ Sĩ nhận <span style=\"color: #ff9900\">1</span> buff tấn công ngẫu nhiên, tối đa nhận <span style=\"color: #ff9900\">2</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561741632.png\"></p>\n</td>\n<td>\n<p>Trái Tim Bảo Hộ Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764424019180.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương Physical bằng 150% Tấn Công. Vệ Sĩ Hộ Thành nhận Nghị Lực Kiên Trì, kéo dài 2 lượt. Trước khi tấn công, mỗi hiệu ứng buff bản thân sở hữu, Vệ Sĩ Hộ Thành nhận 1 hiệu ứng buff tấn công ngẫu nhiên, tối đa nhận 2, kéo dài 2 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Đội Vệ Binh Đoàn Kết",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561757517.png\"></p>\n</td>\n<td>\n<p>Đội Vệ Binh Đoàn Kết Lv.1</p>\n<p>Bị động/Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764424076719.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, triệu hồi Hộ Thành Vệ Sĩ gần bản thân.<br>Sau khi bản thân và Hộ Thành Vệ Sĩ tấn công, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.<br>Sau khi bản thân gây chí mạng, tỉ lệ chí mạng của đòn tấn công kế tiếp của Hộ Thành Vệ Sĩ tăng <span style=\"color: #ff9900\">20%</span>. Sau khi Hộ Thành Vệ Sĩ gây chí mạng, tỉ lệ chí mạng của đòn tấn công kế tiếp của bản thân tăng <span style=\"color: #ff9900\">20%</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Bảo Vệ Vinh Dự Lv.2</strong></td>\n<td style=\"text-align: center\">Thời gian chỉnh đốn của Hộ Thành Vệ Sĩ giảm <span style=\"color: #ff9900\">1 hiệp</span>, sau khi bản thân được hồi máu thì lượng hồi máu cho Hộ Thành Vệ Sĩ tăng lên <span style=\"color: #ff9900\">20%</span> HP tối đa. Bỏ yêu cầu về chỉ số ổn định của mục tiêu. Hiệu quả Dũng Khí Kháng Cự được nâng cao: khi tấn công mục tiêu cỡ lớn, bỏ qua <span style=\"color: #ff9900\">30%</span> Phòng thủ của nó.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical diện rộng lên mục tiêu đó và mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh nó. Hộ Thành Vệ Sĩ nhận Dũng Khí Kháng Cự duy trì <span style=\"color: #ff9900\">3 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Đột Phá Ăn Ý Lv.2</strong></td>\n<td style=\"text-align: center\">Phạm vi thi triển mở rộng ra toàn chiến trường, đòn tấn công lần này chắc chắn chí mạng. Khi kết thúc hiệp, Hộ Thành Vệ Sĩ tung <span style=\"color: #ff9900\">1 lần</span> Chi Viện Chống Khủng Bố lên một mục tiêu kẻ địch gần bản thân nhất.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trên toàn chiến trường, xua tan <span style=\"color: #ff9900\">2</span> debuff của bản thân, gỡ mọi khống chế, Cấm lệnh và trạng thái Cứng Lạnh của Hộ Thành Vệ Sĩ. Hộ Thành Vệ Sĩ di chuyển đến ô đó, và gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical lên kẻ địch gần Papasha nhất, đòn tấn công lần này chắc chắn chí mạng, sát thương lên mục tiêu cỡ lớn tăng <span style=\"color: #ff9900\">50%</span>. Sau khi tung kỹ năng này trong hiệp, Hộ Thành Vệ Sĩ không còn tự di chuyển, và khi kết thúc hiệp tung <span style=\"color: #ff9900\">1 lần</span> Chi Viện Chống Khủng Bố lên một kẻ địch gần nhất. Khi Hộ Thành Vệ Sĩ đang ở trạng thái chỉnh đốn thì không thể tung kỹ năng này.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Đội Vệ Binh Đoàn Kết Lv.2</strong></td>\n<td style=\"text-align: center\">Khi xuất hiện, Hộ Thành Vệ Sĩ tăng <span style=\"color: #ff9900\">30%</span> tỉ lệ chí mạng, tăng <span style=\"color: #ff9900\">20%</span> sát thương chí mạng. Khi bắt đầu chiến đấu, bản thân nhận <span style=\"color: #ff9900\">3 tầng</span> Sức Mạnh Đoàn Kết; Khi kết thúc hành động của bản thân, nhận <span style=\"color: #ff9900\">1 tầng</span> Sức Mạnh Đoàn Kết.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, triệu hồi Hộ Thành Vệ Sĩ gần bản thân, giúp nó tăng <span style=\"color: #ff9900\">30%</span> tỉ lệ chí mạng, tăng <span style=\"color: #ff9900\">20%</span> sát thương chí mạng. Khi bắt đầu chiến đấu, bản thân nhận <span style=\"color: #ff9900\">3 tầng</span> Sức Mạnh Đoàn Kết; Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">1 tầng</span> Sức Mạnh Đoàn Kết. Sau khi bản thân và Hộ Thành Vệ Sĩ tấn công, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Sau khi bản thân gây chí mạng, tỉ lệ chí mạng của đòn tấn công kế tiếp của Hộ Thành Vệ Sĩ tăng <span style=\"color: #ff9900\">20%</span>. Sau khi Hộ Thành Vệ Sĩ gây chí mạng, tỉ lệ chí mạng của đòn tấn công kế tiếp của bản thân tăng <span style=\"color: #ff9900\">20%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Trái Tim Bảo Vệ Lv.2</strong></td>\n<td style=\"text-align: center\">Hiệu quả Ý Chí Kiên Trì được nâng cao: sát thương mục tiêu phải nhận tăng tối đa lên <span style=\"color: #ff9900\">80%</span>. Hiệu quả buff tấn công ngẫu nhiên được nâng cao và có thể nhận tối đa 3. Mỗi <span style=\"color: #ff9900\">1 tầng</span> Sức Mạnh Đoàn Kết vượt mức được tính là <span style=\"color: #ff9900\">1</span> buff độc lập.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical. Hộ Thành Vệ Sĩ nhận Ý Chí Kiên Trì duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Trước khi tấn công, cứ mỗi <span style=\"color: #ff9900\">1</span> buff bản thân có, Hộ Thành Vệ Sĩ nhận <span style=\"color: #ff9900\">1</span> buff tấn công ngẫu nhiên, mỗi <span style=\"color: #ff9900\">1 tầng</span> Sức Mạnh Đoàn Kết vượt mức được tính là 1 buff độc lập, tối đa nhận <span style=\"color: #ff9900\">3</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Đội Vệ Binh Đoàn Kết Lv.3</strong></td>\n<td style=\"text-align: center\">Hộ Thành Vệ Sĩ nhận Giám Sát An Ninh.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, triệu hồi Hộ Thành Vệ Sĩ gần bản thân, giúp nó tăng <span style=\"color: #ff9900\">30%</span> tỉ lệ chí mạng, tăng <span style=\"color: #ff9900\">20%</span> sát thương chí mạng, và nhận Giám Sát An Ninh. Khi bắt đầu chiến đấu, bản thân nhận <span style=\"color: #ff9900\">3 tầng</span> Sức Mạnh Đoàn Kết; Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">1 tầng</span> Sức Mạnh Đoàn Kết. Sau khi bản thân và Hộ Thành Vệ Sĩ tấn công, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Sau khi bản thân gây chí mạng, tỉ lệ chí mạng của đòn tấn công kế tiếp của Hộ Thành Vệ Sĩ tăng <span style=\"color: #ff9900\">20%</span>. Sau khi Hộ Thành Vệ Sĩ gây chí mạng, tỉ lệ chí mạng của đòn tấn công kế tiếp của bản thân tăng <span style=\"color: #ff9900\">20%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Trái Tim Bảo Vệ Lv.3</strong></td>\n<td style=\"text-align: center\">Hộ Thành Vệ Sĩ nhận Ý Chí Kiên Trì vĩnh viễn khi bắt đầu chiến đấu; Trái Tim Bảo Vệ đổi thành gây Quyết Tâm Bảo Vệ lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical. Hộ Thành Vệ Sĩ nhận Quyết Tâm Bảo Vệ duy trì <span style=\"color: #ff9900\">2 hiệp</span>; Khi bắt đầu chiến đấu nhận Ý Chí Kiên Trì vĩnh viễn. Trước khi tấn công, cứ mỗi <span style=\"color: #ff9900\">1</span> buff bản thân có, Hộ Thành Vệ Sĩ nhận <span style=\"color: #ff9900\">1</span> buff tấn công ngẫu nhiên, mỗi <span style=\"color: #ff9900\">1 tầng</span> Sức Mạnh Đoàn Kết vượt mức được tính là 1 buff độc lập, tối đa nhận <span style=\"color: #ff9900\">3</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Bảo Vệ Vinh Dự Lv.2</td>\n<td style=\"text-align: center\">Thời gian kéo dài Chỉnh Đốn của Vệ Sĩ Hộ Thành giảm 1 lượt, sau khi bản thân được hồi máu, lượng hồi cho Vệ Sĩ Hộ Thành tăng lên 20% máu tối đa. Loại bỏ yêu cầu Chỉ số Ổn Định của mục tiêu. Hiệu ứng Dũng Khí Kháng Cự được tăng cường: khi tấn công mục tiêu lớn, bỏ qua 30% Phòng Thủ của nó.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây sát thương Physical diện rộng bằng 80% Tấn Công cho nó và mọi mục tiêu địch trong phạm vi 1 ô xung quanh nó. Vệ Sĩ Hộ Thành nhận Dũng Khí Kháng Cự, kéo dài 3 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Phá Vây Ăn Ý Lv.2</td>\n<td style=\"text-align: center\">Phạm vi tung kỹ năng mở rộng đến toàn sân, đòn tấn công này chắc chắn bạo kích. Khi kết thúc lượt, Vệ Sĩ Hộ Thành tung 1 lần Hỗ Trợ Chống Khủng Bố vào một mục tiêu địch gần bản thân nhất.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong phạm vi toàn sân, giải trừ 2 hiệu ứng debuff của bản thân, gỡ bỏ mọi khống chế của Vệ Sĩ Hộ Thành, trạng thái Cấm lệnh và Cứng Lạnh. Vệ Sĩ Hộ Thành di chuyển đến ô địa hình đó, đồng thời gây sát thương Physical bằng 150% Tấn Công cho mục tiêu địch gần Papasha nhất, đòn tấn công này chắc chắn bạo kích, sát thương gây cho mục tiêu lớn tăng 50%. Sau khi tung kỹ năng này trong lượt này, Vệ Sĩ Hộ Thành không còn tự di chuyển, đồng thời khi kết thúc lượt tung 1 lần Hỗ Trợ Chống Khủng Bố vào một mục tiêu địch gần nhất. Khi Vệ Sĩ Hộ Thành ở trạng thái Chỉnh Đốn, kỹ năng này không thể tung.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Đội Vệ Đoàn Kết Lv.2</td>\n<td style=\"text-align: center\">Khi Vệ Sĩ Hộ Thành xuất hiện, Tỷ lệ Bạo Kích tăng 30%, Sát Thương Bạo Kích tăng 20%. Khi bắt đầu chiến đấu, bản thân nhận 3 tầng Sức Mạnh Đoàn Kết; khi bản thân kết thúc hành động, nhận 1 tầng Sức Mạnh Đoàn Kết.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, triệu hồi Vệ Sĩ Hộ Thành ở gần bản thân, khiến Tỷ lệ Bạo Kích của nó tăng 30%, Sát Thương Bạo Kích tăng 20%. Khi bắt đầu chiến đấu, bản thân nhận 3 tầng Sức Mạnh Đoàn Kết; khi kết thúc hành động, nhận 1 tầng Sức Mạnh Đoàn Kết. Sau khi bản thân và Vệ Sĩ Hộ Thành tấn công, bản thân nhận 1 điểm Infection Index. Sau khi bản thân gây bạo kích, Tỷ lệ Bạo Kích của đòn tấn công tiếp theo của Vệ Sĩ Hộ Thành tăng 20%. Sau khi Vệ Sĩ Hộ Thành gây bạo kích, Tỷ lệ Bạo Kích của đòn tấn công tiếp theo của bản thân tăng 20%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Trái Tim Bảo Hộ Lv.2</td>\n<td style=\"text-align: center\">Hiệu ứng Nghị Lực Kiên Trì được tăng cường: sát thương mục tiêu phải chịu tối đa tăng lên 80%. Hiệu ứng buff tấn công ngẫu nhiên được tăng cường và có thể nhận tối đa 3. Mỗi tầng Sức Mạnh Đoàn Kết vượt quá 1 tầng được xem là 1 hiệu ứng buff độc lập.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương Physical bằng 150% Tấn Công. Vệ Sĩ Hộ Thành nhận Nghị Lực Kiên Trì, kéo dài 2 lượt. Trước khi tấn công, mỗi hiệu ứng buff bản thân sở hữu, Vệ Sĩ Hộ Thành nhận 1 hiệu ứng buff tấn công ngẫu nhiên, mỗi tầng Sức Mạnh Đoàn Kết vượt quá 1 tầng được xem là 1 hiệu ứng buff độc lập, tối đa nhận 3, kéo dài 2 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Đội Vệ Đoàn Kết Lv.3</td>\n<td style=\"text-align: center\">Vệ Sĩ Hộ Thành nhận Giám Sát An Toàn.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, triệu hồi Vệ Sĩ Hộ Thành ở gần bản thân, khiến Tỷ lệ Bạo Kích của nó tăng 30%, Sát Thương Bạo Kích tăng 20%, đồng thời nhận Giám Sát An Toàn. Khi bắt đầu chiến đấu, bản thân nhận 3 tầng Sức Mạnh Đoàn Kết; khi kết thúc hành động, nhận 1 tầng Sức Mạnh Đoàn Kết. Sau khi bản thân và Vệ Sĩ Hộ Thành tấn công, bản thân nhận 1 điểm Infection Index. Sau khi bản thân gây bạo kích, Tỷ lệ Bạo Kích của đòn tấn công tiếp theo của Vệ Sĩ Hộ Thành tăng 20%. Sau khi Vệ Sĩ Hộ Thành gây bạo kích, Tỷ lệ Bạo Kích của đòn tấn công tiếp theo của bản thân tăng 20%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Trái Tim Bảo Hộ Lv.3</td>\n<td style=\"text-align: center\">Vệ Sĩ Hộ Thành khi bắt đầu chiến đấu nhận Nghị Lực Kiên Trì vĩnh viễn; Trái Tim Bảo Hộ chuyển thành áp dụng Quyết Tâm Bảo Hộ cho nó, kéo dài 2 lượt.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương Physical bằng 150% Tấn Công. Vệ Sĩ Hộ Thành nhận Quyết Tâm Bảo Hộ, kéo dài 2 lượt; khi bắt đầu chiến đấu nhận Nghị Lực Kiên Trì vĩnh viễn. Trước khi tấn công, mỗi hiệu ứng buff bản thân sở hữu, Vệ Sĩ Hộ Thành nhận 1 hiệu ứng buff tấn công ngẫu nhiên, mỗi tầng Sức Mạnh Đoàn Kết vượt quá 1 tầng được xem là 1 hiệu ứng buff độc lập, tối đa nhận 3, kéo dài 2 lượt.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -67,7 +67,7 @@
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561809620.png\"></td>\n<td>\n<h2>Fixed Key · Thề Chết Yểm Hộ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi Hộ Thành Vệ Sĩ đang ở trạng thái chỉnh đốn, Papasha gây sát thương tăng 20%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561809620.png\"></td>\n<td>\n<h2>Fixed Key-Thề Chết Yểm Hộ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi Vệ Sĩ Hộ Thành ở trạng thái Chỉnh Đốn, sát thương Papasha gây ra tăng 20%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
@@ -83,21 +83,21 @@
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561864879.png\"></td>\n<td>\n<h2>Fixed Key · Sức Mạnh Đồng Chí</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu hiệp, bên có Tấn công thấp hơn giữa bản thân và Hộ Thành Vệ Sĩ nhận Ánh Sáng Huân Chương duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561864879.png\"></td>\n<td>\n<h2>Fixed Key-Sức Mạnh Đồng Lòng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu lượt, người có Tấn Công thấp hơn giữa bản thân và Vệ Sĩ Hộ Thành nhận Ánh Huy Chương, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561882398.png\"></td>\n<td>\n<h2>Common Key · Huân Chương Sáng Chói</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764405202464.png\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sát thương do kỹ năng chi viện của đồng minh (không gồm bản thân) gây ra tăng 10%. Mỗi hiệp kích hoạt tối đa 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561896975.png\"></td>\n<td>\n<h2>Expansion Key · Thành Trì Bất Lạc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương do Hộ Thành Vệ Sĩ gây ra tăng 50%. Khi Hộ Thành Vệ Sĩ có mặt, sát thương do toàn thể vật triệu hồi thực thể của đồng minh gây ra tăng 30%, khi kết thúc hành động nhận Giảm Sát Thương III duy trì 1 hiệp. Infection tiêu hao của kỹ năng chủ động Đột Phá Ăn Ý giảm 3 điểm, khi tung, Hộ Thành Vệ Sĩ nhận 2 tầng Đúc Thép.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784561896975.png\"></td>\n<td>\n<h2>Expansion Key · Thành Trì Bất Diệt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương Vệ Sĩ Hộ Thành gây ra tăng 50%. Khi Vệ Sĩ Hộ Thành có mặt trên sân, khiến sát thương do toàn bộ vật triệu hồi thực thể đồng minh gây ra tăng 30%, khi kết thúc hành động nhận Giảm Sát Thương III, kéo dài 1 lượt. Infection tiêu hao của kỹ năng chủ động Phá Vây Ăn Ý giảm 3 điểm, khi tung, Vệ Sĩ Hộ Thành nhận 2 tầng Đúc Thép.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*2 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương do vật triệu hồi thực thể của bản thân gây ra tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*3 Sentinel*6&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*5 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*6 Sentinel*9&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Vanguard*6 Sentinel*13&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Vanguard*9 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra khi tấn công chỉ trúng 1 kẻ địch tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763990066090.png\"></td>\n<td>\n<h1><strong>Svarog &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10403\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Tiểu liên/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng tiểu liên hiệu năng cao được cấp cho Papasha, lấy tiểu liên PPSh làm nguyên mẫu, giảm trọng lượng thân súng trong khi vẫn đảm bảo hỏa lực và độ giật thấp. Giơ nó lên, Papasha nắm trong tay ánh huy hoàng cao khiết.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Cửa hàng tổ đội</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p> &nbsp; T-Doll nhiệt tình không biết từ chối, tự học thành trợ thủ vạn năng để đáp ứng tốt mọi yêu cầu. Để bảo vệ mọi người, cô sẵn lòng cống hiến tất cả. Gặp khó khăn cứ thoải mái dựa vào cô, dù là chuyện gì, Papasha cũng nhất định làm được!</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll ấm áp không biết cách nói \"không\", cô đã trở thành một trợ lý đa năng nhờ tự học để xử lý tốt mọi yêu cầu. Cô sẵn sàng cho đi tất cả để bảo vệ mọi người. Khi gặp khó khăn, đừng ngần ngại dựa vào cô ấy — bất kể là việc gì, Papasha cũng sẽ làm được!",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -118,7 +118,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778292453663.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778292478719.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778292478733.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778292478710.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778292478730.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778292478737.png\"></p>"
     },
     {
@@ -129,128 +129,128 @@
   "voices": [
     {
       "id": 115,
-      "title": "Thường ngày-01",
-      "text": "Ơ, cần tôi giúp sao? Cứ việc dặn dò!",
+      "title": "Nhật ký-01",
+      "text": "Ơ, cần tôi giúp sao? Cứ nói đi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965257351.wav"
     },
     {
       "id": 117,
-      "title": "Thường ngày-02",
-      "text": "Ừm, dụng cụ này dùng đúng là hơi khó nhỉ……để tôi đi học thêm!",
+      "title": "Nhật ký-02",
+      "text": "Ưm, dụng cụ này đúng là khó dùng... ta đi học đây!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965280039.wav"
     },
     {
       "id": 120,
-      "title": "Thường ngày-03",
-      "text": "Nhờ tôi mặc cả với thương nhân chợ đen giúp anh? Xin lỗi Chỉ huy, tôi……tôi đi hỏi đồng chí Ksenia trước đã!",
+      "title": "Nhật ký-03",
+      "text": "Muốn tôi giúp ngài mặc cả với Thương Nhân Chợ Đen? Xin lỗi Chỉ Huy, tôi... phải đi thỉnh giáo đồng chí Ksenia trước!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965309070.wav"
     },
     {
       "id": 122,
-      "title": "Thường ngày-04",
-      "text": "Chỗ hư hại trong trận chiến lần trước đã sửa xong rồi. Tôi, tôi làm anh lo lắng à? Xin lỗi……sẽ không có lần sau!",
+      "title": "Nhật ký-04",
+      "text": "Chỗ bị tổn hại trong lần chiến đấu trước đã sửa xong. Tôi, đã làm ngài lo lắng sao? Xin lỗi... sẽ không có lần sau!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965340372.wav"
     },
     {
       "id": 123,
-      "title": "Thường ngày-05",
-      "text": "Thỉnh thoảng cũng nên nghĩ cho bản thân nhiều hơn……sao? Cảm ơn Chỉ huy, nhưng chỉ cần thấy nụ cười của mọi người, tôi đã rất vui rồi.",
+      "title": "Nhật ký-05",
+      "text": "Thỉnh thoảng phải suy nghĩ cho bản thân mình nhiều hơn... sao? Cảm ơn Chỉ Huy, nhìn thấy nụ cười của mọi người, ta thấy rất vui.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965357025.wav"
     },
     {
       "id": 125,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Là kỹ năng mới!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965367825.wav"
     },
     {
       "id": 127,
-      "title": "Nâng cấp-02",
-      "text": "Sẽ không cản chân!",
+      "title": "Thăng cấp-02",
+      "text": "Sẽ không làm cản trở!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965387000.wav"
     },
     {
       "id": 129,
-      "title": "Nâng cấp-03",
+      "title": "Thăng cấp-03",
       "text": "Có thể giúp được nhiều người hơn rồi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965420279.wav"
     },
     {
       "id": 131,
-      "title": "Nâng cấp-04",
-      "text": "Nhất định……làm được!",
+      "title": "Thăng cấp-04",
+      "text": "Nhất định... có thể làm được!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965431321.wav"
     },
     {
       "id": 132,
-      "title": "Nâng cấp-05",
-      "text": "Tôi sẽ bảo vệ mọi người!",
+      "title": "Thăng cấp-05",
+      "text": "Ta sẽ bảo vệ tốt mọi người!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965443924.wav"
     },
     {
       "id": 133,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium!",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965462527.wav"
     },
     {
       "id": 134,
       "title": "Đăng nhập",
-      "text": "Chào Chỉ huy! Có chỗ nào tôi giúp được không ạ?",
+      "text": "Chào ngài, Chỉ Huy! Tôi có thể giúp được việc gì không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965474956.wav"
     },
     {
       "id": 135,
       "title": "Tâm sự-01",
-      "text": "Hôm nay công việc hơi nhiều nhỉ……à, Chỉ huy đừng lo, yêu cầu của anh tôi sẽ hoàn thành tốt!",
+      "text": "Hôm nay việc hơi nhiều… à, Chỉ Huy đừng lo, yêu cầu của ngài tôi sẽ hoàn thành thật tốt!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965488893.wav"
     },
     {
       "id": 136,
       "title": "Tâm sự-02",
-      "text": "Gì cơ? Muốn tôi trực thay Chỉ huy một ngày? Cái, cái này học ở đâu được chứ? Tôi—— hả? Là……đùa sao? Nếu thật sự làm không xuể, nhất định phải nói nhé, tôi sẽ cố hết sức giúp!",
+      "text": "Cái gì? Muốn ta trực thay Chỉ Huy một ngày sao? Biết đi đâu học đây? Ta——ế? Là... đùa thôi sao? Nếu thực sự bận quá thì phải nói nhé, ta sẽ dốc sức giúp đỡ!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965670740.wav"
     },
     {
       "id": 1566,
       "title": "Tâm sự-03",
-      "text": "Tôi có muốn gì không? Ừm……một thân thể mới? À, tôi đùa thôi. Đừng thấy tôi thế này, tôi cũng biết chút hài hước đó!",
+      "text": "Ta có tâm nguyện gì sao? Ưm... một cơ thể mới? À, ta đùa thôi. Đừng nhìn ta thế này, ta cũng biết đùa đấy!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765965826592.wav"
     },
     {
       "id": 139,
       "title": "Tâm sự-04",
-      "text": "Tuần tra……sửa ống nước……vận chuyển hàng……đúng rồi, còn phải pha rượu giúp đồng chí Mayling……hì hì, mỗi yêu cầu đều đáng để nghiêm túc đối đãi.",
+      "text": "Tuần tra... sửa đường ống nước... vận chuyển hàng... đúng rồi, còn phải giúp đồng chí Mayling pha rượu... hì hì, mỗi một yêu cầu đều phải nghiêm túc.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966437207.wav"
     },
     {
       "id": 140,
       "title": "Tâm sự-05",
-      "text": "Chỉ huy, anh dạy tôi cách từ chối người khác được không? À, xin đừng hiểu lầm……riêng yêu cầu của anh, tôi sẽ không từ chối đâu.",
+      "text": "Chỉ Huy, có thể dạy tôi làm sao từ chối người khác không? À, đừng hiểu lầm... chỉ có yêu cầu của ngài là tôi sẽ không từ chối.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966479149.wav"
     },
     {
       "id": 141,
       "title": "Tâm sự-06",
-      "text": "Nên để ý nhiều hơn đến việc của bản thân sao……đến cả Chỉ huy cũng nói vậy, thế tôi có nên thêm mệnh lệnh này vào chương trình không? Hả, không phải mệnh lệnh?",
+      "text": "Phải để ý đến chuyện của bản thân nhiều hơn sao... Nếu Chỉ Huy nói vậy, hay là ta thêm mệnh lệnh này vào chương trình? Ế, không phải mệnh lệnh sao?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966731938.wav"
     },
     {
       "id": 144,
       "title": "Tâm sự-07",
-      "text": "Được cùng Chỉ huy làm việc là vinh dự của tôi! Từ nay về sau, tôi cũng sẽ luôn bảo vệ vinh dự này! Papasha xin cam đoan với anh!",
+      "text": "Có thể làm việc cùng Chỉ Huy là vinh hạnh của tôi! Sau này, tôi cũng sẽ luôn bảo vệ vinh dự này! Papasha bảo đảm!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966650051.wav"
     },
     {
       "id": 146,
       "title": "Tâm sự-08",
-      "text": "Trước đây, tôi chỉ cần bảo vệ người dân trong khu vực quản lý, bây giờ còn phải bảo vệ mọi người trên Elmo. Nhưng Chỉ huy yên tâm, một ngày nào đó……tôi sẽ có đủ năng lực bảo vệ từng người bên cạnh.",
+      "text": "Trước kia, ta chỉ cần bảo vệ dân trong khu vực quản lý, hiện tại, cần bảo vệ mọi người trên Elmo nữa. Chỉ Huy yên tâm, sẽ có một ngày... ta đủ năng lực để bảo vệ tốt cho mỗi một người bên cạnh.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966667326.wav"
     },
     {
       "id": 149,
       "title": "Vào đội",
-      "text": "Tuy còn nhiều điều phải học……nhưng đã là Chỉ huy cần tôi, tôi tuyệt đối sẽ không phụ kỳ vọng của anh!",
+      "text": "Tuy còn nhiều điều phải học hỏi... Nhưng một khi Chỉ Huy cần, tôi tuyệt đối sẽ không phụ sự kỳ vọng!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966769348.wav"
     }
   ],
@@ -258,7 +258,7 @@
     {
       "id": 78,
       "title": "Ngữ khí-01",
-      "text": "Xung phong!",
+      "text": "Xung kích!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966785760.wav"
     },
     {
@@ -276,7 +276,7 @@
     {
       "id": 81,
       "title": "Ngữ khí-04",
-      "text": "Đến lượt tôi à?",
+      "text": "Đến lượt ta rồi sao?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966837351.wav"
     },
     {
@@ -294,13 +294,13 @@
     {
       "id": 84,
       "title": "Ngữ khí-07",
-      "text": "Tất cả vì vinh dự!",
+      "text": "Tất cả vì vinh quang!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966879696.wav"
     },
     {
       "id": 85,
       "title": "Ngữ khí-08",
-      "text": "Khóa mục tiêu!",
+      "text": "Khoá mục tiêu!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966901210.wav"
     },
     {
@@ -312,13 +312,13 @@
     {
       "id": 87,
       "title": "Ngữ khí-10",
-      "text": "Tuyệt không lùi bước!",
+      "text": "Tuyệt đối không lùi bước!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966928927.wav"
     },
     {
       "id": 90,
       "title": "Kỹ năng-01",
-      "text": "Chắc chắn sẽ bảo vệ được mọi người!",
+      "text": "Tuyệt đối, bảo vệ tốt mọi người!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966942429.wav"
     },
     {
@@ -330,31 +330,31 @@
     {
       "id": 92,
       "title": "Kỹ năng-03",
-      "text": "Tôi làm được!",
+      "text": "Ta có thể làm được!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966969708.wav"
     },
     {
       "id": 96,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Không ai phải hy sinh!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Không có ai phải hy sinh!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765966991688.wav"
     },
     {
       "id": 93,
-      "title": "Hạ gục",
-      "text": "Giữ được rồi!",
+      "title": "Diệt",
+      "text": "Giữ vững được rồi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765967019708.wav"
     },
     {
       "id": 94,
       "title": "Kết thúc trận-Thắng",
-      "text": "Hoàn thành sứ mệnh! Mọi người vất vả rồi!",
+      "text": "Sứ mệnh hoàn thành! Mọi người vất vả rồi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765967043345.wav"
     },
     {
       "id": 95,
       "title": "Kết thúc trận-Thua",
-      "text": "Xin lỗi, Chỉ huy……tôi……hu……",
+      "text": "Xin lỗi, Chỉ Huy... ta... hu...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765967084772.wav"
     }
   ]

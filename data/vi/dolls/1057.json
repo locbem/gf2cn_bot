@@ -16,7 +16,7 @@
   "weapon": "RO635",
   "model": "PPD-02",
   "ammo_model": "SMG",
-  "desc": "Bề ngoài quyết đoán, làm việc nhanh gọn dứt khoát, nhưng thực ra ở nơi không ai thấy, Robella đã một mình day dứt rất lâu. Sự nhạy cảm, dịu dàng và mong manh của cô là thứ chỉ mình bạn nhìn thấy. \"Nếu quá mệt, công việc tiếp theo cứ giao cho tôi đi... Tôi không muốn Chỉ Huy vắng mặt trong buổi họp tác chiến đâu. “",
+  "desc": "Robella là hình mẫu tiêu biểu của sự quyết đoán và tác phong nhanh nhẹn, nhưng sự thật là cô đã âm thầm vật lộn với chính mình từ lâu, dù đó không phải là điều người khác có thể nhận ra. Được chứng kiến sự nhạy cảm, tốt bụng và tinh tế của cô là một đặc quyền chỉ dành riêng cho bạn. \"Nếu Chỉ Huy mệt, có thể để lại phần việc còn lại cho tôi... Tôi không muốn ngài phải bỏ lỡ buổi báo cáo sau đó đâu.\"",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1777015605505.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/洛贝拉移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 5,
       "name": "Hoa Tiêu Tương Lai",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/洛贝拉pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Robellapc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/洛贝拉移动.png"
     },
     {
@@ -49,26 +49,26 @@
   "skills": [
     {
       "name": "Đánh thường·Siêu Xạ Kích",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556321942.png\"></p>\n</td>\n<td>\n<p>Bắn Siêu Cấp Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403792167.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556321942.png\"></p>\n</td>\n<td>\n<p>Bắn Siêu Cấp Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403792167.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Ánh Sáng Gắn Kết",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556348505.png\"></p>\n</td>\n<td>\n<p>Ánh Sáng Gắn Kết Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403857190.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu đồng minh (không gồm bản thân) trong bán kính 8 ô xung quanh, gây Liên Kết Đồng Tâm lên nó, Liên Kết Đồng Tâm tồn tại tối đa 1 cái. Sau kỹ năng bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Mỗi hiệp dùng tối đa 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556348505.png\"></p>\n</td>\n<td>\n<p>Ánh Sáng Duyên Phận Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403857190.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu đồng minh trong bán kính 8 ô xung quanh (không gồm bản thân), gây Đồng Tâm Liên Kết lên nó, Đồng Tâm Liên Kết tối đa tồn tại 1 cái. Sau kỹ năng bản thân nhận Chỉ lệnh thêm. Mỗi hiệp tối đa dùng 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Ký Ức Chói Sáng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556379174.png\"></p>\n</td>\n<td>\n<p>Ký Ức Rực Sáng Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403924615.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân nhận Thăng Hoa Rực Sáng, duy trì 2 hiệp lớn. Sau kỹ năng bản thân nhận Khiên Băng Giá, duy trì 2 hiệp, lượng hấp thụ của Khiên Băng Giá bằng 65% Tấn công ban đầu, tối đa không quá 60% HP tối đa.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556379174.png\"></p>\n</td>\n<td>\n<p>Ký Ức Hào Quang Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403924615.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân nhận Thăng Hoa Diệu Quang, kéo dài 2 hiệp lớn. Sau kỹ năng, bản thân nhận Màn Chắn Sương Lạnh, kéo dài 2 lượt, lượng hấp thụ của Màn Chắn Sương Lạnh bằng 65% Tấn Công ban đầu, tối đa không vượt quá 60% máu tối đa.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng·Gió Dữ Gào Thét",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556399099.png\"></p>\n</td>\n<td>\n<p>Gió Giật Gầm Rít Lv.1</p>\n<p>Quyết thắng/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403995268.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây <span style=\"color: #ff9900\">4%</span> Tấn công sát thương Freeze diện rộng lên mọi mục tiêu kẻ địch trong hình quạt <span style=\"color: #ff9900\">120</span> ô phía trước.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3 Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556399099.png\"></p>\n</td>\n<td>\n<p>Gió Cuốn Gầm Thét Lv.1</p>\n<p>Quyết thắng/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403995268.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 hướng, gây <span style=\"color:#42cce0\">Sát Thương Freeze</span> Diện Rộng bằng <span style=\"color:#f26c1c\">120%</span> Tấn Công lên tất cả mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi hình quạt 4 ô phía trước</span>.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3  Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Quan Sát Chí Mạng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556418169.png\"></p>\n</td>\n<td>\n<p>Quan Sát Chí Mạng Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764404059763.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sau khi kết thúc hành động, bản thân nhận 1 điểm Infection Index. Sau khi tiến hành Xâm Thực Lạnh Buốt, tiêu hao toàn bộ Thấu Hiểu Sâu trên mục tiêu, bản thân nhận số tầng Dò Điểm Yếu tương đương. Khi Dò Điểm Yếu lớn hơn 2 tầng, sát thương của đánh thường đổi thành sát thương Freeze, tỉ lệ chí mạng bản thân tăng 20%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556418169.png\"></p>\n</td>\n<td>\n<p>Quan Sát Chí Mạng Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764404059763.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sau khi kết thúc hành động, bản thân nhận 1 điểm Infection Index. Sau khi thực hiện Xâm Chiếm Lạnh Giá, tiêu hao mọi Hiểu Biết Chuyên Sâu trên người mục tiêu, bản thân nhận số tầng Xác Định Điểm Yếu tương đương. Khi Xác Định Điểm Yếu lớn hơn 2 tầng, sát thương đánh thường gây ra sửa thành sát thương Ngưng Lạnh, tỷ lệ chí mạng của bản thân tăng 20%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Ánh Sáng Gắn Kết Lv.2</strong></td>\n<td style=\"text-align: center\">Tấn công của bản thân tăng, lượng tăng bằng <span style=\"color: #ff9900\">20%</span> Tấn công ban đầu của mục tiêu đồng minh đó.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> mục tiêu đồng minh (không gồm bản thân) trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây Liên Kết Đồng Tâm lên nó, Liên Kết Đồng Tâm tồn tại tối đa <span style=\"color: #ff9900\">1</span> cái. Tấn công của bản thân tăng, lượng tăng bằng <span style=\"color: #ff9900\">20%</span> Tấn công ban đầu của mục tiêu đồng minh đó. Sau kỹ năng bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Mỗi hiệp dùng tối đa <span style=\"color: #ff9900\">1 lần</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Ký Ức Rực Sáng Lv.2</strong></td>\n<td style=\"text-align: center\">Sát thương trong Thăng Hoa Rực Sáng tăng lên <span style=\"color: #ff9900\">50%</span>. Hiệu ứng Thăng Hoa Rực Sáng tăng thêm: khi tiến hành Xâm Thực Lạnh Buốt, gây <span style=\"color: #ff9900\">1 tầng</span> Chấn Nhiếp Ký Ức lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Bản thân nhận Thăng Hoa Rực Sáng, duy trì <span style=\"color: #ff9900\">2 hiệp lớn</span>. Sau kỹ năng bản thân nhận Khiên Băng Giá, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, lượng hấp thụ của Khiên Băng Giá bằng <span style=\"color: #ff9900\">65%</span> Tấn công ban đầu, tối đa không quá <span style=\"color: #ff9900\">60%</span> HP tối đa.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Quan Sát Chí Mạng Lv.2</strong></td>\n<td style=\"text-align: center\">Khi Dò Điểm Yếu lớn hơn <span style=\"color: #ff9900\">5 tầng</span>, sát thương chí mạng của bản thân tăng <span style=\"color: #ff9900\">30%</span>, sát thương do Xâm Thực Lạnh Buốt gây ra tăng <span style=\"color: #ff9900\">30%</span>.</td>\n<td style=\"text-align: center\">Sau khi kết thúc hành động, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Sau khi tiến hành Xâm Thực Lạnh Buốt, tiêu hao toàn bộ Thấu Hiểu Sâu trên mục tiêu, bản thân nhận số tầng Dò Điểm Yếu tương đương. Khi Dò Điểm Yếu lớn hơn <span style=\"color: #ff9900\">2 tầng</span>, sát thương của đánh thường đổi thành sát thương Freeze, tỉ lệ chí mạng bản thân tăng <span style=\"color: #ff9900\">20%</span>. Khi Dò Điểm Yếu lớn hơn <span style=\"color: #ff9900\">5 tầng</span>, sát thương chí mạng của bản thân tăng <span style=\"color: #ff9900\">30%</span>, sát thương do Xâm Thực Lạnh Buốt gây ra tăng <span style=\"color: #ff9900\">30%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Gió Giật Gầm Rít Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên <span style=\"color: #ff9900\">150%</span>. Mỗi <span style=\"color: #ff9900\">1 tầng</span> Dò Điểm Yếu bản thân có, hệ số sát thương tăng <span style=\"color: #ff9900\">9%</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây <span style=\"color: #ff9900\">4%</span> Tấn công sát thương Freeze diện rộng lên mọi mục tiêu kẻ địch trong hình quạt <span style=\"color: #ff9900\">150</span> ô phía trước. Mỗi <span style=\"color: #ff9900\">1 tầng</span> Dò Điểm Yếu bản thân có, hệ số sát thương tăng <span style=\"color: #ff9900\">9%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Ký Ức Rực Sáng Lv.3</strong></td>\n<td style=\"text-align: center\">Thời gian duy trì của Thăng Hoa Rực Sáng tăng <span style=\"color: #ff9900\">2 hiệp lớn</span>.</td>\n<td style=\"text-align: center\">Bản thân nhận Thăng Hoa Rực Sáng, duy trì <span style=\"color: #ff9900\">4 hiệp lớn</span>. Sau kỹ năng bản thân nhận Khiên Băng Giá, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, lượng hấp thụ của Khiên Băng Giá bằng <span style=\"color: #ff9900\">65%</span> Tấn công ban đầu, tối đa không quá <span style=\"color: #ff9900\">60%</span> HP tối đa.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Quan Sát Chí Mạng Lv.3</strong></td>\n<td style=\"text-align: center\">Dò Điểm Yếu có thể cộng dồn vô hạn.</td>\n<td style=\"text-align: center\">Sau khi kết thúc hành động, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Sau khi tiến hành Xâm Thực Lạnh Buốt, tiêu hao toàn bộ Thấu Hiểu Sâu trên mục tiêu, bản thân nhận số tầng Dò Điểm Yếu tương đương. Khi Dò Điểm Yếu lớn hơn <span style=\"color: #ff9900\">2 tầng</span>, sát thương của đánh thường đổi thành sát thương Freeze, tỉ lệ chí mạng bản thân tăng <span style=\"color: #ff9900\">20%</span>. Khi Dò Điểm Yếu lớn hơn <span style=\"color: #ff9900\">5 tầng</span>, sát thương chí mạng của bản thân tăng <span style=\"color: #ff9900\">30%</span>, sát thương do Xâm Thực Lạnh Buốt gây ra tăng <span style=\"color: #ff9900\">30%</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Ánh Sáng Duyên Phận Lv.2</td>\n<td style=\"text-align: center\">Tấn Công của bản thân tăng, lượng tăng bằng <span style=\"color:#f26c1c\">20%</span> Tấn Công ban đầu của mục tiêu đồng minh.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh trong bán kính 8 ô xung quanh (không gồm bản thân), gây Đồng Tâm Liên Kết lên nó, Đồng Tâm Liên Kết tối đa tồn tại 1 cái. Tấn Công của bản thân tăng, lượng tăng bằng 20% Tấn Công ban đầu của mục tiêu đồng minh đó. Sau kỹ năng bản thân nhận Chỉ lệnh thêm. Mỗi hiệp tối đa dùng 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Ký Ức Hào Quang Lv.2</td>\n<td style=\"text-align: center\">Mức tăng sát thương trong Thăng Hoa Ánh Sáng tăng thành 50%. Hiệu ứng Thăng Hoa Ánh Sáng tăng thêm: khi thực hiện Xâm Chiếm Lạnh Giá, gây 1 tầng Cú Sốc Ký Ức lên mục tiêu, duy trì 2 hiệp.</td>\n<td style=\"text-align: center\">Bản thân nhận Thăng Hoa Diệu Quang, kéo dài 2 hiệp lớn. Sau kỹ năng, bản thân nhận Màn Chắn Sương Lạnh, kéo dài 2 lượt, lượng hấp thụ của Màn Chắn Sương Lạnh bằng 65% Tấn Công ban đầu, tối đa không vượt quá 60% máu tối đa.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Quan Sát Chí Mạng Lv.2</td>\n<td style=\"text-align: center\">Khi Xác Định Điểm Yếu lớn hơn 5 tầng, sát thương chí mạng của bản thân tăng 30%, sát thương Xâm Chiếm Lạnh Giá gây ra tăng 30%.</td>\n<td style=\"text-align: center\">Sau khi kết thúc hành động, bản thân nhận 1 điểm Infection Index. Sau khi thực hiện Xâm Thực Lạnh Buốt, tiêu hao toàn bộ Thấu Thị Sâu trên người mục tiêu, bản thân nhận số tầng Làm Rõ Điểm Yếu tương đương. Khi Làm Rõ Điểm Yếu lớn hơn 2 tầng, sát thương do đòn đánh thường gây ra đổi thành sát thương Freeze, Tỷ lệ Bạo Kích của bản thân tăng 20%. Khi Làm Rõ Điểm Yếu lớn hơn 5 tầng, Sát Thương Bạo Kích của bản thân tăng 30%, sát thương do Xâm Thực Lạnh Buốt gây ra tăng 30%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Gió Cuốn Gầm Thét Lv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng thành 150%. Mỗi 1 tầng Xác Định Điểm Yếu bản thân sở hữu khiến hệ số sát thương tăng 9%.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây sát thương Ngưng Lạnh diện rộng bằng 150% Tấn Công lên mọi mục tiêu kẻ địch trong phạm vi hình quạt 4 ô phía trước. Mỗi 1 tầng Xác Định Điểm Yếu bản thân sở hữu khiến hệ số sát thương tăng 9%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Ký Ức Hào Quang Lv.3</td>\n<td style=\"text-align: center\">Thời gian duy trì của Thăng Hoa Ánh Sáng tăng 2 hiệp lớn.</td>\n<td style=\"text-align: center\">Bản thân nhận Thăng Hoa Ánh Sáng, duy trì 4 hiệp lớn. Sau kỹ năng bản thân nhận Lá Chắn Hàn Sương, duy trì 2 hiệp, lượng hấp thụ của Lá Chắn Hàn Sương bằng 65% Tấn Công ban đầu, tối đa không vượt quá 60% HP tối đa.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Quan Sát Chí Mạng Lv.3</td>\n<td style=\"text-align: center\">Xác Định Điểm Yếu có thể cộng dồn vô hạn.</td>\n<td style=\"text-align: center\">Sau khi kết thúc hành động, bản thân nhận 1 điểm Infection Index. Sau khi thực hiện Xâm Thực Lạnh Buốt, tiêu hao toàn bộ Thấu Thị Sâu trên người mục tiêu, bản thân nhận số tầng Làm Rõ Điểm Yếu tương đương. Khi Làm Rõ Điểm Yếu lớn hơn 2 tầng, sát thương do đòn đánh thường gây ra đổi thành sát thương Freeze, Tỷ lệ Bạo Kích của bản thân tăng 20%. Khi Làm Rõ Điểm Yếu lớn hơn 5 tầng, Sát Thương Bạo Kích của bản thân tăng 30%, sát thương do Xâm Thực Lạnh Buốt gây ra tăng 30%.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -76,35 +76,35 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556454902.png\"></td>\n<td>\n<h2>Fixed Key · Phòng Thủ Giáng Lâm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi đồng minh có Liên Kết Đồng Tâm chủ động tấn công hoặc phục kích, gây Giảm phòng thủ II lên kẻ địch bị tấn công, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556454902.png\"></td>\n<td>\n<h2>Fixed Key-Phòng Thủ Xuất Hiện</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi đơn vị đồng minh sở hữu Đồng Tâm Liên Kết tấn công chủ động hoặc phục kích, gây Phòng Thủ Giảm II lên đơn vị kẻ địch bị tấn công, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556469691.png\"></td>\n<td>\n<h2>Fixed Key · Tâm Trí Thế Hệ Ba</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kết thúc hành động, nếu bản thân có Thăng Hoa Rực Sáng, nhận Tăng tấn công II, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556469691.png\"></td>\n<td>\n<h2>Fixed Key-Tâm Trí Đời 3</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kết thúc hành động, nếu bản thân sở hữu Thăng Hoa Ánh Sáng thì nhận Tấn Công Tăng II, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556484372.png\"></td>\n<td>\n<h2>Fixed Key · Chú Ý Thêm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng đánh thường Bắn Siêu Cấp, bản thân nhận 2 tầng Dò Điểm Yếu.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556484372.png\"></td>\n<td>\n<h2>Fixed Key-Quan Tâm Thêm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng đánh thường Bắn Siêu Cấp, bản thân nhận 2 tầng Xác Định Điểm Yếu.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556497941.png\"></td>\n<td>\n<h2>Fixed Key · Chẳng Bằng Kiến Lính</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bản thân hoặc đồng minh có Liên Kết Đồng Tâm gây sát thương Freeze lên kẻ địch có hiệu ứng loại khiên, tỉ lệ xuyên khiên tăng 30%, sát thương gây ra tăng 20%.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556497941.png\"></td>\n<td>\n<h2>Fixed Key-Không Bằng Lính Kiến</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bản thân hoặc đơn vị đồng minh sở hữu Đồng Tâm Liên Kết gây sát thương Ngưng Lạnh lên đơn vị kẻ địch sở hữu hiệu ứng loại khiên, tỷ lệ xuyên khiên tăng 30%, sát thương gây ra tăng 20%.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556512158.png\"></td>\n<td>\n<h2>Fixed Key · Màu Ngụy Trang Lạnh Nhạt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu đứng trên ô địa hình Freeze của phe ta, sau khi dùng đánh thường Bắn Siêu Cấp hoặc kỹ năng Quyết thắng Gió Giật Gầm Rít, nhận 5 ô thêm di chuyển.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556512158.png\"></td>\n<td>\n<h2>Fixed Key-Màu Ngụy Trang Lạnh Nhạt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu đang đứng trên ô địa hình sương giá phe ta, sau khi dùng đánh thường Bắn Siêu Cấp hoặc kỹ năng Quyết thắng Gió Cuốn Gầm Thét, nhận 5 ô Di Chuyển Bổ Sung.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556526606.png\"></td>\n<td>\n<h2>Fixed Key · Lõi Ổn Định</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi tiến hành Xâm Thực Lạnh Buốt, xua tan 2 buff trên mục tiêu.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556526606.png\"></td>\n<td>\n<h2>Fixed Key-Lõi Ổn Định</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi thực hiện Xâm Chiếm Lạnh Giá, xua tan 2 hiệu ứng buff trên người mục tiêu.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556543062.png\"></td>\n<td>\n<h2>Common Key · Chính Nghĩa Hộ Thể</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi bản thân có hiệu ứng loại khiên, sát thương dị vị gây ra tăng 10%.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556543062.png\"></td>\n<td>\n<h2>Khoá Chung-Hộ Thể Chính Nghĩa</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi bản thân sở hữu hiệu ứng loại khiên, sát thương dị vị gây ra tăng 10%.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1775527648077.png\"></td>\n<td>\n<h2>Expansion Key · Diễn Toán Thi Hành Chính Nghĩa</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu bản thân có Thăng Hoa Rực Sáng, sau khi dùng đánh thường Bắn Siêu Cấp, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, mỗi hiệp kích hoạt tối đa 1 lần. Sau khi dùng kỹ năng chủ động Ký Ức Rực Sáng hoặc kẻ địch có Thấu Hiểu Sâu bị đồng minh hạ gục, nhận 3 tầng Dò Điểm Yếu. Trước khi chủ động tấn công, tạo ô địa hình Freeze trong bán kính 2 ô quanh bản thân, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1775527648077.png\"></td>\n<td>\n<h2>Expansion Key · Thuật Toán Thực Thi Chính Nghĩa</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu bản thân sở hữu Thăng Hoa Ánh Sáng, sau khi dùng đánh thường Bắn Siêu Cấp, nhận Chỉ lệnh thêm, mỗi hiệp tối đa kích hoạt 1 lần. Sau khi dùng kỹ năng chủ động Ký Ức Hào Quang hoặc đơn vị kẻ địch sở hữu Hiểu Biết Chuyên Sâu bị đơn vị đồng minh hạ gục, nhận 3 tầng Xác Định Điểm Yếu. Trước khi tấn công chủ động, tạo ô địa hình sương giá trong bán kính 2 ô quanh bản thân, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*1 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi có hiệu ứng loại khiên, sát thương gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*2 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*3 Sentinel*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Freeze gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*4 Sentinel*11&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Vanguard*4 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Vanguard*6 Sentinel*18&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra khi tấn công chỉ trúng 1 kẻ địch tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
@@ -131,7 +131,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778238941995.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778238941996.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778238942118.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778238989563.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778238989573.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778238989564.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778239013973.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778239025746.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778239025725.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778239025713.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778239025715.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778239025744.png\"></p>"
     },
     {
@@ -146,128 +146,128 @@
   "voices": [
     {
       "id": 734,
-      "title": "Thường ngày-01",
-      "text": "Hửm? Trên bàn điều khiển……có hai cốc cà phê đã dùng……có khách đến sao, Chỉ huy?",
+      "title": "Nhật ký-01",
+      "text": "Ừm? Trên bàn thao tác... có hai cốc cà phê đã dùng... có khách tới rồi sao, Chỉ Huy?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Daily_001.wav"
     },
     {
       "id": 735,
-      "title": "Thường ngày-02",
-      "text": "Chỉ huy, hôm nay là một ngày yên bình, băng Varyag và Sinh Hài đều không xuất hiện, Soppo……cũng rất ngoan.",
+      "title": "Nhật ký-02",
+      "text": "Chỉ Huy, hôm nay là một ngày yên bình, Varjager và ELID đều không xuất hiện, Soppo... cũng rất ngoan.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Daily_002.wav"
     },
     {
       "id": 736,
-      "title": "Thường ngày-03",
-      "text": "Con người phức tạp hơn T-Doll. T-Doll chỉ cần qua phép tính logic là có đáp án chắc chắn, còn quyết định của con người bị nhiều yếu tố chi phối. Chính vì vậy, con người cảm nhận nhiều bối rối và giằng xé hơn, tất nhiên cũng có niềm vui. Tôi mong có thể cảm nhận tất cả những điều này chân thực hơn……",
+      "title": "Nhật ký-03",
+      "text": "Con người, phức tạp hơn Doll. Doll chỉ cần tính toán logic, sẽ nhận được đáp án xác định, còn quyết định của con người, lại bị nhiều yếu tố chi phối. Chính vì vậy, con người sẽ cảm nhận được nhiều sự mơ hồ và giằng co, tất nhiên, cũng có niềm vui. Ta hy vọng có thể cảm nhận được tất cả những điều này... một cách chân thực hơn...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Daily_003.wav"
     },
     {
       "id": 737,
-      "title": "Thường ngày-04",
-      "text": "Tổn thương trong lần tác chiến trước? Không cần lo cho tôi, so với chuyện này, xin bạn chú ý đến hao tổn ngân sách nhiệm vụ.",
+      "title": "Nhật ký-04",
+      "text": "Tổn thất trong lần tác chiến trước? Đừng lo lắng cho tôi, thay vào đó, hãy chú ý đến việc tiêu hao ngân sách nhiệm vụ đi ạ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Daily_004.wav"
     },
     {
       "id": 738,
-      "title": "Thường ngày-05",
-      "text": "Chỉ huy, thứ bạn cần……chuyện gì vậy? Tiếng động này……lại là Soppo sao? Vừa rời mắt là cô ấy——dừng lại ngay, Soppo! Soppo!",
+      "title": "Nhật ký-05",
+      "text": "Chỉ Huy, thứ ngài muốn... sao thế? Động tĩnh này... lại là Soppo à? Vừa rời mắt khỏi cô ấy đã——mau dừng lại, Soppo! Soppo!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Daily_005.wav"
     },
     {
       "id": 739,
-      "title": "Nâng cấp-01",
-      "text": "Mạnh lên một chút rồi.",
+      "title": "Thăng cấp-01",
+      "text": "Hơi mạnh lên một chút rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Up_001.wav"
     },
     {
       "id": 740,
-      "title": "Nâng cấp-02",
-      "text": "Không thể dừng tại chỗ.",
+      "title": "Thăng cấp-02",
+      "text": "Không thể đứng yên tại chỗ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Up_002.wav"
     },
     {
       "id": 741,
-      "title": "Nâng cấp-03",
-      "text": "Vẫn còn dư địa.",
+      "title": "Thăng cấp-03",
+      "text": "Vẫn còn dư sức.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Up_003.wav"
     },
     {
       "id": 742,
-      "title": "Nâng cấp-04",
-      "text": "Trở thành hậu thuẫn của mọi người.",
+      "title": "Thăng cấp-04",
+      "text": "Trở thành chỗ dựa cho mọi người.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Up_004.wav"
     },
     {
       "id": 743,
-      "title": "Nâng cấp-05",
-      "text": "Trong tay tôi, đã nắm được tương lai.",
+      "title": "Thăng cấp-05",
+      "text": "Trong tay ta, đã nắm giữ được tương lai.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Up_005.wav"
     },
     {
       "id": 744,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium",
+      "title": "Tiêu đề",
+      "text": "GFL2: Exilium",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Title_001.wav"
     },
     {
       "id": 745,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, hôm nay thời tiết không tốt, nhiệm vụ ra ngoài xin giao cho tôi.",
+      "text": "Chỉ Huy, hôm nay thời tiết không tốt, nhiệm vụ ra ngoài xin hãy giao cho ta.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Login_001.wav"
     },
     {
       "id": 746,
       "title": "Tâm sự-01",
-      "text": "Tôi nghe nói gần địa điểm nhiệm vụ có một khu chợ nhỏ, tuy không nổi tiếng nhưng có thể tìm được vài món hiếm, bạn có hứng thú cùng đi xem không?",
+      "text": "Nghe nói gần khu nhiệm vụ có chợ nhỏ, tuy không nổi tiếng nhưng có đồ hiếm, ngài có muốn đi xem cùng tôi không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Friendliness_001.wav"
     },
     {
       "id": 747,
       "title": "Tâm sự-02",
-      "text": "Chỉ huy, hôm nay bạn có sắp xếp gì không? Tôi……tìm được một bộ phim hay trên diễn đàn, không biết bạn có thời gian……cùng xem không……",
+      "text": "Chỉ Huy, hôm nay ngài có kế hoạch gì không ạ? Tôi... lục được trên diễn đàn một bộ phim hay lắm, không biết ngài có thời gian... cùng xem không...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Friendliness_002.wav"
     },
     {
       "id": 748,
       "title": "Tâm sự-03",
-      "text": "……Hả! Đây, đây không phải bình luận ẩn danh của tôi trên diễn đàn sao? Sao bạn biết được! Xin……hãy quên đi.",
+      "text": "...Ể! Đây chẳng phải tin nhắn ẩn danh của tôi trên diễn đàn sao? Sao ngài biết được? Xin... hãy quên nó đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Friendliness_003.wav"
     },
     {
       "id": 749,
       "title": "Tâm sự-04",
-      "text": "Trong tâm trí có một khoảng trống, với T-Doll hẳn là bất thường và phi logic, nhưng chính khoảng trống này đã tạo nên con người tôi bây giờ.",
+      "text": "Có một khoảng trống trong tâm trí, đối với Doll hẳn là bất thường và không hợp lý, nhưng chính khoảng trống này đã tạo nên ta như hiện tại.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Friendliness_004.wav"
     },
     {
       "id": 750,
       "title": "Tâm sự-05",
-      "text": "……Sự mất bình tĩnh trong trận chiến mấy hôm trước, nếu được, phiền bạn quên đi……nhiều Dinergate cùng ùa lên như vậy, tôi nhất thời chưa chuẩn bị phương án……nên mới……",
+      "text": "...Tình trạng tổn thất trong trận chiến hôm trước, nếu có thể, phiền ngài hãy quên nó đi... Quá nhiều lính kiến cùng xông lên, tôi nhất thời chưa có sẵn phương án... mới...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Friendliness_005.wav"
     },
     {
       "id": 751,
       "title": "Tâm sự-06",
-      "text": "Cho đến nay, tôi luôn quan sát, suy ngẫm về con người. Về con người vẫn còn nhiều điều tôi chưa hiểu, nhưng có một điều tôi chắc chắn, bạn là một người khác biệt, đặc biệt.",
+      "text": "Cho đến nay, tôi vẫn luôn quan sát, suy nghĩ về con người. Về con người còn có nhiều điều tôi chưa hiểu, nhưng có một điều tôi có thể khẳng định, ngài là một người khác biệt, đặc biệt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Friendliness_006.wav"
     },
     {
       "id": 752,
       "title": "Tâm sự-07",
-      "text": "……Bạn hỏi tôi có thời gian không? Tất nhiên……nếu là lời mời của bạn, tôi sẽ sắp xếp xong việc khác, dành thời gian ra……",
+      "text": "...Ngài hỏi tôi có thời gian không? Tất nhiên... nếu là lời mời của ngài, tôi sẽ sắp xếp các việc khác, dành thời gian ra...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Friendliness_007.wav"
     },
     {
       "id": 753,
       "title": "Tâm sự-08",
-      "text": "Sau khi gặp lại, đi theo bên bạn, tôi đã thấy điều bạn kiên trì……tôi nghĩ, tôi và bạn giống nhau, xin hãy để tôi tiếp tục luôn đồng hành cùng bạn.",
+      "text": "Sau khi tái ngộ, đi theo bên cạnh ngài, tôi đã thấy những điều ngài kiên trì... tôi nghĩ, tôi và ngài giống nhau, xin hãy để tôi tiếp tục đồng hành cùng ngài.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Friendliness_008.wav"
     },
     {
       "id": 755,
       "title": "Vào đội",
-      "text": "Cuối cùng cũng gặp lại bạn. Xin hãy ra lệnh, Chỉ huy, Robella sẵn sàng nghe sai bảo, như trước đây.",
+      "text": "Cuối cùng cũng gặp lại ngài. Xin hãy hạ lệnh, Chỉ Huy, Robella nghe theo sự sai bảo của ngài, như thuở ban đầu.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -275,13 +275,13 @@
     {
       "id": 452,
       "title": "Ngữ khí-01",
-      "text": "Chuẩn bị xuất chiến.",
+      "text": "Chuẩn bị xuất trận.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Tone_Positive_001.wav"
     },
     {
       "id": 453,
       "title": "Ngữ khí-02",
-      "text": "Trận này, nhất định phải thắng!",
+      "text": "Trận chiến này, nhất định phải thắng!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Tone_Positive_002.wav"
     },
     {
@@ -299,7 +299,7 @@
     {
       "id": 456,
       "title": "Ngữ khí-05",
-      "text": "Sẽ không làm bạn thất vọng.",
+      "text": "Sẽ không làm ngài thất vọng.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Tone_Positive_005.wav"
     },
     {
@@ -317,25 +317,25 @@
     {
       "id": 459,
       "title": "Ngữ khí-08",
-      "text": "Xin lỗi……",
+      "text": "Xin lỗi...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Tone_Negative_001.wav"
     },
     {
       "id": 460,
       "title": "Ngữ khí-09",
-      "text": "Có thể trụ được……",
+      "text": "Có thể cố gắng...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Tone_Negative_002.wav"
     },
     {
       "id": 461,
       "title": "Ngữ khí-10",
-      "text": "Sơ suất rồi!",
+      "text": "Lơ là rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Series_Tone_Negative_003.wav"
     },
     {
       "id": 462,
       "title": "Kỹ năng-01",
-      "text": "Hãy đếm tội ác của ngươi đi!",
+      "text": "Hãy kể tội của ngươi đi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Skill_001.wav"
     },
     {
@@ -358,26 +358,26 @@
     },
     {
       "id": 468,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Nhắm điểm yếu, đột kích.",
+      "title": "Kỹ năng chí mạng",
+      "text": "Nhắm vào điểm yếu, đột kích.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 465,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Tiếp theo.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Kill_001.wav"
     },
     {
       "id": 466,
       "title": "Kết thúc trận-Thắng",
-      "text": "Tôi chỉ là T-Doll đi ngang qua, nhớ cho kỹ.",
+      "text": "Ta chỉ là Doll đi ngang qua, hãy nhớ lấy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Win_001.wav"
     },
     {
       "id": 467,
       "title": "Kết thúc trận-Thua",
-      "text": "Kế hoạch vẫn còn thiếu sót……các vị, xin lỗi……",
+      "text": "Kế hoạch còn sơ hở... xin lỗi mọi người...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/RobellaCV/VO_Robella_Single_Lose_001.wav"
     }
   ]

@@ -13,10 +13,10 @@
   "role": "Support",
   "attr": "Burn",
   "team": "H.I.D.E.404 Team 2",
-  "weapon": "Ksvec.45 ACP",
+  "weapon": "Ksvec .45 ACP",
   "model": "SSD-62D",
   "ammo_model": "SMG",
-  "desc": "T-Doll quen bi quan, nhưng là đội trưởng Phân đội 2 H.I.D.E. 404, dù phép tính cho ra kết quả tuyệt vọng đến đâu, Vector cũng nhất định giữ vững đến giây phút cuối cùng, cùng tiểu đội đối mặt nghịch cảnh.",
+  "desc": "Một Doll thường xuyên bi quan. Tuy nhiên, với vai trò đội trưởng Đội B của H.I.D.E. 404, Vector sẽ luôn quyết tâm tiến lên và sát cánh cùng đồng đội đến giây phút cuối cùng khi đối mặt nghịch cảnh, bất kể kết quả tính toán của cô có ảm đạm đến đâu.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/维克托pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/维克托移动端.png"
@@ -49,26 +49,26 @@
   "skills": [
     {
       "name": "Đánh thường·Tâm Thế Ủ Rũ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559831858.png\"></p>\n</td>\n<td>\n<p>Tâm Thái Chán Nản Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421578454.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559831858.png\"></p>\n</td>\n<td>\n<p>Tâm Thái Chán Nản Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421578454.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 7 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Cầu Chì Đường Cùng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559853757.png\"></p>\n</td>\n<td>\n<p>Nóng Chảy Cùng Đường Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421655307.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Burn lên chúng. Nếu mục tiêu có debuff loại Burn, gây <span style=\"color: #ff9900\">50%</span> Tấn công sát thương cố định lên nó và mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh nó, và gây <span style=\"color: #00ccff\">Overflow Fire</span> duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559853757.png\"></p>\n</td>\n<td>\n<p>Cầu Chì Đường Cùng Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421655307.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, gây sát thương Burn bằng 120% Tấn Công lên chúng. Nếu mục tiêu có debuff loại Burn, gây sát thương cố định bằng 50% Tấn Công lên chúng và mọi mục tiêu địch trong phạm vi 3 ô xung quanh chúng, và áp dụng Tràn Lửa, kéo dài 2 lượt. Bản thân nhận 2 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Điềm Dữ Thành Thật",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559868669.png\"></p>\n</td>\n<td>\n<p>Điềm Dữ Thành Sấm Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421793670.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, gây Lòng Nóng Như Lửa Đốt duy trì <span style=\"color: #ff9900\">2 hiệp</span> lên nó, và gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Burn. Bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559868669.png\"></p>\n</td>\n<td>\n<p>Điềm Xấu Thành Thật Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421793670.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, áp dụng Lòng Nóng Như Lửa Đốt lên chúng, kéo dài 2 lượt, và gây sát thương Burn bằng 100% Tấn Công. Bản thân nhận 2 điểm Infection Index.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng·Chương Cuối Bi Tráng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559882907.png\"></p>\n</td>\n<td>\n<p>Chương Cuối Bi Tráng Lv.1</p>\n<p>Quyết thắng/Diện rộng/Ô địa hình/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421876532.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh để phóng, gây <span style=\"color: #ff9900\">60%</span> Tấn công sát thương Burn diện rộng lên mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, và tạo Incineration Tile duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Gây Đổ Dầu Vào Lửa duy trì <span style=\"color: #ff9900\">2 hiệp</span> cho mọi đồng minh. Bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559882907.png\"></p>\n</td>\n<td>\n<p>Chương Cuối Bi Tráng Lv.1</p>\n<p>Quyết thắng / Diện Rộng / Ô địa hình / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421876532.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô đất trong phạm vi 7 ô xung quanh để phóng, gây sát thương Burn diện rộng bằng 60% Tấn Công lên mọi mục tiêu địch trong phạm vi 7 ô xung quanh, và tạo ô Thiêu Hủy, kéo dài 2 lượt. Áp dụng Đổ Dầu Vào Lửa cho mọi đơn vị đồng minh, kéo dài 2 lượt. Bản thân nhận Chỉ lệnh thêm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Che Chắn Tri Giác",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559896951.png\"></p>\n</td>\n<td>\n<p>Che Chắn Tri Giác Lv.1</p>\n<p>Bị động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421937883.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân miễn nhiễm hiệu ứng tiêu cực của ô địa hình loại Burn.<br>Trước khi gây sát thương Burn, nếu mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span>, gây thêm Quá Nhiệt Tự Bốc Cháy duy trì <span style=\"color: #ff9900\">2 hiệp</span> lên nó.<br>Khi bắt đầu chiến đấu, số lần chi viện của mọi đòn chi viện gây sát thương Burn tăng <span style=\"color: #ff9900\">1 lần</span>.<br>Khi bắt đầu hiệp, nếu bản thân đầy Infection Index, tiêu hao toàn bộ Infection Index, giúp Tấn công của bản thân tăng <span style=\"color: #ff9900\">10%</span>, kéo dài đến khi kết thúc hiệp lớn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559896951.png\"></p>\n</td>\n<td>\n<p>Che Chắn Tri Giác Lv.1</p>\n<p>Bị động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764421937883.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân miễn nhiễm hiệu quả tiêu cực của ô loại Burn. Trước khi gây sát thương Burn, nếu mục tiêu có Tràn Lửa, áp dụng thêm Quá Nhiệt Tự Cháy lên chúng, kéo dài 2 lượt. Khi bắt đầu chiến đấu, số lần đòn tấn công chi viện gây sát thương Burn tăng 1 lần. Khi bắt đầu lượt, nếu Infection Index của bản thân đầy, tiêu hao toàn bộ Infection Index, khiến Tấn Công của bản thân tăng 10%, kéo dài đến khi hiệp lớn kết thúc.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Che Chắn Tri Giác Lv.2</strong></td>\n<td style=\"text-align: center\">Quá Nhiệt Tự Bốc Cháy bổ sung hiệu ứng, sát thương Burn phải nhận tăng <span style=\"color: #ff9900\">30%</span>, phạm vi sát thương cố định mở rộng đến 3×<span style=\"color: #ff9900\">3 ô</span> xung quanh. Số lần chi viện của đòn chi viện gây sát thương Burn tăng <span style=\"color: #ff9900\">1 lần</span>.</td>\n<td style=\"text-align: center\">Bản thân miễn nhiễm hiệu ứng tiêu cực của ô địa hình loại Burn. Trước khi gây sát thương Burn, nếu mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span>, gây thêm Quá Nhiệt Tự Bốc Cháy duy trì <span style=\"color: #ff9900\">2 hiệp</span> lên nó. Khi bắt đầu chiến đấu, số lần chi viện của mọi đòn chi viện gây sát thương Burn tăng <span style=\"color: #ff9900\">2 lần</span>. Khi bắt đầu hiệp, nếu bản thân đầy Infection Index, tiêu hao toàn bộ Infection Index, giúp Tấn công của bản thân tăng <span style=\"color: #ff9900\">10%</span>, kéo dài đến khi kết thúc hiệp lớn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Chương Cuối Bi Tráng Lv.2</strong></td>\n<td style=\"text-align: center\">Hiệu quả Đổ Dầu Vào Lửa được sửa đổi: khi gây sát thương Burn, mức tăng sát thương tăng thêm <span style=\"color: #ff9900\">20%</span>. Gây Thế Công Nóng Bỏng II duy trì <span style=\"color: #ff9900\">2 hiệp</span> cho toàn thể đồng minh. Xua tan <span style=\"color: #ff9900\">2</span> debuff của toàn thể đồng minh.</td>\n<td style=\"text-align: center\">Chọn 1 ô trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh để phóng, gây <span style=\"color: #ff9900\">60%</span> Tấn công sát thương Burn diện rộng lên mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, và tạo Incineration Tile duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Xua tan <span style=\"color: #ff9900\">2</span> debuff cho mọi đồng minh, và gây Đổ Dầu Vào Lửa cùng Thế Công Nóng Bỏng II duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Nóng Chảy Cùng Đường Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng <span style=\"color: #ff9900\">30%</span>, hệ số sát thương cố định tăng <span style=\"color: #ff9900\">30%</span>. Gây sát thương cố định không còn cần mục tiêu có debuff loại Burn, và gây thêm Quá Nhiệt Tự Bốc Cháy duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Infection Index nhận được tăng <span style=\"color: #ff9900\">2 điểm</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Burn lên nó, và gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương cố định lên nó cùng mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh nó, gây <span style=\"color: #00ccff\">Overflow Fire</span> và Quá Nhiệt Tự Bốc Cháy duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Bản thân nhận <span style=\"color: #ff9900\">4 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Điềm Dữ Thành Sấm Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng <span style=\"color: #ff9900\">30%</span>. Lòng Nóng Như Lửa Đốt bổ sung hiệu ứng, mỗi debuff loại Burn có, sát thương phải nhận tăng <span style=\"color: #ff9900\">3%</span>. Gây Quá Nhiệt, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Infection Index nhận được tăng <span style=\"color: #ff9900\">2 điểm</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, gây Lòng Nóng Như Lửa Đốt duy trì <span style=\"color: #ff9900\">2 hiệp</span> lên nó, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Burn, và gây Quá Nhiệt duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Bản thân nhận <span style=\"color: #ff9900\">4 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Che Chắn Tri Giác Lv.3</strong></td>\n<td style=\"text-align: center\">Quá Nhiệt Tự Bốc Cháy bổ sung hiệu ứng, khi kết thúc hành động, tạo Incineration Tile trong <span style=\"color: #ff9900\">bán kính 1 ô</span> xung quanh, hệ số sát thương cố định tăng <span style=\"color: #ff9900\">10%</span>. Khi bắt đầu hiệp, cứ mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tràn, Tấn công tăng <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">20%</span>.</td>\n<td style=\"text-align: center\">Bản thân miễn nhiễm hiệu ứng tiêu cực của ô địa hình loại Burn. Trước khi gây sát thương Burn, nếu mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span>, gây thêm Quá Nhiệt Tự Bốc Cháy duy trì <span style=\"color: #ff9900\">2 hiệp</span> lên nó. Khi bắt đầu chiến đấu, số lần chi viện của mọi đòn chi viện gây sát thương Burn tăng <span style=\"color: #ff9900\">2 lần</span>. Khi bắt đầu hiệp, nếu bản thân đầy Infection Index, tiêu hao toàn bộ Infection Index, giúp Tấn công của bản thân tăng <span style=\"color: #ff9900\">10%</span>; Cứ mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tràn, Tấn công tăng thêm <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">20%</span>. Kéo dài đến khi kết thúc hiệp lớn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Chương Cuối Bi Tráng Lv.3</strong></td>\n<td style=\"text-align: center\">Đổ Dầu Vào Lửa bổ sung hiệu ứng, khi gây sát thương Burn, sát thương chí mạng tăng <span style=\"color: #ff9900\">15%</span>, mỗi buff loại Burn có, sát thương gây ra tăng <span style=\"color: #ff9900\">5%</span>. Bản thân nhận Kháng Cự Tiêu Cực duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh để phóng, gây <span style=\"color: #ff9900\">60%</span> Tấn công sát thương Burn diện rộng lên mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, và tạo Incineration Tile duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Xua tan <span style=\"color: #ff9900\">2</span> debuff cho mọi đồng minh, và gây Đổ Dầu Vào Lửa cùng Thế Công Nóng Bỏng II duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Bản thân nhận Kháng Cự Tiêu Cực duy trì <span style=\"color: #ff9900\">2 hiệp</span>, và nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Che Chắn Tri Giác Lv.2</td>\n<td style=\"text-align: center\">Quá Nhiệt Tự Cháy thêm hiệu quả, sát thương Burn phải nhận tăng 30%, phạm vi sát thương cố định tăng lên phạm vi 3×3 ô xung quanh. Số lần đòn tấn công chi viện gây sát thương Burn tăng 1 lần.</td>\n<td style=\"text-align: center\">Bản thân miễn nhiễm hiệu quả tiêu cực của ô loại Burn. Trước khi gây sát thương Burn, nếu mục tiêu có Tràn Lửa, áp dụng thêm Quá Nhiệt Tự Cháy lên chúng, kéo dài 2 lượt. Khi bắt đầu chiến đấu, số lần đòn tấn công chi viện gây sát thương Burn tăng 2 lần. Khi bắt đầu lượt, nếu Infection Index của bản thân đầy, tiêu hao toàn bộ Infection Index, khiến Tấn Công của bản thân tăng 10%, kéo dài đến khi hiệp lớn kết thúc.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Chương Cuối Bi Tráng Lv.2</td>\n<td style=\"text-align: center\">Hiệu quả Đổ Dầu Vào Lửa sửa đổi, khi gây sát thương Burn, lượng tăng sát thương tăng thêm 20%. Áp dụng Hỏa Nhiệt Công Thế II cho toàn bộ đơn vị đồng minh, kéo dài 2 lượt. Xua tan 2 hiệu quả debuff của toàn bộ đơn vị đồng minh.</td>\n<td style=\"text-align: center\">Chọn 1 ô đất trong phạm vi 7 ô xung quanh để phóng, gây sát thương Burn diện rộng bằng 60% Tấn Công lên mọi mục tiêu địch trong phạm vi 7 ô xung quanh, và tạo ô Thiêu Hủy, kéo dài 2 lượt. Xua tan 2 hiệu quả debuff cho mọi đơn vị đồng minh, và áp dụng Đổ Dầu Vào Lửa và Hỏa Nhiệt Công Thế II, kéo dài 2 lượt. Bản thân nhận Chỉ lệnh thêm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Cầu Chì Đường Cùng Lv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng 30%, hệ số sát thương cố định tăng 30%. Gây sát thương cố định không còn cần mục tiêu có debuff loại Burn, và áp dụng thêm Quá Nhiệt Tự Cháy, kéo dài 2 lượt. Infection Index nhận được tăng 2 điểm.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, gây sát thương Burn bằng 150% Tấn Công lên chúng, và gây sát thương cố định bằng 80% Tấn Công lên chúng và mọi mục tiêu địch trong phạm vi 3 ô xung quanh chúng, áp dụng Tràn Lửa và Quá Nhiệt Tự Cháy, kéo dài 2 lượt. Bản thân nhận 4 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Điềm Xấu Thành Thật Lv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng 30%. Lòng Nóng Như Lửa Đốt thêm hiệu quả, mỗi có một debuff loại Burn, sát thương phải nhận tăng 3%. Áp dụng Quá Nhiệt, kéo dài 1 lượt. Infection Index nhận được tăng 2 điểm.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, áp dụng Lòng Nóng Như Lửa Đốt lên chúng, kéo dài 2 lượt, gây sát thương Burn bằng 130% Tấn Công, và áp dụng Quá Nhiệt, kéo dài 1 lượt. Bản thân nhận 4 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Che Chắn Tri Giác Lv.3</td>\n<td style=\"text-align: center\">Quá Nhiệt Tự Cháy thêm hiệu quả, khi kết thúc hành động, tạo ô Thiêu Hủy trong phạm vi 1 ô xung quanh, hệ số sát thương cố định tăng 10%. Khi bắt đầu lượt, mỗi tràn 1 điểm Infection Index, Tấn Công tăng 10%, tối đa tăng 20%.</td>\n<td style=\"text-align: center\">Bản thân miễn nhiễm hiệu quả tiêu cực của ô loại Burn. Trước khi gây sát thương Burn, nếu mục tiêu có Tràn Lửa, áp dụng thêm Quá Nhiệt Tự Cháy lên chúng, kéo dài 2 lượt. Khi bắt đầu chiến đấu, số lần đòn tấn công chi viện gây sát thương Burn tăng 2 lần. Khi bắt đầu lượt, nếu Infection Index của bản thân đầy, tiêu hao toàn bộ Infection Index, khiến Tấn Công của bản thân tăng 10%; mỗi tràn 1 điểm Infection Index, Tấn Công tăng thêm 10%, tối đa tăng 20%. Kéo dài đến khi hiệp lớn kết thúc.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Chương Cuối Bi Tráng Lv.3</td>\n<td style=\"text-align: center\">Đổ Dầu Vào Lửa thêm hiệu quả, khi gây sát thương Burn, Sát Thương Bạo Kích tăng 15%, mỗi có một buff loại Burn, sát thương gây ra tăng 5%. Bản thân nhận Kháng Cự Tiêu Cực, kéo dài 2 lượt.</td>\n<td style=\"text-align: center\">Chọn 1 ô đất trong phạm vi 7 ô xung quanh để phóng, gây sát thương Burn diện rộng bằng 60% Tấn Công lên mọi mục tiêu địch trong phạm vi 7 ô xung quanh, và tạo ô Thiêu Hủy, kéo dài 2 lượt. Xua tan 2 hiệu quả debuff cho mọi đơn vị đồng minh, và áp dụng Đổ Dầu Vào Lửa và Hỏa Nhiệt Công Thế II, kéo dài 2 lượt. Bản thân nhận Kháng Cự Tiêu Cực, kéo dài 2 lượt, và nhận Chỉ lệnh thêm.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559927619.png\"></td>\n<td>\n<h2>Fixed Key · Chăm Sóc Cuối Đời</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Nóng Chảy Cùng Đường, nếu hạ gục mục tiêu chính, tạo Incineration Tile duy trì 2 hiệp trên nó và trong bán kính 3 ô quanh nó.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784559927619.png\"></td>\n<td>\n<h2>Fixed Key-An Ủi Cuối Đời</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sử dụng kỹ năng chủ động Cầu Chì Đường Cùng nếu tiêu diệt mục tiêu chính, tạo ô Thiêu Hủy tại vị trí của chúng và trong phạm vi 3 ô xung quanh chúng, kéo dài 2 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
@@ -96,10 +96,10 @@
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560016412.png\"></td>\n<td>\n<h2>Fixed Key · Kích Thích Năng Lượng Tiêu Cực</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kẻ địch trong tầm bắn bị gây Overflow Fire, chi viện tùy cơ, gây 60% Tấn công sát thương Burn và 1 điểm sát thương ổn định. Mỗi hiệp tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560016412.png\"></td>\n<td>\n<h2>Fixed Key-Kích Thích Năng Lượng Xấu</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi đơn vị địch trong tầm bắn bị áp dụng Tràn Lửa, tiến hành chi viện ứng biến, gây sát thương Burn bằng 60% Tấn Công và 1 điểm sát thương Ổn Định. Một lượt tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560030837.png\"></td>\n<td>\n<h2>Common Key · Hồi Chuông Tang</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764405202464.png\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bắt đầu hiệp, nếu trên chiến trường có kẻ địch có debuff loại Burn, Tấn công tăng 8%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
@@ -108,9 +108,9 @@
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Support*5 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Cứ mỗi 1 lần bản thân gây sát thương Burn, sát thương Burn của mọi đơn vị đồng minh tăng 1%, tối đa tăng 3%. Không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Support*7 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Support*8 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Burn gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Support*11 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Support*15 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Support*18 Sentinel*6&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi bắt đầu chiến đấu, 2 đồng minh có Tấn công ban đầu cao nhất nhận Tấn công tăng 3%, không cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
-  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763904709777.png\"></td>\n<td>\n<h1><strong>Lời Thì Thầm Báo Tử &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10443\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Tiểu liên/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng tiểu liên hiệu năng cao được cấp cho Vector, lấy Ksvec.45 ACP làm nguyên mẫu, được nâng cấp toàn diện. Bóp cò, để cái chết cất tiếng ngâm khẽ bên tai kẻ địch.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763904709777.png\"></td>\n<td>\n<h1><strong>Lời Thì Thầm Báo Tử                           </strong><strong><a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10443\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">SMG/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>SMG tính năng cao được cấp cho Vector, lấy Ksvec .45 ACP làm nguyên mẫu, đã được nâng cấp toàn diện. Chỉ cần bóp cò, hãy để cái chết thầm thì bên tai kẻ địch.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận </span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=32038&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1728447060098.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=32246&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1728542622099.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=32243&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1728542788695.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=32469&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1728545580149.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p> &nbsp; T-Doll quen bi quan, nhưng là đội trưởng Phân đội 2 H.I.D.E. 404, dù phép tính cho ra kết quả tuyệt vọng đến đâu, Vector cũng nhất định giữ vững đến giây phút cuối cùng, cùng tiểu đội đối mặt nghịch cảnh.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll thường xuyên bi quan. Tuy nhiên, với vai trò đội trưởng Đội B của H.I.D.E. 404, Vector sẽ luôn quyết tâm tiến lên và sát cánh cùng đồng đội đến giây phút cuối cùng khi đối mặt nghịch cảnh, bất kể kết quả tính toán của cô có ảm đạm đến đâu.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -131,7 +131,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778253427447.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253427439.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253427434.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778253498909.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253524248.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253462743.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253468472.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253462742.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253462741.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253462740.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253462786.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778253536400.png\"></p>"
     },
     {
@@ -146,128 +146,128 @@
   "voices": [
     {
       "id": 1354,
-      "title": "Thường ngày-01",
-      "text": "Thu nhận nhiều T-Doll không nhà để về như vậy, lòng tốt của anh... vượt xa phần lớn con người...",
+      "title": "Nhật ký-01",
+      "text": "Ngài đã cưu mang bao nhiêu Doll không nhà, lòng tốt của ngài… vượt xa đa số loài người…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Daily_010.wav"
     },
     {
       "id": 1347,
-      "title": "Thường ngày-02",
-      "text": "...Tôi trở thành đội trưởng Đội 2 của 404, chỉ vì một lần phán đoán sai tình cờ của Klukai.",
+      "title": "Nhật ký-02",
+      "text": "...Ta trở thành đội trưởng đội 2 của 404, chỉ vì một phán đoán sai lầm ngẫu nhiên của Klukai.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Daily_003.wav"
     },
     {
       "id": 1350,
-      "title": "Thường ngày-03",
-      "text": "Con người gặp nhau là thích chào hỏi xã giao, là vì thừa năng lượng không có chỗ tiêu, hay bẩm sinh đã thích nghi thức vô nghĩa này?",
+      "title": "Nhật ký-03",
+      "text": "Con người gặp mặt đều thích hàn huyên, do tinh lực không có chỗ tiêu hao, hay con người bẩm sinh thích loại nghi thức vô nghĩa này?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Daily_006.wav"
     },
     {
       "id": 1351,
-      "title": "Thường ngày-04",
-      "text": "Phong cách làm đội trưởng của Groza và Klukai hoàn toàn khác nhau, nhưng đều rất hiệu quả, ừm... có nhiều điểm tôi có thể học hỏi...",
+      "title": "Nhật ký-04",
+      "text": "Groza và Klukai có phong cách đội trưởng khác biệt, nhưng đều hiệu quả, ừm... có rất nhiều chỗ ta có thể tham khảo...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Daily_007.wav"
     },
     {
       "id": 1353,
-      "title": "Thường ngày-05",
-      "text": "Không phải Ruchey cứ đi theo tôi, mà là tôi luôn đi theo Ruchey. Nghe thì kỳ, nhưng đây là cách tôi duy trì tình bạn.",
+      "title": "Nhật ký-05",
+      "text": "Không phải Ruchey luôn đi theo ta, mà là ta luôn đi theo Ruchey. Đó chính là cách ta duy trì tình bạn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Daily_009.wav"
     },
     {
       "id": 1356,
-      "title": "Nâng cấp-01",
-      "text": "Tôi quá yếu sao?",
+      "title": "Thăng cấp-01",
+      "text": "Ta quá yếu sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Up_002.wav"
     },
     {
       "id": 1357,
-      "title": "Nâng cấp-02",
+      "title": "Thăng cấp-02",
       "text": "Lãng phí.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Up_003.wav"
     },
     {
       "id": 1358,
-      "title": "Nâng cấp-03",
+      "title": "Thăng cấp-03",
       "text": "Đừng hối hận.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Up_004.wav"
     },
     {
       "id": 1359,
-      "title": "Nâng cấp-04",
+      "title": "Thăng cấp-04",
       "text": "Có ích gì chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Up_005.wav"
     },
     {
       "id": 1362,
-      "title": "Nâng cấp-05",
-      "text": "Sẽ bảo vệ anh.",
+      "title": "Thăng cấp-05",
+      "text": "Sẽ bảo vệ ngươi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Up_008.wav"
     },
     {
       "id": 1363,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Title_001.wav"
     },
     {
       "id": 1364,
       "title": "Đăng nhập",
-      "text": "Trưởng quan, có một đống việc đang chờ anh xử lý... nhưng mà, không muốn làm cũng không sao...",
+      "text": "Chỉ Huy, có một đống công việc đang đợi ngài xử lý đấy... nhưng, không muốn làm cũng không sao...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Login_001.wav"
     },
     {
       "id": 1366,
       "title": "Tâm sự-01",
-      "text": "Không cần cố tìm chủ đề đâu, tôi không đáng để anh làm vậy...",
+      "text": "Ngài không cần cố tìm chuyện để nói, tôi không đáng để ngài làm vậy…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Friendliness_002.wav"
     },
     {
       "id": 1368,
       "title": "Tâm sự-02",
-      "text": "Bình thường tôi có vẽ tranh, nhưng tranh tôi vẽ không có giá trị gì, xin hãy vứt chúng vào đống rác...",
+      "text": "Ta có vẽ tranh, nhưng những bức họa ta vẽ ra chẳng có giá trị, hãy vứt chúng vào đống rác...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Friendliness_004.wav"
     },
     {
       "id": 1372,
       "title": "Tâm sự-03",
-      "text": "Tôi không thấy thế giới này tồi tệ, chỉ là nó tự mâu thuẫn, khiến tôi không biết phải làm sao...",
+      "text": "Ta không cảm thấy thế giới này tồi tệ, nó chỉ là tự mâu thuẫn, khiến ta không biết phải làm sao thôi...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Friendliness_008.wav"
     },
     {
       "id": 1373,
       "title": "Tâm sự-04",
-      "text": "Sẽ luôn có người dùng hành động thực tế cho tôi thấy thế giới vẫn còn tươi đẹp, nhưng tin vào điều tốt đẹp ấy cần dũng khí, tôi sẵn lòng... vì anh mà dũng cảm hơn một chút...",
+      "text": "Luôn có người dùng hành động thực tế để nói với tôi thế giới này vẫn tốt đẹp, để tin vào sự tốt đẹp đó cần có dũng khí, tôi nguyện ý... vì ngài mà dũng cảm hơn...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Friendliness_009.wav"
     },
     {
       "id": 1374,
       "title": "Tâm sự-05",
-      "text": "Anh nên chú trọng kết hợp làm việc và nghỉ ngơi, chuyện mệt đến ngất xỉu không được xảy ra với anh.",
+      "text": "Ngài nên chú trọng kết hợp làm việc và nghỉ ngơi, mệt đến mức ngất đi không được phép xảy ra với ngài.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Friendliness_010.wav"
     },
     {
       "id": 1375,
       "title": "Tâm sự-06",
-      "text": "Tôi không biết mọi thứ lúc này là thật hay giả, nhưng dù anh đang lừa tôi, tôi cũng... hy vọng anh có thể lừa lâu hơn một chút...",
+      "text": "Tôi không biết mọi thứ hiện tại là thật hay giả, nhưng cho dù ngài đang lừa dối, tôi cũng... hy vọng ngài lừa dối lâu hơn một chút...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Friendliness_011.wav"
     },
     {
       "id": 1376,
       "title": "Tâm sự-07",
-      "text": "Tranh của tôi khó hiểu lắm sao? Nếu anh muốn tìm hiểu, tôi sẵn lòng kể anh nghe suy nghĩ của tôi lúc vẽ.",
+      "text": "Tranh của tôi khó hiểu lắm sao? Nếu ngài muốn tìm hiểu, tôi sẵn lòng kể ý tưởng vẽ cho ngài nghe.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Friendliness_012.wav"
     },
     {
       "id": 1377,
       "title": "Tâm sự-08",
-      "text": "Nếu anh cần tôi, tôi sẽ dốc hết sức vận hành, mãi ở bên cạnh anh.",
+      "text": "Nếu ngài cần tôi, tôi sẽ dốc hết sức mình để vận hành, luôn ở bên cạnh ngài.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Friendliness_013.wav"
     },
     {
       "id": 1379,
       "title": "Vào đội",
-      "text": "Trưởng... quan? Không ngờ thật sự còn có thể gặp lại. Nhưng... được thấy anh... tôi rất vui.",
+      "text": "Không ngờ thật sự có thể gặp lại. Nhưng... có thể nhìn thấy ngài... tôi rất vui.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -281,7 +281,7 @@
     {
       "id": 821,
       "title": "Ngữ khí-02",
-      "text": "Dừng lại!",
+      "text": "Dừng lại mau!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Tone_Positive_002.wav"
     },
     {
@@ -293,7 +293,7 @@
     {
       "id": 823,
       "title": "Ngữ khí-04",
-      "text": "Vâng.",
+      "text": "Rõ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Tone_Positive_004.wav"
     },
     {
@@ -305,7 +305,7 @@
     {
       "id": 825,
       "title": "Ngữ khí-06",
-      "text": "Gục xuống đi.",
+      "text": "Ngã xuống đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Tone_Positive_006.wav"
     },
     {
@@ -323,13 +323,13 @@
     {
       "id": 828,
       "title": "Ngữ khí-09",
-      "text": "Muốn chạy sao?",
+      "text": "Muốn chạy trốn sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Tone_Positive_009.wav"
     },
     {
       "id": 829,
       "title": "Ngữ khí-10",
-      "text": "Cứ thế đi.",
+      "text": "Vậy đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Series_Tone_Positive_010.wav"
     },
     {
@@ -341,7 +341,7 @@
     {
       "id": 833,
       "title": "Kỹ năng-02",
-      "text": "Còn mong chờ gì nữa?",
+      "text": "Còn đang mong đợi điều gì nữa đây?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Skill_002.wav"
     },
     {
@@ -358,13 +358,13 @@
     },
     {
       "id": 838,
-      "title": "Kỹ năng Quyết thắng",
+      "title": "Kỹ năng chí mạng",
       "text": "Vỡ vụn đi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 835,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Vấn đề đã giải quyết.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Kill_001.wav"
     },
@@ -377,7 +377,7 @@
     {
       "id": 837,
       "title": "Kết thúc trận-Thua",
-      "text": "Kết cục trong dự liệu...",
+      "text": "Kết cục đúng như dự liệu...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VectorCV/VO_Vector_Single_Lose_001.wav"
     }
   ]

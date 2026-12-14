@@ -16,7 +16,7 @@
   "weapon": "M1 Super 90",
   "model": "SSD-62D",
   "ammo_model": "SG",
-  "desc": "T-Doll vì quá nhút nhát mà cực kỳ thận trọng, thường phát hiện những chi tiết khó nhận ra. Tính cách quá thận trọng khiến cô cũng khá chậm nóng trong giao tiếp, nên hãy cho cô thêm chút thời gian nhé.",
+  "desc": "Một T-Doll vô cùng nhút nhát và thận trọng, cô có biệt tài nhận ra những chi tiết tinh tế mà người khác thường bỏ lỡ. Hãy nhớ rằng bản tính chậm rãi và dè dặt khi giao tiếp của cô ấy có thể cần bạn phải kiên nhẫn và thấu hiểu hơn một chút.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/洛塔pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/洛塔移动端.png"
@@ -39,26 +39,26 @@
   "skills": [
     {
       "name": "Đánh thường · Buột Miệng Tâm Tình",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590805003.png\"></p>\n</td>\n<td>\n<p>Buột Miệng Tiếng Lòng Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428768850.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590805003.png\"></p>\n</td>\n<td>\n<p>Lời Lòng Buột Miệng Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428768850.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Đạn Dược Bình Tĩnh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590826474.png\"></p>\n</td>\n<td>\n<p>Đạn Dược Bình Tĩnh Lv.1</p>\n<p>Chủ động/Diện rộng/Debuff/Phá vật cản</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428836309.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây 3% Tấn công sát thương Freeze diện rộng lên mọi mục tiêu kẻ địch trong phạm vi <span style=\"color: #ff9900\">5</span>×<span style=\"color: #ff9900\">60</span> ô phía trước, đồng thời phá vật cản có thể phá ngoài phạm vi 3×<span style=\"color: #ff9900\">3 ô</span> quanh bản thân trong vùng đó. Và gây Tổn Hại Giá Lạnh lên mục tiêu duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 1 Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590826474.png\"></p>\n</td>\n<td>\n<p>Đạn Dược Bình Tĩnh Lv.1</p>\n<p>Chủ động / Diện Rộng / Debuff / Phá hủy vật cản</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428836309.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây sát thương Freeze diện rộng bằng 60% Tấn Công cho mọi mục tiêu địch trong 3×5 ô phía trước, đồng thời phá hủy vật chắn có thể phá hủy trong phạm vi, ngoài 3×3 ô xung quanh bản thân. Đồng thời áp dụng Băng Hại cho mục tiêu, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 1  Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Điều Chỉnh Tâm Trí",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590977555.png\"></p>\n</td>\n<td>\n<p>Điều Chỉnh Tâm Trí Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428891174.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Lấp đầy Infection Index, nhận Tăng Tấn Công I duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590977555.png\"></p>\n</td>\n<td>\n<p>Điều Chỉnh Tâm Trí Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428891174.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Hồi đầy Infection Index, nhận Tăng Tấn Công I, kéo dài 2 lượt.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Dũng Khí Phóng Đại",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590991094.png\"></p>\n</td>\n<td>\n<p>Dũng Khí Phóng Đại Lv.1</p>\n<p>Quyết thắng/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428960986.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh để phóng, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Freeze diện rộng lên mục tiêu đó và mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh nó, bỏ qua giảm sát thương của vật cản. Khi trúng từ <span style=\"color: #ff9900\">2</span> mục tiêu trở lên, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2 Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590991094.png\"></p>\n</td>\n<td>\n<p>Dũng Khí Phóng Đại Lv.1</p>\n<p>Quyết thắng/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764428960986.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh để phóng, gây sát thương Freeze diện rộng bằng 100% Tấn Công cho nó và mọi mục tiêu địch trong phạm vi 3 ô xung quanh nó, bỏ qua giảm sát thương của vật chắn. Khi trúng từ 2 mục tiêu trở lên, nhận Chỉ lệnh thêm.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2  Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Liên Kết Tình Bạn",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591003963.png\"></p>\n</td>\n<td>\n<p>Liên Kết Tình Bạn Lv.1</p>\n<p>Bị động/Chi viện</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429021462.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi kẻ địch trong tầm bắn bị gây Tổn Hại Giá Lạnh, chi viện tùy cơ <span style=\"color: #ff9900\">1 lần</span> lên nó, gây <span style=\"color: #ff9900\">50%</span> Tấn công sát thương Physical diện rộng và <span style=\"color: #ff9900\">1 điểm</span> sát thương ổn định. Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591003963.png\"></p>\n</td>\n<td>\n<p>Liên Kết Hữu Nghị Lv.1</p>\n<p>Bị động/Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764429021462.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi mục tiêu địch trong tầm bắn bị áp dụng Băng Hại, thực hiện 1 lần Hỗ Trợ Ứng Biến vào nó, gây sát thương Physical diện rộng bằng 50% Tấn Công và 1 điểm sát thương Ổn Định. Mỗi lượt kích hoạt tối đa 2 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Dũng Khí Phóng Đại Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu tạo khắc chế, gây Tổn Hại Giá Lạnh lên mục tiêu duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh để phóng, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Freeze diện rộng lên mục tiêu đó và mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh nó, bỏ qua giảm sát thương của vật cản. Khi trúng từ <span style=\"color: #ff9900\">2</span> mục tiêu trở lên, nhận Thêm chỉ lệnh. Nếu tạo khắc chế, gây Tổn Hại Giá Lạnh lên mục tiêu duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 2</strong></td>\n<td><strong>Liên Kết Tình Bạn Lv.2</strong></td>\n<td>Điểm hành động của bản thân tăng <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td>Điểm hành động của bản thân tăng <span style=\"color: #ff9900\">1 điểm</span>. Khi kẻ địch trong tầm bắn bị gây Tổn Hại Giá Lạnh, chi viện tùy cơ 1 lần lên nó, gây <span style=\"color: #ff9900\">50%</span> Tấn công sát thương Physical diện rộng và <span style=\"color: #ff9900\">1 điểm</span> sát thương ổn định. Mỗi hiệp kích hoạt tối đa 2 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Dũng Khí Phóng Đại Lv.3</strong></td>\n<td>Chọn mục tiêu kẻ địch đổi thành chọn ô địa hình.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> ô trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh để phóng, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Freeze diện rộng lên mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> xung quanh, bỏ qua giảm sát thương của vật cản. Khi trúng từ <span style=\"color: #ff9900\">2</span> mục tiêu trở lên, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Nếu tạo khắc chế, gây Tổn Hại Giá Lạnh lên mục tiêu duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 4</strong></td>\n<td><strong>Liên Kết Tình Bạn Lv.3</strong></td>\n<td>Sát thương ổn định do chi viện tùy cơ gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td>Điểm hành động của bản thân tăng <span style=\"color: #ff9900\">1 điểm</span>. Khi kẻ địch trong tầm bắn bị gây Tổn Hại Giá Lạnh, chi viện tùy cơ 1 lần lên nó, gây <span style=\"color: #ff9900\">50%</span> Tấn công sát thương Physical diện rộng và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định. Mỗi hiệp kích hoạt tối đa 2 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Đạn Dược Bình Tĩnh Lv.2</strong></td>\n<td>Thời gian duy trì Tổn Hại Giá Lạnh tăng <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây 3% Tấn công sát thương Freeze diện rộng lên mọi mục tiêu kẻ địch trong phạm vi 5×<span style=\"color: #ff9900\">60</span> ô phía trước, đồng thời phá vật cản có thể phá ngoài phạm vi 3×3 ô quanh bản thân trong vùng đó. Và gây Tổn Hại Giá Lạnh lên mục tiêu duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Điều Chỉnh Tâm Trí Lv.2</strong></td>\n<td>Tăng Tấn Công I thay bằng Tăng Tấn Công II.</td>\n<td>Lấp đầy Infection Index, nhận Tăng Tấn Công II duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Dũng Khí Phóng Đại Lv.2</td>\n<td style=\"text-align: center\">Nếu tạo khắc chế, áp dụng Băng Hại cho mục tiêu, kéo dài 1 lượt.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh để phóng, gây sát thương Freeze diện rộng bằng 100% Tấn Công cho nó và mọi mục tiêu địch trong phạm vi 3 ô xung quanh nó, bỏ qua giảm sát thương của vật chắn. Khi trúng từ 2 mục tiêu trở lên, nhận Chỉ lệnh thêm. Nếu tạo khắc chế, áp dụng Băng Hại cho mục tiêu, kéo dài 1 lượt.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-2</td>\n<td>Liên Kết Hữu Nghị Lv.2</td>\n<td>Tầm Di Chuyển của bản thân tăng <span style=\"color:#f26c1c\">1 điểm</span>.</td>\n<td>Điểm Hành Động của bản thân tăng 1 điểm. Khi mục tiêu địch trong tầm bắn bị áp dụng Băng Hại, thực hiện 1 lần Hỗ Trợ Ứng Biến vào nó, gây sát thương Physical diện rộng bằng 50% Tấn Công và 1 điểm sát thương Ổn Định. Mỗi lượt kích hoạt tối đa 2 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Dũng Khí Phóng Đại Lv.3</td>\n<td>Chọn mục tiêu địch đổi thành chọn ô địa hình.</td>\n<td>Chọn 1 ô địa hình trong phạm vi 6 ô xung quanh để phóng, gây sát thương Freeze diện rộng bằng 100% Tấn Công cho mọi mục tiêu địch trong phạm vi 3 ô xung quanh, bỏ qua giảm sát thương của vật chắn. Khi trúng từ 2 mục tiêu trở lên, nhận Chỉ lệnh thêm. Nếu tạo khắc chế, áp dụng Băng Hại cho mục tiêu, kéo dài 1 lượt.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-4</td>\n<td>Liên Kết Hữu Nghị Lv.3</td>\n<td>Sát thương Ổn Định do Hỗ Trợ Ứng Biến gây ra tăng 1 điểm.</td>\n<td>Điểm Hành Động của bản thân tăng 1 điểm. Khi mục tiêu địch trong tầm bắn bị áp dụng Băng Hại, thực hiện 1 lần Hỗ Trợ Ứng Biến vào nó, gây sát thương Physical diện rộng bằng 50% Tấn Công và 2 điểm sát thương Ổn Định. Mỗi lượt kích hoạt tối đa 2 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Đạn Dược Bình Tĩnh Lv.2</td>\n<td>Thời gian kéo dài của Băng Hại tăng 1 lượt.</td>\n<td>Chọn 1 hướng xung quanh, gây sát thương Freeze diện rộng bằng 60% Tấn Công lên mọi mục tiêu địch trong phạm vi 3×5 ô phía trước, đồng thời phá hủy vật chắn có thể phá hủy ngoài phạm vi 3×3 ô quanh bản thân trong phạm vi đó. Và áp dụng Hại Do Đóng Băng lên mục tiêu, kéo dài 2 lượt.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Điều Chỉnh Tâm Trí Lv.2</td>\n<td>Tăng Tấn Công I được thay bằng Tăng Tấn Công II.</td>\n<td>Bổ sung đầy Infection Index, nhận Tăng Tấn Công II, kéo dài 2 lượt.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -74,7 +74,7 @@
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591247910.png\"></td>\n<td>\n<h2>Fixed Key · Run Rẩy Ngắm Bắn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu gây sát thương Freeze, gây Đông Cứng lên mục tiêu duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591247910.png\"></td>\n<td>\n<h2>Fixed Key-Ngắm Bắn Run Rẩy</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu gây sát thương Freeze, áp dụng Đông Cứng lên mục tiêu, kéo dài 2 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
@@ -86,10 +86,10 @@
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591296660.png\"></td>\n<td>\n<h2>Fixed Key · Trấn An Định Tâm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Kỹ năng chủ động Điều Chỉnh Tâm Trí bổ sung hiệu ứng, nhận 1 tầng Khiên tác dụng nhanh.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591296660.png\"></td>\n<td>\n<h2>Fixed Key-Vỗ Về An Tâm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Kỹ năng chủ động Điều Chỉnh Tâm Trí thêm hiệu quả, nhận 1 tầng Khiên Tác Dụng Nhanh.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784591329664.png\"></td>\n<td>\n<h2>Common Key · Bẫy Săn Mồi</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764405202464.png\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sát thương lên kẻ địch có debuff loại di chuyển tăng 7%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
@@ -100,7 +100,7 @@
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*1 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch có debuff loại Freeze tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*2 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*3 Sentinel*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Freeze gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*4 Sentinel*11&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Vanguard*4 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Vanguard*6 Sentinel*18&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi tấn công trúng từ 2 đơn vị kẻ địch trở lên, sát thương gây ra tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763990901057.png\"></td>\n<td>\n<h1><strong>Bồ Câu Thám Hiểm</strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng shotgun/Shotgun Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Súng shotgun hiệu năng cao, đường nét thân súng tinh xảo mượt mà, uy lực đầy đủ. Nhờ sức mạnh này, chú bồ câu nhút nhát cũng lấy lại tự tin, dũng cảm hộ tống bạn đồng hành.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nhật ký viễn hành</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=6116&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1718796025641.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=1528&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1727424232173.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p> &nbsp; T-Doll vì quá nhút nhát mà cực kỳ thận trọng, thường phát hiện những chi tiết khó nhận ra. Tính cách quá thận trọng khiến cô cũng khá chậm nóng trong giao tiếp, nên hãy cho cô thêm chút thời gian nhé.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một T-Doll vô cùng nhút nhát và thận trọng, cô có biệt tài nhận ra những chi tiết tinh tế mà người khác thường bỏ lỡ. Hãy nhớ rằng bản tính chậm rãi và dè dặt khi giao tiếp của cô ấy có thể cần bạn phải kiên nhẫn và thấu hiểu hơn một chút.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778294652049.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294652175.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778294607803.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294577872.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294600019.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294577866.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294600036.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294600015.png\"></p>"
     },
     {
@@ -132,128 +132,128 @@
   "voices": [
     {
       "id": 757,
-      "title": "Thường ngày-01",
-      "text": "Oa, thiết bị trên Elmo đều lợi hại quá! Balthilde thấy……chắc chắn sẽ đặc biệt vui!",
+      "title": "Nhật ký-01",
+      "text": "Ồ, thiết bị trên Elmo lợi hại thật! Balthilde thấy chắc vui lắm!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Daily_002.wav"
     },
     {
       "id": 759,
-      "title": "Thường ngày-02",
-      "text": "Ừm……cứ cảm thấy bỏ sót thông tin quan trọng gì đó, Chỉ huy, xin anh……để tôi nghĩ thêm chút được không?",
+      "title": "Nhật ký-02",
+      "text": "Ưm... cảm thấy như bỏ sót thông tin quan trọng nào đó, Chỉ Huy,... để ta nghĩ lại lần nữa được không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Daily_004.wav"
     },
     {
       "id": 761,
-      "title": "Thường ngày-03",
-      "text": "Krolik và Nemesis thân nhau thật nhỉ……hả? K-không phải sao? Xin lỗi!",
+      "title": "Nhật ký-03",
+      "text": "Mối quan hệ giữa Krolik và Nemesis tốt thật... Ế? Không tốt sao? Xin lỗi nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Daily_006.wav"
     },
     {
       "id": 762,
-      "title": "Thường ngày-04",
-      "text": "Chỉ huy, báo cáo tác chiến lần trước……hình như tôi viết chưa đầy đủ, tôi nộp lại bản khác được không ạ?!",
+      "title": "Nhật ký-04",
+      "text": "Chỉ Huy, báo cáo chiến đấu lần trước... ta viết chưa toàn diện lắm, ta có thể nộp lại một bản khác không?!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Daily_007.wav"
     },
     {
       "id": 765,
-      "title": "Thường ngày-05",
-      "text": "Vừa nãy……Mayling hình như nhắm mắt đi ngang qua, không sao chứ? Tôi vẫn nên theo qua xem sao!",
+      "title": "Nhật ký-05",
+      "text": "Vừa nãy... Mayling vừa nhắm mắt vừa đi ngang qua đây, không sao chứ? Ta đi theo xem thử!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Daily_010.wav"
     },
     {
       "id": 766,
-      "title": "Nâng cấp-01",
-      "text": "Tôi……có được không?",
+      "title": "Thăng cấp-01",
+      "text": "Ta... có thể chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Up_001.wav"
     },
     {
       "id": 767,
-      "title": "Nâng cấp-02",
-      "text": "Không nhầm chứ?",
+      "title": "Thăng cấp-02",
+      "text": "Không có nhầm lẫn gì chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Up_002.wav"
     },
     {
       "id": 768,
-      "title": "Nâng cấp-03",
-      "text": "Cảm giác……không tệ!",
+      "title": "Thăng cấp-03",
+      "text": "Cảm giác... không tệ!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Up_003.wav"
     },
     {
       "id": 769,
-      "title": "Nâng cấp-04",
+      "title": "Thăng cấp-04",
       "text": "Cố lên! Lotta!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Up_004.wav"
     },
     {
       "id": 770,
-      "title": "Nâng cấp-05",
-      "text": "Thế này……đủ chưa?",
+      "title": "Thăng cấp-05",
+      "text": "Như thế này... đủ chưa?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Up_005.wav"
     },
     {
       "id": 774,
-      "title": "Màn hình tiêu đề",
-      "text": "GFL2: Exilium!",
+      "title": "Tiêu đề",
+      "text": "Girls' Frontline 2: Lưu Đày!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Title_001.wav"
     },
     {
       "id": 775,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, tài liệu anh cần tôi đã sắp xếp xong rồi, ừm, hơi sớm hơn một chút.",
+      "text": "Chỉ Huy, tài liệu ngài cần tôi đã chỉnh lý xong, ưm, sớm hơn so với dự kiến.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Login_001.wav"
     },
     {
       "id": 776,
       "title": "Tâm sự-01",
-      "text": "Ừm……Chỉ huy có việc gì cũng có thể tìm tôi……không có việc gì, cũng có thể tìm tôi……",
+      "text": "Ừm… Chỉ Huy có việc gì cứ tìm tôi… không có việc… cũng có thể tìm tôi…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Friendliness_001.wav"
     },
     {
       "id": 777,
       "title": "Tâm sự-02",
-      "text": "Chỉ huy, anh rảnh không? Chỉ là……cũng không phải chuyện quan trọng gì……lần sau tôi lại đến……",
+      "text": "Chỉ Huy, ngài có rảnh không? Chuyện là... hông phải quan trọng…Lần sau tôi lại tới...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Friendliness_002.wav"
     },
     {
       "id": 778,
       "title": "Tâm sự-03",
-      "text": "Sao Chỉ huy cứ nhìn chằm chằm tôi? Là tôi lại, lại nói sai chỗ nào sao?",
+      "text": "Tại sao Chỉ Huy cứ nhìn chằm chằm vào ta? Có phải ta nói sai chỗ nào?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Friendliness_003.wav"
     },
     {
       "id": 780,
       "title": "Tâm sự-04",
-      "text": "Giống như chăm sóc cây cối, quan hệ giữa T-Doll……và con người cũng cần được chăm sóc cẩn thận! Tôi……sẽ cố gắng!",
+      "text": "Mối quan hệ giữa Doll... và con người cần được chăm sóc kỹ lưỡng! Ta... sẽ cố gắng!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Friendliness_005.wav"
     },
     {
       "id": 781,
       "title": "Tâm sự-05",
-      "text": "Chỉ huy, anh đang tìm găng tay à? Đây——sao tôi luôn lấy ra được thứ anh cần nhỉ? Ừm……vì tôi luôn quan sát Chỉ huy mà, tôi, tôi không có ác ý đâu!",
+      "text": "Chỉ Huy, ngài đang tìm găng tay? Đây nè——Sao tôi lấy ra thứ ngài cần ư? Ưm... vì tôi vẫn luôn quan sát Chỉ Huy, tôi, không có ý xấu!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Friendliness_006.wav"
     },
     {
       "id": 783,
       "title": "Tâm sự-06",
-      "text": "Chỉ huy, tôi……đã chuẩn bị một ít nhãn dán, dán lên thùng là biết bên trong đựng gì……xin anh nhất định phải thử!",
+      "text": "Chỉ Huy, tôi... đã chuẩn bị một ít hình dán, dán lên thùng hàng sẽ biết bên trong đựng thứ gì... ngài nhất định phải dùng thử nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Friendliness_008.wav"
     },
     {
       "id": 787,
       "title": "Tâm sự-07",
-      "text": "Trước đây……trước khi nói tôi luôn cân nhắc rất nhiều, nhưng gần đây……nghĩ đến gì tôi cũng muốn chia sẻ ngay với Chỉ huy, tâm trạng mong đợi này, Chỉ huy cũng có không?",
+      "text": "Trước đây... trước khi nói chuyện ta cân nhắc rất nhiều, gần đây... nghĩ đến chuyện gì ta cũng mong lập tức chia sẻ với Chỉ Huy, tâm trạng mong chờ này, Chỉ Huy cũng có chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Friendliness_012.wav"
     },
     {
       "id": 788,
       "title": "Tâm sự-08",
-      "text": "Tôi……hình như chậm nóng hơn người khác một chút, nếu không có sự kiên nhẫn và bao dung của Chỉ huy, chắc tôi sẽ lại lùi bước……Chỉ huy, những ngày sắp tới……tôi sẽ cố theo kịp bước chân anh, tôi, tôi sẽ chạy theo!",
+      "text": "Tôi... dường như chậm nhiệt hơn những người khác một chút, nếu không có sự kiên nhẫn và bao dung của Chỉ Huy, tôi sẽ chùn bước... Chỉ Huy, những ngày tháng sắp tới... tôi sẽ nỗ lực theo kịp ngài!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Friendliness_013.wav"
     },
     {
       "id": 790,
       "title": "Vào đội",
-      "text": "Đây chính là Elmo nhỉ? Lần đầu tôi được đi phương tiện oai phong thế này……Chỉ huy, tôi chụp một tấm ảnh được không?",
+      "text": "Đây là Elmo sao? Đây là lần đầu ta được lên một phương tiện oai phong thế này... Chỉ Huy, ta có thể chụp một tấm ảnh không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Obtain_SR_001.wav"
     }
   ],
@@ -261,19 +261,19 @@
     {
       "id": 470,
       "title": "Ngữ khí-01",
-      "text": "Hức?!",
+      "text": "Ý?!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Tone_Positive_001.wav"
     },
     {
       "id": 471,
       "title": "Ngữ khí-02",
-      "text": "Tôi đây!",
+      "text": "Có ta đây!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Tone_Positive_002.wav"
     },
     {
       "id": 472,
       "title": "Ngữ khí-03",
-      "text": "Chờ đã……",
+      "text": "Đợi đã...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Tone_Positive_003.wav"
     },
     {
@@ -291,43 +291,43 @@
     {
       "id": 475,
       "title": "Ngữ khí-06",
-      "text": "Đến ngay!",
+      "text": "Tới ngay đây!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Tone_Positive_006.wav"
     },
     {
       "id": 476,
       "title": "Ngữ khí-07",
-      "text": "Hết thời gian rồi.",
+      "text": "Không còn thời gian.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Tone_Positive_007.wav"
     },
     {
       "id": 477,
       "title": "Ngữ khí-08",
-      "text": "Đã hiểu.",
+      "text": "Rõ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Tone_Positive_008.wav"
     },
     {
       "id": 478,
       "title": "Ngữ khí-09",
-      "text": "V-vâng!",
+      "text": "Được, được!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Tone_Positive_009.wav"
     },
     {
       "id": 479,
       "title": "Ngữ khí-10",
-      "text": "Giao cho tôi!",
+      "text": "Giao cho ta!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Series_Tone_Positive_010.wav"
     },
     {
       "id": 482,
       "title": "Kỹ năng-01",
-      "text": "Dừng……lại cho tôi!",
+      "text": "Dừng lại… cho ta!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Skill_001.wav"
     },
     {
       "id": 483,
       "title": "Kỹ năng-02",
-      "text": "Tôi chuẩn bị xong rồi!",
+      "text": "Ta đã sẵn sàng!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Skill_002.wav"
     },
     {
@@ -338,26 +338,26 @@
     },
     {
       "id": 488,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Lần này……sẽ không lùi bước!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Lần này... sẽ không lùi bước!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Ultimate_SR_001.wav"
     },
     {
       "id": 485,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Làm được rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Kill_001.wav"
     },
     {
       "id": 486,
       "title": "Kết thúc trận-Thắng",
-      "text": "Nguy hiểm đã loại bỏ, giúp được Chỉ huy, thật sự quá tốt!",
+      "text": "Nguy hiểm đã loại bỏ, giúp được Chỉ Huy, thật sự tốt quá!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Win_001.wav"
     },
     {
       "id": 487,
       "title": "Kết thúc trận-Thua",
-      "text": "Xin lỗi……tôi lẽ ra phải cẩn thận hơn!",
+      "text": "Xin lỗi... lẽ ra ta nên cẩn trọng hơn!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LottaCV/VO_Lotta_Single_Lose_001.wav"
     }
   ]
