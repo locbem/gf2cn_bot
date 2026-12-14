@@ -14,14 +14,19 @@ import 'net.dart';
 /// - Giới hạn số lượt tải song song.
 /// - Gộp các yêu cầu trùng URL.
 class FileCache {
-  FileCache(this.label, {this.maxConcurrent = 8});
+  FileCache(this.label, {int maxConcurrent = 8})
+      : maxConcurrent = maxConcurrent < 1 ? 1 : maxConcurrent;
 
   final String label;
   final int maxConcurrent;
 
   Directory? _dir;
   final Set<String> _have = <String>{};
-  final Map<String, Future<File?>> _inflight = {};
+  final Map<String, (int, Future<File?>)> _inflight = {};
+
+  /// Tăng mỗi lần clear(): lượt tải bắt đầu trước khi xoá mà xong sau khi xoá
+  /// thì tự huỷ file của nó, không làm dữ liệu đã xoá mọc lại.
+  int _clearGen = 0;
   final Map<String, String> _nameCache = {};
   final Net _net = Net();
   int _active = 0;
@@ -38,7 +43,13 @@ class FileCache {
     await for (final e in dir.list(followLinks: false)) {
       if (e is File) {
         final name = p.basename(e.path);
-        if (name.endsWith('.part')) {
+        var empty = false;
+        try {
+          empty = await e.length() == 0;
+        } catch (_) {
+          empty = true;
+        }
+        if (name.endsWith('.part') || empty) {
           try {
             await e.delete();
           } catch (_) {}
@@ -63,9 +74,20 @@ class FileCache {
         () => '${md5.convert(utf8.encode(url))}${_extOf(url)}',
       );
 
-  File fileFor(String url) => File(p.join(_dir!.path, fileName(url)));
+  File fileFor(String url) => File(p.join(_dir?.path ?? '', fileName(url)));
 
-  bool has(String url) => _dir != null && _have.contains(fileName(url));
+  bool has(String url) {
+    if (_dir == null || !_have.contains(fileName(url))) return false;
+    // File 0 byte / đã bị xoá ngoài app thì coi như chưa có, tải lại.
+    try {
+      if (fileFor(url).lengthSync() > 0) return true;
+    } catch (_) {}
+    _have.remove(fileName(url));
+    try {
+      fileFor(url).deleteSync();
+    } catch (_) {}
+    return false;
+  }
 
   File? localFile(String url) => has(url) ? fileFor(url) : null;
 
@@ -73,22 +95,36 @@ class FileCache {
   Future<File?> ensure(String url) {
     if (url.isEmpty || _dir == null) return Future<File?>.value(null);
     if (has(url)) return Future<File?>.value(fileFor(url));
-    return _inflight.putIfAbsent(url, () async {
+    final existing = _inflight[url];
+    if (existing != null && existing.$1 == _clearGen) return existing.$2;
+    final gen = _clearGen;
+    late final Future<File?> f;
+    f = () async {
       try {
-        return await _download(url);
+        return await _download(url, gen);
       } finally {
-        _inflight.remove(url);
+        if (identical(_inflight[url]?.$2, f)) _inflight.remove(url);
       }
-    });
+    }();
+    _inflight[url] = (gen, f);
+    return f;
   }
 
-  Future<File?> _download(String url) async {
+  Future<File?> _download(String url, int gen) async {
     await _acquire();
     try {
+      if (gen != _clearGen) return null; // đã clear trong lúc chờ lượt
       final bytes = await _net.getBytes(url, attempts: 2);
-      if (bytes.isEmpty) return null;
+      if (bytes.isEmpty || gen != _clearGen) return null;
       final file = fileFor(url);
       await writeBytesAtomic(file.path, bytes);
+      if (gen != _clearGen) {
+        // Clear chạy trong lúc ghi: xoá file vừa ghi, không để mọc lại.
+        try {
+          await file.delete();
+        } catch (_) {}
+        return null;
+      }
       _have.add(fileName(url));
       return file;
     } catch (_) {
@@ -131,6 +167,8 @@ class FileCache {
   }
 
   Future<void> clear() async {
+    _clearGen++;
+    _have.clear();
     final dir = _dir;
     if (dir == null) return;
     if (await dir.exists()) {
@@ -140,7 +178,6 @@ class FileCache {
         } catch (_) {}
       }
     }
-    _have.clear();
   }
 }
 

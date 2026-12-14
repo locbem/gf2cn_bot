@@ -14,7 +14,13 @@ class ImageViewer extends StatefulWidget {
 
   static Future<void> open(BuildContext context, List<String> urls,
       {int index = 0, List<String>? titles}) {
-    final list = urls.where((u) => u.isNotEmpty).toList();
+    final list = <String>[];
+    final keptTitles = <String>[];
+    for (var i = 0; i < urls.length; i++) {
+      if (urls[i].isEmpty) continue;
+      list.add(urls[i]);
+      keptTitles.add(titles != null && i < titles.length ? titles[i] : '');
+    }
     if (list.isEmpty) return Future.value();
     return Navigator.of(context).push(PageRouteBuilder<void>(
       opaque: false,
@@ -24,7 +30,7 @@ class ImageViewer extends StatefulWidget {
       pageBuilder: (_, __, ___) => ImageViewer(
         urls: list,
         initialIndex: index.clamp(0, list.length - 1).toInt(),
-        titles: titles,
+        titles: keptTitles,
       ),
       transitionsBuilder: (_, anim, __, child) => FadeTransition(opacity: anim, child: child),
     ));
@@ -184,7 +190,8 @@ class _ZoomableImageState extends State<_ZoomableImage> with SingleTickerProvide
           child: AppImage(
             widget.url,
             fit: BoxFit.contain,
-            decodeWidth: width * 2,
+            // AppImage tự nhân devicePixelRatio, ở đây chỉ cần bề rộng logic.
+            decodeWidth: width,
             placeholderColor: Colors.black,
           ),
         ),
@@ -204,7 +211,13 @@ class ImageStrip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final list = urls.where((u) => u.isNotEmpty).toList();
+    final list = <String>[];
+    final keptTitles = <String>[];
+    for (var i = 0; i < urls.length; i++) {
+      if (urls[i].isEmpty) continue;
+      list.add(urls[i]);
+      keptTitles.add(titles != null && i < titles!.length ? titles![i] : '');
+    }
     if (list.isEmpty) return const SizedBox.shrink();
     return SizedBox(
       height: height,
@@ -214,7 +227,7 @@ class ImageStrip extends StatelessWidget {
         separatorBuilder: (_, __) => const SizedBox(width: 10),
         itemBuilder: (context, i) {
           final w = height * aspect;
-          final title = titles != null && i < titles!.length ? titles![i] : '';
+          final title = keptTitles[i];
           return SizedBox(
             width: w,
             child: Material(
@@ -222,7 +235,7 @@ class ImageStrip extends StatelessWidget {
               borderRadius: BorderRadius.circular(12),
               clipBehavior: Clip.antiAlias,
               child: InkWell(
-                onTap: () => ImageViewer.open(context, list, index: i, titles: titles),
+                onTap: () => ImageViewer.open(context, list, index: i, titles: keptTitles),
                 child: Stack(
                   fit: StackFit.expand,
                   children: [

@@ -121,8 +121,13 @@ class AppImage extends StatelessWidget {
             ],
           );
         },
-        errorBuilder: (context, error, stack) =>
-            _placeholder(icon: showErrorIcon ? Icons.broken_image_outlined : null),
+        errorBuilder: (context, error, stack) {
+          // Evict đúng key của provider đang dùng (kể cả ResizeImage bọc ngoài)
+          // để lần hiển thị sau tải lại được, không kẹt lỗi vĩnh viễn.
+          final provider = appImageProvider(url, decodeWidth: dw);
+          scheduleMicrotask(() => PaintingBinding.instance.imageCache.evict(provider));
+          return _placeholder(icon: showErrorIcon ? Icons.broken_image_outlined : null);
+        },
       );
     }
     if (borderRadius != null) {

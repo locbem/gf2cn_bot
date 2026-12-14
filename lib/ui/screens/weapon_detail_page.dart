@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../data/models.dart';
 import '../../state/app_controller.dart';
+import '../../state/voice_player.dart';
 import '../theme.dart';
 import '../widgets/cached_image.dart';
 import '../widgets/common.dart';
@@ -15,8 +16,11 @@ class WeaponDetailPage extends StatelessWidget {
 
   final int id;
 
-  static Future<void> open(BuildContext context, int id) =>
-      Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => WeaponDetailPage(id: id)));
+  static Future<void> open(BuildContext context, int id) {
+    if (!NavGuard.allow('weapon')) return Future.value();
+    VoicePlayer.instance.stop();
+    return Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => WeaponDetailPage(id: id)));
+  }
 
   @override
   Widget build(BuildContext context) {

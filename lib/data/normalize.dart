@@ -124,9 +124,20 @@ class Normalizer {
             },
       ];
 
+  /// Độ hiếm wiki: 精英 = 5 sao, còn lại thường ghi số sao (5星/4星...)
+  /// hoặc chữ Hán (五星/四星). Không nhận ra mà không rỗng thì coi như
+  /// doll thường 4 sao (mặc định của game), tránh số 5 lạc trong chuỗi
+  /// khác bị hiểu nhầm thành 5 sao.
   static int rarityLevelOf(String rarity) {
-    if (rarity.isEmpty) return 0;
-    if (rarity.contains('精英') || rarity.contains('5')) return 5;
+    final s = rarity.trim();
+    if (s.isEmpty) return 0;
+    if (s.contains('精英')) return 5;
+    final digit = RegExp(r'^([1-5])\s*(?:星|★|\*)?$').firstMatch(s);
+    if (digit != null) return int.parse(digit.group(1)!);
+    const han = {'一星': 1, '二星': 2, '三星': 3, '四星': 4, '五星': 5};
+    for (final e in han.entries) {
+      if (s.contains(e.key)) return e.value;
+    }
     return 4;
   }
 
@@ -215,10 +226,15 @@ class Normalizer {
   static Map<String, dynamic> world(Map<String, dynamic> l, Map<String, dynamic>? d, int cid) {
     final det = d ?? const <String, dynamic>{};
     final title = jStr(det['title']).trim().isNotEmpty ? jStr(det['title']).trim() : jStr(l['title']).trim();
-    final catalog = jStrList(det['catalog']);
+    // catalog và catalog_desc ghép theo vị trí: giữ nguyên chuỗi rỗng
+    // trong catalog, lọc bỏ trước là nội dung chương sau lệch sang chương trước.
+    final catalog = [
+      for (final e in (det['catalog'] is List ? det['catalog'] as List : const [])) jStr(e),
+    ];
     final desc = det['catalog_desc'] is List ? det['catalog_desc'] as List : const [];
     final chapters = <Map<String, dynamic>>[];
-    for (var i = 0; i < catalog.length; i++) {
+    final count = catalog.length > desc.length ? catalog.length : desc.length;
+    for (var i = 0; i < count; i++) {
       final raw = i < desc.length ? desc[i] : null;
       final parts = <Map<String, dynamic>>[];
       final partList = raw is List ? jMapList(raw) : (raw is Map ? [jMap(raw)] : const <Map<String, dynamic>>[]);
@@ -228,7 +244,7 @@ class Normalizer {
         parts.add({'name': jStr(pt['name']).trim(), 'html': html});
       }
       if (parts.isEmpty) continue;
-      chapters.add({'name': catalog[i].trim(), 'parts': parts});
+      chapters.add({'name': i < catalog.length ? catalog[i].trim() : '', 'parts': parts});
     }
     if (chapters.isEmpty) {
       final content = jStr(det['content']).trim();

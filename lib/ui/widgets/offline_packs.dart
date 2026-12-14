@@ -154,6 +154,14 @@ class _OfflinePackPanelState extends State<OfflinePackPanel> {
               Padding(
                 padding: const EdgeInsets.fromLTRB(16, 2, 16, 4),
                 child: Text(s.t('offline_done'), style: const TextStyle(color: AppColors.textDim, fontSize: 12.5)),
+              )
+            else if (!widget.setupMode && dl.failed > 0)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 2, 16, 4),
+                child: Text(
+                  s.t('offline_failed', {'n': dl.failed}),
+                  style: const TextStyle(color: Colors.redAccent, fontSize: 12.5),
+                ),
               ),
             if (!widget.setupMode)
               FutureBuilder<int>(

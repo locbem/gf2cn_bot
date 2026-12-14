@@ -35,7 +35,7 @@ class _WorldTabState extends State<WorldTab> {
               final w = items[i];
               final read = app.readingChapter(w.id);
               var subtitle = s.t('chapters_count', {'n': w.chapters.length});
-              if (read != null && read < w.chapters.length) {
+              if (read != null && read >= 0 && read < w.chapters.length) {
                 subtitle = '$subtitle  ·  ${s.t('continue_reading', {'name': w.chapters[read]})}';
               }
               return CoverCard(

@@ -8,6 +8,40 @@ const double kWideBreakpoint = 900;
 
 bool isWide(BuildContext context) => MediaQuery.sizeOf(context).width >= kWideBreakpoint;
 
+/// Bỏ dấu tiếng Việt + hạ chữ thường để tìm kiếm không cần gõ dấu.
+String foldText(String v) {
+  const groups = {
+    'a': 'àáảãạăằắẳẵặâầấẩẫậ',
+    'e': 'èéẻẽẹêềếểễệ',
+    'i': 'ìíỉĩị',
+    'o': 'òóỏõọôồốổỗộơờớởỡợ',
+    'u': 'ùúủũụưừứửữự',
+    'y': 'ỳýỷỹỵ',
+    'd': 'đ',
+  };
+  final b = StringBuffer();
+  for (final ch in v.toLowerCase().split('')) {
+    var out = ch;
+    for (final e in groups.entries) {
+      if (e.value.contains(ch)) { out = e.key; break; }
+    }
+    b.write(out);
+  }
+  return b.toString();
+}
+
+/// Chặn chạm đúp mở trùng trang: cùng một loại trang chỉ mở 1 lần trong 600ms.
+class NavGuard {
+  static final Map<String, DateTime> _last = {};
+  static bool allow(String key) {
+    final now = DateTime.now();
+    final prev = _last[key];
+    if (prev != null && now.difference(prev) < const Duration(milliseconds: 600)) return false;
+    _last[key] = now;
+    return true;
+  }
+}
+
 /// Giới hạn bề rộng nội dung để dễ đọc trên màn hình lớn.
 class MaxWidth extends StatelessWidget {
   const MaxWidth({super.key, required this.child, this.maxWidth = 980});

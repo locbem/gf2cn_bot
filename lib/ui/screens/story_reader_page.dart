@@ -14,8 +14,10 @@ class StoryReaderPage extends StatefulWidget {
 
   final int id;
 
-  static Future<void> open(BuildContext context, int id) =>
-      Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => StoryReaderPage(id: id)));
+  static Future<void> open(BuildContext context, int id) {
+    if (!NavGuard.allow('story')) return Future.value();
+    return Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => StoryReaderPage(id: id)));
+  }
 
   @override
   State<StoryReaderPage> createState() => _StoryReaderPageState();

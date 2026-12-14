@@ -23,7 +23,7 @@ class _DollsTabState extends State<DollsTab> {
   String _query = '';
 
   List<DollSummary> _filter(List<DollSummary> all) {
-    final q = _query.toLowerCase();
+    final q = foldText(_query);
     return [
       for (final d in all)
         if (_matches(d, q)) d,
@@ -36,11 +36,11 @@ class _DollsTabState extends State<DollsTab> {
       if (v != 0 && d.field(f.field) != v) return false;
     }
     if (q.isEmpty) return true;
-    return d.name.toLowerCase().contains(q) ||
-        d.nameZh.toLowerCase().contains(q) ||
-        d.enName.toLowerCase().contains(q) ||
-        d.weapon.toLowerCase().contains(q) ||
-        d.team.toLowerCase().contains(q);
+    return foldText(d.name).contains(q) ||
+        foldText(d.nameZh).contains(q) ||
+        foldText(d.enName).contains(q) ||
+        foldText(d.weapon).contains(q) ||
+        foldText(d.team).contains(q);
   }
 
   @override

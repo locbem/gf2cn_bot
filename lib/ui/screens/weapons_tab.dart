@@ -28,14 +28,14 @@ class _WeaponsTabState extends State<WeaponsTab> {
       if (v != 0 && w.field(f.field) != v) return false;
     }
     if (q.isEmpty) return true;
-    return w.name.toLowerCase().contains(q) || w.nameZh.toLowerCase().contains(q);
+    return foldText(w.name).contains(q) || foldText(w.nameZh).contains(q);
   }
 
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
     final s = app.s;
-    final q = _query.toLowerCase();
+    final q = foldText(_query);
     final items = [for (final w in app.data.weapons) if (_matches(w, q)) w];
     final typeFilter = widget.tab.filter('type');
     return CustomScrollView(

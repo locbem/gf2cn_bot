@@ -145,15 +145,10 @@ Future<void> _initVi(String zh, String vi) async {
 }
 
 Future<void> _pack(String dir) async {
+  // packDataset ném lỗi (main bắt, exit 1) nếu có file hỏng/trùng id/lệch id,
+  // và không ghi manifest mới trong trường hợp đó.
   final r = await packDataset(dir, lang: 'vi');
   stdout.writeln('Đã đóng gói $dir: ${r.files} file, version ${r.version}');
-  if (r.errors.isNotEmpty) {
-    stdout.writeln('Có ${r.errors.length} lỗi (file bị bỏ qua khỏi manifest):');
-    for (final e in r.errors) {
-      stdout.writeln('  ! $e');
-    }
-    exitCode = 2;
-  }
 }
 
 Future<void> _uiTemplate(String out) async {

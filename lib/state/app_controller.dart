@@ -60,8 +60,15 @@ class AppController extends ChangeNotifier {
     }
   }
 
-  Future<WikiRepository> _loadRepo() async =>
-      WikiRepository.load(dataRoot: dataRoot, lang: lang, dict: lang == 'vi' ? await _loadDict() : null);
+  Future<WikiRepository> _loadRepo([String? forLang]) async {
+    final l = forLang ?? lang;
+    return WikiRepository.load(dataRoot: dataRoot, lang: l, dict: l == 'vi' ? await _loadDict() : null);
+  }
+
+  /// Chỉ lần nạp mới nhất mới được áp dữ liệu (đổi ngôn ngữ nhanh không lệch).
+  int _loadGen = 0;
+  Future<SyncResult?>? _syncInFlight;
+  bool _syncRerun = false;
 
   bool get setupDone => (_prefs.getBool('setup_done') ?? false) && data.hasData;
 
@@ -102,16 +109,33 @@ class AppController extends ChangeNotifier {
   }
 
   Future<void> reloadData() async {
-    data = await _loadRepo();
+    final gen = ++_loadGen;
+    final repo = await _loadRepo(lang);
+    if (gen != _loadGen) return; // đã có lần nạp mới hơn
+    data = repo;
     dataVersion++;
     notifyListeners();
   }
 
   Future<void> setLang(String value) async {
     if (value == lang) return;
+    final prev = lang;
     lang = value;
-    await _prefs.setString('lang', value);
-    await reloadData();
+    try {
+      await _prefs.setString('lang', value);
+      await reloadData();
+    } catch (e) {
+      // Lỗi nạp: quay về ngôn ngữ cũ cho khớp dữ liệu đang hiển thị.
+      // (Nếu người dùng đã đổi tiếp sang ngôn ngữ khác thì để lần đó xử lý.)
+      if (lang == value) {
+        lang = prev;
+        try {
+          await _prefs.setString('lang', prev);
+        } catch (_) {}
+        viMessage = '$e';
+        notifyListeners();
+      }
+    }
   }
 
   void setTextScale(double value) {
@@ -127,6 +151,8 @@ class AppController extends ChangeNotifier {
     await _prefs.setString('gh_repo', githubRepo);
     await _prefs.setString('gh_branch', githubBranch);
     await _prefs.setString('gh_path', githubPath);
+    // Nguồn mới thì bỏ mốc kiểm tra của nguồn cũ, tránh bị chờ 3 tiếng.
+    await _prefs.remove('vi_last_check');
     notifyListeners();
   }
 
@@ -144,10 +170,37 @@ class AppController extends ChangeNotifier {
 
   /// Đồng bộ bản dịch tiếng Việt từ GitHub.
   /// [force] = true: bỏ qua giới hạn thời gian và ném lỗi ra ngoài.
-  Future<SyncResult?> syncTranslations({bool force = false}) async {
-    if (viStatus == SyncStatus.running) return null;
+  Future<SyncResult?> syncTranslations({bool force = false}) {
+    final inFlight = _syncInFlight;
+    if (inFlight != null) {
+      if (!force) return Future<SyncResult?>.value(null);
+      // Đang sync mà bị yêu cầu cưỡng bức (đổi nguồn...): xếp hàng chạy lại
+      // ngay khi đợt hiện tại xong, thay vì bỏ qua lặng lẽ.
+      _syncRerun = true;
+      Future<SyncResult?> after() async {
+        final next = _syncInFlight;
+        if (next != null && !identical(next, inFlight)) return next;
+        return null;
+      }
+
+      return inFlight.then((_) => after(), onError: (_) => after());
+    }
+    final f = _syncOnce(force: force);
+    _syncInFlight = f;
+    return f.whenComplete(() {
+      if (identical(_syncInFlight, f)) _syncInFlight = null;
+      if (_syncRerun) {
+        _syncRerun = false;
+        // Lỗi của đợt chạy lại đã được trả cho người xếp hàng ở trên.
+        unawaited(syncTranslations(force: true).then((_) => null, onError: (_) => null));
+      }
+    });
+  }
+
+  Future<SyncResult?> _syncOnce({bool force = false}) async {
     final last = lastViCheck;
-    if (!force && last != null && DateTime.now().difference(last) < AppConfig.translationCheckInterval) {
+    final since = last == null ? null : DateTime.now().difference(last);
+    if (!force && since != null && !since.isNegative && since < AppConfig.translationCheckInterval) {
       return null;
     }
     viStatus = SyncStatus.running;

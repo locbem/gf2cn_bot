@@ -58,8 +58,59 @@ List<File> _jsonFilesIn(Directory dir) {
   return files;
 }
 
+/// Đọc các file chi tiết `<id>.json` trong [subDir], kiểm tra chặt:
+/// JSON phải là object, id trong file khớp tên file, không trùng id.
+/// Mọi vấn đề đều gom vào [errors] để pack dừng hẳn thay vì đóng gói thiếu.
+List<Map<String, dynamic>> _readDetails(
+  String dir,
+  String subDir,
+  List<String> errors,
+) {
+  final files = _jsonFilesIn(Directory(p.join(dir, subDir)));
+  if (files.isEmpty) {
+    errors.add('$subDir/: không có file chi tiết nào');
+    return const [];
+  }
+  final out = <Map<String, dynamic>>[];
+  final seen = <int, String>{};
+  for (final f in files) {
+    final rel = p.relative(f.path, from: dir).replaceAll(r'\', '/');
+    final fileId = int.tryParse(p.basenameWithoutExtension(f.path));
+    if (fileId == null) {
+      errors.add('$rel: tên file không phải id số');
+      continue;
+    }
+    dynamic decoded;
+    try {
+      decoded = _readSync(f);
+    } catch (e) {
+      errors.add('$rel: $e');
+      continue;
+    }
+    if (decoded is! Map) {
+      errors.add('$rel: JSON không phải object');
+      continue;
+    }
+    final m = jMap(decoded);
+    final id = jInt(m['id']);
+    if (id != fileId) {
+      errors.add('$rel: id trong file ($id) lệch tên file ($fileId)');
+      continue;
+    }
+    if (seen.containsKey(id)) {
+      errors.add('$rel: trùng id $id với ${seen[id]}');
+      continue;
+    }
+    seen[id] = rel;
+    out.add(m);
+  }
+  return out;
+}
+
 /// Sinh lại file danh sách (dolls.json, world.json) từ các file chi tiết,
 /// rồi ghi manifest.json (md5 từng file). Dùng sau khi dịch xong.
+/// Có bất kỳ file lỗi nào là ném lỗi và KHÔNG ghi index/manifest mới,
+/// tránh đóng gói bộ dữ liệu thiếu rồi app xóa file tốt ở máy người dùng.
 Future<PackResult> packDataset(String dir, {required String lang}) async {
   final errors = <String>[];
   final root = Directory(dir);
@@ -67,39 +118,23 @@ Future<PackResult> packDataset(String dir, {required String lang}) async {
     throw ArgumentError('Không tìm thấy thư mục $dir');
   }
 
-  // ---- dolls.json
-  final dollDetails = <Map<String, dynamic>>[];
-  for (final f in _jsonFilesIn(Directory(p.join(dir, DatasetFiles.dollsDir)))) {
-    try {
-      dollDetails.add(jMap(_readSync(f)));
-    } catch (e) {
-      errors.add('${p.relative(f.path, from: dir)}: $e');
-    }
-  }
-  if (dollDetails.isNotEmpty) {
-    final order = _existingOrder(p.join(dir, DatasetFiles.dolls));
-    dollDetails.sort((a, b) => _orderCompare(order, jInt(a['id']), jInt(b['id'])));
-    await writeJsonFile(p.join(dir, DatasetFiles.dolls), {
-      'items': [for (final d in dollDetails) Normalizer.dollIndexEntry(d)],
-    });
+  final dollDetails = _readDetails(dir, DatasetFiles.dollsDir, errors);
+  final worlds = _readDetails(dir, DatasetFiles.worldDir, errors);
+  if (errors.isNotEmpty) {
+    throw StateError('Đóng gói thất bại, chưa ghi gì:\n  ${errors.join('\n  ')}');
   }
 
-  // ---- world.json
-  final worlds = <Map<String, dynamic>>[];
-  for (final f in _jsonFilesIn(Directory(p.join(dir, DatasetFiles.worldDir)))) {
-    try {
-      worlds.add(jMap(_readSync(f)));
-    } catch (e) {
-      errors.add('${p.relative(f.path, from: dir)}: $e');
-    }
-  }
-  if (worlds.isNotEmpty) {
-    final order = _existingOrder(p.join(dir, DatasetFiles.world));
-    worlds.sort((a, b) => _orderCompare(order, jInt(a['id']), jInt(b['id'])));
-    await writeJsonFile(p.join(dir, DatasetFiles.world), {
-      'items': [for (final w in worlds) Normalizer.worldIndexEntry(w)],
-    });
-  }
+  final dollOrder = _existingOrder(p.join(dir, DatasetFiles.dolls));
+  dollDetails.sort((a, b) => _orderCompare(dollOrder, jInt(a['id']), jInt(b['id'])));
+  await writeJsonFile(p.join(dir, DatasetFiles.dolls), {
+    'items': [for (final d in dollDetails) Normalizer.dollIndexEntry(d)],
+  });
+
+  final worldOrder = _existingOrder(p.join(dir, DatasetFiles.world));
+  worlds.sort((a, b) => _orderCompare(worldOrder, jInt(a['id']), jInt(b['id'])));
+  await writeJsonFile(p.join(dir, DatasetFiles.world), {
+    'items': [for (final w in worlds) Normalizer.worldIndexEntry(w)],
+  });
 
   final version = await writeManifest(dir, lang: lang, errors: errors);
   final manifest = jMap(_readSync(File(p.join(dir, DatasetFiles.manifest))));
@@ -135,8 +170,9 @@ Future<String> writeManifest(
 }) async {
   final files = <String, String>{};
   final root = Directory(dir);
-  final entries = root.listSync(recursive: true).whereType<File>().toList()
+  final entries = root.listSync(recursive: true, followLinks: false).whereType<File>().toList()
     ..sort((a, b) => a.path.compareTo(b.path));
+  final invalid = <String>[];
   for (final f in entries) {
     final rel = p.relative(f.path, from: dir).replaceAll(r'\', '/');
     if (!rel.toLowerCase().endsWith('.json') || rel == DatasetFiles.manifest) continue;
@@ -144,10 +180,18 @@ Future<String> writeManifest(
     try {
       jsonDecode(utf8.decode(bytes));
     } catch (e) {
-      errors?.add('$rel: JSON lỗi – $e');
+      invalid.add('$rel: JSON lỗi – $e');
       continue;
     }
     files[rel] = md5Hex(bytes);
+  }
+  // File lỗi mà vẫn ghi manifest thì app sẽ xóa file đó ở máy người dùng.
+  if (invalid.isNotEmpty) {
+    errors?.addAll(invalid);
+    throw StateError('Không ghi manifest vì có JSON lỗi:\n  ${invalid.join('\n  ')}');
+  }
+  if (files.isEmpty) {
+    throw StateError('Không ghi manifest: $dir không có file JSON nào');
   }
   final version = DateTime.now().toUtc().toIso8601String();
   await writeJsonFile(p.join(dir, DatasetFiles.manifest), {

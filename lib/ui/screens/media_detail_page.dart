@@ -11,8 +11,10 @@ class MediaDetailPage extends StatelessWidget {
 
   final int id;
 
-  static Future<void> open(BuildContext context, int id) =>
-      Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => MediaDetailPage(id: id)));
+  static Future<void> open(BuildContext context, int id) {
+    if (!NavGuard.allow('media')) return Future.value();
+    return Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => MediaDetailPage(id: id)));
+  }
 
   @override
   Widget build(BuildContext context) {

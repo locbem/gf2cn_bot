@@ -19,8 +19,11 @@ class DollDetailPage extends StatefulWidget {
 
   final int id;
 
-  static Future<void> open(BuildContext context, int id) =>
-      Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => DollDetailPage(id: id)));
+  static Future<void> open(BuildContext context, int id) {
+    if (!NavGuard.allow('doll')) return Future.value();
+    VoicePlayer.instance.stop();
+    return Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => DollDetailPage(id: id)));
+  }
 
   @override
   State<DollDetailPage> createState() => _DollDetailPageState();
@@ -84,8 +87,9 @@ List<Widget> _tabChildren(BuildContext context, DollDetail d, {required bool inc
       _VoiceTab(detail: d),
     ];
 
-List<Widget> _wrapTabs(List<Widget> children, {required bool nested}) => [
-      for (var i = 0; i < children.length; i++) _TabScroll(index: i, nested: nested, child: children[i]),
+List<Widget> _wrapTabs(List<Widget> children, {required bool nested, required int dollId}) => [
+      for (var i = 0; i < children.length; i++)
+        _TabScroll(index: i, nested: nested, dollId: dollId, child: children[i]),
     ];
 
 class _NarrowLayout extends StatelessWidget {
@@ -131,7 +135,7 @@ class _NarrowLayout extends StatelessWidget {
               ),
             ),
           ],
-          body: TabBarView(children: _wrapTabs(_tabChildren(context, detail, includeInfo: true), nested: true)),
+          body: TabBarView(children: _wrapTabs(_tabChildren(context, detail, includeInfo: true), nested: true, dollId: detail.summary.id)),
         ),
       ),
     );
@@ -165,7 +169,7 @@ class _WideLayout extends StatelessWidget {
                   appTabBar(tabs: tabs, scrollable: false),
                   Expanded(
                     child: TabBarView(
-                      children: _wrapTabs(_tabChildren(context, detail, includeInfo: false), nested: false),
+                      children: _wrapTabs(_tabChildren(context, detail, includeInfo: false), nested: false, dollId: detail.summary.id),
                     ),
                   ),
                 ],
@@ -180,9 +184,10 @@ class _WideLayout extends StatelessWidget {
 
 /// Bọc nội dung tab trong CustomScrollView (tương thích NestedScrollView).
 class _TabScroll extends StatelessWidget {
-  const _TabScroll({required this.index, required this.nested, required this.child});
+  const _TabScroll({required this.index, required this.nested, required this.dollId, required this.child});
 
   final int index;
+  final int dollId;
   final bool nested;
   final Widget child;
 
@@ -190,7 +195,7 @@ class _TabScroll extends StatelessWidget {
   Widget build(BuildContext context) {
     return Builder(
       builder: (context) => CustomScrollView(
-        key: PageStorageKey<String>('doll-tab-$index'),
+        key: PageStorageKey<String>('doll-$dollId-tab-$index'),
         slivers: [
           if (nested) SliverOverlapInjector(handle: NestedScrollView.sliverOverlapAbsorberHandleFor(context)),
           SliverPadding(

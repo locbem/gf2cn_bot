@@ -90,9 +90,15 @@ class OfflineCatalog {
     final voices = <String>{};
     final dir = Directory(zhDir);
     if (dir.existsSync()) {
-      for (final f in dir.listSync(recursive: true).whereType<File>()) {
+      // followLinks: false để symlink vòng không làm quét vô hạn/ném lỗi.
+      for (final f in dir.listSync(recursive: true, followLinks: false).whereType<File>()) {
         if (!f.path.endsWith('.json')) continue;
-        final text = f.readAsStringSync();
+        String text;
+        try {
+          text = f.readAsStringSync();
+        } catch (_) {
+          continue; // một file hỏng không giết cả lần quét
+        }
         for (final m in _imgUrl.allMatches(text)) {
           final u = m.group(0)!;
           if (basic.contains(u)) continue;

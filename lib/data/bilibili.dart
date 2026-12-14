@@ -35,13 +35,17 @@ class BilibiliResolver {
     'Origin': 'https://www.bilibili.com',
   };
 
-  static final RegExp _bvid = RegExp(r'(BV[0-9A-Za-z]{10})');
+  // BV id đứng riêng, không dính vào token dài hơn (tránh bắt nhầm chuỗi lạ).
+  static final RegExp _bvid = RegExp(r'(?:^|[^0-9A-Za-z])(BV[0-9A-Za-z]{10})(?![0-9A-Za-z])');
   static final RegExp _aid = RegExp(r'(?:[?&]aid=|/av)(\d+)');
   static final RegExp _page = RegExp(r'[?&]p(?:age)?=(\d+)');
 
-  /// Có phải link video Bilibili không.
-  static bool canHandle(String src) =>
-      src.contains('bilibili') && (_bvid.hasMatch(src) || _aid.hasMatch(src));
+  /// Có phải link video Bilibili không (so host thật, không phải chuỗi con).
+  static bool canHandle(String src) {
+    final host = Uri.tryParse(src)?.host.toLowerCase() ?? '';
+    if (host != 'bilibili.com' && !host.endsWith('.bilibili.com')) return false;
+    return _bvid.hasMatch(src) || _aid.hasMatch(src);
+  }
 
   static Future<BiliStream> resolve(String src, {http.Client? client}) async {
     final c = client ?? http.Client();
@@ -55,8 +59,10 @@ class BilibiliResolver {
       // 1. cid
       final pages = await _getData(c, 'https://api.bilibili.com/x/player/pagelist?$idQuery');
       if (pages is! List || pages.isEmpty) throw NetException('Video không còn tồn tại');
-      final p = pages[(page - 1).clamp(0, pages.length - 1).toInt()] as Map;
-      final cid = p['cid'];
+      final p = pages[(page - 1).clamp(0, pages.length - 1).toInt()];
+      if (p is! Map) throw NetException('Phản hồi Bilibili không hợp lệ');
+      final cid = p['cid'] is num ? (p['cid'] as num).toInt() : int.tryParse('${p['cid']}');
+      if (cid == null || cid <= 0) throw NetException('Video không có cid');
       final title = '${p['part'] ?? ''}';
 
       // 2. link MP4
@@ -68,11 +74,14 @@ class BilibiliResolver {
       );
       if (play is! Map) throw NetException('Không lấy được link video');
       final durl = play['durl'];
-      if (durl is! List || durl.isEmpty) throw NetException('Video không có luồng phát');
+      if (durl is! List || durl.isEmpty || durl.first is! Map) {
+        throw NetException('Video không có luồng phát');
+      }
       final first = durl.first as Map;
       final urls = <String>[
-        '${first['url']}',
-        for (final b in (first['backup_url'] is List ? first['backup_url'] as List : const [])) '$b',
+        if (first['url'] is String) first['url'] as String,
+        for (final b in (first['backup_url'] is List ? first['backup_url'] as List : const []))
+          if (b is String) b,
       ].where((u) => u.startsWith('http')).map((u) => u.replaceFirst('http://', 'https://')).toList();
       if (urls.isEmpty) throw NetException('Video không có luồng phát');
 

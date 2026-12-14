@@ -20,10 +20,12 @@ class VideoPlayerPage extends StatefulWidget {
   final String src;
   final String title;
 
-  static Future<void> open(BuildContext context, String src, {String title = ''}) =>
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(builder: (_) => VideoPlayerPage(src: src, title: title)),
-      );
+  static Future<void> open(BuildContext context, String src, {String title = ''}) {
+    if (!NavGuard.allow('video')) return Future.value();
+    return Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => VideoPlayerPage(src: src, title: title)),
+    );
+  }
 
   @override
   State<VideoPlayerPage> createState() => _VideoPlayerPageState();
@@ -36,6 +38,7 @@ class _VideoPlayerPageState extends State<VideoPlayerPage> {
   BiliStream? _stream;
   int _urlIndex = 0;
   bool _loading = true;
+  bool _opening = false;
   String? _error;
 
   @override
@@ -69,19 +72,28 @@ class _VideoPlayerPageState extends State<VideoPlayerPage> {
 
   Future<void> _openCurrent() async {
     final s = _stream;
-    if (s == null) return;
-    await _player.open(Media(s.urls[_urlIndex], httpHeaders: s.headers));
+    if (s == null || _opening) return;
+    _opening = true;
+    try {
+      await _player.open(Media(s.urls[_urlIndex], httpHeaders: s.headers));
+    } finally {
+      _opening = false;
+    }
   }
 
   /// Lỗi khi phát (CDN chặn/hết hạn…): thử link dự phòng, hết thì báo lỗi.
+  /// Kể cả lỗi đến lúc đang loading cũng phải xử lý, không thì đen màn hình.
   void _onPlayerError(String message) {
     final s = _stream;
-    if (!mounted || s == null || _loading) return;
+    if (!mounted || s == null || _error != null) return;
     if (_urlIndex + 1 < s.urls.length) {
       _urlIndex++;
       _openCurrent();
     } else {
-      setState(() => _error = message);
+      setState(() {
+        _loading = false;
+        _error = message;
+      });
     }
   }
 

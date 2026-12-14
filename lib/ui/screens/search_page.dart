@@ -39,8 +39,8 @@ class _SearchPageState extends State<SearchPage> {
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
     final s = app.s;
-    final q = _q.toLowerCase();
-    bool has(String v) => v.toLowerCase().contains(q);
+    final q = foldText(_q);
+    bool has(String v) => foldText(v).contains(q);
 
     final List<DollSummary> dolls = q.isEmpty
         ? const []
@@ -59,49 +59,50 @@ class _SearchPageState extends State<SearchPage> {
         : [for (final m in app.data.media) if (has(m.title) || has(m.titleZh)) m];
     final total = dolls.length + weapons.length + world.length + media.length;
 
-    final children = <Widget>[];
-    void group(String title, int count, List<Widget> tiles) {
+    // Danh sách hàng dạng builder để ListView.builder dựng lười theo cuộn.
+    final rows = <Widget Function()>[];
+    void group(String title, int count, List<Widget Function()> tiles) {
       if (tiles.isEmpty) return;
-      children.add(SectionLabel('$title ($count)'));
-      children.addAll(tiles);
+      rows.add(() => SectionLabel('$title ($count)'));
+      rows.addAll(tiles);
     }
 
     group(s.t('results_dolls'), dolls.length, [
       for (final d in dolls)
-        ListTile(
-          leading: AppImage(d.pic, width: 40, height: 56, decodeWidth: 40, borderRadius: BorderRadius.circular(8)),
-          title: Text(d.name),
-          subtitle: Text([d.rarity, d.attr, d.role].where((e) => e.isNotEmpty).join(' · ')),
-          onTap: () => DollDetailPage.open(context, d.id),
-        ),
+        () => ListTile(
+              leading: AppImage(d.pic, width: 40, height: 56, decodeWidth: 40, borderRadius: BorderRadius.circular(8)),
+              title: Text(d.name),
+              subtitle: Text([d.rarity, d.attr, d.role].where((e) => e.isNotEmpty).join(' · ')),
+              onTap: () => DollDetailPage.open(context, d.id),
+            ),
     ]);
     group(s.t('results_weapons'), weapons.length, [
       for (final w in weapons)
-        ListTile(
-          leading: SizedBox(
-            width: 72,
-            child: AppImage(w.pic, fit: BoxFit.contain, decodeWidth: 72, placeholderColor: Colors.transparent),
-          ),
-          title: Text(w.name),
-          onTap: () => WeaponDetailPage.open(context, w.id),
-        ),
+        () => ListTile(
+              leading: SizedBox(
+                width: 72,
+                child: AppImage(w.pic, fit: BoxFit.contain, decodeWidth: 72, placeholderColor: Colors.transparent),
+              ),
+              title: Text(w.name),
+              onTap: () => WeaponDetailPage.open(context, w.id),
+            ),
     ]);
     group(s.t('results_world'), world.length, [
       for (final w in world)
-        ListTile(
-          leading: const Icon(Icons.auto_stories_outlined),
-          title: Text(w.title),
-          subtitle: Text(s.t('chapters_count', {'n': w.chapters.length})),
-          onTap: () => StoryReaderPage.open(context, w.id),
-        ),
+        () => ListTile(
+              leading: const Icon(Icons.auto_stories_outlined),
+              title: Text(w.title),
+              subtitle: Text(s.t('chapters_count', {'n': w.chapters.length})),
+              onTap: () => StoryReaderPage.open(context, w.id),
+            ),
     ]);
     group(s.t('results_media'), media.length, [
       for (final m in media)
-        ListTile(
-          leading: const Icon(Icons.perm_media_outlined),
-          title: Text(m.title),
-          onTap: () => MediaDetailPage.open(context, m.id),
-        ),
+        () => ListTile(
+              leading: const Icon(Icons.perm_media_outlined),
+              title: Text(m.title),
+              onTap: () => MediaDetailPage.open(context, m.id),
+            ),
     ]);
 
     return Scaffold(
@@ -129,9 +130,10 @@ class _SearchPageState extends State<SearchPage> {
               ? EmptyState(message: s.t('no_results'), icon: Icons.search_off_rounded)
               : MaxWidth(
                   maxWidth: 900,
-                  child: ListView(
+                  child: ListView.builder(
                     padding: const EdgeInsets.only(bottom: 32),
-                    children: children,
+                    itemCount: rows.length,
+                    itemBuilder: (_, i) => rows[i](),
                   ),
                 ),
     );

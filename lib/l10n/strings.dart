@@ -135,6 +135,7 @@ class UiStrings {
     'enter_app': ['Vào app', '进入应用'],
     'downloading_pack': ['Đang tải {pack}: {d}/{t}', '正在下载{pack}：{d}/{t}'],
     'offline_done': ['Đã tải xong các mục đã chọn', '所选内容已下载完成'],
+    'offline_failed': ['{n} file tải lỗi, bấm tải lại để thử tiếp', '{n} 个文件下载失败，点击重新下载重试'],
     'offline_status': ['Đã lưu {n} file · {size}', '已缓存 {n} 个文件 · {size}'],
     'clear_offline': ['Xoá dữ liệu offline', '清除离线数据'],
     'clear_offline_confirm': ['Xoá toàn bộ ảnh và lồng tiếng đã lưu trên máy?', '确定清除本地全部图片与语音缓存？'],
