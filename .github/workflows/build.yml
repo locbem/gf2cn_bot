@@ -73,7 +73,7 @@ jobs:
           flutter analyze --no-fatal-infos --no-fatal-warnings
           flutter test
 
-      # Tách APK theo kiến trúc CPU cho nhẹ (đa số điện thoại dùng arm64-v8a).
+      # Một APK arm64 duy nhất (điện thoại giờ toàn arm64, giả lập cũng chạy được).
       # build-number = số thứ tự lượt chạy CI, tăng dần nên versionCode luôn
       # mới hơn bản trước (versionName vẫn lấy từ pubspec.yaml).
       # Mật khẩu/alias truyền qua env cho gradle (xem tool/patch_platforms.dart).
@@ -82,7 +82,7 @@ jobs:
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
-        run: flutter build apk --release --split-per-abi --build-number=${{ github.run_number }}
+        run: flutter build apk --release --target-platform android-arm64 --build-number=${{ github.run_number }}
 
       - uses: actions/upload-artifact@v4
         with:
@@ -133,10 +133,7 @@ jobs:
       - name: Đổi tên và nén
         run: |
           mkdir out
-          for f in dist/gf2-wiki-android/*-release.apk; do
-            abi=$(basename "$f" | sed -E 's/^app-(.*)-release\.apk$/\1/')
-            cp "$f" "out/gf2-wiki-$abi.apk"
-          done
+cp dist/gf2-wiki-android/app-release.apk out/gf2-wiki.apk
           mv dist/gf2-wiki-windows dist/GF2Wiki
           (cd dist && zip -qr ../out/gf2-wiki-windows.zip GF2Wiki)
           ls -la out
