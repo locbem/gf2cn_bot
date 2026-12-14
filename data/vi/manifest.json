@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "lang": "vi",
-  "version": "2026-12-14T18:44:09.294073Z",
+  "version": "2026-12-14T18:47:20.601323Z",
   "files": {
     "category.json": "b231f43daa96bc14431f08f76038aff8",
     "dolls.json": "ca6c573064009e83aff2d945919cc1f3",
@@ -75,8 +75,8 @@
     "dolls/1085.json": "003e39a5c78bd72ef6b178d3816c50e8",
     "dolls/1088.json": "5af6c36874e7cb402ef26c6bf77d64ee",
     "dolls/1089.json": "24f914682f9cb76904b8e6ec9cab0697",
-    "game_dict.json": "2f35a91e7cee7a377dbec7f12ae033c9",
-    "media.json": "ad4ff626b77d30a93c4ebef789890d32",
+    "game_dict.json": "256d90274b3fb9109d18083c22fe28cf",
+    "media.json": "d54dbf9ffac57278ad1aeba443bf0429",
     "weapons.json": "ea87305686c9fff6961bc5257da04be2",
     "world.json": "2a8481e1d19d7745583c02a278615034",
     "world/1.json": "849ca15206aa0fb5ad9bf63593601cdc",
