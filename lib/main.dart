@@ -20,8 +20,91 @@ Future<void> main() async {
   ));
 
   final controller = AppController();
-  await controller.init();
-  runApp(Gf2WikiApp(controller: controller));
+  try {
+    await controller.init();
+    runApp(Gf2WikiApp(controller: controller));
+  } catch (e) {
+    // Init lỗi (prefs/thư mục/cache hỏng) thì hiện màn hình lỗi + thử lại,
+    // không để app chết ở màn hình đen.
+    runApp(_InitErrorApp(error: e));
+  }
+}
+
+class _InitErrorApp extends StatefulWidget {
+  const _InitErrorApp({required this.error});
+
+  final Object error;
+
+  @override
+  State<_InitErrorApp> createState() => _InitErrorAppState();
+}
+
+class _InitErrorAppState extends State<_InitErrorApp> {
+  late Object _error = widget.error;
+  bool _retrying = false;
+
+  Future<void> _retry() async {
+    setState(() => _retrying = true);
+    final controller = AppController();
+    try {
+      await controller.init();
+      runApp(Gf2WikiApp(controller: controller));
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _error = e;
+        _retrying = false;
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      theme: Gf2WikiApp._theme,
+      darkTheme: Gf2WikiApp._theme,
+      themeMode: ThemeMode.dark,
+      home: Scaffold(
+        body: SafeArea(
+          child: Center(
+            child: Padding(
+              padding: const EdgeInsets.all(24),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const Icon(Icons.error_outline_rounded, size: 48, color: Colors.redAccent),
+                  const SizedBox(height: 16),
+                  const Text(
+                    'Không khởi động được app',
+                    style: TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    '$_error',
+                    textAlign: TextAlign.center,
+                    style: const TextStyle(color: AppColors.textDim),
+                  ),
+                  const SizedBox(height: 20),
+                  FilledButton.icon(
+                    onPressed: _retrying ? null : _retry,
+                    icon: _retrying
+                        ? const SizedBox(
+                            width: 18,
+                            height: 18,
+                            child: CircularProgressIndicator(strokeWidth: 2.2),
+                          )
+                        : const Icon(Icons.refresh_rounded),
+                    label: const Text('Thử lại'),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 }
 
 class Gf2WikiApp extends StatelessWidget {
