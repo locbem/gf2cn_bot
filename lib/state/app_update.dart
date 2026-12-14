@@ -10,7 +10,7 @@ import '../config.dart';
 import '../core/net.dart';
 
 /// Cập nhật app trong app (Android): kiểm tra phiên bản mới trên GitHub,
-/// tải APK từ release "Translate" rồi mở trình cài đặt của hệ thống.
+/// tải APK từ release "Wiki" rồi mở trình cài đặt của hệ thống.
 /// Không phải vào GitHub tải thủ công nữa.
 class AppUpdate {
   AppUpdate._();
@@ -18,9 +18,9 @@ class AppUpdate {
   static const String _pubspecUrl =
       'https://raw.githubusercontent.com/locbem/gf2cn_bot/main/pubspec.yaml';
   static const String apkUrl =
-      'https://github.com/locbem/gf2cn_bot/releases/download/Translate/gf2-wiki.apk';
+      'https://github.com/locbem/gf2cn_bot/releases/download/Wiki/gf2-wiki.apk';
   static const String releaseUrl =
-      'https://github.com/locbem/gf2cn_bot/releases/tag/Translate';
+      'https://github.com/locbem/gf2cn_bot/releases/tag/Wiki';
 
   /// Trả về số phiên bản mới (vd '1.2.0') nếu mới hơn bản đang chạy,
   /// null nếu đã là mới nhất. Ném [NetException] khi lỗi mạng/parse.
