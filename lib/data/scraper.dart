@@ -88,7 +88,7 @@ Future<List<R>> pooledMap<T, R>(
 /// Thuần Dart (không dùng Flutter) → chạy được trong isolate nền của app
 /// lẫn tool dòng lệnh `dart run tool/gf2data.dart scrape`.
 class WikiScraper {
-  WikiScraper({required this.outDir, Net? net, this.concurrency = 32})
+  WikiScraper({required this.outDir, Net? net, this.concurrency = 12})
       : _net = net ?? Net();
 
   final String outDir;
