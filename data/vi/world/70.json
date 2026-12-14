@@ -42,28 +42,28 @@
       ]
     },
     {
-      "name": "Sadiskin",
+      "name": "Vàng Sardis",
       "parts": [
         {
-          "name": "Sadiskin",
+          "name": "Vàng Sardis",
           "html": "<p>Vật ngang giá chung được lưu thông rộng rãi từ xưa đến nay, là kim loại quý hiếm mà từ quan chức cao cấp hiển hách đến thường dân vùng ô nhiễm đều không từ chối. Sau khi các quốc gia thời cũ diệt vong, những thỏi vàng và đồng vàng này nhờ thuộc tính kim loại quý của bản thân vàng đã trở thành tiền tệ hàng hóa lưu thông xuyên vùng. Tuy không thể tiêu dùng trực tiếp ở Vùng Trắng nhưng có thể đổi sang tiền tín dụng; trong vùng ô nhiễm, đây là vật mặc cả giao dịch trực tiếp được ưa chuộng.</p>"
         }
       ]
     },
     {
-      "name": "Thỏi Tinh Sụp Đổ",
+      "name": "Tinh Thể Sụp Đổ",
       "parts": [
         {
-          "name": "Thỏi Tinh Sụp Đổ",
+          "name": "Tinh Thể Sụp Đổ",
           "html": "<p>Tiền tệ giá trị cao lưu hành trong phạm vi nhỏ ở vùng ô nhiễm, do những thương nhân chợ đen cá nhân có tiếng tăm chế tạo. Thương nhân chợ đen đóng vai trò bên phát hành phần lớn sẽ đóng dấu chống giả riêng lên đó để lưu thông như tiền thế. Loại tiền này tạo thuận lợi rất lớn cho các giao dịch lớn giữa thợ săn tiền thưởng và thương nhân chợ đen.</p>"
         }
       ]
     },
     {
-      "name": "Tiền tín dụng",
+      "name": "Xu Tín Dụng",
       "parts": [
         {
-          "name": "Tiền tín dụng",
+          "name": "Xu Tín Dụng",
           "html": "<p>Tiền điện tử do các bang dưới sự kiểm soát của Liên Hiệp La phát hành và sử dụng độc lập. Do chưa thiết lập hệ thống tiền tệ thống nhất toàn liên minh, mỗi thành phố Vùng Trắng đều phát hành tiền tín dụng riêng, về nguyên tắc không hỗ trợ dùng trực tiếp xuyên bang, cần đổi tại các điểm đặc biệt. Do được chính phủ bảo chứng nên có độ ổn định rất cao, một số thương nhân chợ đen quy mô lớn trong vùng ô nhiễm cũng tích trữ tiền tín dụng.</p>"
         }
       ]
@@ -78,19 +78,19 @@
       ]
     },
     {
-      "name": "Thiết bị Mimic",
+      "name": "Thiết bị mô phỏng",
       "parts": [
         {
-          "name": "Thiết bị Mimic",
+          "name": "Thiết bị mô phỏng",
           "html": "<p>Thiết bị đầu cuối thực thể ứng dụng công nghệ “Mimic Atlas”. Vỏ thiết bị làm từ tinh thể Sụp Đổ được xử lý đặc biệt. Vòng ngoài thiết bị có nhiều khe mở rộng, dùng để nạp “dữ liệu sinh trưởng” ghi lại các tính trạng gen khác nhau như hoa, thân, lá, rễ. Bằng cách đọc các tổ hợp dữ liệu này, thiết bị có thể kích thích quỳnh sinh trưởng chính xác và giải phóng hạt Sụp Đổ hiệu quả, cung cấp cho T-Doll chiến thuật mức tăng cường sức chiến đấu tùy chỉnh.</p>"
         }
       ]
     },
     {
-      "name": "Lõi Mimic",
+      "name": "Lõi Mô Phỏng",
       "parts": [
         {
-          "name": "Lõi Mimic",
+          "name": "Lõi Mô Phỏng",
           "html": "<p>Linh kiện chuyển đổi độ chính xác cao lắp ở chính giữa thiết bị Mimic. Ban đầu được nghiên cứu để giải quyết vấn đề thiết bị quá tải hao tổn do tác chiến cường độ cao, nó có thể triệt tiêu hiệu quả tải vận hành, giúp sự sinh trưởng và giải phóng năng lượng của quỳnh đạt trạng thái tối ưu, nâng cao đáng kể tỷ lệ sử dụng tổng thể của hạt Sụp Đổ. Tùy theo định vị chiến thuật khác nhau, hiện đã phát triển nhiều loại lõi gồm Hỏa lực, Tiên phong, Hỗ trợ và Phòng hộ; người dùng cần phối hợp “dữ liệu sinh trưởng” tương ứng để kích hoạt, nhằm phát huy hiệu quả thực chiến tối đa.</p>"
         }
       ]
