@@ -110,12 +110,19 @@ jobs:
       - name: Build Windows
         run: flutter build windows --release
 
+      - name: Đóng bộ cài
+        shell: pwsh
+        run: |
+          choco install innosetup -y --no-progress
+          $v = (Select-String -Path pubspec.yaml -Pattern '^version: ([0-9.]+)').Matches[0].Groups[1].Value
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DMyAppVersion=$v" tool\installer.iss
+
       - uses: actions/upload-artifact@v4
         with:
           name: gf2-wiki-windows
-          path: build/windows/x64/runner/Release/
+          path: build/installer/gf2-wiki-windows-setup.exe
 
-  # Gắn APK + bản Windows (zip) vào release có sẵn (tag "Translate") để có link
+  # Gắn APK + bộ cài Windows vào release có sẵn (tag "Translate") để có link
   # tải cố định. Chỉ thêm/thay đúng các file do workflow này tạo ra, không đụng
   # tới tiêu đề, mô tả hay các file khác đang có trong release.
   release:
@@ -130,12 +137,11 @@ jobs:
         with:
           path: dist
 
-      - name: Đổi tên và nén
+      - name: Đổi tên
         run: |
           mkdir out
-cp dist/gf2-wiki-android/app-release.apk out/gf2-wiki.apk
-          mv dist/gf2-wiki-windows dist/GF2Wiki
-          (cd dist && zip -qr ../out/gf2-wiki-windows.zip GF2Wiki)
+          cp dist/gf2-wiki-android/app-release.apk out/gf2-wiki.apk
+          cp dist/gf2-wiki-windows/gf2-wiki-windows-setup.exe out/
           ls -la out
 
       - name: Tải file lên release "Translate"
