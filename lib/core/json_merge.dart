@@ -43,7 +43,8 @@ dynamic mergeTranslated(dynamic base, dynamic tr, [dynamic orig]) {
     return out;
   }
   if (base is List && tr is List) {
-    if (base.isEmpty || tr.isEmpty) return base;
+    if (base.isEmpty) return tr;
+    if (tr.isEmpty) return base;
     final o = orig is List ? orig : null;
     final idKey = _commonIdKey(base, tr);
     if (idKey != null) {

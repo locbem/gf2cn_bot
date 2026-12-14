@@ -9,7 +9,11 @@ import '../core/net.dart';
 import 'dataset.dart';
 
 class GithubSource {
-  const GithubSource({required this.repo, required this.branch, required this.path});
+  const GithubSource({
+    required this.repo,
+    required this.branch,
+    required this.path,
+  });
 
   final String repo; // user/repo
   final String branch;
@@ -29,20 +33,26 @@ class GithubSource {
   }
 
   String get _cleanPath {
-    final s = path.trim().replaceAll(r'\', '/').replaceAll(RegExp(r'^/+|/+$'), '');
+    final s = path
+        .trim()
+        .replaceAll(r'\', '/')
+        .replaceAll(RegExp(r'^/+|/+$'), '');
     return s.isEmpty ? '' : '$s/';
   }
 
   /// Các URL gốc theo thứ tự ưu tiên (raw GitHub, rồi CDN jsDelivr dự phòng).
   List<String> get baseUrls => [
-        'https://raw.githubusercontent.com/$repo/$branch/$_cleanPath',
-        'https://cdn.jsdelivr.net/gh/$repo@$branch/$_cleanPath',
-      ];
+    'https://raw.githubusercontent.com/$repo/$branch/$_cleanPath',
+    'https://cdn.jsdelivr.net/gh/$repo@$branch/$_cleanPath',
+  ];
 
   /// Chấp nhận: `user/repo`, `https://github.com/user/repo(.git)`, có/không dấu `/` cuối.
   static String normalizeRepo(String input) {
     var s = input.trim();
-    s = s.replaceFirst(RegExp(r'^https?://(www\.)?github\.com/', caseSensitive: false), '');
+    s = s.replaceFirst(
+      RegExp(r'^https?://(www\.)?github\.com/', caseSensitive: false),
+      '',
+    );
     s = s.replaceAll(RegExp(r'/+$'), '');
     s = s.replaceFirst(RegExp(r'\.git$'), '');
     s = s.replaceAll(RegExp(r'/+$'), '');
@@ -53,7 +63,12 @@ class GithubSource {
 }
 
 class SyncResult {
-  SyncResult({required this.updated, required this.version, this.downloaded = 0, this.message});
+  SyncResult({
+    required this.updated,
+    required this.version,
+    this.downloaded = 0,
+    this.message,
+  });
 
   final bool updated;
   final String version;
@@ -77,7 +92,9 @@ class TranslationSync {
       throw NetException('Repo GitHub không hợp lệ: "${source.repo}"');
     }
     final ts = DateTime.now().millisecondsSinceEpoch;
-    final localManifest = jMap(await readJsonFile(p.join(localDir, DatasetFiles.manifest)));
+    final localManifest = jMap(
+      await readJsonFile(p.join(localDir, DatasetFiles.manifest)),
+    );
     final localFiles = jMap(localManifest['files']);
     final localVersion = jStr(localManifest['version']);
 
@@ -89,7 +106,8 @@ class TranslationSync {
     for (final b in source.baseUrls) {
       try {
         final m = await _net.getJson('${b}manifest.json?t=$ts');
-        if (m is! Map) throw const FormatException('manifest không phải object JSON');
+        if (m is! Map)
+          throw const FormatException('manifest không phải object JSON');
         final r = Map<String, dynamic>.from(m);
         // Kiểm tra manifest TRƯỚC khi đụng vào file local: manifest rỗng/sai
         // repo/sai nhánh không được phép xoá sạch bản dịch đang có.
@@ -103,12 +121,16 @@ class TranslationSync {
             v.isEmpty ||
             files.isEmpty ||
             files.values.any((h) => !RegExp(r'^[a-f0-9]{32}$').hasMatch(h))) {
-          throw const FormatException('manifest không hợp lệ (schema/lang/version/files)');
+          throw const FormatException(
+            'manifest không hợp lệ (schema/lang/version/files)',
+          );
         }
         // Version là mốc thời gian ISO nên so chuỗi được; bản cũ hơn bản
         // local (vd CDN còn cache cũ) thì bỏ, tránh downgrade + xoá file mới.
         if (localVersion.isNotEmpty && v.compareTo(localVersion) < 0) {
-          throw FormatException('manifest cũ hơn bản local ($v < $localVersion)');
+          throw FormatException(
+            'manifest cũ hơn bản local ($v < $localVersion)',
+          );
         }
         remote = r;
         remoteFiles = files;
@@ -120,7 +142,9 @@ class TranslationSync {
       }
     }
     if (remote == null || base == null) {
-      throw NetException('Không tải được manifest.json hợp lệ từ GitHub ($lastError)');
+      throw NetException(
+        'Không tải được manifest.json hợp lệ từ GitHub ($lastError)',
+      );
     }
 
     final toFetch = <String>[];
@@ -142,8 +166,11 @@ class TranslationSync {
     // Ưu tiên nguồn đã lấy được manifest, lỗi thì thử nguồn còn lại.
     final bases = [base, ...source.baseUrls.where((b) => b != base)];
     var done = 0;
+    var next = 0;
+    Object? failure;
     onProgress?.call(0, toFetch.length);
-    for (final rel in toFetch) {
+
+    Future<void> fetchOne(String rel) async {
       List<int>? bytes;
       Object? err;
       for (final b in bases) {
@@ -168,9 +195,26 @@ class TranslationSync {
         throw NetException('Không tải được $rel từ GitHub ($err)');
       }
       await writeBytesAtomic(joinRel(localDir, rel), bytes);
-      done++;
-      onProgress?.call(done, toFetch.length);
     }
+
+    // 12 luồng tải song song; một file lỗi là dừng lấy file mới, chờ
+    // các luồng đang chạy xong rồi mới ném lỗi đầu tiên.
+    Future<void> worker() async {
+      while (failure == null && next < toFetch.length) {
+        final rel = toFetch[next++];
+        try {
+          await fetchOne(rel);
+          done++;
+          onProgress?.call(done, toFetch.length);
+        } catch (e) {
+          failure ??= e;
+        }
+      }
+    }
+
+    final workers = toFetch.length < 12 ? toFetch.length : 12;
+    await Future.wait([for (var i = 0; i < workers; i++) worker()]);
+    if (failure != null) throw failure!;
 
     // Xoá file cũ không còn trong manifest.
     final root = Directory(localDir);
@@ -189,7 +233,11 @@ class TranslationSync {
       ...remote,
       'files': remoteFiles,
     });
-    return SyncResult(updated: true, version: version, downloaded: toFetch.length);
+    return SyncResult(
+      updated: true,
+      version: version,
+      downloaded: toFetch.length,
+    );
   }
 
   void close() => _net.close();

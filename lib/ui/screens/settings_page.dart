@@ -19,7 +19,6 @@ String formatTime(String iso) {
   return '${t.year}-${two(t.month)}-${two(t.day)} ${two(t.hour)}:${two(t.minute)}';
 }
 
-
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
 
@@ -57,12 +56,9 @@ class _Group extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          SectionLabel(title),
-          ...children,
-        ],
-      );
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [SectionLabel(title), ...children],
+  );
 }
 
 class _LanguageSection extends StatelessWidget {
@@ -72,25 +68,36 @@ class _LanguageSection extends StatelessWidget {
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
     final s = app.s;
-    return _Group(title: s.t('language'), children: [
-      Padding(
-        padding: const EdgeInsets.all(12),
-        child: SegmentedButton<String>(
-          segments: [
-            ButtonSegment(value: 'vi', label: Text(s.t('lang_vi')), icon: const Text('VI')),
-            ButtonSegment(value: 'zh', label: Text(s.t('lang_zh')), icon: const Text('中')),
-          ],
-          selected: {app.lang},
-          showSelectedIcon: false,
-          onSelectionChanged: (v) => app.setLang(v.first),
-          style: SegmentedButton.styleFrom(
-            selectedBackgroundColor: AppColors.accent.withValues(alpha: 0.2),
-            selectedForegroundColor: AppColors.accent,
-            side: const BorderSide(color: AppColors.line),
+    return _Group(
+      title: s.t('language'),
+      children: [
+        Padding(
+          padding: const EdgeInsets.all(12),
+          child: SegmentedButton<String>(
+            segments: [
+              ButtonSegment(
+                value: 'vi',
+                label: Text(s.t('lang_vi')),
+                icon: const Text('VI'),
+              ),
+              ButtonSegment(
+                value: 'zh',
+                label: Text(s.t('lang_zh')),
+                icon: const Text('中'),
+              ),
+            ],
+            selected: {app.lang},
+            showSelectedIcon: false,
+            onSelectionChanged: (v) => app.setLang(v.first),
+            style: SegmentedButton.styleFrom(
+              selectedBackgroundColor: AppColors.accent.withValues(alpha: 0.2),
+              selectedForegroundColor: AppColors.accent,
+              side: const BorderSide(color: AppColors.line),
+            ),
           ),
         ),
-      ),
-    ]);
+      ],
+    );
   }
 }
 
@@ -101,31 +108,41 @@ class _DisplaySection extends StatelessWidget {
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
     final s = app.s;
-    return _Group(title: s.t('display'), children: [
-      Padding(
-        padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
-        child: Row(
-          children: [
-            Expanded(child: Text(s.t('text_size'))),
-            Text('${(app.textScale * 100).round()}%', style: const TextStyle(color: AppColors.textDim)),
-          ],
+    return _Group(
+      title: s.t('display'),
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 10, 16, 0),
+          child: Row(
+            children: [
+              Expanded(child: Text(s.t('text_size'))),
+              Text(
+                '${(app.textScale * 100).round()}%',
+                style: const TextStyle(color: AppColors.textDim),
+              ),
+            ],
+          ),
         ),
-      ),
-      Slider(
-        value: app.textScale,
-        min: 0.85,
-        max: 1.4,
-        divisions: 11,
-        onChanged: app.setTextScale,
-      ),
-      Padding(
-        padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-        child: Text(
-          '人形、武器、世界设定 – Nhân vật, vũ khí, thiết lập thế giới.',
-          style: TextStyle(fontSize: 15 * app.textScale, height: 1.6, color: AppColors.textDim),
+        Slider(
+          value: app.textScale,
+          min: 0.85,
+          max: 1.4,
+          divisions: 11,
+          onChanged: app.setTextScale,
         ),
-      ),
-    ]);
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+          child: Text(
+            '人形、武器、世界设定 – Nhân vật, vũ khí, thiết lập thế giới.',
+            style: TextStyle(
+              fontSize: 15 * app.textScale,
+              height: 1.6,
+              color: AppColors.textDim,
+            ),
+          ),
+        ),
+      ],
+    );
   }
 }
 
@@ -149,23 +166,42 @@ class _TranslationSection extends StatelessWidget {
             children: [
               TextField(
                 controller: repo,
-                decoration: InputDecoration(labelText: s.t('repo'), hintText: s.t('repo_hint')),
+                decoration: InputDecoration(
+                  labelText: s.t('repo'),
+                  hintText: s.t('repo_hint'),
+                ),
               ),
               const SizedBox(height: 10),
-              TextField(controller: branch, decoration: InputDecoration(labelText: s.t('branch'))),
+              TextField(
+                controller: branch,
+                decoration: InputDecoration(labelText: s.t('branch')),
+              ),
               const SizedBox(height: 10),
-              TextField(controller: path, decoration: InputDecoration(labelText: s.t('folder'))),
+              TextField(
+                controller: path,
+                decoration: InputDecoration(labelText: s.t('folder')),
+              ),
             ],
           ),
         ),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(context, false), child: Text(s.t('cancel'))),
-          FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(s.t('save'))),
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text(s.t('cancel')),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: Text(s.t('save')),
+          ),
         ],
       ),
     );
     if (ok == true) {
-      await app.setSource(repo: repo.text, branch: branch.text, path: path.text);
+      await app.setSource(
+        repo: repo.text,
+        branch: branch.text,
+        path: path.text,
+      );
       if (context.mounted) await _check(context);
     }
     repo.dispose();
@@ -181,7 +217,8 @@ class _TranslationSection extends StatelessWidget {
       // Thông báo lỗi đã được lưu trong app.viMessage.
     }
     if (context.mounted && app.viMessage != null) {
-      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(app.viMessage!)));
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(app.viMessage!)));
     }
   }
 
@@ -191,39 +228,62 @@ class _TranslationSection extends StatelessWidget {
     final s = app.s;
     final version = jStr(app.data.viManifest['version']);
     final running = app.viStatus == SyncStatus.running;
-    return _Group(title: s.t('translation'), children: [
-      ListTile(
-        title: Text(app.githubRepo),
-        subtitle: Text('${app.githubBranch} · ${app.githubPath.isEmpty ? '/' : app.githubPath}'),
-        trailing: IconButton(
-          tooltip: s.t('edit_source'),
-          icon: const Icon(Icons.edit_outlined),
-          onPressed: () => _editSource(context),
-        ),
-      ),
-      ListTile(
-        title: Text(version.isEmpty ? s.t('translation_none') : s.t('translation_version', {'v': formatTime(version)})),
-        subtitle: app.viMessage == null
-            ? null
-            : Text(
-                app.viMessage!,
-                style: TextStyle(color: app.viStatus == SyncStatus.error ? Colors.redAccent : AppColors.textDim),
-              ),
-      ),
-      Padding(
-        padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
-        child: Align(
-          alignment: Alignment.centerLeft,
-          child: FilledButton.tonalIcon(
-            onPressed: running ? null : () => _check(context),
-            icon: running
-                ? const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2))
-                : const Icon(Icons.sync_rounded),
-            label: Text(running ? s.t('syncing') : s.t('check_update')),
+    return _Group(
+      title: s.t('translation'),
+      children: [
+        ListTile(
+          title: Text(app.githubRepo),
+          subtitle: Text(
+            '${app.githubBranch} · ${app.githubPath.isEmpty ? '/' : app.githubPath}',
+          ),
+          trailing: IconButton(
+            tooltip: s.t('edit_source'),
+            icon: const Icon(Icons.edit_outlined),
+            onPressed: () => _editSource(context),
           ),
         ),
-      ),
-    ]);
+        ListTile(
+          title: Text(
+            version.isEmpty
+                ? s.t('translation_none')
+                : s.t('translation_version', {'v': formatTime(version)}),
+          ),
+          subtitle: app.viMessage == null
+              ? null
+              : Text(
+                  app.viMessage!,
+                  style: TextStyle(
+                    color: app.viStatus == SyncStatus.error
+                        ? Colors.redAccent
+                        : AppColors.textDim,
+                  ),
+                ),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+          child: Align(
+            alignment: Alignment.centerLeft,
+            child: FilledButton.tonalIcon(
+              onPressed: running ? null : () => _check(context),
+              icon: running
+                  ? const SizedBox(
+                      width: 16,
+                      height: 16,
+                      child: CircularProgressIndicator(strokeWidth: 2),
+                    )
+                  : const Icon(Icons.sync_rounded),
+              label: Text(
+                running
+                    ? (app.viSyncTotal > 0
+                          ? '${s.t('syncing')} ${app.viSyncDone}/${app.viSyncTotal} (${(app.viSyncDone * 100 / app.viSyncTotal).round()}%)'
+                          : s.t('syncing'))
+                    : s.t('check_update'),
+              ),
+            ),
+          ),
+        ),
+      ],
+    );
   }
 }
 
@@ -237,13 +297,21 @@ class _WikiSection extends StatelessWidget {
       builder: (context) => AlertDialog(
         content: Text(s.t('refresh_wiki_confirm')),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(context, false), child: Text(s.t('cancel'))),
-          FilledButton(onPressed: () => Navigator.pop(context, true), child: Text(s.t('confirm'))),
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text(s.t('cancel')),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: Text(s.t('confirm')),
+          ),
         ],
       ),
     );
     if (ok == true && context.mounted) {
-      await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SetupPage(refresh: true)));
+      await Navigator.of(context).push(
+        MaterialPageRoute<void>(builder: (_) => const SetupPage(refresh: true)),
+      );
     }
   }
 
@@ -253,28 +321,35 @@ class _WikiSection extends StatelessWidget {
     final s = app.s;
     final m = app.data.zhManifest;
     final counts = jMap(m['counts']);
-    return _Group(title: s.t('wiki_data'), children: [
-      ListTile(
-        title: Text(s.t('wiki_updated_at', {'t': formatTime(jStr(m['version']))})),
-        subtitle: Text(s.t('wiki_counts', {
-          'd': jInt(counts['dolls'], app.data.dolls.length),
-          'w': jInt(counts['weapons'], app.data.weapons.length),
-          's': jInt(counts['world'], app.data.world.length),
-          'm': jInt(counts['media'], app.data.media.length),
-        })),
-      ),
-      Padding(
-        padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
-        child: Align(
-          alignment: Alignment.centerLeft,
-          child: FilledButton.tonalIcon(
-            onPressed: () => _refresh(context),
-            icon: const Icon(Icons.cloud_download_outlined),
-            label: Text(s.t('refresh_wiki')),
+    return _Group(
+      title: s.t('wiki_data'),
+      children: [
+        ListTile(
+          title: Text(
+            s.t('wiki_updated_at', {'t': formatTime(jStr(m['version']))}),
+          ),
+          subtitle: Text(
+            s.t('wiki_counts', {
+              'd': jInt(counts['dolls'], app.data.dolls.length),
+              'w': jInt(counts['weapons'], app.data.weapons.length),
+              's': jInt(counts['world'], app.data.world.length),
+              'm': jInt(counts['media'], app.data.media.length),
+            }),
           ),
         ),
-      ),
-    ]);
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+          child: Align(
+            alignment: Alignment.centerLeft,
+            child: FilledButton.tonalIcon(
+              onPressed: () => _refresh(context),
+              icon: const Icon(Icons.cloud_download_outlined),
+              label: Text(s.t('refresh_wiki')),
+            ),
+          ),
+        ),
+      ],
+    );
   }
 }
 
@@ -284,7 +359,10 @@ class _OfflineSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = AppScope.of(context).s;
-    return _Group(title: s.t('offline_title'), children: const [OfflinePackPanel()]);
+    return _Group(
+      title: s.t('offline_title'),
+      children: const [OfflinePackPanel()],
+    );
   }
 }
 
@@ -295,18 +373,24 @@ class _FolderSection extends StatelessWidget {
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
     final s = app.s;
-    return _Group(title: s.t('data_folder'), children: [
-      ListTile(
-        title: SelectableText(app.dataRoot, style: const TextStyle(fontSize: 13)),
-        trailing: Platform.isWindows || Platform.isLinux || Platform.isMacOS
-            ? IconButton(
-                tooltip: s.t('open_folder'),
-                icon: const Icon(Icons.open_in_new_rounded),
-                onPressed: () => launchUrl(Uri.directory(app.dataRoot)),
-              )
-            : null,
-      ),
-    ]);
+    return _Group(
+      title: s.t('data_folder'),
+      children: [
+        ListTile(
+          title: SelectableText(
+            app.dataRoot,
+            style: const TextStyle(fontSize: 13),
+          ),
+          trailing: Platform.isWindows || Platform.isLinux || Platform.isMacOS
+              ? IconButton(
+                  tooltip: s.t('open_folder'),
+                  icon: const Icon(Icons.open_in_new_rounded),
+                  onPressed: () => launchUrl(Uri.directory(app.dataRoot)),
+                )
+              : null,
+        ),
+      ],
+    );
   }
 }
 
@@ -325,7 +409,8 @@ class _UpdateSectionState extends State<_UpdateSection> {
   String? _error;
   double? _progress;
 
-  bool get _busy => _state == _UpdateState.checking || _state == _UpdateState.downloading;
+  bool get _busy =>
+      _state == _UpdateState.checking || _state == _UpdateState.downloading;
 
   Future<void> _check() async {
     if (_busy) return;
@@ -352,7 +437,10 @@ class _UpdateSectionState extends State<_UpdateSection> {
   Future<void> _install() async {
     if (_busy) return;
     if (!Platform.isAndroid) {
-      await launchUrl(Uri.parse(AppUpdate.releaseUrl), mode: LaunchMode.externalApplication);
+      await launchUrl(
+        Uri.parse(AppUpdate.releaseUrl),
+        mode: LaunchMode.externalApplication,
+      );
       return;
     }
     setState(() {
@@ -361,9 +449,11 @@ class _UpdateSectionState extends State<_UpdateSection> {
       _error = null;
     });
     try {
-      await AppUpdate.downloadAndInstall(onProgress: (p) {
-        if (mounted) setState(() => _progress = p);
-      });
+      await AppUpdate.downloadAndInstall(
+        onProgress: (p) {
+          if (mounted) setState(() => _progress = p);
+        },
+      );
       if (!mounted) return;
       // Trình cài đặt của hệ thống đã mở; giữ trạng thái có bản mới
       // để người dùng bấm lại được nếu họ huỷ cài.
@@ -384,53 +474,65 @@ class _UpdateSectionState extends State<_UpdateSection> {
       _UpdateState.latest => s.t('app_latest'),
       _UpdateState.available => s.t('app_update_available', {'v': _newVersion}),
       _UpdateState.downloading => s.t('downloading_update', {
-          'p': _progress == null ? '' : '${(_progress! * 100).round()}%',
-        }),
+        'p': _progress == null ? '' : '${(_progress! * 100).round()}%',
+      }),
       _UpdateState.error => _error,
       _ => null,
     };
-    return _Group(title: s.t('app_update'), children: [
-      ListTile(
-        title: Text(s.t('app_version', {'v': AppConfig.appVersion})),
-        subtitle: status == null
-            ? null
-            : Text(
-                status,
-                style: TextStyle(
-                  color: _state == _UpdateState.error ? Colors.redAccent : AppColors.textDim,
+    return _Group(
+      title: s.t('app_update'),
+      children: [
+        ListTile(
+          title: Text(s.t('app_version', {'v': AppConfig.appVersion})),
+          subtitle: status == null
+              ? null
+              : Text(
+                  status,
+                  style: TextStyle(
+                    color: _state == _UpdateState.error
+                        ? Colors.redAccent
+                        : AppColors.textDim,
+                  ),
                 ),
-              ),
-      ),
-      if (_state == _UpdateState.downloading)
+        ),
+        if (_state == _UpdateState.downloading)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+            child: LinearProgressIndicator(value: _progress, minHeight: 6),
+          ),
         Padding(
-          padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
-          child: LinearProgressIndicator(value: _progress, minHeight: 6),
+          padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+          child: Align(
+            alignment: Alignment.centerLeft,
+            child: _state == _UpdateState.available
+                ? FilledButton.icon(
+                    onPressed: _install,
+                    icon: const Icon(Icons.download_rounded),
+                    label: Text(
+                      Platform.isAndroid
+                          ? s.t('download_install', {'v': _newVersion})
+                          : s.t('open_release_page'),
+                    ),
+                  )
+                : FilledButton.tonalIcon(
+                    onPressed: _busy ? null : _check,
+                    icon: _busy
+                        ? const SizedBox(
+                            width: 16,
+                            height: 16,
+                            child: CircularProgressIndicator(strokeWidth: 2),
+                          )
+                        : const Icon(Icons.sync_rounded),
+                    label: Text(
+                      _state == _UpdateState.checking
+                          ? s.t('checking_update')
+                          : s.t('check_app_update'),
+                    ),
+                  ),
+          ),
         ),
-      Padding(
-        padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
-        child: Align(
-          alignment: Alignment.centerLeft,
-          child: _state == _UpdateState.available
-              ? FilledButton.icon(
-                  onPressed: _install,
-                  icon: const Icon(Icons.download_rounded),
-                  label: Text(Platform.isAndroid
-                      ? s.t('download_install', {'v': _newVersion})
-                      : s.t('open_release_page')),
-                )
-              : FilledButton.tonalIcon(
-                  onPressed: _busy ? null : _check,
-                  icon: _busy
-                      ? const SizedBox(
-                          width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2))
-                      : const Icon(Icons.sync_rounded),
-                  label: Text(_state == _UpdateState.checking
-                      ? s.t('checking_update')
-                      : s.t('check_app_update')),
-                ),
-        ),
-      ),
-    ]);
+      ],
+    );
   }
 }
 
@@ -440,23 +542,30 @@ class _AboutSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = AppScope.of(context).s;
-    return _Group(title: s.t('about'), children: [
-      ListTile(
-        title: const Text('GF2 Wiki'),
-        subtitle: Text(s.t('app_version', {'v': AppConfig.appVersion})),
-      ),
-      ListTile(
-        title: Text(s.t('about_source')),
-        subtitle: const Text('gf2-bbs.exiliumgf.com'),
-        onTap: () => launchUrl(Uri.parse('https://gf2-bbs.exiliumgf.com'),
-            mode: LaunchMode.externalApplication),
-      ),
-      ListTile(
-        title: const Text('GitHub'),
-        subtitle: const Text('locbem/gf2cn_bot'),
-        onTap: () => launchUrl(Uri.parse('https://github.com/locbem/gf2cn_bot'),
-            mode: LaunchMode.externalApplication),
-      ),
-    ]);
+    return _Group(
+      title: s.t('about'),
+      children: [
+        ListTile(
+          title: const Text('GF2 Wiki'),
+          subtitle: Text(s.t('app_version', {'v': AppConfig.appVersion})),
+        ),
+        ListTile(
+          title: Text(s.t('about_source')),
+          subtitle: const Text('gf2-bbs.exiliumgf.com'),
+          onTap: () => launchUrl(
+            Uri.parse('https://gf2-bbs.exiliumgf.com'),
+            mode: LaunchMode.externalApplication,
+          ),
+        ),
+        ListTile(
+          title: const Text('GitHub'),
+          subtitle: const Text('locbem/gf2cn_bot'),
+          onTap: () => launchUrl(
+            Uri.parse('https://github.com/locbem/gf2cn_bot'),
+            mode: LaunchMode.externalApplication,
+          ),
+        ),
+      ],
+    );
   }
 }

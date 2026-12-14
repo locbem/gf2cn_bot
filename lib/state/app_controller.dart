@@ -36,6 +36,8 @@ class AppController extends ChangeNotifier {
 
   SyncStatus viStatus = SyncStatus.idle;
   String? viMessage;
+  int viSyncDone = 0;
+  int viSyncTotal = 0;
 
   String get dataRoot => p.join(rootDir, 'data');
   String get zhDir => p.join(dataRoot, 'zh');
@@ -54,7 +56,9 @@ class AppController extends ChangeNotifier {
       }
     } catch (_) {}
     try {
-      return GameDict.tryParse(jsonDecode(await rootBundle.loadString('assets/game_dict.json')));
+      return GameDict.tryParse(
+        jsonDecode(await rootBundle.loadString('assets/game_dict.json')),
+      );
     } catch (_) {
       return null;
     }
@@ -62,7 +66,11 @@ class AppController extends ChangeNotifier {
 
   Future<WikiRepository> _loadRepo([String? forLang]) async {
     final l = forLang ?? lang;
-    return WikiRepository.load(dataRoot: dataRoot, lang: l, dict: l == 'vi' ? await _loadDict() : null);
+    return WikiRepository.load(
+      dataRoot: dataRoot,
+      lang: l,
+      dict: l == 'vi' ? await _loadDict() : null,
+    );
   }
 
   /// Chỉ lần nạp mới nhất mới được áp dữ liệu (đổi ngôn ngữ nhanh không lệch).
@@ -89,7 +97,8 @@ class AppController extends ChangeNotifier {
     lang = _prefs.getString('lang') ?? 'vi';
     textScale = _prefs.getDouble('text_scale') ?? 1.0;
     githubRepo = _prefs.getString('gh_repo') ?? AppConfig.defaultGithubRepo;
-    githubBranch = _prefs.getString('gh_branch') ?? AppConfig.defaultGithubBranch;
+    githubBranch =
+        _prefs.getString('gh_branch') ?? AppConfig.defaultGithubBranch;
     githubPath = _prefs.getString('gh_path') ?? AppConfig.defaultGithubPath;
 
     await Future.wait([
@@ -103,9 +112,11 @@ class AppController extends ChangeNotifier {
   /// Sau khi vào app: tự kiểm tra bản dịch mới + tiếp tục tải ảnh (nếu có).
   void startBackgroundTasks({VoidCallback? onTranslationUpdated}) {
     offline.resumeIfNeeded();
-    unawaited(syncTranslations().then((r) {
-      if (r != null && r.updated) onTranslationUpdated?.call();
-    }));
+    unawaited(
+      syncTranslations().then((r) {
+        if (r != null && r.updated) onTranslationUpdated?.call();
+      }),
+    );
   }
 
   Future<void> reloadData() async {
@@ -144,9 +155,15 @@ class AppController extends ChangeNotifier {
     notifyListeners();
   }
 
-  Future<void> setSource({required String repo, required String branch, required String path}) async {
+  Future<void> setSource({
+    required String repo,
+    required String branch,
+    required String path,
+  }) async {
     githubRepo = GithubSource.normalizeRepo(repo);
-    githubBranch = branch.trim().isEmpty ? AppConfig.defaultGithubBranch : branch.trim();
+    githubBranch = branch.trim().isEmpty
+        ? AppConfig.defaultGithubBranch
+        : branch.trim();
     githubPath = path.trim();
     await _prefs.setString('gh_repo', githubRepo);
     await _prefs.setString('gh_branch', githubBranch);
@@ -192,7 +209,9 @@ class AppController extends ChangeNotifier {
       if (_syncRerun) {
         _syncRerun = false;
         // Lỗi của đợt chạy lại đã được trả cho người xếp hàng ở trên.
-        unawaited(syncTranslations(force: true).then((_) => null, onError: (_) => null));
+        unawaited(
+          syncTranslations(force: true).then((_) => null, onError: (_) => null),
+        );
       }
     });
   }
@@ -200,16 +219,31 @@ class AppController extends ChangeNotifier {
   Future<SyncResult?> _syncOnce({bool force = false}) async {
     final last = lastViCheck;
     final since = last == null ? null : DateTime.now().difference(last);
-    if (!force && since != null && !since.isNegative && since < AppConfig.translationCheckInterval) {
+    if (!force &&
+        since != null &&
+        !since.isNegative &&
+        since < AppConfig.translationCheckInterval) {
       return null;
     }
     viStatus = SyncStatus.running;
     viMessage = null;
+    viSyncDone = 0;
+    viSyncTotal = 0;
     notifyListeners();
     final sync = TranslationSync(localDir: viDir);
     try {
-      final r = await sync.sync(source);
-      await _prefs.setInt('vi_last_check', DateTime.now().millisecondsSinceEpoch);
+      final r = await sync.sync(
+        source,
+        onProgress: (done, total) {
+          viSyncDone = done;
+          viSyncTotal = total;
+          notifyListeners();
+        },
+      );
+      await _prefs.setInt(
+        'vi_last_check',
+        DateTime.now().millisecondsSinceEpoch,
+      );
       viStatus = SyncStatus.ok;
       viMessage = r.updated
           ? s.t('translation_updated', {'n': r.downloaded})
@@ -234,8 +268,11 @@ class AppController extends ChangeNotifier {
 
 /// Đưa [AppController] xuống cây widget.
 class AppScope extends InheritedNotifier<AppController> {
-  const AppScope({super.key, required AppController controller, required super.child})
-      : super(notifier: controller);
+  const AppScope({
+    super.key,
+    required AppController controller,
+    required super.child,
+  }) : super(notifier: controller);
 
   /// Lấy controller và đăng ký rebuild khi thay đổi.
   static AppController of(BuildContext context) =>
