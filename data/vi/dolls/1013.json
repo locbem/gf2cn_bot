@@ -16,7 +16,7 @@
   "weapon": "UMP9",
   "model": "SSD-62D",
   "ammo_model": "SMG",
-  "desc": "T-Doll cởi mở và dễ gần, dốc toàn lực bảo vệ những người thân yêu. Ngày càng điềm đạm, cô sẽ nở nụ cười hoàn hảo khi giao tiếp bên ngoài, và \"cưỡng ép\" trao cái ôm chân thành khi gặp người nhà.",
+  "desc": "Một Doll vui vẻ và thân thiện, không ngại làm mọi cách để bảo vệ gia đình quý giá. Qua thời gian, cô đã trở nên điềm tĩnh hơn và rèn được một nụ cười hoàn hảo khi giao tiếp với mọi người. Cô ấy cũng thường \"cưỡng ép\" trao cho các thành viên trong gia đình những cái ôm chân thành bất cứ khi nào cô nhìn thấy họ.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莱娜pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莱娜移动端.png"
@@ -49,26 +49,26 @@
   "skills": [
     {
       "name": "Đánh thường · Ý Thức Lãnh Địa",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593818458.png\"></p>\n</td>\n<td>\n<p>Ý Thức Lãnh Địa Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764404507330.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593818458.png\"></p>\n</td>\n<td>\n<p>Ý Thức Lãnh Địa Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764404507330.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 7 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Dã Tính Tiêu Diệt",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593853405.png\"></p>\n</td>\n<td>\n<p>Dập Tắt Hoang Dã Lv.1</p>\n<p>Chủ động/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764404507330.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">140%</span> Tấn công sát thương Electric.<br>Trước khi tung, nếu Infection Index ≥ <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index để cường hóa kỹ năng, sát thương đòn này tăng <span style=\"color: #ff9900\">30%</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593853405.png\"></p>\n</td>\n<td>\n<p>Dã Tính Tiêu Diệt Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764404507330.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, gây cho nó sát thương Electric bằng 140% Tấn Công. Trước khi tung, nếu Infection Index ≥3 điểm thì tiêu hao 3 điểm Infection Index để cường hóa kỹ năng, khiến sát thương đòn tấn công này gây ra tăng 30%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Truy Dấu Nhảy Vọt",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593870906.png\"></p>\n</td>\n<td>\n<p>Truy Vết Nhảy Vọt Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764432488898.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong phạm vi chữ thập <span style=\"color: #ff9900\">3 ô</span>, nhảy xuống ô đó, gây Mất Cân Bằng Ổn Định II lên kẻ địch gần nhất trong <span style=\"color: #ff9900\">bán kính 7 ô</span> duy trì <span style=\"color: #ff9900\">1 hiệp</span>, và gây <span style=\"color: #ff9900\">30%</span> Tấn công sát thương Physical. Mỗi hiệp dùng tối đa <span style=\"color: #ff9900\">1 lần</span>. Trước khi tung, nếu Infection Index ≥ <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index để cường hóa kỹ năng, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593870906.png\"></p>\n</td>\n<td>\n<p>Truy Dấu Nhảy Vọt Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764432488898.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong phạm vi chữ thập 3 ô xung quanh, đáp xuống ô đó, áp dụng Mất Cân Bằng Ổn Định II lên mục tiêu địch gần nhất trong phạm vi 7 ô xung quanh, kéo dài 1 lượt, đồng thời gây sát thương Physical bằng 30% Tấn Công. Mỗi lượt dùng tối đa 1 lần. Trước khi tung, nếu Infection Index ≥3 điểm thì tiêu hao 3 điểm Infection Index để cường hóa kỹ năng, nhận Chỉ lệnh thêm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Chiến Lược Săn Mồi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593886843.png\"></p>\n</td>\n<td>\n<p>Chiến Lược Săn Mồi Lv.1</p>\n<p>Quyết thắng/Diện rộng/Debuff/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764432568643.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Electric diện rộng lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span>, gây Dẫn Điện duy trì <span style=\"color: #ff9900\">1 hiệp</span>, tạo ô Điện Áp duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Bản thân nhận Hồ Quang duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Trước khi tung, nếu Infection Index ≥ <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index để cường hóa kỹ năng, nhận Ẩn Nấp duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593886843.png\"></p>\n</td>\n<td>\n<p>Chiến Lược Săn Mồi Lv.1</p>\n<p>Quyết thắng / Diện Rộng / Debuff / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764432568643.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây cho tất cả mục tiêu địch trong phạm vi 5 ô xung quanh sát thương Electric diện rộng bằng 80% Tấn Công, đồng thời áp dụng Dẫn Điện, kéo dài 1 lượt, tạo ô địa hình Điện Áp, kéo dài 3 lượt. Bản thân nhận Hồ Quang Điện, kéo dài 3 lượt. Trước khi tung, nếu Infection Index ≥3 điểm thì tiêu hao 3 điểm Infection Index để cường hóa kỹ năng, nhận Ẩn Nấp, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Uy Thế Vương Giả",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593900057.png\"></p>\n</td>\n<td>\n<p>Uy Thế Vương Giả Lv.1</p>\n<p>Bị động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764432637013.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Miễn nhiễm hiệu ứng tiêu cực của ô địa hình loại Electric. Khi kẻ địch nhận Dẫn Điện, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Sau khi gây sát thương đơn mục tiêu, tạo ô Điện Áp trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593900057.png\"></p>\n</td>\n<td>\n<p>Uy Thế Vương Giả Lv.1</p>\n<p>Bị động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764432637013.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Miễn nhiễm hiệu ứng tiêu cực của ô địa hình hệ Electric. Khi đơn vị địch nhận Dẫn Điện, bản thân nhận 1 điểm Infection Index. Sau khi gây Sát Thương Đơn Mục Tiêu, tạo ô địa hình Điện Áp trong phạm vi 1 ô xung quanh mục tiêu, kéo dài 2 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Uy Thế Vương Giả Lv.2</strong></td>\n<td style=\"text-align: center\">Mỗi khi tiêu hao tích lũy <span style=\"color: #ff9900\">3 điểm</span> Infection Index, thời gian hồi chiêu kỹ năng giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Miễn nhiễm hiệu ứng tiêu cực của ô địa hình loại Electric. Khi kẻ địch nhận Dẫn Điện, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Mỗi khi tiêu hao tích lũy <span style=\"color: #ff9900\">3 điểm</span> Infection Index, thời gian hồi chiêu kỹ năng giảm <span style=\"color: #ff9900\">1 hiệp</span>. Sau khi gây sát thương đơn mục tiêu, tạo ô Điện Áp trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Dập Tắt Hoang Dã Lv.2</strong></td>\n<td style=\"text-align: center\">Sát thương tăng thêm của kỹ năng cường hóa tăng <span style=\"color: #ff9900\">20%</span>, nếu mục tiêu có Dẫn Điện, sau khi tấn công nhận <span style=\"color: #ff9900\">3 điểm</span> Infection Index.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">140%</span> Tấn công sát thương Electric. Trước khi tung, nếu Infection Index ≥ <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index để cường hóa kỹ năng, sát thương đòn này tăng <span style=\"color: #ff9900\">50%</span>, nếu mục tiêu có Dẫn Điện, sau khi tấn công nhận <span style=\"color: #ff9900\">3 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Truy Vết Nhảy Vọt Lv.2</strong></td>\n<td style=\"text-align: center\">Tầm bắn tăng <span style=\"color: #ff9900\">2 ô</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong phạm vi chữ thập <span style=\"color: #ff9900\">5 ô</span>, nhảy xuống ô đó, gây Mất Cân Bằng Ổn Định II lên kẻ địch gần nhất trong <span style=\"color: #ff9900\">bán kính 7 ô</span> duy trì <span style=\"color: #ff9900\">1 hiệp</span>, và gây <span style=\"color: #ff9900\">30%</span> Tấn công sát thương Physical. Mỗi hiệp dùng tối đa <span style=\"color: #ff9900\">1 lần</span>. Trước khi tung, nếu <span style=\"color: #00ccff\">Infection Index</span> ≥ <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index để cường hóa kỹ năng, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Chiến Lược Săn Mồi Lv.2</strong></td>\n<td style=\"text-align: center\">Phạm vi hiệu lực tăng <span style=\"color: #ff9900\">2 ô</span>, gây ngẫu nhiên <span style=\"color: #ff9900\">2</span> debuff lên mục tiêu, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Electric diện rộng lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây Dẫn Điện và ngẫu nhiên <span style=\"color: #ff9900\">2</span> debuff duy trì <span style=\"color: #ff9900\">1 hiệp</span>, tạo ô Điện Áp duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Bản thân nhận Hồ Quang duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Trước khi tung, nếu Infection Index ≥ <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index để cường hóa kỹ năng, nhận Ẩn Nấp duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Uy Thế Vương Giả Lv.3</strong></td>\n<td style=\"text-align: center\">Thời gian Ẩn Nấp tăng <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Miễn nhiễm hiệu ứng tiêu cực của ô địa hình loại Electric. Khi kẻ địch nhận Dẫn Điện, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Mỗi khi tiêu hao tích lũy <span style=\"color: #ff9900\">3 điểm</span> Infection Index, thời gian hồi chiêu kỹ năng giảm <span style=\"color: #ff9900\">1 hiệp</span>. Sau khi gây sát thương đơn mục tiêu, tạo ô Điện Áp trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Thời gian Ẩn Nấp tăng <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Chiến Lược Săn Mồi Lv.3</strong></td>\n<td style=\"text-align: center\">Hiệu ứng mới của Hồ Quang: khi kết thúc hành động nạp đầy Infection Index, không cần tiêu hao Infection Index vẫn cường hóa được kỹ năng; tiêu hao Infection Index có thể làm sát thương đòn này tăng <span style=\"color: #ff9900\">20%</span>.</td>\n<td style=\"text-align: center\">Gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Electric diện rộng lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây Dẫn Điện và ngẫu nhiên <span style=\"color: #ff9900\">2</span> debuff duy trì <span style=\"color: #ff9900\">1 hiệp</span>, tạo ô Điện Áp duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Bản thân nhận Hồ Quang duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Trước khi tung, nếu Infection Index ≥ <span style=\"color: #ff9900\">3 điểm</span>, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index để cường hóa kỹ năng, nhận Ẩn Nấp duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Uy Thế Vương Giả Lv.2</td>\n<td style=\"text-align: center\">Mỗi lần tích lũy tiêu hao <span style=\"color:#f26c1c\">3 điểm</span> Chỉ Số Nhiên Liệu, thời gian hồi chiêu kỹ năng giảm <span style=\"color:#f26c1c\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Miễn nhiễm hiệu ứng tiêu cực của ô địa hình hệ Electric. Khi đơn vị địch nhận Dẫn Điện, bản thân nhận 1 điểm Infection Index. Tích lũy tiêu hao 3 điểm Infection Index, thời gian hồi chiêu kỹ năng giảm 1 lượt. Sau khi gây Sát Thương Đơn Mục Tiêu, tạo ô địa hình Điện Áp trong phạm vi 1 ô xung quanh mục tiêu, kéo dài 2 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Dã Tính Tiêu Diệt Lv.2</td>\n<td style=\"text-align: center\">Sát thương do kỹ năng cường hóa gây ra tăng thêm 20%, nếu mục tiêu có Dẫn Điện thì sau khi tấn công nhận 3 điểm Infection Index.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, gây cho nó sát thương Electric bằng 140% Tấn Công. Trước khi tung, nếu Infection Index ≥3 điểm thì tiêu hao 3 điểm Infection Index để cường hóa kỹ năng, khiến sát thương đòn tấn công này gây ra tăng 50%, nếu mục tiêu có Dẫn Điện thì sau khi tấn công nhận 3 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Truy Dấu Nhảy Vọt Lv.2</td>\n<td style=\"text-align: center\">Tầm Bắn tăng <span style=\"color:#f26c1c\">2 ô</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong phạm vi chữ thập 5 ô xung quanh, đáp xuống ô đó, áp dụng Mất Cân Bằng Ổn Định II lên mục tiêu địch gần nhất trong phạm vi 7 ô xung quanh, kéo dài 1 lượt, đồng thời gây sát thương Physical bằng 30% Tấn Công. Mỗi lượt dùng tối đa 1 lần. Trước khi tung, nếu Infection Index ≥3 điểm thì tiêu hao 3 điểm Infection Index để cường hóa kỹ năng, nhận Chỉ lệnh thêm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Chiến Lược Săn Mồi Lv.2</td>\n<td style=\"text-align: center\">Phạm vi hiệu lực tăng <span style=\"color:#f26c1c\">2 ô</span>, ngẫu nhiên áp dụng lên mục tiêu <span style=\"color:#f26c1c\">2</span> hiệu ứng Debuff, duy trì <span style=\"color:#f26c1c\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Gây cho tất cả mục tiêu địch trong phạm vi 7 ô xung quanh sát thương Electric diện rộng bằng 80% Tấn Công, đồng thời áp dụng Dẫn Điện và ngẫu nhiên 2 hiệu ứng Debuff, kéo dài 1 lượt, tạo ô địa hình Điện Áp, kéo dài 3 lượt. Bản thân nhận Hồ Quang Điện, kéo dài 3 lượt. Trước khi tung, nếu Infection Index ≥3 điểm thì tiêu hao 3 điểm Infection Index để cường hóa kỹ năng, nhận Ẩn Nấp, kéo dài 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Uy Thế Vương Giả Lv.3</td>\n<td style=\"text-align: center\">Thời gian kéo dài của Ẩn Nấp tăng 1 lượt.</td>\n<td style=\"text-align: center\">Miễn nhiễm hiệu ứng tiêu cực của ô địa hình hệ Electric. Khi đơn vị địch nhận Dẫn Điện, bản thân nhận 1 điểm Infection Index. Tích lũy tiêu hao 3 điểm Infection Index, thời gian hồi chiêu kỹ năng giảm 1 lượt. Sau khi gây Sát Thương Đơn Mục Tiêu, tạo ô địa hình Điện Áp trong phạm vi 1 ô xung quanh mục tiêu, kéo dài 2 lượt. Thời gian kéo dài của Ẩn Nấp tăng 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Chiến Lược Săn Mồi Lv.3</td>\n<td style=\"text-align: center\">Hồ Quang Điện thêm hiệu ứng mới, khi kết thúc hành động hồi đầy Infection Index, không cần tiêu hao Infection Index vẫn có thể cường hóa kỹ năng, tiêu hao Infection Index có thể khiến sát thương đòn tấn công này gây ra tăng 20%.</td>\n<td style=\"text-align: center\">Gây cho tất cả mục tiêu địch trong phạm vi 7 ô xung quanh sát thương Electric diện rộng bằng 80% Tấn Công, đồng thời áp dụng Dẫn Điện và ngẫu nhiên 2 hiệu ứng Debuff, kéo dài 1 lượt, tạo ô địa hình Điện Áp, kéo dài 3 lượt. Bản thân nhận Hồ Quang Điện, kéo dài 3 lượt. Trước khi tung, nếu Infection Index ≥3 điểm thì tiêu hao 3 điểm Infection Index để cường hóa kỹ năng, nhận Ẩn Nấp, kéo dài 1 lượt.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593964879.png\"></td>\n<td>\n<h2>Fixed Key·Diệu Kế Chế Địch</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi tấn công kẻ địch có Dẫn Điện nhưng miễn nhiễm Tê liệt, bỏ qua 15% Phòng thủ của nó.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593964879.png\"></td>\n<td>\n<h2>Fixed Key-Khống Chế Địch Có Mẹo Hay</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi tấn công mục tiêu địch có Dẫn Điện nhưng miễn nhiễm Tê Liệt, bỏ qua 15% Phòng Thủ của nó.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
@@ -84,11 +84,11 @@
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593999398.png\"></td>\n<td>\n<h2>Fixed Key·Cách Hành Xử Vẹn Toàn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi gây Dẫn Điện, chuyển 1 buff trên mục tiêu thành debuff ngẫu nhiên.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593999398.png\"></td>\n<td>\n<h2>Fixed Key-Xử Thế Toàn Diện</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi áp dụng Dẫn Điện, chuyển 1 buff trên mục tiêu thành debuff ngẫu nhiên.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594016392.png\"></td>\n<td>\n<h2>Fixed Key·Còn Có Thể Mạnh Hơn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Truy Vết Nhảy Vọt, gây Dẫn Điện lên 2 kẻ địch gần nhất trong bán kính 5 ô quanh bản thân, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594016392.png\"></td>\n<td>\n<h2>Fixed Key-Còn Lợi Hại Hơn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Truy Tung Nhảy Vọt, áp dụng Dẫn Điện lên 2 đơn vị địch gần nhất trong phạm vi 5 ô xung quanh bản thân, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
@@ -96,21 +96,21 @@
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594056960.png\"></td>\n<td>\n<h2>Fixed Key·Phản Ứng Tại Chỗ Hàng Đầu</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi bị tấn công, nếu Sụp Đổ Ổn Định, gây Tê liệt lên mọi kẻ địch trong bán kính 5 ô, duy trì 1 hiệp. Mỗi trận chiến kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594056960.png\"></td>\n<td>\n<h2>Fixed Key-Phản Ứng Đỉnh Cao</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi bị tấn công, nếu bị Sụp Đổ Ổn Định, áp dụng Tê Liệt lên mọi mục tiêu địch trong phạm vi 5 ô xung quanh, kéo dài 1 lượt. Mỗi trận chiến kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594086327.png\"></td>\n<td>\n<h2>Common Key·Nanh Vuốt Sắc Bén</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764433000009.png\" width=\"20\"></sub>Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sau khi gây sát thương đơn mục tiêu, gây Dẫn Điện lên mục tiêu, duy trì 1 hiệp. Mỗi hiệp kích hoạt tối đa 2 lần.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594086327.png\"></td>\n<td>\n<h2>Khoá Chung-Vuốt Sắc Bén</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Chí mạng 5%</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sau khi gây Sát Thương Đơn Mục Tiêu, áp dụng Dẫn Điện lên mục tiêu, kéo dài 1 lượt. Mỗi lượt kích hoạt tối đa 2 lần.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594100869.png\"></td>\n<td>\n<h2>Expansion Key·Quyết Tâm Của Sư Tử Con</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng Quyết thắng Chiến Lược Săn Mồi, bản thân nhận Minh Quang Quyết Thắng duy trì 3 hiệp. Sau khi dùng kỹ năng chủ động Truy Vết Nhảy Vọt, khi <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, hệ số sát thương của tấn công chủ động tăng 100%. Mỗi 1 điểm Infection Index tiêu hao trong hiệp lớn, Tấn công của hiệp lớn kế tiếp tăng 5%, tối đa tăng 30%.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594100869.png\"></td>\n<td>\n<h2>Expansion Key · Quyết Tâm của Lioness</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng tất sát Chiến Lược Săn Mồi, bản thân nhận Ánh Sáng Tất Sát, kéo dài 3 lượt. Sau khi dùng kỹ năng chủ động Truy Tung Nhảy Vọt, hệ số sát thương của đòn tấn công chủ động khi Chỉ lệnh thêm tăng 100%. Trong hiệp lớn, mỗi 1 điểm Infection Index tiêu hao khiến Tấn Công của hiệp lớn tiếp theo tăng 5%, tối đa tăng 30%.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Support*5 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Mỗi khi bản thân gây 1 lần sát thương Electric, sát thương Electric của toàn bộ đồng minh tăng 1%, tối đa tăng 3%. Không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Support*7 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Support*8 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Electric gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Support*11 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Support*15 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Support*18 Sentinel*6&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi bắt đầu chiến đấu, 2 đồng minh có Tấn công ban đầu cao nhất nhận Tấn công tăng 3%, không cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763991463481.png\"></td>\n<td>\n<h1><strong>Sư Tử Con &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10133\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Tiểu liên/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Tiểu liên hiệu năng cao được cấp cho Lenna, cải tạo từ nguyên mẫu tiểu liên đa dụng 9. Quá trình cải tạo có tham khảo ý kiến của Leva, Lenna rất thích khẩu súng này.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=152&amp;hash_flag=2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community.cdn.sunborngame.com/prod/image/1717038579622.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=123&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1716872313339.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p> &nbsp; T-Doll cởi mở và dễ gần, dốc toàn lực bảo vệ những người thân yêu. Ngày càng điềm đạm, cô sẽ nở nụ cười hoàn hảo khi giao tiếp bên ngoài, và \"cưỡng ép\" trao cái ôm chân thành khi gặp người nhà.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll vui vẻ và thân thiện, không ngại làm mọi cách để bảo vệ gia đình quý giá. Qua thời gian, cô đã trở nên điềm tĩnh hơn và rèn được một nụ cười hoàn hảo khi giao tiếp với mọi người. Cô ấy cũng thường \"cưỡng ép\" trao cho các thành viên trong gia đình những cái ôm chân thành bất cứ khi nào cô nhìn thấy họ.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -131,7 +131,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778308735813.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308735810.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778308771975.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308796936.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308772028.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308791310.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308771974.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308771976.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308771850.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308771974.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308772010.png\"></p>"
     },
     {
@@ -146,128 +146,128 @@
   "voices": [
     {
       "id": 566,
-      "title": "Thường ngày-01",
-      "text": "Hê hê hê♪ Chào buổi sáng Chỉ huy—— Tớ á? Tớ sắp đi liên lạc với chị Leva đó~ Ehehe♪",
+      "title": "Nhật ký-01",
+      "text": "Hừ hừ hừ♪ Chào buổi sáng Chỉ Huy——ta à? Tôi chuẩn bị đi liên lạc với chị Leva đó~ ahehe♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Daily_001.wav"
     },
     {
       "id": 567,
-      "title": "Thường ngày-02",
-      "text": "Hả? Còn việc nữa à…… Không phải chứ…… Ừm, xử lý cho nhanh thôi!",
+      "title": "Nhật ký-02",
+      "text": "Ế? Còn công việc sao... không phải chứ... ừm, nhanh chóng xử lý dứt điểm!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Daily_002.wav"
     },
     {
       "id": 568,
-      "title": "Thường ngày-03",
-      "text": "Ừm, thời tiết đẹp hợp đi làm ngoài hiện trường ghê♪ Sắp xuất phát được rồi nhỉ~",
+      "title": "Nhật ký-03",
+      "text": "Ưm, thời tiết thích hợp để ra ngoài làm nhiệm vụ♪ Nên xuất phát rồi nhỉ~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Daily_003.wav"
     },
     {
       "id": 572,
-      "title": "Thường ngày-04",
-      "text": "Mệt rồi mệt rồi. Xem ra giỏi quá cũng chưa chắc là chuyện tốt, ừm ừm♪",
+      "title": "Nhật ký-04",
+      "text": "Mệt quá. Xem ra quá tài giỏi cũng không hẳn là chuyện tốt, ừm ừm♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Daily_007.wav"
     },
     {
       "id": 575,
-      "title": "Thường ngày-05",
-      "text": "Ừm, mạch tâm trí vững chắc, hỏa lực tăng cường, năng lực nâng cao! Tham gia thí nghiệm đúng là quyết định đúng♪",
+      "title": "Nhật ký-05",
+      "text": "Ưm, mạch tâm trí ổn định, hỏa lực tăng cường, năng lực tăng! Tham gia thực nghiệm là quyết định chính xác♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Daily_010.wav"
     },
     {
       "id": 577,
-      "title": "Nâng cấp-01",
-      "text": "Ehe♪",
+      "title": "Thăng cấp-01",
+      "text": "Ái hê♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Up_002.wav"
     },
     {
       "id": 579,
-      "title": "Nâng cấp-02",
-      "text": "Ừm ừm, hiệu quả tuyệt điểm♪",
+      "title": "Thăng cấp-02",
+      "text": "Ưm ừm, hiệu quả điểm tối đa♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Up_004.wav"
     },
     {
       "id": 581,
-      "title": "Nâng cấp-03",
-      "text": "Tớ sẽ bảo vệ mọi người.",
+      "title": "Thăng cấp-03",
+      "text": "Ta sẽ bảo vệ mọi người.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Up_006.wav"
     },
     {
       "id": 582,
-      "title": "Nâng cấp-04",
-      "text": "Chị Leva sẽ khen tớ chứ?",
+      "title": "Thăng cấp-04",
+      "text": "Leva sẽ khen ta chứ nhỉ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Up_007.wav"
     },
     {
       "id": 583,
-      "title": "Nâng cấp-05",
-      "text": "Giúp được chị Leva rồi♪",
+      "title": "Thăng cấp-05",
+      "text": "Có thể giúp được Leva rồi♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Up_008.wav"
     },
     {
       "id": 584,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Title_001.wav"
     },
     {
       "id": 585,
       "title": "Đăng nhập",
-      "text": "Ưm hử♪ Hôm nay cũng làm xong việc thật nhanh nào~",
+      "text": "Hừm hừm♪ Hôm nay cũng nhanh chóng hoàn thành công việc thôi~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Login_001.wav"
     },
     {
       "id": 587,
       "title": "Tâm sự-01",
-      "text": "Ừm……tớ có khác đi không? Ừm……ít nhiều cũng trưởng thành chút chứ, đủ mọi mặt.",
+      "text": "Ừm… tôi không giống trước nữa sao? Ừm… ít nhiều cũng có chút trưởng thành rồi, ở nhiều phương diện.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Friendliness_002.wav"
     },
     {
       "id": 589,
       "title": "Tâm sự-02",
-      "text": "Ừm……vừa nãy, tớ đang nghĩ về Chỉ huy đó. Hô hô♪ Quan tâm đến người nhà là chuyện đương nhiên mà?",
+      "text": "Ưm... nãy ta đang nghĩ về chuyện của Chỉ Huy. Hô hô♪ Để ý đến người nhà là chuyện đương nhiên phải không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Friendliness_004.wav"
     },
     {
       "id": 590,
       "title": "Tâm sự-03",
-      "text": "Hehe♪ Chỉ huy, cây phong lữ tớ trồng cuối cùng cũng nở hoa rồi! Lần này nhất định không để nó héo nữa!",
+      "text": "Hì hì♪ Chỉ Huy, cây dương tú cầu tôi trồng cuối cùng cũng nở hoa! Lần này không để nó héo úa!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Friendliness_005.wav"
     },
     {
       "id": 592,
       "title": "Tâm sự-04",
-      "text": "Ồ? Xem ra Chỉ huy cần bảo dưỡng sống mũi một chút rồi—— Phụt ha ha ha, giật mình hả? Tớ bắt chước giống chứ♪",
+      "text": "Ồ? Xem ra Chỉ Huy cần bảo trì lại xương sống mũi——Phù ha ha, bị dọa rồi sao? Tôi học giống lắm phải không♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Friendliness_007.wav"
     },
     {
       "id": 594,
       "title": "Tâm sự-05",
-      "text": "Chỉ huy, cảm ơn ngài đã luôn chăm sóc tớ. Vậy lần này là \"nụ hôn tri ân\"—— Ha ha ha, tin thật rồi nhỉ? Ánh mắt Chỉ huy vẫn y như trước kia ghê♪",
+      "text": "Chỉ Huy, cảm ơn ngài chiếu cố lâu nay. Lần này là “nụ hôn cảm kích”——Ha ha ha, ngài tin là thật à? Ánh mắt của Chỉ Huy, giống hệt như xưa nhỉ♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Friendliness_009.wav"
     },
     {
       "id": 598,
       "title": "Tâm sự-06",
-      "text": "Ừm ừm……Chỉ huy, tớ thấy có lẽ ngài rất hợp phong cách punk đó! Có muốn thử không? Tớ biết một tiệm hay lắm, lần sau đi dạo phố cùng đi nhé~?",
+      "text": "Ưm ừm... Chỉ Huy, tôi thấy ngài rất hợp với trang phục phong cách nổi loạn! Có muốn thử không? Tôi biết một cửa hàng khá ổn, lần tới đi dạo phố cùng nhau nhé~?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Friendliness_013.wav"
     },
     {
       "id": 596,
       "title": "Tâm sự-07",
-      "text": "Hehe♪ Bất ngờ xuất hiện chắc chắn sẽ làm Chỉ huy giật mình nhỉ? Tớ muốn xem vẻ mặt kinh ngạc của Chỉ huy quá~ Haaa? Chỉ huy ngài đến từ lúc nào…… sao đột nhiên xuất hiện rồi!",
+      "text": "Hì hì♪ Nếu đột nhiên xuất hiện, sẽ làm Chỉ Huy giật mình! Biểu cảm kinh ngạc của Chỉ Huy, ta rất muốn xem~ Ế ế ế ế ế? Chỉ Huy từ lúc nào... sao đột nhiên xuất hiện thế này!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Friendliness_011.wav"
     },
     {
       "id": 595,
       "title": "Tâm sự-08",
-      "text": "Ớ? Chỉ huy, nhìn bên kia kìa! Nhìn đi!……Chụt♪ Hehe, lần này là thật đó, không ngờ đúng không?",
+      "text": "Ý? Chỉ Huy, mau nhìn đằng kia kìa! Mau!... Chụt♪ Hì hì, lần này là thật đấy, không ngờ phải không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Friendliness_010.wav"
     },
     {
       "id": 600,
       "title": "Vào đội",
-      "text": "Hehe để mọi người đợi lâu rồi, tiếp theo cứ giao cho tớ♪",
+      "text": "Hi hi đợi lâu rồi, tiếp theo cứ giao cho ta ♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -281,103 +281,103 @@
     {
       "id": 352,
       "title": "Ngữ khí-02",
-      "text": "Hây、!",
+      "text": "Hi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Tone_Positive_002.wav"
     },
     {
       "id": 353,
       "title": "Ngữ khí-03",
-      "text": "Ưm hử♪",
+      "text": "Hm-hmm♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Tone_Positive_003.wav"
     },
     {
       "id": 354,
       "title": "Ngữ khí-04",
-      "text": "Tạch tạch tạch♪",
+      "text": "Đát đát đát♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Tone_Positive_004.wav"
     },
     {
       "id": 355,
       "title": "Ngữ khí-05",
-      "text": "Ây da.",
+      "text": "Ái chà.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Tone_Positive_005.wav"
     },
     {
       "id": 356,
       "title": "Ngữ khí-06",
-      "text": "Thong dong♪",
+      "text": "Dễ như trở bàn tay♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Tone_Positive_006.wav"
     },
     {
       "id": 357,
       "title": "Ngữ khí-07",
-      "text": "Đáng sợ ghê♪",
+      "text": "Đáng sợ đáng sợ♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Tone_Positive_007.wav"
     },
     {
       "id": 358,
       "title": "Ngữ khí-08",
-      "text": "Chướng mắt quá.",
+      "text": "Ngứa mắt quá.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Tone_Positive_008.wav"
     },
     {
       "id": 359,
       "title": "Ngữ khí-09",
-      "text": "Biến đi.",
+      "text": "Biến mất đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Tone_Positive_009.wav"
     },
     {
       "id": 360,
       "title": "Ngữ khí-10",
-      "text": "Tiếc thật♪",
+      "text": "Thật đáng tiếc ♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Series_Tone_Positive_010.wav"
     },
     {
       "id": 363,
       "title": "Kỹ năng-01",
-      "text": "Là giọng của Bạch Hiêu đó, ehe♪",
+      "text": "Là tiếng của chim cú trắng, hi hi ♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Skill_001.wav"
     },
     {
       "id": 364,
       "title": "Kỹ năng-02",
-      "text": "Tìm·thấy·cậu rồi♪",
+      "text": "Nhìn-thấy-ngươi-rồi ♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Skill_002.wav"
     },
     {
       "id": 365,
       "title": "Kỹ năng-03",
-      "text": "Nhìn đây♪",
+      "text": "Nhìn đây nè ♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Hit_001.wav"
     },
     {
       "id": 371,
       "title": "Kỹ năng-04",
-      "text": "Ngoan lắm♪",
+      "text": "Thật là một đứa trẻ ngoan♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Passive_SSR_001.wav"
     },
     {
       "id": 370,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Bạch Hiêu, đến lúc ra sân rồi♪",
+      "title": "Kỹ năng chí mạng",
+      "text": "Cú Trắng, đến lúc xuất trận♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 366,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Xin lỗi nha♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Kill_001.wav"
     },
     {
       "id": 367,
       "title": "Kết thúc trận-Thắng",
-      "text": "Hoàn hảo♪ Lần này chị Leva chắc sẽ khen tớ nhỉ? Hehe, tất nhiên phần thưởng của Chỉ huy cũng không thể thiếu♪",
+      "text": "Hoàn hảo♪ Lần này chị Leva chắc sẽ khen ta. Hì hì, đương nhiên phải có phần thưởng của Chỉ Huy nữa♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Win_001.wav"
     },
     {
       "id": 368,
       "title": "Kết thúc trận-Thua",
-      "text": "Hức……xin lỗi, Chỉ huy…… Nhưng có tớ và chị Leva ở đây, mọi chuyện đều giải quyết được, đừng lo nha♪",
+      "text": "Ư... xin lỗi ngài, Chỉ Huy... có tôi và Leva ở đây, mọi chuyện đều có thể giải quyết, đừng lo♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LennaCV/VO_Lenna_Single_Lose_001.wav"
     }
   ]

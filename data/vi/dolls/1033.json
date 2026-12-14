@@ -16,7 +16,7 @@
   "weapon": "Three-Line Rifle M1891",
   "model": "SST-05",
   "ammo_model": "RF",
-  "desc": "T-Doll hay giúp đỡ người khác, nỗ lực cải thiện tâm lý tiêu cực. Không bao giờ trốn tránh là nguyên tắc của cô, lấy lại tinh thần là dốc toàn lực. Trong tâm trí có lẽ vẫn ẩn chứa những ý nghĩ tiêu cực, nhưng nụ cười rạng rỡ và hành động nhiệt tình của cô chắc chắn cũng đã cổ vũ không ít đồng đội.",
+  "desc": "Một Doll yêu thích giúp đỡ người khác và luôn nỗ lực để cải thiện tư duy tiêu cực của bản thân. Phương châm của cô là không bao giờ trốn tránh thử thách — một khi đã có động lực, cô sẽ dốc toàn lực để thực hiện. Dù những suy nghĩ tiêu cực vẫn còn vương lại trong tâm trí của cô, nụ cười rạng rỡ và hành động nhiệt huyết của cô chắc chắn đã truyền cảm hứng cho nhiều đồng đội.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莫辛纳甘pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莫辛纳甘移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 18,
       "name": "Ngự Tuyết Lăng Sương",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莫辛纳甘pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Mosin Nagantpc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莫辛纳甘移动.png"
     }
   ],
@@ -39,26 +39,26 @@
   "skills": [
     {
       "name": "Đánh thường · Giờ Tuần Tra",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595715193.png\"></p>\n</td>\n<td>\n<p>Thời Gian Tuần Tra Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764474988742.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595715193.png\"></p>\n</td>\n<td>\n<p>Thời Gian Tuần Tra Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764474988742.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 9 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Tâm Ngắm Chiến Thắng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595741813.png\"></p>\n</td>\n<td>\n<p>Chuẩn Tinh Quyết Thắng Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764475055987.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Physical, sau khi tấn công gây Dẫn Điện, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3 Tiêu hao Infection: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595741813.png\"></p>\n</td>\n<td>\n<p>Tâm Ngắm Tất Thắng Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764475055987.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 9 ô xung quanh, gây cho nó sát thương vật lý bằng 130% Tấn Công, sau khi tấn công gây Dẫn Điện, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3  Tiêu hao Infection: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Tâm Thế Tích Cực",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595756135.png\"></p>\n</td>\n<td>\n<p>Tâm Thế Tích Cực Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764475117880.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận <span style=\"color: #ff9900\">1 tầng</span> Tích Cực Tác Chiến, và nhận <span style=\"color: #ff9900\">1 lần</span> <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Cứ mỗi <span style=\"color: #ff9900\">3 lần</span> dùng kỹ năng này, bản thân nhận Điện Giật. Không thể dùng lặp lại trong một hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595756135.png\"></p>\n</td>\n<td>\n<p>Tâm Thái Tích Cực Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764475117880.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận 1 tầng Tác Chiến Tích Cực, đồng thời nhận 1 lần Chỉ lệnh thêm. Mỗi khi sử dụng kỹ năng này 3 lần, bản thân nhận Điện Giật. Không thể sử dụng lặp lại trong 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Tuyên Bố Chiến Thắng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595769318.png\"></p>\n</td>\n<td>\n<p>Tuyên Cáo Thắng Lợi Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764475189803.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span>, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Physical. Nếu tạo khắc chế, sau khi tấn công gây Tê liệt lên nó, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 4 Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595769318.png\"></p>\n</td>\n<td>\n<p>Tuyên Bố Chiến Thắng Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764475189803.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 9 ô xung quanh, gây cho nó sát thương vật lý bằng 180% Tấn Công. Nếu tạo được khắc chế, sau khi tấn công gây Tê Liệt lên nó, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4  Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Vui Vẻ Giúp Người",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595789724.png\"></p>\n</td>\n<td>\n<p>Vui Giúp Người Lv.1</p>\n<p>Bị động/Support/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764475243220.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi đồng minh ngoài hiệp tấn công kẻ địch trong tầm bắn của bản thân, nếu mục tiêu đang Sụp Đổ Ổn Định, Mosin Nagant thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định, kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span> mỗi hiệp. Sau khi tấn công chi viện nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, và nhận Thấu Suốt, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595789724.png\"></p>\n</td>\n<td>\n<p>Giúp Người Làm Vui Lv.1</p>\n<p>Bị động/Support/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764475243220.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Ngoài lượt, khi đơn vị đồng minh tấn công đơn vị địch trong tầm bắn của bản thân, nếu mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, Mosin Nagant thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương vật lý bằng 80% Tấn Công và 2 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 2 lần. Sau tấn công hỗ trợ, nhận 2 điểm Infection Index, đồng thời nhận Thấu Thị, kéo dài 2 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Chuẩn Tinh Quyết Thắng Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu tạo được khắc chế, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Physical, sau khi tấn công gây Dẫn Điện, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu tạo được khắc chế, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Tuyên Cáo Thắng Lợi Lv.2</strong></td>\n<td style=\"text-align: center\">Cứ mỗi 1 lần tấn công chi viện, nhận <span style=\"color: #ff9900\">1 tầng</span> Tự Tin Tất Thắng.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span>, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Physical. Nếu tạo khắc chế, sau khi tấn công gây Tê liệt lên nó, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Cứ mỗi 1 lần tấn công chi viện, nhận <span style=\"color: #ff9900\">1 tầng</span> Tự Tin Tất Thắng, duy trì đến lần tung kỹ năng Quyết thắng kế tiếp.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Tuyên Cáo Thắng Lợi Lv.3</strong></td>\n<td style=\"text-align: center\">Cứ mỗi 1 tầng Tự Tin Tất Thắng đang có, sau khi tung kỹ năng Quyết thắng nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span>, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Physical. Nếu tạo khắc chế, sau khi tấn công gây Tê liệt lên nó, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Cứ mỗi 1 lần tấn công chi viện, nhận <span style=\"color: #ff9900\">1 tầng</span> Tự Tin Tất Thắng, duy trì đến lần tung kỹ năng Quyết thắng kế tiếp. Cứ mỗi 1 tầng Tự Tin Tất Thắng đang có, sau khi tung kỹ năng Quyết thắng nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Vui Giúp Người Lv.2</strong></td>\n<td style=\"text-align: center\">Trước khi tấn công chi viện nhận <span style=\"color: #ff9900\">1 tầng</span> Tích Cực Tác Chiến.</td>\n<td style=\"text-align: center\">Khi đồng minh ngoài hiệp tấn công kẻ địch trong tầm bắn của bản thân, nếu mục tiêu đang Sụp Đổ Ổn Định, Mosin Nagant thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định, kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span> mỗi hiệp. Sau khi tấn công chi viện nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, và nhận Thấu Suốt, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Trước khi tấn công chi viện nhận <span style=\"color: #ff9900\">1 tầng</span> Tích Cực Tác Chiến.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Tâm Thế Tích Cực Lv.2</strong></td>\n<td style=\"text-align: center\">Sát thương gây ra trong Tích Cực Tác Chiến tăng thêm <span style=\"color: #ff9900\">10%</span>; Cứ mỗi <span style=\"color: #ff9900\">2 lần</span> dùng kỹ năng này, bản thân nhận Điện Giật.</td>\n<td style=\"text-align: center\">Nhận <span style=\"color: #ff9900\">1 tầng</span> Tích Cực Tác Chiến, và nhận <span style=\"color: #ff9900\">1 lần</span> <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Cứ mỗi <span style=\"color: #ff9900\">2 lần</span> dùng kỹ năng này, bản thân nhận Điện Giật. Không thể dùng lặp lại trong một hiệp.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Vui Giúp Người Lv.3</strong></td>\n<td style=\"text-align: center\">Khi mục tiêu kẻ địch ngoài hiệp bị gây debuff loại Electric, sẽ kích hoạt chi viện tùy cơ, số lần tấn công chi viện tăng <span style=\"color: #ff9900\">1 lần</span>.</td>\n<td style=\"text-align: center\">Khi đồng minh ngoài hiệp tấn công kẻ địch trong tầm bắn của bản thân, nếu mục tiêu đang Sụp Đổ Ổn Định, Mosin Nagant thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định; ngoài hiệp nếu mục tiêu bị gây debuff loại Electric, sẽ kích hoạt chi viện tùy cơ, tấn công chi viện kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span> mỗi hiệp. Sau khi tấn công chi viện nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, và nhận Thấu Suốt, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Trước khi tấn công chi viện nhận <span style=\"color: #ff9900\">1 tầng</span> Tích Cực Tác Chiến.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Tâm Ngắm Tất Thắng Lv.2</td>\n<td style=\"text-align: center\">Nếu tạo ra khắc chế, nhận <span style=\"color:#f26c1c\">1 điểm</span> Chỉ Số Nhiên Liệu.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 9 ô xung quanh, gây cho nó sát thương vật lý bằng 130% Tấn Công, sau khi tấn công gây Dẫn Điện, kéo dài 1 lượt. Nếu tạo được khắc chế, nhận 1 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Tuyên Bố Chiến Thắng Lv.2</td>\n<td style=\"text-align: center\">Mỗi lần thực hiện 1 lần tấn công hỗ trợ, nhận 1 tầng Tự Tin Tất Thắng.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 9 ô xung quanh, gây cho nó sát thương vật lý bằng 180% Tấn Công. Nếu tạo được khắc chế, sau khi tấn công gây Tê Liệt lên nó, kéo dài 1 lượt. Mỗi lần thực hiện 1 lần tấn công hỗ trợ, nhận 1 tầng Tự Tin Tất Thắng, kéo dài đến lần tung kỹ năng tất sát tiếp theo.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Tuyên Bố Chiến Thắng Lv.3</td>\n<td style=\"text-align: center\">Mỗi 1 tầng Tự Tin Tất Thắng sở hữu, sau khi tung kỹ năng tất sát nhận 1 điểm Infection Index.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 9 ô xung quanh, gây cho nó sát thương vật lý bằng 180% Tấn Công. Nếu tạo được khắc chế, sau khi tấn công gây Tê Liệt lên nó, kéo dài 1 lượt. Mỗi lần thực hiện 1 lần tấn công hỗ trợ, nhận 1 tầng Tự Tin Tất Thắng, kéo dài đến lần tung kỹ năng tất sát tiếp theo. Mỗi 1 tầng Tự Tin Tất Thắng sở hữu, sau khi tung kỹ năng tất sát nhận 1 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Giúp Người Làm Vui Lv.2</td>\n<td style=\"text-align: center\">Trước tấn công hỗ trợ, nhận 1 tầng Tác Chiến Tích Cực.</td>\n<td style=\"text-align: center\">Ngoài lượt, khi đơn vị đồng minh tấn công đơn vị địch trong tầm bắn của bản thân, nếu mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, Mosin Nagant thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương vật lý bằng 80% Tấn Công và 2 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 2 lần. Sau tấn công hỗ trợ, nhận 2 điểm Infection Index, đồng thời nhận Thấu Thị, kéo dài 2 lượt. Trước tấn công hỗ trợ, nhận 1 tầng Tác Chiến Tích Cực.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Tâm Thái Tích Cực Lv.2</td>\n<td style=\"text-align: center\">Trong Tác Chiến Tích Cực, mức tăng sát thương gây ra tăng thêm 10%; mỗi khi sử dụng kỹ năng này 2 lần, bản thân nhận Điện Giật.</td>\n<td style=\"text-align: center\">Nhận 1 tầng Tác Chiến Tích Cực, đồng thời nhận 1 lần Chỉ lệnh thêm. Mỗi khi sử dụng kỹ năng này 2 lần, bản thân nhận Điện Giật. Không thể sử dụng lặp lại trong 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Giúp Người Làm Vui Lv.3</td>\n<td style=\"text-align: center\">Ngoài lượt, khi mục tiêu địch bị gây debuff loại Electric, sẽ kích hoạt Hỗ Trợ Ứng Biến, số lần tấn công hỗ trợ tăng 1 lần.</td>\n<td style=\"text-align: center\">Ngoài lượt, khi đơn vị đồng minh tấn công đơn vị địch trong tầm bắn của bản thân, nếu mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, Mosin Nagant thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương vật lý bằng 80% Tấn Công và 2 điểm sát thương Ổn Định, ngoài lượt nếu mục tiêu bị gây debuff loại Electric, sẽ kích hoạt Hỗ Trợ Ứng Biến, tấn công hỗ trợ mỗi lượt kích hoạt tối đa 3 lần. Sau tấn công hỗ trợ, nhận 2 điểm Infection Index, đồng thời nhận Thấu Thị, kéo dài 2 lượt. Trước tấn công hỗ trợ, nhận 1 tầng Tác Chiến Tích Cực.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -66,41 +66,41 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595839007.png\"></td>\n<td>\n<h2>Fixed Key·Tiểu Đội Tuần Tra Trị An</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu mục tiêu có Tê liệt, sát thương ổn định gây cho nó tăng 2 điểm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595839007.png\"></td>\n<td>\n<h2>Fixed Key-Đội Tuần Tra Trị An</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu mục tiêu có Tê Liệt, sát thương Ổn Định gây cho nó tăng 2 điểm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595858330.png\"></td>\n<td>\n<h2>Fixed Key·Biện Pháp Phòng Bị</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Chuẩn Tinh Quyết Thắng, nếu gây sát thương Electric, gây Tê liệt lên nó, duy trì 1 hiệp, không gây hiệu ứng Dẫn Điện nữa.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595858330.png\"></td>\n<td>\n<h2>Fixed Key-Biện Pháp Phòng Thủ Dự Phòng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi sử dụng kỹ năng chủ động Tâm Ngắm Tất Thắng, nếu gây sát thương Electric, thì gây Tê Liệt lên nó, kéo dài 1 lượt, không còn gây hiệu ứng Dẫn Điện.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595873470.png\"></td>\n<td>\n<h2>Fixed Key·Duy Trì Trật Tự</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu mục tiêu có Tê liệt, trước khi tấn công gây 2 debuff lên nó.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595873470.png\"></td>\n<td>\n<h2>Fixed Key-Duy Trì Trật Tự</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu mục tiêu có Tê Liệt, trước khi tấn công gây cho nó 2 hiệu ứng debuff.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595888489.png\"></td>\n<td>\n<h2>Fixed Key·Điều Chỉnh Tâm Thế Tích Cực</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trong kỹ năng chủ động Tâm Thế Tích Cực, khi bản thân có Điện Giật, tấn công bỏ qua 15% giảm sát thương của vật cản.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595888489.png\"></td>\n<td>\n<h2>Fixed Key-Điều Chỉnh Tâm Thế</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trong kỹ năng chủ động Tâm Thái Tích Cực, khi bản thân có Điện Giật, đòn tấn công bỏ qua 15% giảm sát thương từ vật chắn.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595903142.png\"></td>\n<td>\n<h2>Fixed Key·Tập Trung Văn Phòng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi có Thấu Suốt, sát thương ổn định nhận vào giảm 1 điểm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595903142.png\"></td>\n<td>\n<h2>Fixed Key-Tập Trung Làm Việc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi có Thấu Thị, sát thương Ổn Định phải chịu giảm 1 điểm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595919987.png\"></td>\n<td>\n<h2>Fixed Key·Tuần Thị Cơ Động</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu gây Tê liệt cho mục tiêu, sau khi tấn công chủ động nhận 3 ô di chuyển thêm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595919987.png\"></td>\n<td>\n<h2>Fixed Key-Tuần Tra Cơ Động</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu gây Tê Liệt cho mục tiêu, sau tấn công chủ động nhận 3 ô Di Chuyển Thêm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595943580.png\"></td>\n<td>\n<h2>Common Key·Nhìn Thấu Tất Cả</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi có Thấu Suốt, sát thương gây ra tăng 7%.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595943580.png\"></td>\n<td>\n<h2>Khoá Chung-Nhìn Thấu Tất Cả</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi có Thấu Thị, sát thương gây ra tăng 7%.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595961017.png\"></td>\n<td>\n<h2>Expansion Key·Tử Thần Trắng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi đồng minh thử gây Tê liệt lên mục tiêu, Mosin Nagant gây Tia Lửa Điện lên mục tiêu, duy trì 1 hiệp, mỗi hiệp lớn có hiệu lực tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784595961017.png\"></td>\n<td>\n<h2>Expansion Key · Tử Thần Trắng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi đơn vị đồng minh cố gây Tê Liệt lên mục tiêu, Mosin Nagant gây Tia Lửa Điện lên mục tiêu, kéo dài 1 lượt, mỗi hiệp lớn có hiệu lực tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*2 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp; Sát thương của chi viện tấn công tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*3 Sentinel*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*4 Sentinel*9&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Electric gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*6 Sentinel*11&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*7 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*8 Sentinel*18&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch ngoài bán kính 5 ô quanh bản thân tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763992732932.png\"></td>\n<td>\n<h1><strong>Samosek &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10333\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng bắn tỉa/Heavy Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng bắn tỉa hiệu năng cao được cấp cho Mosin Nagant, lấy Mosin-Nagant làm nguyên mẫu, trên nền tảng giữ tính đa dụng đã nâng uy lực lên mức cực hạn. Khi nâng súng lên, Mosin Nagant ngắm kẻ địch, liệu có đang soi xét cả nội tâm của mình?</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Mua sắm thường</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=156&amp;hash_flag=2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community.cdn.sunborngame.com/prod/image/1717038634598.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; T-Doll hay giúp đỡ người khác, nỗ lực cải thiện tâm lý tiêu cực. Không bao giờ trốn tránh là nguyên tắc của cô, lấy lại tinh thần là dốc toàn lực. Trong tâm trí có lẽ vẫn ẩn chứa những ý nghĩ tiêu cực, nhưng nụ cười rạng rỡ và hành động nhiệt tình của cô chắc chắn cũng đã cổ vũ không ít đồng đội.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll yêu thích giúp đỡ người khác và luôn nỗ lực để cải thiện tư duy tiêu cực của bản thân. Phương châm của cô là không bao giờ trốn tránh thử thách — một khi đã có động lực, cô sẽ dốc toàn lực để thực hiện. Dù những suy nghĩ tiêu cực vẫn còn vương lại trong tâm trí của cô, nụ cười rạng rỡ và hành động nhiệt huyết của cô chắc chắn đã truyền cảm hứng cho nhiều đồng đội.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778310793959.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778310793960.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778310848164.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778310848201.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778310848043.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778310848165.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778310848238.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778310855572.png\"></p>"
     },
     {
@@ -136,122 +136,122 @@
   "voices": [
     {
       "id": 862,
-      "title": "Thường ngày-01",
-      "text": "Thương lượng với người ủy thác, viết báo cáo, những việc này đều khó lắm nhỉ! Nhưng nếu là Chỉ huy thì nhất định không vấn đề gì!",
+      "title": "Nhật ký-01",
+      "text": "Đàm phán với người ủy thác, viết báo cáo, mấy việc này khó lắm nhỉ! Nhưng nếu là Chỉ Huy thì chắc chắn làm được!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Daily_002.wav"
     },
     {
       "id": 866,
-      "title": "Thường ngày-02",
-      "text": "Ksenia là một đồng chí tốt đáng tin cậy, tôi nhất định sẽ trông chừng cô ấy, không để cô ấy trượt vào vực thẳm tiền bạc!",
+      "title": "Nhật ký-02",
+      "text": "Ksenia là một đồng chí tốt đáng tin cậy, ta sẽ để ý, không để cô ấy rơi vào vực sâu tiền bạc!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Daily_006.wav"
     },
     {
       "id": 865,
-      "title": "Thường ngày-03",
-      "text": "Biết từ chối là việc tốt, nhưng nếu Papasha lúc nói \"không\" có thể kiên định hơn chút thì càng tốt.",
+      "title": "Nhật ký-03",
+      "text": "Học cách từ chối là chuyện tốt, nhưng nếu lúc Papasha nói “không” có thể kiên định hơn một chút thì càng tốt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Daily_005.wav"
     },
     {
       "id": 870,
-      "title": "Thường ngày-05",
-      "text": "Cái gì mà bộ phận quản lý trị an! Cái gì mà đội trưởng! Cái việc quèn này…… ợ…… tôi không làm nổi nữa, hủy diệt hết đi……ợ……",
+      "title": "Nhật ký-05",
+      "text": "Cái gì mà bộ phận quản lý trật tự, an ninh! Cái gì mà tiểu đội trưởng! Việc này... ực... ta không làm nổi, hủy diệt hết đi... ực...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Daily_010.wav"
     },
     {
       "id": 871,
-      "title": "Nâng cấp-01",
-      "text": "Cùng tiến bộ!",
+      "title": "Thăng cấp-01",
+      "text": "Cùng nhau tiến bộ!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Up_001.wav"
     },
     {
       "id": 872,
-      "title": "Nâng cấp-02",
-      "text": "Cùng cố gắng!",
+      "title": "Thăng cấp-02",
+      "text": "Cùng nhau cố gắng!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Up_002.wav"
     },
     {
       "id": 873,
-      "title": "Nâng cấp-03",
-      "text": "Vẫn chưa đủ……",
+      "title": "Thăng cấp-03",
+      "text": "Vẫn chưa đủ...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Up_003.wav"
     },
     {
       "id": 874,
-      "title": "Nâng cấp-04",
-      "text": "Cần thêm manh mối.",
+      "title": "Thăng cấp-04",
+      "text": "Cần thêm nhiều manh mối.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Up_004.wav"
     },
     {
       "id": 875,
-      "title": "Nâng cấp-05",
-      "text": "Tích lũy tri thức.",
+      "title": "Thăng cấp-05",
+      "text": "Dự trữ kiến thức.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Up_005.wav"
     },
     {
       "id": 879,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium!",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Title_001.wav"
     },
     {
       "id": 880,
       "title": "Đăng nhập",
-      "text": "Đồng chí Chỉ huy, hôm nay cũng phải làm việc nghiêm túc, phấn đấu vươn lên nhé!",
+      "text": "Đồng chí Chỉ Huy, hôm nay cũng phải làm việc nghiêm túc, nỗ lực vươn lên!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Login_001.wav"
     },
     {
       "id": 883,
       "title": "Tâm sự-01",
-      "text": "Báo cáo nộp cấp trên…… sắp xếp công việc ngày mai…… xong! Hửm? Trông tôi có vẻ miễn cưỡng? A ha ha…… chắc chắn là anh nhìn nhầm rồi……",
+      "text": "Báo cáo nộp cấp trên… kế hoạch ngày mai… hoàn thành! Hử? Tôi trông miễn cưỡng lắm sao? Haha… chắc ngài nhìn nhầm rồi…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Friendliness_003.wav"
     },
     {
       "id": 885,
       "title": "Tâm sự-02",
-      "text": "Chắc không phải ảo giác, cần lập kế hoạch, phòng bị sớm…… Hả? Đồng chí Chỉ huy! Anh, anh ở đây từ lúc nào vậy…… Chỗ tôi, chỗ tôi…… mọi việc thuận lợi!",
+      "text": "Chắc không phải là ảo giác, cần lập kế hoạch, đề phòng sớm... Ơ? Chỉ Huy! Ngài đã ở đây từ lúc nào... chỗ tôi, chỗ tôi... mọi chuyện đều thuận lợi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Friendliness_005.wav"
     },
     {
       "id": 887,
       "title": "Tâm sự-03",
-      "text": "Từng có lúc tôi rất để tâm đến \"huyết thống\", nhưng bây giờ…… so với bận tâm quá khứ, quan trọng hơn là sống tốt từng ngày hiện tại!",
+      "text": "Trước kia, ta rất để tâm đến “huyết thống”, bây giờ... sống tốt mỗi ngày ở hiện tại vẫn quan trọng hơn nhiều!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Friendliness_007.wav"
     },
     {
       "id": 888,
       "title": "Tâm sự-04",
-      "text": "Mũ của tôi…… trông có vẻ nóng sao? Ha ha ha, dù Chỉ huy nói vậy, tôi cũng sẽ không bỏ mũ xuống đâu.",
+      "text": "Mũ của ta... trông nóng sao? Ha ha ha, dù Chỉ Huy nói vậy, ta cũng không bỏ mũ xuống đâu.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Friendliness_008.wav"
     },
     {
       "id": 889,
       "title": "Tâm sự-05",
-      "text": "T-Doll mẫu cũ như tôi, anh vẫn sẵn lòng giao nhiệm vụ quan trọng thế này…… cảm ơn Chỉ huy! Tôi sẽ cố gắng!",
+      "text": "Một Doll mẫu cũ kỹ như tôi mà ngài vẫn sẵn lòng giao nhiệm vụ quan trọng... Cảm ơn Chỉ Huy! Tôi sẽ cố gắng!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Friendliness_009.wav"
     },
     {
       "id": 890,
       "title": "Tâm sự-06",
-      "text": "A ha~ Đồng chí Chỉ huy, cùng uống một ly nào! Ôi, với tôi mà còn khách sáo thế! Nào, đưa cốc đây! Rót đầy, rót đầy!",
+      "text": "A ha～ Chỉ Huy, lại đây làm một ly nào! Ái chà, với ta mà khách sáo thế! Nào, đưa ly đây cho ta! Rót đầy vào!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Friendliness_010.wav"
     },
     {
       "id": 891,
       "title": "Tâm sự-07",
-      "text": "Thỉnh thoảng tôi nghĩ…… nếu ai cũng có thể đối xử với T-Doll như anh đối xử với tôi…… ừm…… không được, không thể nghĩ vậy! Anh là người khác biệt.",
+      "text": "Có lúc tôi nghĩ... nếu mỗi người đối xử với Doll đều giống ngài đối xử với tôi... ừm... không thể nghĩ như thế! Ngài là người khác biệt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Friendliness_011.wav"
     },
     {
       "id": 893,
       "title": "Tâm sự-08",
-      "text": "Thay vì để lại nuối tiếc vì những bất ngờ không lường trước, chi bằng nhân lúc này, khi vẫn còn có thể đối mặt nói chuyện với anh, nói cho anh biết, tôi sẽ luôn bảo vệ anh!",
+      "text": "Thay vì nuối tiếc bởi những sự cố không thể dự báo, khi vẫn còn có thể đối mặt nói chuyện, tôi muốn nói cho ngài biết, tôi sẽ luôn bảo vệ ngài!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Friendliness_013.wav"
     },
     {
       "id": 895,
       "title": "Vào đội",
-      "text": "Tôi là đội trưởng T-Doll trị an Mosin Nagant, xin ngài…… ưm? Đây…… chẳng phải đồng chí Chỉ huy sao! Lâu như vậy không gặp, anh đã đi đâu thế?",
+      "text": "Tôi là đội trưởng Doll Trị An Mosin Nagant, mời ngài... Hửm? Đây... chẳng phải là Chỉ Huy sao! Đã lâu không gặp, ngài đã đi đâu vậy?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765947468403.wav"
     }
   ],
@@ -283,7 +283,7 @@
     {
       "id": 533,
       "title": "Ngữ khí-05",
-      "text": "Khoan đã!",
+      "text": "Đợi chút đã!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Tone_Positive_005.wav"
     },
     {
@@ -295,7 +295,7 @@
     {
       "id": 535,
       "title": "Ngữ khí-07",
-      "text": "Từ bỏ chống cự đi!",
+      "text": "Từ bỏ kháng cự đi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Tone_Positive_007.wav"
     },
     {
@@ -307,55 +307,55 @@
     {
       "id": 537,
       "title": "Ngữ khí-09",
-      "text": "Chính là bây giờ!",
+      "text": "Chính là lúc này!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Tone_Positive_009.wav"
     },
     {
       "id": 538,
       "title": "Ngữ khí-10",
-      "text": "Theo kế hoạch.",
+      "text": "Tiến hành theo kế hoạch.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Series_Tone_Positive_010.wav"
     },
     {
       "id": 541,
       "title": "Kỹ năng-01",
-      "text": "Bảo vệ an toàn mọi người!",
+      "text": "Bảo vệ an toàn cho mọi người!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Skill_001.wav"
     },
     {
       "id": 542,
       "title": "Kỹ năng-02",
-      "text": "Không trốn tránh nữa!",
+      "text": "Không còn chạy trốn nữa!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Skill_002.wav"
     },
     {
       "id": 543,
       "title": "Kỹ năng-03",
-      "text": "Ngoan ngoãn chịu trói.",
+      "text": "Khoanh tay chịu trói.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Hit_001.wav"
     },
     {
       "id": 547,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Đừng hòng đắc thủ!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Đừng hòng đạt được!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765947560690.wav"
     },
     {
       "id": 544,
-      "title": "Hạ gục",
-      "text": "Bắt giữ thuận lợi!",
+      "title": "Diệt",
+      "text": "Thuận lợi bắt giữ!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Kill_001.wav"
     },
     {
       "id": 545,
       "title": "Kết thúc trận-Thắng",
-      "text": "Thắng rồi! Các đồng chí, hãy tiếp tục phát huy! Thắng trận tiếp theo!",
+      "text": "Thắng lợi! Các đồng chí, chúng ta tiếp tục nỗ lực! Đánh thắng trận tiếp theo!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Win_001.wav"
     },
     {
       "id": 546,
       "title": "Kết thúc trận-Thua",
-      "text": "Các đồng chí, rút lui trước đã…… vẫn còn cơ hội, đừng bỏ cuộc!",
+      "text": "Các đồng chí, rút lui trước... vẫn còn cơ hội, đừng bỏ cuộc!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/MosinnagantCV/VO_Mosinnagant_Single_Lose_001.wav"
     }
   ]

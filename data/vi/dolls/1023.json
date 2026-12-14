@@ -16,7 +16,7 @@
   "weapon": "KSVK",
   "model": "SSD-62D",
   "ammo_model": "RF",
-  "desc": "T-Doll mất đi bản ghi tâm trí nên nội tâm nhạy cảm, kiên trì tìm lại quá khứ của mình, và cũng dốc hết sức cho lời nhờ vả của người khác. Cách biểu đạt cảm xúc có phần cường điệu và trung nhị, thường khiến người ta khó hiểu, nhưng thực ra cô đang dùng nó để che giấu sự bối rối của mình.",
+  "desc": "Một Doll vô cùng nhạy cảm đã mất đi hồ sơ tâm trí, luôn kiên trì tìm kiếm quá khứ và hết lòng hoàn thành mọi yêu cầu của người khác. Cách cô thể hiện cảm xúc đôi khi có phần thái quá và non nớt, thường khiến người khác bối rối. Thực chất, những hành động ấy chỉ đơn giản là cách để cô che giấu sự lúng túng và bất an của bản thân.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/杜莎妮pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/杜莎妮移动端.png"
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Đánh thường · Rạng Đông",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589896283.png\"></p>\n</td>\n<td>\n<p>Bình Minh Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426698327.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589896283.png\"></p>\n</td>\n<td>\n<p>Bình Minh Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426698327.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Quy Tắc Dũng Giả",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589937110.png\"></p>\n</td>\n<td>\n<p>Quy Tắc Dũng Giả Lv.1</p>\n<p>Chủ động/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426766137.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">110%</span> Tấn công sát thương Physical. Khi kẻ địch có debuff Freeze chết, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Phúc Lành Băng Giá.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589937110.png\"></p>\n</td>\n<td>\n<p>Quy Tắc Dũng Giả Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426766137.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây sát thương Physical bằng 110% Tấn Công lên mục tiêu. Khi đơn vị địch sở hữu debuff loại Freeze tử vong, bản thân nhận 1 tầng Chúc Phúc Băng Giá.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Sự Cho Phép Của Thần Mùa Đông",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589960935.png\"></p>\n</td>\n<td>\n<p>Sự Cho Phép Của Thần Mùa Đông Lv.1</p>\n<p>Chủ động/Debuff/Ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426856382.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">50%</span> Tấn công sát thương Freeze diện rộng lên tất cả mục tiêu kẻ địch trên ô đó và trong <span style=\"color: #ff9900\">bán kính 2 ô</span> quanh nó, đồng thời tạo ô địa hình Sương Giá, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cường hóa kỹ năng, lần thi triển kế tiếp hệ số sát thương tăng lên <span style=\"color: #ff9900\">70%</span>, đồng thời gây Cứng Lạnh lên mục tiêu, duy trì <span style=\"color: #ff9900\">1 hiệp</span>; khi đang ở trạng thái cường hóa không thể kích hoạt cường hóa lần nữa. Khi Infection Index đầy, sau kỹ năng có thể dùng lại kỹ năng chủ động Sự Cho Phép Của Thần Mùa Đông.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2 Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589960935.png\"></p>\n</td>\n<td>\n<p>Sự Cho Phép Của Thần Mùa Đông Lv.1</p>\n<p>Chủ động/Debuff/ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426856382.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong phạm vi 6 ô xung quanh, gây sát thương diện rộng Freeze bằng 50% Tấn Công lên ô đó cùng mọi mục tiêu địch trong phạm vi 2 ô xung quanh ô đó, đồng thời tạo ô địa hình Sương Đông, kéo dài 2 lượt. Cường hóa kỹ năng, lần tiếp theo thi triển kỹ năng này, hệ số sát thương tăng lên 70%, đồng thời áp dụng Đông Cứng lên mục tiêu, kéo dài 1 lượt, khi ở trạng thái cường hóa không thể kích hoạt lại trạng thái cường hóa. Khi Infection Index đầy, sau kỹ năng có thể dùng lại kỹ năng chủ động Sự Cho Phép Của Thần Mùa Đông.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2  Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Sách Điềm Báo",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589980880.png\"></p>\n</td>\n<td>\n<p>Sách Điềm Báo Lv.1</p>\n<p>Quyết thắng/Buff/Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426949248.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây <span style=\"color: #ff9900\">1 tầng</span> Cực Hàn Chúc Đảo lên tất cả đồng minh trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh. Bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, đồng thời nhận Lãnh Địa Cực Hàn, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi có Lãnh Địa Cực Hàn, nếu Infection Index khi kết thúc hành động là 0 thì nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589980880.png\"></p>\n</td>\n<td>\n<p>Sách Điềm Báo Lv.1</p>\n<p>Quyết thắng/Buff/Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426949248.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Áp dụng 1 tầng Cầu Nguyện Cực Hàn lên mọi đơn vị đồng minh trong phạm vi 7 ô xung quanh. Bản thân nhận 2 điểm Infection Index, đồng thời nhận Lĩnh Vực Cực Hàn, kéo dài 2 lượt. Khi sở hữu Lĩnh Vực Cực Hàn, nếu khi kết thúc hành động Infection Index bằng 0, nhận 2 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Bức Họa Được Ban Phúc",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589996177.png\"></p>\n</td>\n<td>\n<p>Bức Họa Được Ban Phúc Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427013635.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương gây ra của toàn thể đồng minh tăng <span style=\"color: #ff9900\">10%</span>, sát thương Freeze gây ra tăng thêm <span style=\"color: #ff9900\">10%</span>. Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index. Khi HP bản thân lớn hơn <span style=\"color: #ff9900\">80%</span>, sát thương ổn định nhận vào giảm <span style=\"color: #ff9900\">1 điểm</span>, đồng thời nhận Thấu Thị; khi có Thấu Thị, tầm bắn của kỹ năng chủ động ngoài kỹ năng Quyết thắng và tấn công chi viện cũng tăng <span style=\"color: #ff9900\">1 ô</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589996177.png\"></p>\n</td>\n<td>\n<p>Bức Tranh Được Chúc Phúc Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427013635.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Toàn thể đơn vị đồng minh gây sát thương tăng 10%, gây sát thương Freeze tăng thêm 10%. Khi kết thúc hành động, nhận 2 điểm Infection Index. Khi máu của bản thân lớn hơn 80%, sát thương Ổn Định phải nhận giảm 1 điểm, đồng thời nhận Thấu Thị, khi sở hữu Thấu Thị, tầm bắn của kỹ năng chủ động ngoài kỹ năng tất sát và đòn tấn công chi viện cũng tăng 1 ô.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Sách Điềm Báo Lv.2</strong></td>\n<td style=\"text-align: center\">Phạm vi hiệu lực tăng <span style=\"color: #ff9900\">2 ô</span>, gây <span style=\"color: #ff9900\">1</span> buff mạnh ngẫu nhiên và Tăng Di Chuyển II lên tất cả đồng minh trong phạm vi, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Hiệu quả tăng sát thương trong Cực Hàn Chúc Đảo tăng thêm <span style=\"color: #ff9900\">10%</span>.</td>\n<td style=\"text-align: center\">Gây <span style=\"color: #ff9900\">1 tầng</span> Cực Hàn Chúc Đảo, Tăng Di Chuyển II và <span style=\"color: #ff9900\">1</span> buff mạnh ngẫu nhiên lên tất cả đồng minh trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, đồng thời nhận Lãnh Địa Cực Hàn, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi có Lãnh Địa Cực Hàn, nếu Infection Index khi kết thúc hành động là <span style=\"color: #ff9900\">0</span> thì nhận thêm <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Bức Họa Được Ban Phúc Lv.2</strong></td>\n<td style=\"text-align: center\">Đòn đánh bỏ qua <span style=\"color: #ff9900\">15%</span> giảm sát thương của vật cản của mục tiêu. Khi bắt đầu hành động, tạo ô địa hình Sương Giá trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi bản thân đứng trên ô địa hình hệ Freeze của phe ta, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Sát thương gây ra của toàn thể đồng minh tăng <span style=\"color: #ff9900\">10%</span>, sát thương Freeze gây ra tăng thêm <span style=\"color: #ff9900\">10%</span>. Đòn đánh bỏ qua <span style=\"color: #ff9900\">15%</span> giảm sát thương của vật cản của mục tiêu. Khi bắt đầu hành động, tạo ô địa hình Sương Giá trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi bản thân đứng trên ô địa hình hệ Freeze của phe ta, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>. Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index. Khi HP bản thân lớn hơn <span style=\"color: #ff9900\">80%</span>, sát thương ổn định nhận vào giảm <span style=\"color: #ff9900\">1 điểm</span>, đồng thời nhận Thấu Thị; khi có Thấu Thị, tầm bắn của kỹ năng chủ động ngoài kỹ năng Quyết thắng và tấn công chi viện cũng tăng <span style=\"color: #ff9900\">1 ô</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Sự Cho Phép Của Thần Mùa Đông Lv.2</strong></td>\n<td style=\"text-align: center\">Phạm vi hiệu lực tăng <span style=\"color: #ff9900\">1 ô</span>. Hệ số sát thương tăng lên <span style=\"color: #ff9900\">70%</span>, hệ số sát thương cường hóa tăng lên <span style=\"color: #ff9900\">90%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">70%</span> Tấn công sát thương Freeze diện rộng lên tất cả mục tiêu kẻ địch trên ô đó và trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh nó, đồng thời tạo ô địa hình Sương Giá, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cường hóa kỹ năng, lần thi triển kế tiếp hệ số sát thương tăng lên <span style=\"color: #ff9900\">90%</span>, đồng thời gây Cứng Lạnh lên mục tiêu, duy trì <span style=\"color: #ff9900\">1 hiệp</span>; khi đang ở trạng thái cường hóa không thể kích hoạt cường hóa lần nữa. Khi Infection Index đầy, sau kỹ năng có thể dùng lại kỹ năng chủ động Sự Cho Phép Của Thần Mùa Đông.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Quy Tắc Dũng Giả Lv.2</strong></td>\n<td style=\"text-align: center\">Số tầng nhận được của Phúc Lành Băng Giá tăng <span style=\"color: #ff9900\">1 tầng</span>, hiệu quả khi chồng đủ <span style=\"color: #ff9900\">4 tầng</span> được nâng cao, sát thương gây ra tăng lên <span style=\"color: #ff9900\">140%</span>, nếu mục tiêu đứng trên ô địa hình hệ Freeze của phe ta, sát thương gây ra tăng lên <span style=\"color: #ff9900\">160%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">110%</span> Tấn công sát thương Physical. Khi kẻ địch có debuff Freeze chết, bản thân nhận <span style=\"color: #ff9900\">2 tầng</span> Phúc Lành Băng Giá.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Sách Điềm Báo Lv.3</strong></td>\n<td style=\"text-align: center\">Xua tan 1 buff của <span style=\"color: #ff9900\">4</span> kẻ địch ngẫu nhiên trong phạm vi. Cực Hàn Chúc Đảo gây ra tăng <span style=\"color: #ff9900\">1 tầng</span>. Khi có Lãnh Địa Cực Hàn, bỏ qua <span style=\"color: #ff9900\">30%</span> phòng thủ của mục tiêu. Số lần tấn công chi viện tăng <span style=\"color: #ff9900\">1 lần</span>.</td>\n<td style=\"text-align: center\">Gây <span style=\"color: #ff9900\">2 tầng</span> Cực Hàn Chúc Đảo, Tăng Di Chuyển II và <span style=\"color: #ff9900\">1</span> buff mạnh ngẫu nhiên lên tất cả đồng minh trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, đồng thời xua tan <span style=\"color: #ff9900\">1</span> buff của <span style=\"color: #ff9900\">4</span> kẻ địch ngẫu nhiên trong phạm vi. Bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, đồng thời nhận Lãnh Địa Cực Hàn, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi có Lãnh Địa Cực Hàn, bỏ qua <span style=\"color: #ff9900\">30%</span> phòng thủ của mục tiêu, nếu Infection Index khi kết thúc hành động là <span style=\"color: #ff9900\">0</span> thì nhận thêm <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Bức Họa Được Ban Phúc Lv.3</strong></td>\n<td style=\"text-align: center\">Hiệu quả tăng sát thương tăng lên <span style=\"color: #ff9900\">20%</span>, sát thương Freeze gây ra tăng lên <span style=\"color: #ff9900\">40%</span>. Sau khi tấn công chủ động, xua tan <span style=\"color: #ff9900\">1</span> buff phòng thủ của mục tiêu; khi đứng trên ô địa hình hệ Freeze của phe ta, gây Dễ Tổn Thương II lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Sát thương gây ra của toàn thể đồng minh tăng <span style=\"color: #ff9900\">20%</span>, sát thương Freeze gây ra tăng thêm <span style=\"color: #ff9900\">40%</span>. Đòn đánh bỏ qua <span style=\"color: #ff9900\">15%</span> giảm sát thương của vật cản của mục tiêu. Khi bắt đầu hành động, tạo ô địa hình Sương Giá trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi bản thân đứng trên ô địa hình hệ Freeze của phe ta, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>. Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index. Khi HP bản thân lớn hơn <span style=\"color: #ff9900\">80%</span>, sát thương ổn định nhận vào giảm <span style=\"color: #ff9900\">1 điểm</span>, đồng thời nhận Thấu Thị; khi có Thấu Thị, tầm bắn của kỹ năng chủ động ngoài kỹ năng Quyết thắng và tấn công chi viện cũng tăng <span style=\"color: #ff9900\">1 ô</span>. Sau khi tấn công chủ động, xua tan <span style=\"color: #ff9900\">1</span> buff phòng thủ của mục tiêu; khi đứng trên ô địa hình hệ Freeze của phe ta, gây Dễ Tổn Thương II lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Sách Điềm Báo Lv.2</td>\n<td style=\"text-align: center\">Phạm vi hiệu lực tăng 2 ô, đồng thời áp dụng 1 buff mạnh ngẫu nhiên và Tăng Di Chuyển II lên mọi đơn vị đồng minh trong phạm vi, kéo dài 2 lượt. Hiệu ứng tăng sát thương trong Cầu Nguyện Cực Hàn tăng 10%.</td>\n<td style=\"text-align: center\">Áp dụng 1 tầng Cầu Nguyện Cực Hàn, Tăng Di Chuyển II và 1 buff mạnh ngẫu nhiên lên mọi đơn vị đồng minh trong phạm vi 9 ô xung quanh, kéo dài 2 lượt. Bản thân nhận 2 điểm Infection Index, đồng thời nhận Lĩnh Vực Cực Hàn, kéo dài 2 lượt. Khi sở hữu Lĩnh Vực Cực Hàn, nếu khi kết thúc hành động Infection Index bằng 0, nhận thêm 2 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Bức Tranh Được Chúc Phúc Lv.2</td>\n<td style=\"text-align: center\">Đòn tấn công bỏ qua 15% giảm sát thương từ vật chắn của mục tiêu. Khi bắt đầu hành động, tạo ô địa hình Sương Đông trong phạm vi 1 ô xung quanh bản thân, kéo dài 2 lượt. Khi bản thân đứng trên ô địa hình loại Freeze của phe ta, sát thương Ổn Định gây ra tăng 1 điểm.</td>\n<td style=\"text-align: center\">Toàn thể đơn vị đồng minh gây sát thương tăng 10%, gây sát thương Freeze tăng thêm 10%. Đòn tấn công bỏ qua 15% giảm sát thương từ vật chắn của mục tiêu. Khi bắt đầu hành động, tạo ô địa hình Sương Đông trong phạm vi 1 ô xung quanh bản thân, kéo dài 2 lượt. Khi bản thân đứng trên ô địa hình loại Freeze của phe ta, sát thương Ổn Định gây ra tăng 1 điểm. Khi kết thúc hành động, nhận 2 điểm Infection Index. Khi máu của bản thân lớn hơn 80%, sát thương Ổn Định phải nhận giảm 1 điểm, đồng thời nhận Thấu Thị, khi sở hữu Thấu Thị, tầm bắn của kỹ năng chủ động ngoài kỹ năng tất sát và đòn tấn công chi viện cũng tăng 1 ô.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Sự Cho Phép Của Thần Mùa Đông Lv.2</td>\n<td style=\"text-align: center\">Phạm vi hiệu lực tăng <span style=\"color:#f26c1c\">1 ô</span>. Hệ số Sát Thương tăng lên <span style=\"color:#f26c1c\">70%</span>, hệ số Sát Thương của kỹ năng cường hóa tăng thành <span style=\"color:#f26c1c\">90%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong phạm vi 6 ô xung quanh, gây sát thương diện rộng Freeze bằng 70% Tấn Công lên ô đó cùng mọi mục tiêu địch trong phạm vi 3 ô xung quanh ô đó, đồng thời tạo ô địa hình Sương Đông, kéo dài 2 lượt. Cường hóa kỹ năng, lần tiếp theo thi triển kỹ năng này, hệ số sát thương tăng lên 90%, đồng thời áp dụng Đông Cứng lên mục tiêu, kéo dài 1 lượt, khi ở trạng thái cường hóa không thể kích hoạt lại trạng thái cường hóa. Khi Infection Index đầy, sau kỹ năng có thể dùng lại kỹ năng chủ động Sự Cho Phép Của Thần Mùa Đông.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Quy Tắc Dũng Giả Lv.2</td>\n<td style=\"text-align: center\">Số tầng Chúc Phúc Băng Giá nhận được tăng 1 tầng, đồng thời hiệu ứng khi cộng dồn đến 4 tầng được nâng cấp, sát thương gây ra tăng lên 140%, nếu mục tiêu đứng trên ô địa hình loại Freeze của phe ta, sát thương gây ra tăng lên 160%.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây sát thương Physical bằng 110% Tấn Công lên mục tiêu. Khi đơn vị địch sở hữu debuff loại Freeze tử vong, bản thân nhận 2 tầng Chúc Phúc Băng Giá.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Sách Điềm Báo Lv.3</td>\n<td style=\"text-align: center\">Xua tan 1 buff của 4 đơn vị địch ngẫu nhiên trong phạm vi. Cầu Nguyện Cực Hàn áp dụng tăng 1 tầng. Khi sở hữu Lĩnh Vực Cực Hàn, bỏ qua 30% Phòng Thủ của mục tiêu. Số lần tấn công chi viện tăng 1 lần.</td>\n<td style=\"text-align: center\">Áp dụng 2 tầng Cầu Nguyện Cực Hàn, Tăng Di Chuyển II và 1 buff mạnh ngẫu nhiên lên mọi đơn vị đồng minh trong phạm vi 9 ô xung quanh, kéo dài 2 lượt, đồng thời xua tan 1 buff của 4 đơn vị địch ngẫu nhiên trong phạm vi. Bản thân nhận 2 điểm Infection Index, đồng thời nhận Lĩnh Vực Cực Hàn, kéo dài 2 lượt. Khi sở hữu Lĩnh Vực Cực Hàn, bỏ qua 30% Phòng Thủ của mục tiêu, nếu khi kết thúc hành động Infection Index bằng 0, nhận thêm 2 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Bức Tranh Được Chúc Phúc Lv.3</td>\n<td style=\"text-align: center\">Tăng sát thương tăng lên 20%, tăng sát thương Freeze gây ra tăng lên 40%. Sau đòn tấn công chủ động, xua tan 1 buff loại phòng thủ của mục tiêu, khi đứng trên ô địa hình loại Freeze của phe ta, áp dụng Dễ Tổn Thương II lên mục tiêu, kéo dài 2 lượt.</td>\n<td style=\"text-align: center\">Toàn thể đơn vị đồng minh gây sát thương tăng 20%, gây sát thương Freeze tăng thêm 40%. Đòn tấn công bỏ qua 15% giảm sát thương từ vật chắn của mục tiêu. Khi bắt đầu hành động, tạo ô địa hình Sương Đông trong phạm vi 1 ô xung quanh bản thân, kéo dài 2 lượt. Khi bản thân đứng trên ô địa hình loại Freeze của phe ta, sát thương Ổn Định gây ra tăng 1 điểm. Khi kết thúc hành động, nhận 2 điểm Infection Index. Khi máu của bản thân lớn hơn 80%, sát thương Ổn Định phải nhận giảm 1 điểm, đồng thời nhận Thấu Thị, khi sở hữu Thấu Thị, tầm bắn của kỹ năng chủ động ngoài kỹ năng tất sát và đòn tấn công chi viện cũng tăng 1 ô. Sau đòn tấn công chủ động, xua tan 1 buff loại phòng thủ của mục tiêu, khi đứng trên ô địa hình loại Freeze của phe ta, áp dụng Dễ Tổn Thương II lên mục tiêu, kéo dài 2 lượt.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590035315.png\"></td>\n<td>\n<h2>Fixed Key·Cây Súng Chúc Phúc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Mỗi tầng Phúc Lành Băng Giá tràn ra sẽ tăng 5% tỉ lệ chí mạng của kỹ năng chủ động Quy Tắc Dũng Giả, tăng tối đa 30%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590035315.png\"></td>\n<td>\n<h2>Fixed Key-Súng Chúc Phúc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Mỗi tầng Chúc Phúc Băng Giá tràn ra sẽ tăng 5% Tỷ lệ Bạo Kích của kỹ năng chủ động Quy Tắc Dũng Giả, tối đa tăng 30%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
@@ -78,33 +78,33 @@
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590062777.png\"></td>\n<td>\n<h2>Fixed Key·Chi Viện Ma Pháp</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kỹ năng chủ động tạo ô địa hình hệ Freeze, nếu trong phạm vi đã có ô địa hình hệ Freeze thì kích hoạt phản ứng ô địa hình, xóa ô dưới chân mục tiêu kẻ địch và xua tan 1 buff. Mỗi khi xóa 1 ô địa hình, nhận 1 tầng Phúc Lành Băng Giá, nhận tối đa 3 tầng.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590062777.png\"></td>\n<td>\n<h2>Fixed Key-Viện Hộ Ma Pháp</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kỹ năng chủ động tạo ô địa hình loại Freeze, nếu trong phạm vi đã có ô địa hình loại Freeze, kích hoạt phản ứng ô địa hình, loại bỏ ô địa hình dưới chân mục tiêu địch và xua tan 1 buff. Mỗi 1 ô địa hình loại bỏ khiến bản thân nhận 1 tầng Chúc Phúc Băng Giá, tối đa nhận 3 tầng.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590081023.png\"></td>\n<td>\n<h2>Fixed Key·Trọng Kiếm Dũng Khí</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Sự Cho Phép Của Thần Mùa Đông, sau kỹ năng nếu khiến mục tiêu Sụp Đổ Ổn Định thì gây Giảm Phòng Thủ II lên nó, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590081023.png\"></td>\n<td>\n<h2>Fixed Key-Kiếm Dũng Khí</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Sự Cho Phép Của Thần Mùa Đông, sau kỹ năng nếu gây Sụp Đổ Ổn Định cho mục tiêu, áp dụng Giảm Phòng Thủ II lên mục tiêu, kéo dài 2 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590095443.png\"></td>\n<td>\n<h2>Fixed Key·Trái Tim Hiền Giả</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi có Lãnh Địa Cực Hàn, miễn nhiễm debuff di chuyển.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590095443.png\"></td>\n<td>\n<h2>Fixed Key-Trái Tim Hiền Giả</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi sở hữu Lĩnh Vực Cực Hàn, miễn nhiễm debuff loại di chuyển.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590109111.png\"></td>\n<td>\n<h2>Fixed Key·Ánh Sáng Thần Thánh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu hiệp, nếu đứng trên ô địa hình hệ Freeze của phe ta, xua tan 2 debuff của bản thân.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590122301.png\"></td>\n<td>\n<h2>Common Key·Cảm Hóa Nghệ Thuật</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764405202464.png\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Với mục tiêu có Điểm hành động nhỏ hơn hoặc bằng bản thân hoặc không thể di chuyển, sát thương dị vị gây ra tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590138588.png\"></td>\n<td>\n<h2>Expansion Key·Khúc Ca Mùa Đông Của Dũng Giả</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi đồng minh gây sát thương Freeze, nhận 1 tầng Phúc Lành Băng Giá, đồng thời khiến sát thương Freeze của toàn thể đồng minh tăng 5%, tăng tối đa 15%. Sát thương tấn công đơn mục tiêu của bản thân chuyển thành sát thương Freeze và bỏ qua 30% phòng thủ mục tiêu, đồng thời sát thương Freeze lên kẻ địch tăng 30%. Khi bắt đầu chiến đấu, khiến 2 T-Doll đồng minh (không gồm bản thân) có Tấn công ban đầu cao nhất gây sát thương tăng 10%, sát thương Freeze gây ra tăng 10%.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784590138588.png\"></td>\n<td>\n<h2>Expansion Key · Khúc Ca Mùa Đông Dũng Sĩ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi đơn vị đồng minh gây sát thương Freeze, nhận 1 tầng Chúc Phúc Băng Giá, đồng thời khiến toàn thể đơn vị đồng minh gây sát thương Freeze tăng 5%, tối đa tăng 15%. Sát thương do đòn tấn công đơn mục tiêu của bản thân gây ra chuyển thành sát thương Freeze và bỏ qua 30% Phòng Thủ của mục tiêu, đồng thời sát thương Freeze gây lên mục tiêu địch tăng 30%. Khi bắt đầu chiến đấu, khiến 2 T-Doll đồng minh có Tấn Công ban đầu cao nhất (không bao gồm bản thân) gây sát thương tăng 10%, gây sát thương Freeze tăng 10%.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Support*5 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Mỗi khi bản thân gây 1 lần sát thương Freeze, sát thương Freeze của tất cả đồng minh tăng 1%, tăng tối đa 3%. Không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Support*7 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Support*8 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Freeze gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Support*11 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Support*15 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Support*18 Sentinel*6&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi bắt đầu chiến đấu, 2 đồng minh có Tấn công ban đầu cao nhất nhận Tấn công tăng 3%, không cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763990304417.png\"></td>\n<td>\n<h1><strong>Trường Ca Truyền Tụng &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10233\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng bắn tỉa/Heavy Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng bắn tỉa hiệu năng cao được cấp cho Dushevnaya, lấy Kovrov làm nguyên mẫu, giảm độ giật mà không mất sức mạnh. \"Nó đang thì thầm với tôi điều gì đó, có lẽ là bài thơ anh hùng vẫn tỏa sáng sau ngàn năm. \" Trên đây là đánh giá của người dùng Dushevnaya.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=15680&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1722243695432.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=13015&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1721274585219.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=12958&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1721202530350.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=13537&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1727349720122.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p> &nbsp; T-Doll mất đi bản ghi tâm trí nên nội tâm nhạy cảm, kiên trì tìm lại quá khứ của mình, và cũng dốc hết sức cho lời nhờ vả của người khác. Cách biểu đạt cảm xúc có phần cường điệu và trung nhị, thường khiến người ta khó hiểu, nhưng thực ra cô đang dùng nó để che giấu sự bối rối của mình.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll vô cùng nhạy cảm đã mất đi hồ sơ tâm trí, luôn kiên trì tìm kiếm quá khứ và hết lòng hoàn thành mọi yêu cầu của người khác. Cách cô thể hiện cảm xúc đôi khi có phần thái quá và non nớt, thường khiến người khác bối rối. Thực chất, những hành động ấy chỉ đơn giản là cách để cô che giấu sự lúng túng và bất an của bản thân.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -125,7 +125,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778294335423.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294335428.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778294369847.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294369848.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294383947.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294369975.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294369974.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294369973.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778294390955.png\"></p>"
     },
     {
@@ -140,128 +140,128 @@
   "voices": [
     {
       "id": 255,
-      "title": "Thường ngày-01",
-      "text": "Điềm báo từ bầu khí quyển……ừm, ngày ấm áp và sáng sủa, hợp để nhàn rỗi.",
+      "title": "Nhật ký-01",
+      "text": "Điềm báo từ khí quyển... Ừm, một ngày ấm áp và tươi sáng, thích hợp không làm gì.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961072029.wav"
     },
     {
       "id": 257,
-      "title": "Thường ngày-02",
-      "text": "Tiếng động cơ trầm thấp, bánh xe lăn bánh hướng về miền vô định…… Chỉ huy! Tôi、tôi đang cảnh giới!",
+      "title": "Nhật ký-02",
+      "text": "Tiếng động cơ gầm nhẹ, những bánh xe lăn bánh hướng về phía vô định... Chỉ Huy! Ta, ta đang cảnh giác!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961090083.wav"
     },
     {
       "id": 262,
-      "title": "Thường ngày-03",
-      "text": "……A, Chỉ huy, tôi đang sáng tác tranh dưới sự triệu gọi của nghệ thuật. Cái này? Vẽ sinh linh khổ sở lang thang trên vùng đất rộng lớn quạnh hiu.",
+      "title": "Nhật ký-03",
+      "text": "...À, Chỉ Huy, ta đang sáng tạo hội họa theo cảm hứng nghệ thuật. Cái này? Vẽ những sinh linh đau khổ trên vùng đất rộng lớn hiu quạnh.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961149519.wav"
     },
     {
       "id": 259,
-      "title": "Thường ngày-04",
-      "text": "……Hả? Tôi không có đờ người, tôi đang suy nghĩ. Ừm, suy nghĩ về tương lai của thế giới này và phương hướng của con đường vận mệnh.",
+      "title": "Nhật ký-04",
+      "text": "...Hả? Ta không có thẫn thờ, ta đang suy nghĩ. Ừm, suy nghĩ về tương lai của thế giới và hướng đi của con đường vận mệnh.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961171019.wav"
     },
     {
       "id": 264,
-      "title": "Thường ngày-05",
-      "text": "Quần áo của tôi? Chỉ là vẽ thêm trang sức hợp với nhân vật anh hùng…… Nếu kỳ quặc, thay bằng một bộ giáp giản dị cũng nằm trong các lựa chọn khả thi.",
+      "title": "Nhật ký-05",
+      "text": "Quần áo của ta? Chỉ là trang trí cho hợp với nhân vật anh hùng... Nếu thấy kỳ lạ, ta có thể đổi sang loại phòng cụ giản dị hơn.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961198996.wav"
     },
     {
       "id": 265,
-      "title": "Nâng cấp-01",
-      "text": "Không cần mong đợi.",
+      "title": "Thăng cấp-01",
+      "text": "Không cần mong chờ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961280175.wav"
     },
     {
       "id": 268,
-      "title": "Nâng cấp-02",
-      "text": "Không được lạc lối.",
+      "title": "Thăng cấp-02",
+      "text": "Không được mất phương hướng.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961303117.wav"
     },
     {
       "id": 269,
-      "title": "Nâng cấp-03",
-      "text": "Phán quyết của vận mệnh……",
+      "title": "Thăng cấp-03",
+      "text": "Sự phán quyết của vận mệnh...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961323952.wav"
     },
     {
       "id": 271,
-      "title": "Nâng cấp-04",
-      "text": "Sức mạnh sôi trào……",
+      "title": "Thăng cấp-04",
+      "text": "Sức mạnh sôi sục...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961348277.wav"
     },
     {
       "id": 272,
-      "title": "Nâng cấp-05",
-      "text": "Lắng nghe sự tĩnh lặng.",
+      "title": "Thăng cấp-05",
+      "text": "Lắng nghe yên tĩnh.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961361588.wav"
     },
     {
       "id": 273,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961377493.wav"
     },
     {
       "id": 274,
       "title": "Đăng nhập",
-      "text": "Việc cần làm hôm nay đã được viết trong sách vận mệnh.",
+      "text": "Những việc cần làm hôm nay, đã được viết trên cuốn sách vận mệnh.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961391808.wav"
     },
     {
       "id": 276,
       "title": "Tâm sự-01",
-      "text": "Ồ, Chỉ huy, ngài đến đúng lúc, giúp tôi một tay được không? Giúp tôi giành lại tuổi thọ của linh kiện thân thể gốc từ tay yêu linh mang đến tai ương.",
+      "text": "Ồ, Chỉ Huy đến đúng lúc lắm, có thể giúp tôi không? Giúp tôi giành lại tuổi thọ của linh kiện cơ thể từ tay những yêu linh mang lại vận rủi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961426324.wav"
     },
     {
       "id": 279,
       "title": "Tâm sự-02",
-      "text": "Hà…… Không có gì, chỉ là mô-đun tâm trí hơi quá nhiệt…… Không cần lo, mức nhiệt này chưa đủ làm tan chảy lớp vỏ lạnh lẽo của T-Doll……",
+      "text": "Hà... không sao, mô-đun tâm trí hơi quá nhiệt... đừng lo, độ nóng này không đủ để làm tan chảy lớp vỏ bọc băng giá của Doll...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961450033.wav"
     },
     {
       "id": 281,
       "title": "Tâm sự-03",
-      "text": "Không ngờ trong vùng ô nhiễm cũng thấy được phong cảnh như tranh sơn dầu, có điều rốt cuộc nó cũng sẽ bị thời gian mài thành trống không.",
+      "text": "Không ngờ ở Vùng Ô Nhiễm cũng có thể nhìn thấy phong cảnh đẹp như tranh, nhưng cuối cùng nó cũng sẽ bị thời gian mài mòn thành hư vô.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961476321.wav"
     },
     {
       "id": 282,
       "title": "Tâm sự-04",
-      "text": "Một mình băng qua bóng tối, định sẵn là nỗi đau và cô độc của lữ khách, Chỉ huy nếu có phiền muộn, xin hãy tâm sự với tôi.",
+      "text": "Hành trình độc hành xuyên qua bóng tối đã định sẵn đau khổ và cô độc, Chỉ Huy nếu có phiền muộn, hãy tâm sự với ta.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961497023.wav"
     },
     {
       "id": 283,
       "title": "Tâm sự-05",
-      "text": "Nếu không thể tìm lại quá khứ, thì cùng ngài dệt nên bức tranh vận mệnh tương lai, tôi đã quyết định như vậy, Chỉ huy.",
+      "text": "Nếu không thể tìm lại quá khứ, tôi cùng ngài dệt nên tấm bản đồ vận mệnh của tương lai, tôi quyết định như vậy, Chỉ Huy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961520717.wav"
     },
     {
       "id": 285,
       "title": "Tâm sự-06",
-      "text": "Chỉ huy được vận mệnh chọn, câu chuyện của ngài sẽ được viết thế nào? Tôi……tôi rất mong đợi, tôi có thể ở bên ngài chứng kiến không?",
+      "text": "Chỉ Huy được vận mệnh lựa chọn, câu chuyện của ngài viết tiếp thế nào? Tôi... mong chờ, tôi có thể ở bên cạnh ngài để chứng kiến không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961547633.wav"
     },
     {
       "id": 286,
       "title": "Tâm sự-07",
-      "text": "Bản thân âm tiết không có ý nghĩa, là người phát ra những âm tiết ấy mới ban cho nó ý nghĩa…… Nghe không hiểu cũng không sao, lời của Chỉ huy rất quan trọng với tôi, hiểu điều đó là đủ rồi.",
+      "text": "Bản thân các âm tiết không có ý nghĩa, người phát ra âm tiết đã ban ý nghĩa cho nó... không hiểu cũng không sao, lời của Chỉ Huy đối với ta rất quan trọng, hiểu được điều này là đủ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961571632.wav"
     },
     {
       "id": 287,
       "title": "Tâm sự-08",
-      "text": "Chỉ huy, có thể cho tôi vài mảnh thời gian lưu giữ bí mật thời Griffin không? Trong khoảng thời gian bị đánh cắp ấy, tôi cũng ở bên cạnh ngài như bây giờ sao?",
+      "text": "Chỉ Huy, có thể cho tôi một vài mảnh ghép thời gian chứa đựng những bí mật thời kỳ Griffin không? Trong quãng thời gian bị đánh cắp đó, tôi cũng ở bên cạnh ngài như này sao?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961590182.wav"
     },
     {
       "id": 289,
       "title": "Vào đội",
-      "text": "Thấy chưa? Ánh lửa đang bùng lên từ bóng tối, còn tôi, đứng ngay tại đây.",
+      "text": "Thấy chưa? Ánh lửa bùng lên từ bóng tối, và ta, đứng sừng sững tại đây.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961614698.wav"
     }
   ],
@@ -275,13 +275,13 @@
     {
       "id": 158,
       "title": "Ngữ khí-02",
-      "text": "Hây!",
+      "text": "Này!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961681174.wav"
     },
     {
       "id": 159,
       "title": "Ngữ khí-03",
-      "text": "Trúng.",
+      "text": "Trúng mục tiêu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961701328.wav"
     },
     {
@@ -299,19 +299,19 @@
     {
       "id": 162,
       "title": "Ngữ khí-06",
-      "text": "Thử cái này xem!",
+      "text": "Thử cái này!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961760685.wav"
     },
     {
       "id": 163,
       "title": "Ngữ khí-07",
-      "text": "Đừng hòng chạy trốn!",
+      "text": "Đừng hòng chạy!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961778624.wav"
     },
     {
       "id": 164,
       "title": "Ngữ khí-08",
-      "text": "Viên đạn của vận mệnh……",
+      "text": "Viên đạn vận mệnh...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961795111.wav"
     },
     {
@@ -323,13 +323,13 @@
     {
       "id": 166,
       "title": "Ngữ khí-10",
-      "text": "Vẫn chưa bỏ cuộc sao?",
+      "text": "Vẫn chưa bỏ cuộc ư?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961822437.wav"
     },
     {
       "id": 169,
       "title": "Kỹ năng-01",
-      "text": "Là lời hiệu triệu chiến thắng!",
+      "text": "Là tiếng gọi của thắng lợi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961833785.wav"
     },
     {
@@ -341,7 +341,7 @@
     {
       "id": 171,
       "title": "Kỹ năng-03",
-      "text": "Hãy chấp nhận vận mệnh!",
+      "text": "Hãy chấp nhận vận mệnh đi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961857063.wav"
     },
     {
@@ -352,26 +352,26 @@
     },
     {
       "id": 175,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Đây là……sức nặng của quyết tâm!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Đây là... sức mạnh của ý chí!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961902554.wav"
     },
     {
       "id": 172,
-      "title": "Hạ gục",
-      "text": "Tương lai định sẵn.",
+      "title": "Diệt",
+      "text": "Tương lai đã định.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961921943.wav"
     },
     {
       "id": 173,
       "title": "Kết thúc trận-Thắng",
-      "text": "Chỉ là một chiến thắng bình thường, nhưng làm cái cớ để dừng lại nghỉ ngơi một chút, cũng không tồi nhỉ?",
+      "text": "Chỉ là một chiến thắng bình thường, nhưng lấy làm cái cớ để dừng lại nghỉ ngơi thì cũng tốt nhỉ?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961933125.wav"
     },
     {
       "id": 174,
       "title": "Kết thúc trận-Thua",
-      "text": "Kẻ trống rỗng, quả nhiên không thể gánh vác kỳ vọng của mọi người……",
+      "text": "Kẻ trống rỗng, quả không thể gánh vác kỳ vọng của mọi người...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961947010.wav"
     }
   ]

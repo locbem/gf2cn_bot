@@ -12,11 +12,11 @@
   "rarity": "T-Doll Elite",
   "role": "Sentinel",
   "attr": "Burn",
-  "team": "Zucchero Café",
+  "team": "Quán Cà Phê Zucchero",
   "weapon": "Robinson XCR",
   "model": "SSD-62D",
   "ammo_model": "AR",
-  "desc": "T-Doll mang khí chất \"tiểu ác ma\", sau nụ cười ngọt ngào là những toan tính đáng yêu. Thứ cô muốn không chỉ là sân khấu, mà còn là tình yêu không bao giờ cạn của các vị khách nhé♥",
+  "desc": "Một Doll nghịch ngợm, tinh quái, ẩn sau nụ cười ngọt ngào là sự lém lỉnh đáng yêu. Không chỉ ánh đèn sân khấu, cô còn khao khát cả sự ngưỡng mộ vô bờ bến từ những khách hàng. ♥",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/夏克里pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/夏克里移动端.png"
@@ -45,26 +45,26 @@
   "skills": [
     {
       "name": "Đánh thường · Bắn Trái Tim",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560458622.png\"></p>\n</td>\n<td>\n<p>Phóng Trái Tim Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764497067315.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560458622.png\"></p>\n</td>\n<td>\n<p>Phóng Trái Tim Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764497067315.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Âm Lãng Bỏng Rát",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560497769.png\"></p>\n</td>\n<td>\n<p>Sóng Âm Nóng Bỏng Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764497122275.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #00ccff\">Overflow Fire</span> duy trì <span style=\"color: #ff9900\">1 hiệp</span>; và gây <span style=\"color: #ff9900\">140%</span> Tấn công sát thương Burn. Nếu bản thân có Tụ Tiêu, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560497769.png\"></p>\n</td>\n<td>\n<p>Sóng Âm Nóng Bỏng Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764497122275.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, áp dụng Overflow Fire lên mục tiêu, kéo dài 1 lượt; đồng thời gây sát thương Burn bằng 140% Tấn Công. Nếu bản thân sở hữu Tập Trung, sát thương Ổn Định gây ra tăng 1 điểm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Lên Tông Hoàn Hảo",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560514805.png\"></p>\n</td>\n<td>\n<p>Lên Tông Hoàn Hảo Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Buff/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764497177439.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical, và nhận Tụ Tiêu. Nếu mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span>, trước khi tấn công gây <span style=\"color: #ff9900\">2 tầng</span> Vật Dễ Cháy lên nó, loại sát thương đổi thành sát thương Burn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560514805.png\"></p>\n</td>\n<td>\n<p>Lên Giọng Hoàn Hảo Lv.1</p>\n<p>Chủ động / Chuẩn xác / Buff / Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764497177439.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây sát thương Physical bằng 150% Tấn Công lên mục tiêu, đồng thời nhận Tập Trung. Nếu mục tiêu sở hữu Overflow Fire, trước khi tấn công áp dụng 2 tầng Vật Dễ Cháy lên mục tiêu, loại sát thương gây ra chuyển thành sát thương Burn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Khoảnh Khắc Tỏa Sáng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560531560.png\"></p>\n</td>\n<td>\n<p>Khoảnh Khắc Tỏa Sáng Lv.1</p>\n<p>Quyết thắng/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764497242984.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận <span style=\"color: #ff9900\">1 tầng</span> Tụ Tiêu, và nhận <span style=\"color: #ff9900\">1 lần</span> <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560531560.png\"></p>\n</td>\n<td>\n<p>Khoảnh Khắc Tỏa Sáng Lv.1</p>\n<p>Quyết thắng/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764497242984.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận 1 tầng Tập Trung, đồng thời nhận 1 lần Chỉ lệnh thêm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Chỉnh Trang Điểm",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560546274.png\"></p>\n</td>\n<td>\n<p>Dặm Lại Lớp Trang Điểm Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764497295052.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu hành động, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index; Khi kẻ địch bị gây <span style=\"color: #00ccff\">Overflow Fire</span>, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Tỉ lệ chí mạng lên mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span> tăng <span style=\"color: #ff9900\">20%</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Sóng Âm Nóng Bỏng Lv.2</strong></td>\n<td style=\"text-align: center\">Thời gian <span style=\"color: #00ccff\">Overflow Fire</span> tăng <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong bán kính 8 ô, gây <span style=\"color: #00ccff\">Overflow Fire</span> duy trì <span style=\"color: #ff9900\">2 hiệp</span>; và gây <span style=\"color: #ff9900\">140%</span> Tấn công sát thương Burn. Nếu bản thân có Tụ Tiêu, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 2</strong></td>\n<td><strong>Khoảnh Khắc Tỏa Sáng Lv.2</strong></td>\n<td>Gây Tăng sát thương I lên bản thân duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td>Nhận <span style=\"color: #ff9900\">1 tầng</span> Tụ Tiêu; Tăng sát thương I duy trì <span style=\"color: #ff9900\">1 hiệp</span>. và nhận <span style=\"color: #00ccff\">1 lần</span> Thêm chỉ lệnh.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Lên Tông Hoàn Hảo Lv.2</strong></td>\n<td>Nếu hạ gục mục tiêu, nhận thêm <span style=\"color: #ff9900\">1 tầng</span> Tụ Tiêu.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong bán kính 8 ô, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical, và nhận Tụ Tiêu. Nếu mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span>, trước khi tấn công gây <span style=\"color: #ff9900\">2 tầng</span> Vật Dễ Cháy lên nó, loại sát thương đổi thành sát thương Burn. Nếu hạ gục mục tiêu, nhận thêm <span style=\"color: #ff9900\">1 tầng</span> Tụ Tiêu.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 4</strong></td>\n<td><strong>Dặm Lại Lớp Trang Điểm Lv.2</strong></td>\n<td>Mức tăng tỉ lệ chí mạng lên mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span> tăng thêm <span style=\"color: #ff9900\">10%</span>. Cứ mỗi buff đang có, sát thương chí mạng tăng <span style=\"color: #ff9900\">3%</span>, tối đa <span style=\"color: #ff9900\">15%</span>.</td>\n<td>Khi bắt đầu hành động, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index; Khi kẻ địch bị gây <span style=\"color: #00ccff\">Overflow Fire</span>, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Tỉ lệ chí mạng lên mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span> tăng <span style=\"color: #ff9900\">30%</span>. Cứ mỗi buff đang có, sát thương chí mạng tăng <span style=\"color: #ff9900\">3%</span>, tối đa <span style=\"color: #ff9900\">15%</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Khoảnh Khắc Tỏa Sáng Lv.3</strong></td>\n<td>Hiệu quả Tụ Tiêu được nâng cao, mức tăng sát thương gây ra tăng thêm <span style=\"color: #ff9900\">5%</span>.</td>\n<td>Nhận <span style=\"color: #ff9900\">1 tầng</span> Tụ Tiêu; Tăng sát thương I duy trì <span style=\"color: #ff9900\">1 hiệp</span>. và nhận <span style=\"color: #ff9900\">1 lần</span> <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Dặm Lại Lớp Trang Điểm Lv.3</strong></td>\n<td>Khi bắt đầu hành động, nhận <span style=\"color: #ff9900\">1 tầng</span> Tụ Tiêu.</td>\n<td>Khi bắt đầu hành động, nhận <span style=\"color: #ff9900\">1 tầng</span> Tụ Tiêu và <span style=\"color: #ff9900\">1 điểm</span> Infection Index; Khi kẻ địch bị gây <span style=\"color: #00ccff\">Overflow Fire</span>, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Tỉ lệ chí mạng lên mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span> tăng <span style=\"color: #ff9900\">30%</span>. Cứ mỗi buff đang có, sát thương chí mạng tăng <span style=\"color: #ff9900\">3%</span>, tối đa <span style=\"color: #ff9900\">15%</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Sóng Âm Nóng Bỏng Lv.2</td>\n<td style=\"text-align: center\">Thời gian kéo dài của Overflow Fire tăng 1 lượt.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, áp dụng Overflow Fire lên mục tiêu, kéo dài 2 lượt; đồng thời gây sát thương Burn bằng 140% Tấn Công. Nếu bản thân sở hữu Tập Trung, sát thương Ổn Định gây ra tăng 1 điểm.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-2</td>\n<td>Khoảnh Khắc Tỏa Sáng Lv.2</td>\n<td>Áp dụng Tăng Sát Thương I lên bản thân, kéo dài 1 lượt.</td>\n<td>Nhận 1 tầng Hội Tụ; Tăng Sát Thương I, kéo dài 1 lượt. Đồng thời nhận 1 lần Chỉ lệnh thêm.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Lên Giọng Hoàn Hảo Lv.2</td>\n<td>Nếu hạ gục được mục tiêu, nhận thêm 1 tầng Tập Trung.</td>\n<td>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây sát thương Physical bằng 150% Tấn Công lên mục tiêu, đồng thời nhận Tập Trung. Nếu mục tiêu sở hữu Overflow Fire, trước khi tấn công áp dụng 2 tầng Vật Dễ Cháy lên mục tiêu, loại sát thương gây ra chuyển thành sát thương Burn. Nếu hạ gục được mục tiêu, nhận thêm 1 tầng Tập Trung.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-4</td>\n<td>Chỉnh Trang Điểm Lv.2</td>\n<td>Đối với mục tiêu sở hữu Overflow Fire, Tỷ lệ Bạo Kích tăng thêm 10%. Mỗi buff sở hữu khiến Sát Thương Bạo Kích tăng 3%, tối đa 15%.</td>\n<td>Khi bắt đầu hành động, nhận 1 điểm Infection Index; khi mục tiêu địch bị áp dụng Overflow Fire, nhận 1 điểm Infection Index. Đối với mục tiêu sở hữu Overflow Fire, Tỷ lệ Bạo Kích tăng 30%. Mỗi buff sở hữu khiến Sát Thương Bạo Kích tăng 3%, tối đa 15%.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Khoảnh Khắc Tỏa Sáng Lv.3</td>\n<td>Hiệu ứng Tập Trung được nâng cấp, sát thương gây ra tăng thêm 5%.</td>\n<td>Nhận 1 tầng Hội Tụ; Tăng Sát Thương I, kéo dài 1 lượt. Đồng thời nhận 1 lần Chỉ lệnh thêm.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Chỉnh Trang Điểm Lv.3</td>\n<td>Khi bắt đầu hành động，Nhận<span style=\"color: #ff9900\">1 tầng<span style=\"color: #00ccff\">Khoá Mục Tiêu</span>。</span></td>\n<td>Khi bắt đầu hành động, nhận 1 tầng Tập Trung và 1 điểm Infection Index; khi mục tiêu địch bị áp dụng Overflow Fire, nhận 1 điểm Infection Index. Đối với mục tiêu sở hữu Overflow Fire, Tỷ lệ Bạo Kích tăng 30%. Mỗi buff sở hữu khiến Sát Thương Bạo Kích tăng 3%, tối đa 15%.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -76,15 +76,15 @@
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560671857.png\"></td>\n<td>\n<h2>Fixed Key·Sóng Nhiệt Hồi Đáp</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kẻ địch trong tầm bắn bị gây <span style=\"color: #00ccff\">Overflow Fire</span>, thực hiện 1 lần chi viện tùy cơ lên nó, gây 80% Tấn công sát thương Physical và 2 điểm sát thương ổn định. Mỗi hiệp kích hoạt tối đa 3 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560671857.png\"></td>\n<td>\n<h2>Fixed Key-Phản Hồi Sóng Nhiệt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi mục tiêu địch trong tầm bắn bị áp dụng Overflow Fire, thực hiện 1 lần chi viện tùy cơ lên mục tiêu, gây sát thương Physical bằng 80% Tấn Công và 2 điểm sát thương Ổn Định. Mỗi lượt kích hoạt tối đa 3 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560685705.png\"></td>\n<td>\n<h2>Fixed Key·Cám Dỗ Chí Mạng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu hành động, nếu trên sân có kẻ địch có <span style=\"color: #00ccff\">Overflow Fire</span>, bản thân nhận Thế Công Nóng Bỏng II duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560685705.png\"></td>\n<td>\n<h2>Fixed Key-Quyến Rũ Chí Mạng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu hành động, nếu trên sân có đơn vị địch sở hữu Overflow Fire, bản thân nhận Thế Công Hỏa Nhiệt II, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560700154.png\"></td>\n<td>\n<h2>Fixed Key·Ngày Idol Tu Nghiệp</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Lên Tông Hoàn Hảo, nếu mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span>, trước khi tấn công nhận Công Thế Nóng Rực II, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560700154.png\"></td>\n<td>\n<h2>Fixed Key-Ngày Tu Nghiệp Thần Tượng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Lên Giọng Hoàn Hảo, nếu mục tiêu sở hữu Overflow Fire, trước khi tấn công nhận Thế Công Hỏa Nhiệt II, kéo dài 2 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
@@ -95,18 +95,18 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560740831.png\"></td>\n<td>\n<h2>Fixed Key·Nụ Hôn Gió Trong Lòng Bàn Tay</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi tấn công mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span>, hồi 20% HP tối đa của bản thân.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560778627.png\"></td>\n<td>\n<h2>Common Key·Pháo Hoa Khởi Động</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764499887399.png\" width=\"20\"></sub>Chí mạng 3%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Nếu số buff của bản thân lớn hơn 1, sát thương gây ra tăng 7%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560794249.png\"></td>\n<td>\n<h2>Expansion Key·Nhịp Điệu Nhiệt Huyết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương của chi viện tùy cơ chuyển thành sát thương Burn.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784560794249.png\"></td>\n<td>\n<h2>Expansion Key · Nhịp Điệu Nhiệt Huyết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương do chi viện tùy cơ gây ra chuyển thành sát thương Burn.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*2 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp; Sát thương của chi viện tấn công tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*3 Sentinel*6&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*5 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Burn gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*6 Sentinel*9&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Vanguard*6 Sentinel*13&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Vanguard*9 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra khi tấn công chỉ trúng 1 kẻ địch tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763994722980.png\"></td>\n<td>\n<h1><strong>Robinson XCR &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=11031\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng trường tấn công/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng có độ tương thích cao với Sharkry, được cải tiến theo sở thích tác chiến của cô, độ cân bằng của súng được cải thiện, độ chính xác khi bắn cũng tăng lên.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Mua sắm thường</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\"><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=231&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1717560550110.png\"></a></td>\n<td style=\"text-align: center\"><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=81&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1716878583442.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; T-Doll mang khí chất \"tiểu ác ma\", sau nụ cười ngọt ngào là những toan tính đáng yêu. Thứ cô muốn không chỉ là sân khấu, mà còn là tình yêu không bao giờ cạn của các vị khách nhé♥</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll nghịch ngợm, tinh quái, ẩn sau nụ cười ngọt ngào là sự lém lỉnh đáng yêu. Không chỉ ánh đèn sân khấu, cô còn khao khát cả sự ngưỡng mộ vô bờ bến từ những khách hàng. ♥",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -127,7 +127,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778313587092.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778313587210.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778313614577.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778313624814.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778313614627.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782787135323.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778313614625.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778313614576.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778313614639.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778313624815.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782787141400.png\"></p>"
     },
     {
@@ -142,128 +142,128 @@
   "voices": [
     {
       "id": 1537,
-      "title": "Thường ngày-01",
-      "text": "Chỉ huy, có muốn một ly latte Sân Khấu Tỏa Sáng giới hạn mùa hè của Sharkry không? Ở Zucchero Café là món hot lắm đó~ Tiện nói luôn, là Sharkry đích·thân pha nha♥",
+      "title": "Nhật ký-01",
+      "text": "Chỉ Huy có muốn một ly Sharkry Latte Tỏa Sáng phiên bản giới hạn mùa hè không? Ở Quán Cà Phê Zucchero, đây là món cực ăn khách~ Món này là do Sharkry pha chế ♥",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883259989.wav"
     },
     {
       "id": 1538,
-      "title": "Thường ngày-02",
-      "text": "Để thấy nụ cười của mọi người, Sharkry sẽ \"không từ thủ đoạn\" đó~ Hihi♥",
+      "title": "Nhật ký-02",
+      "text": "Để nhìn thấy nụ cười của mọi người, Sharkry sẽ “không từ thủ đoạn” đâu ~ hi hi ♥",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883283423.wav"
     },
     {
       "id": 1539,
-      "title": "Thường ngày-03",
-      "text": "Hả? Lấy mỹ phẩm ra từ đâu á? Hihi, mỹ phẩm chính là vũ khí của idol, Sharkry lúc nào cũng sẵn sàng chiến đấu!",
+      "title": "Nhật ký-03",
+      "text": "Ế? Lấy mỹ phẩm từ đâu ra ư? Hi hi, mỹ phẩm là vũ khí của thần tượng, Sharkry sẵn sàng chiến đấu mọi lúc mọi nơi mà!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883304143.wav"
     },
     {
       "id": 1540,
-      "title": "Thường ngày-04",
-      "text": "Ừm……làm sao kết hợp chiến đấu và biểu diễn nhỉ? Ơ, Vepley cũng đang nghĩ chuyện này sao? Vậy mình còn phải nghĩ cách thắng cô ấy nữa!",
+      "title": "Nhật ký-04",
+      "text": "Ưm... phải làm sao để kết hợp chiến đấu và biểu diễn? Ơ, Vepley cũng đang nghĩ chuyện này sao? Vậy ta phải nghĩ cách để thắng cô ta nữa!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883326136.wav"
     },
     {
       "id": 1541,
-      "title": "Thường ngày-05",
-      "text": "Tạo hình hôm nay của Sharkry đẹp không? Đây là set đồ được bình chọn được yêu thích nhất của 《Trend~! Xu hướng thời hậu kỳ》 đó~",
+      "title": "Nhật ký-05",
+      "text": "Tạo hình hôm nay của Sharkry có đẹp không? Đây chính là bộ phối hợp được yêu thích nhất do tờ <Trào lưu~! Xu hướng thịnh hành thời hậu đại> bình chọn!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883339366.wav"
     },
     {
       "id": 1542,
-      "title": "Nâng cấp-01",
-      "text": "Sharkry có dễ thương hơn không?",
+      "title": "Thăng cấp-01",
+      "text": "Sharkry có đáng yêu hơn không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883360510.wav"
     },
     {
       "id": 1543,
-      "title": "Nâng cấp-02",
-      "text": "Tình cảm của mọi người, Sharkry cảm nhận được rồi!",
+      "title": "Thăng cấp-02",
+      "text": "Tâm ý của mọi người, ta cảm nhận được rồi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883374132.wav"
     },
     {
       "id": 1544,
-      "title": "Nâng cấp-03",
-      "text": "Cứ thế này, nhất định có thể……",
+      "title": "Thăng cấp-03",
+      "text": "Cứ tiếp tục thế này, nhất định có thể...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883397065.wav"
     },
     {
       "id": 1545,
-      "title": "Nâng cấp-04",
-      "text": "Lần sau thử điệu nhảy khó hơn nhé?",
+      "title": "Thăng cấp-04",
+      "text": "Lần tới thử điệu nhảy khó hơn nhé?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883409843.wav"
     },
     {
       "id": 1546,
-      "title": "Nâng cấp-05",
+      "title": "Thăng cấp-05",
       "text": "Sharkry, mục tiêu NO.1!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883433935.wav"
     },
     {
       "id": 1547,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium♥",
+      "title": "Tiêu đề",
+      "text": "Girls' Frontline 2: Lưu Đày ♥",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883444777.wav"
     },
     {
       "id": 1548,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, ngài đến đúng lúc lắm, mau giúp Sharkry xem hôm nay nên mặc bộ trang phục biểu diễn nào?",
+      "text": "Chỉ Huy, đến đúng lúc lắm, mau giúp Sharkry xem hôm nay nên mặc bộ đồ diễn nào đây?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883465415.wav"
     },
     {
       "id": 1549,
       "title": "Tâm sự-01",
-      "text": "Chỉ huy trông không vui lắm nhỉ, nếu cần, Sharkry có thể dâng tặng Chỉ huy màn biểu diễn hoàn hảo nhất bất cứ lúc nào!",
+      "text": "Chỉ Huy có vẻ không vui, nếu cần, Sharkry có thể hiến dâng buổi biểu diễn hoàn mỹ nhất cho Chỉ Huy bất cứ lúc nào!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883507155.wav"
     },
     {
       "id": 1550,
       "title": "Tâm sự-02",
-      "text": "Chỉ huy, vận động cơ thể giúp tiết dopamine khiến người ta vui vẻ đó! Ngay bây giờ, cùng Sharkry nhảy lên nào?",
+      "text": "Chỉ Huy, vận động cơ thể giúp tiết ra dopamine khiến người ta cảm thấy vui vẻ! Chính là lúc này, cùng Sharkry nhảy nào?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765947188197.wav"
     },
     {
       "id": 1551,
       "title": "Tâm sự-03",
-      "text": "Chỉ huy, không được nhíu mày nha, trông ngài mệt mỏi quá, để em hát ru ngài nhé?",
+      "text": "Chỉ Huy, ngài trông có vẻ quá mệt mỏi, tôi hát cho ngài một khúc hát ru thấy thế nào?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883555297.wav"
     },
     {
       "id": 1552,
       "title": "Tâm sự-04",
-      "text": "Khụ khụ, Chỉ huy, hình ảnh rất quan trọng, có muốn em trang điểm giúp không? Hihi, sẽ không chơi khăm đâu, yên tâm nha♥",
+      "text": "E hèm, Chỉ Huy, hình tượng là rất quan trọng, có muốn tôi giúp ngài trang điểm không? Hi hi, không nghịch đâu, cứ yên tâm♥",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883572942.wav"
     },
     {
       "id": 1553,
       "title": "Tâm sự-05",
-      "text": "Dạo này, em cứ quen tìm ánh mắt của Chỉ huy ở khán đài, ngài phải ngồi hàng đầu đó nha, như vậy em liếc mắt là thấy ngay ngài.",
+      "text": "Dạo gần đây, tôi toàn quen tìm kiếm ánh mắt của Chỉ Huy trên hàng ghế khán giả, ngài phải ở hàng đầu tiên nhé, vậy tôi mới nhìn thấy ngài ngay lập tức.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883598865.wav"
     },
     {
       "id": 1554,
       "title": "Tâm sự-06",
-      "text": "Chỉ huy, tối nay sau buổi diễn có thể cho em mượn chút thời gian của ngài không? Một tiếng……không, nửa tiếng thôi! Có nơi muốn dẫn ngài đi xem! Chỉ hai chúng ta, lén đi thôi♥ Hihi.",
+      "text": "Chỉ Huy, sau khi buổi biểu diễn tối nay kết thúc có thể cho tôi mượn thời gian của ngài không? Một tiếng..., nửa tiếng cũng được! Có một nơi muốn đưa ngài tới xem! Chỉ hai chúng ta thôi, lén đi nhé♥ Hi hi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883612218.wav"
     },
     {
       "id": 1555,
       "title": "Tâm sự-07",
-      "text": "Chỉ——huy, sao cứ nhìn em mãi vậy? Mặt em có gì không ổn à? Hihi, hết cách với ngài rồi~ Nhìn đi nhìn đi, em là idol không tì vết 360 độ đó~",
+      "text": "Chỉ... Huy... ngài, sao cứ nhìn chằm chằm tôi thế? Trên mặt tôi có chỗ nào không ổn sao? Hi hi, thật là hết cách~ Cứ xem đi, tôi là thần tượng không góc chết 360 độ luôn nhé~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883636204.wav"
     },
     {
       "id": 1561,
       "title": "Tâm sự-08",
-      "text": "Ừm……dạo này lúc giao lưu với khán giả, không khí không sôi nổi lắm, hôn gió, wink gì đó đều lỗi thời rồi, cần tương tác đặc biệt hơn…… Hihi♥ Chỉ huy, ngài có thể làm đối tượng luyện tập của em không?",
+      "text": "Ưm... gần đây khi tương tác với khán giả, không khí không sôi nổi lắm, hôn gió hay nháy mắt đều đã lỗi thời, cần sự tương tác đặc biệt hơn... Hi hi♥ Chỉ Huy, ngài làm đối tượng luyện tập của tôi không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883145376.wav"
     },
     {
       "id": 1562,
       "title": "Vào đội",
-      "text": "Hihi, chuẩn bị xong rồi♥ Người may mắn bị Sharkry \"bắn trúng\" sẽ là ai nhỉ?",
+      "text": "Hi hi, chuẩn bị sẵn sàng ♥ Ai sẽ may mắn bị Sharkry “bắn trúng” đây?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765883729617.wav"
     }
   ],
@@ -271,19 +271,19 @@
     {
       "id": 968,
       "title": "Ngữ khí-01",
-      "text": "Hihi♥",
+      "text": "Hehe♥",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765894610964.wav"
     },
     {
       "id": 969,
       "title": "Ngữ khí-02",
-      "text": "Yeah~",
+      "text": "Yê~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765894643965.wav"
     },
     {
       "id": 970,
       "title": "Ngữ khí-03",
-      "text": "Cảm ơn♥",
+      "text": "Cảm ơn nhé♥",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765894692460.wav"
     },
     {
@@ -295,31 +295,31 @@
     {
       "id": 972,
       "title": "Ngữ khí-05",
-      "text": "Ừm……ể?",
+      "text": "Ưm... ế?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765894807654.wav"
     },
     {
       "id": 973,
       "title": "Ngữ khí-06",
-      "text": "Nhờ ngài mà~!",
+      "text": "Nhờ ngài đấy mà~!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765894852360.wav"
     },
     {
       "id": 974,
       "title": "Ngữ khí-07",
-      "text": "Mai gặp nhé~",
+      "text": "Hẹn gặp ngày mai~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765894879304.wav"
     },
     {
       "id": 975,
       "title": "Ngữ khí-08",
-      "text": "Dễ thương quá!",
+      "text": "Đáng yêu quá!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765894904428.wav"
     },
     {
       "id": 976,
       "title": "Ngữ khí-09",
-      "text": "Đến rồi đến rồi!",
+      "text": "Đến đây đến đây!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765894924448.wav"
     },
     {
@@ -331,7 +331,7 @@
     {
       "id": 978,
       "title": "Kỹ năng-01",
-      "text": "Tiếp theo là giờ của Sharkry♥",
+      "text": "Tiếp theo là thời gian của Sharkry ♥",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765894987505.wav"
     },
     {
@@ -343,31 +343,31 @@
     {
       "id": 980,
       "title": "Kỹ năng-03",
-      "text": "Ây dà dà?",
+      "text": "Ái chà chà?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765895058098.wav"
     },
     {
       "id": 984,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Làm nổ tung cả khán phòng nào♥",
+      "title": "Kỹ năng chí mạng",
+      "text": "Làm nổ tung toàn trường nào ♥",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765895167598.wav"
     },
     {
       "id": 981,
-      "title": "Hạ gục",
-      "text": "Xin lỗi nha~",
+      "title": "Diệt",
+      "text": "Xin lỗi nhé ~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765895089126.wav"
     },
     {
       "id": 982,
       "title": "Kết thúc trận-Thắng",
-      "text": "Cảm ơn mọi người, đây là một buổi diễn hoàn hảo♥ Hãy mong chờ màn thể hiện hoàn hảo lần tới của Sharkry nhé~",
+      "text": "Cảm ơn mọi người, đây là buổi biểu diễn hoàn mỹ ♥ Hãy mong chờ biểu hiện hoàn mỹ lần tới của Sharkry ~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765895112466.wav"
     },
     {
       "id": 983,
       "title": "Kết thúc trận-Thua",
-      "text": "Hức……sao lại thế này, đây là lớp trang điểm Sharkry dày công chuẩn bị mà……",
+      "text": "Ư... sao lại thế này, đây là lớp trang điểm Sharkry đã dày công tạo ra...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765895145908.wav"
     }
   ]

@@ -16,7 +16,7 @@
   "weapon": "QBZ-191",
   "model": "SSD-62G",
   "ammo_model": "AR",
-  "desc": "T-Doll dừng bước, gánh vác trọng trách. Cống hiến thời gian và tâm sức cho Griffin mà vẫn giữ nguyên bản ngã, tất cả nhờ kế hoạch công việc chính xác và hiệu quả của cô. Không bao giờ trái lời, không bao giờ phá vỡ, so với việc sửa kế hoạch, cô thà thay đổi hiện thực.",
+  "desc": "Một Doll luôn đứng ra gánh vác những trọng trách nặng nề. Cô dành toàn bộ thời gian và tâm huyết cho Griffin, đồng thời vẫn giữ vững cá tính riêng nhờ khả năng lập kế hoạch chính xác và hiệu quả. Cô không bao giờ chệch hướng, không bao giờ phá luật — thay vì thay đổi kế hoạch, cô thích thay đổi thực tại hơn.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/琼玖pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/琼玖移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 14,
       "name": "Nghĩa Khí Ngút Trời",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/琼玖pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Qiongjiupc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/琼玖移动.png"
     }
   ],
@@ -39,26 +39,26 @@
   "skills": [
     {
       "name": "Đánh thường · Ngòi Nổ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598686487.png\"></p>\n</td>\n<td>\n<p>Ngòi Nổ Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764492611815.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598686487.png\"></p>\n</td>\n<td>\n<p>Ngòi Nổ Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764492611815.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Cộng Quỹ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598794362.png\"></p>\n</td>\n<td>\n<p>Đồng Quỹ Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764492682620.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Burn lên chúng, đồng thời nhận Khuếch Đại Chi Viện I.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598794362.png\"></p>\n</td>\n<td>\n<p>Cộng Quỹ Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764492682620.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây cho nó sát thương Burn bằng 150% Tấn Công, đồng thời nhận Khuếch Đại Hỗ Trợ Ⅰ.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Dẫn Đường Chiến Thắng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598825523.png\"></p>\n</td>\n<td>\n<p>Dẫn Đường Chiến Thắng Lv.1</p>\n<p>Chủ động/Diện rộng/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493298674.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây <span style=\"color: #ff9900\">8%</span> Tấn công sát thương Burn diện rộng lên kẻ địch đầu tiên trong <span style=\"color: #ff9900\">110</span> ô theo hướng đã chọn, đồng thời gây <span style=\"color: #00ccff\">Overflow Fire</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598825523.png\"></p>\n</td>\n<td>\n<p>Chỉ Dẫn Thắng Lợi Lv.1</p>\n<p>Chủ động/diện rộng/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493298674.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây sát thương Burn diện rộng bằng 110% Tấn Công cho mục tiêu địch đầu tiên trong phạm vi 8 ô theo hướng đã chọn, đồng thời áp dụng Overflow Fire, kéo dài 2 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Truy Kích Đoạt Thế",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598876490.png\"></p>\n</td>\n<td>\n<p>Truy Kích Đoạt Thế Lv.1</p>\n<p>Quyết thắng/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493360055.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận <span style=\"color: #ff9900\">3 tầng</span> Khuếch Đại Chi Viện II; Khi Infection đầy, nhận thêm <span style=\"color: #ff9900\">1 tầng</span>, đồng thời tăng <span style=\"color: #ff9900\">1 lần</span> số lần chi viện hành động trong hiệp này.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598876490.png\"></p>\n</td>\n<td>\n<p>Truy Kích Đoạt Thế Lv.1</p>\n<p>Quyết thắng/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493360055.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận 3 tầng Khuếch Đại Hỗ Trợ Ⅱ; khi Infection đầy, nhận thêm 1 tầng, đồng thời số lần Hỗ Trợ Hành Động trong lượt này tăng 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Mưu Vững",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598893756.png\"></p>\n</td>\n<td>\n<p>Mưu Tính Vững Chắc Lv.1</p>\n<p>Bị động/Support/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493411545.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Mỗi <span style=\"color: #ff9900\">1 lần</span> gây sát thương, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, sát thương gây lên mục tiêu không được vật cản che chắn tăng <span style=\"color: #ff9900\">10%</span>. Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598893756.png\"></p>\n</td>\n<td>\n<p>Mưu Tính Thận Trọng Lv.1</p>\n<p>Bị động/Support/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493411545.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Cứ gây 1 lần sát thương, nhận 1 điểm Infection Index, sát thương gây cho mục tiêu không được vật chắn bảo vệ tăng 10%. Khi đơn vị địch trong tầm bắn nhận Sát Thương Đơn Mục Tiêu từ đồng minh, thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 90% Tấn Công và 2 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 3 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Đồng Quỹ Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu hạ gục, hiệu quả tăng sát thương của Khuếch Đại Chi Viện I tăng lên <span style=\"color: #ff9900\">30%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Burn lên chúng, đồng thời nhận Khuếch Đại Chi Viện I.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Dẫn Đường Chiến Thắng Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span>, tỉ lệ chí mạng của đòn này tăng <span style=\"color: #ff9900\">100%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây <span style=\"color: #ff9900\">8%</span> Tấn công sát thương Burn diện rộng lên kẻ địch đầu tiên trong <span style=\"color: #ff9900\">110</span> ô theo hướng đã chọn, đồng thời gây <span style=\"color: #00ccff\">Overflow Fire</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Nếu mục tiêu có <span style=\"color: #00ccff\">Overflow Fire</span>, tỉ lệ chí mạng của đòn này tăng <span style=\"color: #ff9900\">100%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Mưu Tính Vững Chắc Lv.2</strong></td>\n<td style=\"text-align: center\">Sau khi kích hoạt chi viện hành động, gây <span style=\"color: #00ccff\">Overflow Fire</span> lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Sát thương chi viện hành động tăng <span style=\"color: #ff9900\">10%</span>.</td>\n<td style=\"text-align: center\">Mỗi <span style=\"color: #ff9900\">1 lần</span> gây sát thương, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, sát thương gây lên mục tiêu không được vật cản che chắn tăng <span style=\"color: #ff9900\">10%</span>. Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>. Sau khi kích hoạt chi viện hành động, gây <span style=\"color: #00ccff\">Overflow Fire</span> lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Sát thương chi viện hành động tăng <span style=\"color: #ff9900\">10%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Truy Kích Đoạt Thế Lv.2</strong></td>\n<td style=\"text-align: center\">Gây Dễ Tổn Thương I lên mục tiêu không được vật cản che chắn, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Nhận <span style=\"color: #ff9900\">3 tầng</span> Khuếch Đại Chi Viện II; Khi Infection đầy, nhận thêm <span style=\"color: #ff9900\">1 tầng</span>, đồng thời tăng <span style=\"color: #ff9900\">1 lần</span> số lần chi viện hành động trong hiệp này. Gây Dễ Tổn Thương I lên mục tiêu không được vật cản che chắn, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Truy Kích Đoạt Thế Lv.3</strong></td>\n<td style=\"text-align: center\">Khi thực hiện chi viện hành động, trước khi đồng minh tấn công, gây Tăng Sát Thương II lên bản thân và đồng minh, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Nhận <span style=\"color: #ff9900\">3 tầng</span> Khuếch Đại Chi Viện II; Khi Infection đầy, nhận thêm <span style=\"color: #ff9900\">1 tầng</span>, đồng thời tăng <span style=\"color: #ff9900\">1 lần</span> số lần chi viện hành động trong hiệp này. Gây Dễ Tổn Thương I lên mục tiêu không được vật cản che chắn. Khi thực hiện chi viện hành động, trước khi đồng minh tấn công, gây Tăng Sát Thương II lên bản thân và đồng minh, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Mưu Tính Vững Chắc Lv.3</strong></td>\n<td style=\"text-align: center\">Sát thương gây lên mục tiêu không được vật cản che chắn tăng thêm <span style=\"color: #ff9900\">10%</span>.</td>\n<td style=\"text-align: center\">Mỗi <span style=\"color: #ff9900\">1 lần</span> gây sát thương, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, sát thương gây lên mục tiêu không được vật cản che chắn tăng <span style=\"color: #ff9900\">20%</span>. Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>. Sau khi kích hoạt chi viện hành động, gây <span style=\"color: #00ccff\">Overflow Fire</span> lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Sát thương chi viện hành động tăng <span style=\"color: #ff9900\">10%</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Cộng Quỹ Lv.2</td>\n<td style=\"text-align: center\">Nếu gây hạ gục, mức tăng sát thương gây ra của Khuếch Đại Hỗ Trợ Ⅰ tăng lên 30%.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây cho nó sát thương Burn bằng 150% Tấn Công, đồng thời nhận Khuếch Đại Hỗ Trợ Ⅰ.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Chỉ Dẫn Thắng Lợi Lv.2</td>\n<td style=\"text-align: center\">Nếu mục tiêu có Overflow Fire, Tỷ lệ Bạo Kích của lần tấn công này tăng 100%.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây sát thương Burn diện rộng bằng 110% Tấn Công cho mục tiêu địch đầu tiên trong phạm vi 8 ô theo hướng đã chọn, đồng thời áp dụng Overflow Fire, kéo dài 2 lượt. Nếu mục tiêu có Overflow Fire, Tỷ lệ Bạo Kích của lần tấn công này tăng 100%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Mưu Tính Thận Trọng Lv.2</td>\n<td style=\"text-align: center\">Sau khi kích hoạt Hỗ Trợ Hành Động, áp dụng Overflow Fire cho mục tiêu, kéo dài 2 lượt. Sát thương gây ra của Hỗ Trợ Hành Động tăng 10%.</td>\n<td style=\"text-align: center\">Cứ gây 1 lần sát thương, nhận 1 điểm Infection Index, sát thương gây cho mục tiêu không được vật chắn bảo vệ tăng 10%. Khi đơn vị địch trong tầm bắn nhận Sát Thương Đơn Mục Tiêu từ đồng minh, thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 90% Tấn Công và 2 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 3 lần. Sau khi kích hoạt Hỗ Trợ Hành Động, áp dụng Overflow Fire cho mục tiêu, kéo dài 2 lượt. Sát thương gây ra của Hỗ Trợ Hành Động tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Truy Kích Đoạt Thế Lv.2</td>\n<td style=\"text-align: center\">Áp dụng Dễ Tổn Thương I cho mục tiêu không được vật chắn bảo vệ, kéo dài 1 lượt.</td>\n<td style=\"text-align: center\">Nhận 3 tầng Khuếch Đại Hỗ Trợ Ⅱ; khi Infection đầy, nhận thêm 1 tầng, đồng thời số lần Hỗ Trợ Hành Động trong lượt này tăng 1 lần. Áp dụng Dễ Tổn Thương I cho mục tiêu không được vật chắn bảo vệ, kéo dài 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Truy Kích Đoạt Thế Lv.3</td>\n<td style=\"text-align: center\">Khi thực hiện Hỗ Trợ Hành Động, trước khi đơn vị đồng minh tấn công, áp dụng Tăng Sát Thương II cho bản thân và đơn vị đồng minh, kéo dài 1 lượt.</td>\n<td style=\"text-align: center\">Nhận 3 tầng Khuếch Đại Hỗ Trợ Ⅱ; khi Infection đầy, nhận thêm 1 tầng, đồng thời số lần Hỗ Trợ Hành Động trong lượt này tăng 1 lần. Áp dụng Dễ Tổn Thương I cho mục tiêu không được vật chắn bảo vệ. Khi thực hiện Hỗ Trợ Hành Động, trước khi đơn vị đồng minh tấn công, áp dụng Tăng Sát Thương II cho bản thân và đơn vị đồng minh, kéo dài 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Mưu Tính Thận Trọng Lv.3</td>\n<td style=\"text-align: center\">Sát Thương gây ra cho mục tiêu không được vật cản bảo vệ tăng <span style=\"color:#f26c1c\">10%</span>.</td>\n<td style=\"text-align: center\">Cứ gây 1 lần sát thương, nhận 1 điểm Infection Index, sát thương gây cho mục tiêu không được vật chắn bảo vệ tăng 20%. Khi đơn vị địch trong tầm bắn nhận Sát Thương Đơn Mục Tiêu từ đồng minh, thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 90% Tấn Công và 2 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 3 lần. Sau khi kích hoạt Hỗ Trợ Hành Động, áp dụng Overflow Fire cho mục tiêu, kéo dài 2 lượt. Sát thương gây ra của Hỗ Trợ Hành Động tăng 10%.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -74,7 +74,7 @@
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599006826.png\"></td>\n<td>\n<h2>Fixed Key·Huấn Luyện Có Mục Tiêu</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi ở trạng thái chi viện, trước khi đồng minh tấn công, gây Giảm Phòng Thủ II lên mục tiêu, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599006826.png\"></td>\n<td>\n<h2>Fixed Key-Huấn Luyện Có Mục Tiêu</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi ở trạng thái hỗ trợ, trước khi đơn vị đồng minh tấn công, áp dụng Giảm Phòng Thủ II cho mục tiêu, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
@@ -82,25 +82,25 @@
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599033344.png\"></td>\n<td>\n<h2>Fixed Key·Điều Chỉnh Cần Thiết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Đồng Quỹ, nếu tạo được khắc chế, nhận Công Thế Nóng Rực II, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599033344.png\"></td>\n<td>\n<h2>Fixed Key-Điều Chỉnh Cần Thiết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Cộng Quỹ, nếu tạo khắc chế, nhận Thế Tấn Công Hỏa Nhiệt II, kéo dài 2 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599048181.png\"></td>\n<td>\n<h2>Fixed Key·Tính Ổn Định</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi có Khuếch Đại Chi Viện, miễn nhiễm hiệu ứng dịch chuyển do kẻ địch gây ra.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599069896.png\"></td>\n<td>\n<h2>Common Key·Đàm Phán Công Kiên</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764493745275.png\" width=\"20\"></sub>Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sát thương gây ra ngoài hiệp hành động của bản thân tăng 7%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599085153.png\"></td>\n<td>\n<h2>Expansion Key·Ngọc Đá Cùng Cháy</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương chi viện hành động chuyển thành sát thương Burn, đồng thời sát thương gây lên mục tiêu có debuff Burn tăng 15%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599085153.png\"></td>\n<td>\n<h2>Expansion Key · Đồng Quy Vu Tận</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>【Bậc 1】Sát thương gây ra của Hỗ Trợ Hành Động đổi thành sát thương Burn, đồng thời sát thương gây cho mục tiêu có debuff Burn tăng 15%.</p>\n<p>【Bậc 2】Tấn Công của bản thân tăng 35%, Sát Thương Bạo Kích tăng 35%. Bản thân nhận Tiếng Kèn Hiệp Kích, Tiên Phát Chế Nhân và Phản Công Rực Lửa, cứ kích hoạt 1 hiệu ứng trong số đó, bản thân nhận 1 tầng Phá Quân; nếu mục tiêu là đơn vị thủ lĩnh, áp dụng 1 tầng Táng Đởm cho mục tiêu, kéo dài 2 lượt. Khi dùng kỹ năng tất sát Truy Kích Đoạt Thế, nếu bản thân có 3 tầng Phá Quân, áp dụng thêm Võ Hồn cho T-Doll đồng minh, kéo dài 1 hiệp lớn.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*2 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp; Sát thương của chi viện tấn công tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*3 Sentinel*6&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*5 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Burn gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*6 Sentinel*9&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Vanguard*6 Sentinel*13&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Vanguard*9 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra khi tấn công chỉ trúng 1 kẻ địch tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
-  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763993949366.png\"></td>\n<td>\n<h1><strong>Khúc Hoàng Kim &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=11044\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng trường tấn công/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng trường tấn công hiệu năng cao được cấp cho Qiongjiu, lấy Type 191 làm nguyên mẫu, trên cơ sở đảm bảo đa dụng trong nhiều môi trường, nâng cao sức mạnh và độ ổn định. Dưới nhịp điệu điềm đạm là sơ tâm chưa từng thay đổi.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Mua sắm thường</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763993949366.png\"></td>\n<td>\n<h1><strong>Khúc Hoàng Kim                              </strong><strong><a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=11044\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">AR/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Qiongjiu được trang bị AR tính năng cao, lấy QBZ-191 làm nguyên mẫu, trên cơ sở đảm bảo tính đa dụng trong nhiều môi trường khác nhau, đã nâng cao uy lực và độ ổn định. Dưới nhịp điệu trầm ổn, là tâm niệm chưa từng thay đổi.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận </span> <span style=\"color: #ff6600\">▶  Mua sắm thường</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=159&amp;hash_flag=2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community.cdn.sunborngame.com/prod/image/1717038701781.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=79&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1716878935512.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; T-Doll dừng bước, gánh vác trọng trách. Cống hiến thời gian và tâm sức cho Griffin mà vẫn giữ nguyên bản ngã, tất cả nhờ kế hoạch công việc chính xác và hiệu quả của cô. Không bao giờ trái lời, không bao giờ phá vỡ, so với việc sửa kế hoạch, cô thà thay đổi hiện thực.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll luôn đứng ra gánh vác những trọng trách nặng nề. Cô dành toàn bộ thời gian và tâm huyết cho Griffin, đồng thời vẫn giữ vững cá tính riêng nhờ khả năng lập kế hoạch chính xác và hiệu quả. Cô không bao giờ chệch hướng, không bao giờ phá luật — thay vì thay đổi kế hoạch, cô thích thay đổi thực tại hơn.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778311968735.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311968854.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778311998284.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311998230.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312007742.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311998256.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311998267.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311998287.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311998279.png\"></p>"
     },
     {
@@ -136,128 +136,128 @@
   "voices": [
     {
       "id": 1091,
-      "title": "Thường ngày-01",
-      "text": "Báo cáo nhiệm vụ phải lưu trữ theo số thứ tự, quần áo phải phân loại cất giữ theo màu sắc và kiểu dáng, chẳng lẽ mọi người không làm như vậy sao?",
+      "title": "Nhật ký-01",
+      "text": "Báo cáo nhiệm vụ phải lưu trữ theo số thứ tự, trang phục phải phân loại và thu dọn theo màu sắc và kiểu dáng, chẳng lẽ mọi người không làm như vậy?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Daily_001.wav"
     },
     {
       "id": 1092,
-      "title": "Thường ngày-02",
-      "text": "Lúc rảnh tôi hay khắc một số món đồ nhỏ bằng ngọc thạch, việc này giúp tôi giảm căng thẳng hiệu quả.",
+      "title": "Nhật ký-02",
+      "text": "Lúc nhàn rỗi tôi thường điêu khắc ngọc thạch để giảm bớt áp lực hiệu quả.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Daily_002.wav"
     },
     {
       "id": 1095,
-      "title": "Thường ngày-03",
-      "text": "Tên tôi bắt nguồn từ một câu thơ, đọc là \"Qiongjiu\", mang ý nghĩa hiền tài mỹ ngọc, tôi hy vọng mình xứng với cái tên này.",
+      "title": "Nhật ký-03",
+      "text": "Tên tôi bắt nguồn từ câu thơ “Qiongjiu”, nghĩa là hiền tài mỹ ngọc, tôi hy vọng bản thân xứng đáng với cái tên này.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Daily_005.wav"
     },
     {
       "id": 1097,
-      "title": "Thường ngày-04",
-      "text": "Các thành viên của \"Elmo\" tính cách mỗi người một khác, tôi lại có cảm giác đồng điệu với đội trưởng Groza.",
+      "title": "Nhật ký-04",
+      "text": "Các thành viên “Elmo” đều có tính cách khác biệt, nhưng tôi lại thấy khá yêu mến với đội trưởng Groza.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Daily_007.wav"
     },
     {
       "id": 1098,
-      "title": "Thường ngày-05",
-      "text": "Chi tiêu quý này của Tiểu đội Frostfall vượt mức 35%, tuy đã chuẩn bị tâm lý từ trước…… haizz…… phần vượt mức đó, là do Cheeta, hay Lind?",
+      "title": "Nhật ký-05",
+      "text": "Kinh phí quý này của tiểu đội Sương Giáng vượt mức 35%... haiz... phần vượt mức đó là do Cheeta, hay là Lind đây?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Daily_008.wav"
     },
     {
       "id": 1102,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Mọi việc thuận lợi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Up_002.wav"
     },
     {
       "id": 1103,
-      "title": "Nâng cấp-02",
+      "title": "Thăng cấp-02",
       "text": "Tôi vẫn có thể tiếp tục.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Up_003.wav"
     },
     {
       "id": 1106,
-      "title": "Nâng cấp-03",
+      "title": "Thăng cấp-03",
       "text": "Cứ giao cho tôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Up_006.wav"
     },
     {
       "id": 1107,
-      "title": "Nâng cấp-04",
-      "text": "Thật đáng ngạc nhiên.",
+      "title": "Thăng cấp-04",
+      "text": "Thật khiến người ta kinh ngạc.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Up_007.wav"
     },
     {
       "id": 1108,
-      "title": "Nâng cấp-05",
+      "title": "Thăng cấp-05",
       "text": "Tôi rất mong chờ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Up_008.wav"
     },
     {
       "id": 1109,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Title_001.wav"
     },
     {
       "id": 1110,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, trông anh có vẻ tâm trạng tốt, vậy chúng ta xuất phát thôi!",
+      "text": "Chỉ Huy, trông tâm trạng ngài có vẻ tốt, chúng ta xuất phát thôi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Login_001.wav"
     },
     {
       "id": 1112,
       "title": "Tâm sự-01",
-      "text": "Tôi có vài ý tưởng về hướng phát triển tiếp theo của \"Elmo\", bản kế hoạch chi tiết sẽ được gửi đến hộp thư của anh, xin hãy chú ý kiểm tra.",
+      "text": "Tôi có vài ý tưởng về hướng phát triển tiếp theo của “Elmo”, bản kế hoạch chi tiết sẽ gửi vào hộp thư của ngài, chú ý kiểm tra nhé.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Friendliness_002.wav"
     },
     {
       "id": 1113,
       "title": "Tâm sự-02",
-      "text": "Các việc cần làm còn lại có…… được rồi, còn 7 việc, tôi sẽ sắp xếp từng cái một, anh không cần lo.",
+      "text": "Việc tồn đọng... còn bảy mục, tôi sẽ lần lượt sắp xếp, ngài không cần lo lắng.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Friendliness_003.wav"
     },
     {
       "id": 1115,
       "title": "Tâm sự-03",
-      "text": "Cheeta lại bày trò với anh sao? Thành thật xin lỗi, tôi sẽ khiển trách cô ấy. Có điều kiểu tóc đặc biệt này, lại hợp với anh đến bất ngờ.",
+      "text": "Cheeta lại trêu ngài sao? Tôi sẽ khiển trách cô ấy, nhưng kiểu tóc này lại rất hợp với ngài đấy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Friendliness_005.wav"
     },
     {
       "id": 1116,
       "title": "Tâm sự-04",
-      "text": "Chỉ huy, anh có hiểu hí khúc không? Thỉnh thoảng tôi ngân nga vài câu, nhưng mãi vẫn không nắm được yếu lĩnh. T-Doll ở phương diện này vẫn còn thiếu sót.",
+      "text": "Chỉ Huy hiểu về hí khúc không? Tôi thỉnh thoảng ngân nga vài câu nhưng không hiểu hết, Doll phương diện này còn thiếu sót nhỉ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Friendliness_006.wav"
     },
     {
       "id": 1118,
       "title": "Tâm sự-05",
-      "text": "Sừng? Ờ…… anh nghe từ đâu vậy? Chuyện này coi như là lịch sử đen của tôi. Nói ra thì dài, lần sau…… từ từ kể nhé?",
+      "text": "Góc?...Ngài nghe từ đâu thế? Đó là lịch sử đen tối của tôi. Chuyện dài lắm, lần sau chúng ta... thong thả nói nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Friendliness_008.wav"
     },
     {
       "id": 1119,
       "title": "Tâm sự-06",
-      "text": "Tôi đang suy nghĩ một vấn đề, nhiều lúc, có phải tôi đã yêu cầu anh quá khắt khe không? Có lẽ vì tôi đã định nghĩa quan hệ giữa tôi và anh là loại thân thiết hơn cả bạn bè……",
+      "text": "Tôi đang nghĩ, có phải tôi đã quá nghiêm khắc với ngài không? Có lẽ vì tôi định nghĩa mối quan hệ giữa tôi và ngài thân mật hơn cả bạn bè...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Friendliness_009.wav"
     },
     {
       "id": 1121,
       "title": "Tâm sự-07",
-      "text": "Trước đây tôi cho rằng, con người cần tìm một người khác bầu bạn là việc kém hiệu quả, nhưng sau khi gặp lại Chỉ huy, suy nghĩ này có phần lung lay. Ồ! Đây chính là \"ngộ\" thường được nhắc đến trong một số tiểu thuyết trước Đại chiến lần ba sao?",
+      "text": "Trước đây tôi nghĩ tìm người bầu bạn là việc hiệu suất thấp, nhưng gặp Chỉ Huy khiến tôi dao động. Đây chính là cái gọi là “ngộ” sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Friendliness_011.wav"
     },
     {
       "id": 1123,
       "title": "Tâm sự-08",
-      "text": "Chỉ huy, tâm ý của anh…… tôi đã hiểu. Tuy không thể cùng anh phiêu bạt giang hồ, nhưng bất kể lúc nào, tôi cũng sẽ bảo vệ anh! Nếu có ai muốn làm hại anh, cũng phải hỏi khẩu súng trong tay tôi trước đã.",
+      "text": "Chỉ Huy, tâm ý của ngài... tôi hiểu rồi. Tuy không thể cùng ngài đi khắp chân trời, nhưng tôi sẽ luôn bảo vệ ngài bằng khẩu súng trong tay!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Friendliness_013.wav"
     },
     {
       "id": 1125,
       "title": "Vào đội",
-      "text": "Rất vui được hợp tác lại với anh, Chỉ huy, mong tôi có thể trở thành viên ngọc quý nuôi người trong tay anh, chứ không phải khối đá thô vô quang kia.",
+      "text": "Rất vui được hợp tác với ngài lần nữa, Chỉ Huy. Hy vọng tôi có thể trở thành miếng ngọc quý được mài giũa trong tay ngài, chứ không phải là hòn đá thô tăm tối kia.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -265,7 +265,7 @@
     {
       "id": 664,
       "title": "Ngữ khí-01",
-      "text": "Đã hiểu.",
+      "text": "Rõ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Tone_Positive_002.wav"
     },
     {
@@ -283,13 +283,13 @@
     {
       "id": 668,
       "title": "Ngữ khí-04",
-      "text": "Chính là bây giờ!",
+      "text": "Chính là lúc này!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Tone_Positive_006.wav"
     },
     {
       "id": 669,
       "title": "Ngữ khí-05",
-      "text": "Nghe lệnh tôi.",
+      "text": "Nghe lệnh của tôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Tone_Positive_007.wav"
     },
     {
@@ -301,73 +301,73 @@
     {
       "id": 671,
       "title": "Ngữ khí-07",
-      "text": "Đừng xao nhãng.",
+      "text": "Đừng phân tâm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Tone_Positive_009.wav"
     },
     {
       "id": 672,
       "title": "Ngữ khí-08",
-      "text": "Chờ thêm chút.",
+      "text": "Đợi thêm chút nữa.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Tone_Positive_010.wav"
     },
     {
       "id": 673,
       "title": "Ngữ khí-09",
-      "text": "Ừm……",
+      "text": "Ừm...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Tone_Negative_001.wav"
     },
     {
       "id": 674,
       "title": "Ngữ khí-10",
-      "text": "Lại nào!",
+      "text": "Lại lần nữa!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Series_Tone_Negative_002.wav"
     },
     {
       "id": 675,
       "title": "Kỹ năng-01",
-      "text": "Tôi yểm trợ!",
+      "text": "Tôi tới yểm hộ!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Skill_001.wav"
     },
     {
       "id": 676,
       "title": "Kỹ năng-02",
-      "text": "Chính là bây giờ!",
+      "text": "Chính là lúc này!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Skill_002.wav"
     },
     {
       "id": 677,
       "title": "Kỹ năng-03",
-      "text": "Ngươi nhìn đi đâu?",
+      "text": "Cô đang nhìn đâu đấy?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Hit_001.wav"
     },
     {
       "id": 683,
       "title": "Kỹ năng-04",
-      "text": "Đao quang lướt bóng!",
+      "text": "Chiến đấu kịch liệt!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Passive_SSR_001.wav"
     },
     {
       "id": 682,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Ngọc không mài giũa, không thành khí.",
+      "title": "Kỹ năng chí mạng",
+      "text": "Ngọc không mài, không thành đồ quý.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 678,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Kết thúc rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Kill_001.wav"
     },
     {
       "id": 679,
       "title": "Kết thúc trận-Thắng",
-      "text": "Dọn dẹp chiến trường xong, mọi người đều làm tốt.",
+      "text": "Chiến trường đã dọn dẹp xong, mọi người đều làm rất tốt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Win_001.wav"
     },
     {
       "id": 680,
       "title": "Kết thúc trận-Thua",
-      "text": "Xin lỗi, là tôi suy xét chưa chu toàn. Tạm thời rút lui! Lần sau tôi sẽ chú ý……",
+      "text": "Xin lỗi, tôi cân nhắc chưa đủ chu toàn. Tạm thời rút lui! Lần sau tôi sẽ chú ý...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/QiongjiuCV/VO_Qiongjiu_Single_Lose_001.wav"
     }
   ]

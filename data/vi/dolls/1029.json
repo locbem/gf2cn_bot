@@ -10,13 +10,13 @@
   "team_id": 5,
   "rarity_level": 5,
   "rarity": "T-Doll SSR",
-  "role": "Bulwark",
+  "role": "Hộ Vệ",
   "attr": "Hydro",
   "team": "Elmo - Combined Echelon",
   "weapon": "Sportivo Calibro 12",
   "model": "SSD-62D",
   "ammo_model": "SG",
-  "desc": "T-Doll đam mê nghiên cứu và thưởng thức ẩm thực, căn bếp là chiến trường mới của cô. Thích chia sẻ quá trình nấu ăn của mình; hương thơm có lẽ có giới hạn, nhưng nụ cười của cô có thể theo mạng lan tới từng khán giả.",
+  "desc": "Là một Doll đam mê ẩm thực và sành sỏi về món ngon, gian bếp chính là chiến trường mới của cô. Cô yêu thích chia sẻ quá trình nấu nướng của mình, và dù Internet không thể truyền tải hết được sức hút của hương vị, nụ cười cuốn hút của cô vẫn lan tỏa niềm vui đến người xem trên toàn thế giới.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/塞布丽娜pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/塞布丽娜移动端.png"
@@ -39,26 +39,26 @@
   "skills": [
     {
       "name": "Đánh thường · Chiêu Đãi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599457129.png\"></p>\n</td>\n<td>\n<p>Chiêu Đãi Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494548253.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599457129.png\"></p>\n</td>\n<td>\n<p>Mời Khách Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494548253.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Bữa Tiệc Ngon Lành",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599473318.png\"></p>\n</td>\n<td>\n<p>Bữa Tiệc Ngon Lv.1</p>\n<p>Chủ động/Diện rộng/Debuff/Hồi ổn định</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494604517.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh để phóng tới, gây <span style=\"color: #ff9900\">2%</span> Tấn công sát thương Hydro diện rộng lên tất cả kẻ địch trong bán kính <span style=\"color: #ff9900\">80</span> ô xung quanh, đồng thời gây Giảm Di Chuyển II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Mỗi trúng <span style=\"color: #ff9900\">1</span> mục tiêu, hồi <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3 Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599473318.png\"></p>\n</td>\n<td>\n<p>Bữa Tiệc Thịnh Soạn Lv.1</p>\n<p>Chủ động / Diện Rộng / Debuff / Hồi phục ổn định</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494604517.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh để phóng, gây sát thương Hydro diện rộng bằng 80% Tấn Công cho tất cả mục tiêu địch trong phạm vi 2 ô xung quanh, đồng thời áp dụng Giảm Di Chuyển II, kéo dài 2 lượt. Cứ trúng 1 mục tiêu, hồi 2 điểm Chỉ Số Ổn Định.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3  Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Chuẩn Bị Trước Bữa Ăn",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599486467.png\"></p>\n</td>\n<td>\n<p>Chuẩn Bị Trước Bữa Ăn Lv.1</p>\n<p>Chủ động/Diện rộng/Debuff/Phá vật cản</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494664687.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây <span style=\"color: #ff9900\">70%</span> Tấn công sát thương Hydro diện rộng lên tất cả kẻ địch trong <span style=\"color: #ff9900\">3</span>×6 ô phía trước, đồng thời gây Giảm Di Chuyển II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Đồng thời phá hủy vật cản có thể phá hủy trong phạm vi nhưng ngoài 3×<span style=\"color: #ff9900\">3 ô</span> quanh bản thân.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599486467.png\"></p>\n</td>\n<td>\n<p>Chuẩn Bị Trước Bữa Ăn Lv.1</p>\n<p>Chủ động / Diện Rộng / Debuff / Phá hủy vật cản</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494664687.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây sát thương Hydro diện rộng bằng 70% Tấn Công cho tất cả mục tiêu địch trong phạm vi 3×6 ô phía trước, đồng thời áp dụng Giảm Di Chuyển II, kéo dài 2 lượt. Đồng thời phá hủy vật chắn có thể phá hủy trong phạm vi, ngoài phạm vi 3×3 ô xung quanh bản thân.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Tinh Thần Sành Ăn",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599499799.png\"></p>\n</td>\n<td>\n<p>Tinh Thần Sành Ăn Lv.1</p>\n<p>Quyết thắng/Buff/Phòng hộ/Phản công</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494727508.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây <span style=\"color: #ff9900\">2 tầng</span> Yểm Hộ lên toàn thể đồng minh, đồng thời nhận No Bụng, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Khi có No Bụng, nếu kẻ địch trong tầm bắn gây sát thương đơn mục tiêu lên đồng minh, phản công nó, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">4 điểm</span> sát thương ổn định, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599499799.png\"></p>\n</td>\n<td>\n<p>Tinh Thần Nhà Ẩm Thực Lv.1</p>\n<p>Quyết thắng / Buff / Phòng hộ / Phản kích</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494727508.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Áp dụng 2 tầng Che Chắn cho toàn thể mục tiêu đồng minh, đồng thời nhận No Bụng, kéo dài 3 lượt. Khi có No Bụng, nếu mục tiêu địch trong tầm bắn gây Sát Thương Đơn Mục Tiêu cho đơn vị đồng minh, phản kích mục tiêu đó, gây sát thương Physical bằng 80% Tấn Công và 4 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 3 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Cải Tạo Linh Hoạt",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599513816.png\"></p>\n</td>\n<td>\n<p>Cải Tạo Linh Hoạt Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494772278.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Trước khi đồng minh bị tấn công, nếu họ ở trong <span style=\"color: #ff9900\">bán kính 7 ô</span> quanh bản thân, gây <span style=\"color: #ff9900\">1 tầng</span> Yểm Hộ lên họ, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">4 lần</span>. Sabrina mỗi khi gây <span style=\"color: #ff9900\">1 lần</span> sát thương, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Sau khi dùng kỹ năng tấn công, tạo Dòng Ngầm trong phạm vi hiệu lực; Nếu trong phạm vi đã có ô địa hình hệ Hydro, kích hoạt phản ứng ô địa hình, xóa ô và gây <span style=\"color: #ff9900\">20%</span> Tấn công sát thương cố định lên kẻ địch trên ô đó.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599513816.png\"></p>\n</td>\n<td>\n<p>Cải Tiến Linh Hoạt Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494772278.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Trước khi đơn vị đồng minh bị tấn công, nếu đơn vị đó ở trong phạm vi 7 ô xung quanh bản thân, áp dụng 1 tầng Che Chắn cho đơn vị đó, mỗi lượt kích hoạt tối đa 4 lần. Sabrina cứ gây 1 lần sát thương, nhận 1 điểm Infection Index. Sau khi dùng kỹ năng tấn công, tạo Dòng Ngầm trong phạm vi hiệu lực; nếu trong phạm vi đã có ô địa hình Hydro, kích hoạt phản ứng ô địa hình, loại bỏ ô địa hình và gây sát thương cố định bằng 20% Tấn Công cho mục tiêu địch trên ô địa hình.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Cải Tạo Linh Hoạt Lv.2</strong></td>\n<td style=\"text-align: center\">Số lần kích hoạt gây Yểm Hộ tăng <span style=\"color: #ff9900\">2 lần</span>.</td>\n<td style=\"text-align: center\">Trước khi đồng minh bị tấn công, nếu họ ở trong <span style=\"color: #ff9900\">bán kính 7 ô</span> quanh bản thân, gây <span style=\"color: #ff9900\">1 tầng</span> Yểm Hộ lên họ, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">6 lần</span>. Sabrina mỗi khi gây <span style=\"color: #ff9900\">1 lần</span> sát thương, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Sau khi dùng kỹ năng tấn công, tạo Dòng Ngầm trong phạm vi hiệu lực; Nếu trong phạm vi đã có ô địa hình hệ <span style=\"color: #00ccff\">Hydro</span>, kích hoạt phản ứng ô địa hình, xóa ô và gây <span style=\"color: #ff9900\">20%</span> Tấn công sát thương cố định lên kẻ địch trên ô đó.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Chuẩn Bị Trước Bữa Ăn Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng <span style=\"color: #ff9900\">10%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Hydro diện rộng lên tất cả kẻ địch trong <span style=\"color: #ff9900\">3</span>×6 ô phía trước, đồng thời gây Giảm Di Chuyển II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Đồng thời phá hủy vật cản có thể phá hủy trong phạm vi nhưng ngoài 3×<span style=\"color: #ff9900\">3 ô</span> quanh bản thân.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Bữa Tiệc Ngon Lv.2</strong></td>\n<td style=\"text-align: center\">Khi chỉ trúng 1 mục tiêu, hồi <span style=\"color: #ff9900\">6 điểm</span> Chỉ số ổn định.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh để phóng tới, gây <span style=\"color: #ff9900\">2%</span> Tấn công sát thương Hydro diện rộng lên tất cả kẻ địch trong bán kính <span style=\"color: #ff9900\">80</span> ô xung quanh, đồng thời gây Giảm Di Chuyển II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Mỗi trúng 1 mục tiêu, hồi <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định. Khi chỉ trúng 1 mục tiêu, hồi <span style=\"color: #ff9900\">6 điểm</span> Chỉ số ổn định.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Tinh Thần Sành Ăn Lv.2</strong></td>\n<td style=\"text-align: center\">Lượng Tấn công tăng của No Bụng tăng thêm <span style=\"color: #ff9900\">10%</span>. Sát thương ổn định của phản công tăng <span style=\"color: #ff9900\">2 điểm</span>.</td>\n<td style=\"text-align: center\">Gây <span style=\"color: #ff9900\">2 tầng</span> Yểm Hộ lên toàn thể đồng minh, đồng thời nhận No Bụng, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Khi có No Bụng, nếu kẻ địch trong tầm bắn gây sát thương đơn mục tiêu lên đồng minh, phản công nó, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">6 điểm</span> sát thương ổn định, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Tinh Thần Sành Ăn Lv.3</strong></td>\n<td style=\"text-align: center\">Không còn tiêu hao Infection Index, nhận <span style=\"color: #ff9900\">1 lần</span> Thêm Chỉ Lệnh.</td>\n<td style=\"text-align: center\">Gây <span style=\"color: #ff9900\">2 tầng</span> Yểm Hộ lên toàn thể đồng minh, đồng thời nhận No Bụng, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Nhận 1 lần Thêm Chỉ Lệnh. Khi có No Bụng, nếu kẻ địch trong tầm bắn gây sát thương đơn mục tiêu lên đồng minh, phản công nó, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">6 điểm</span> sát thương ổn định, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Cải Tạo Linh Hoạt Lv.3</strong></td>\n<td style=\"text-align: center\">Khi Infection đầy, tiêu hao thêm <span style=\"color: #ff9900\">4 điểm</span> Infection Index, khiến sát thương của kỹ năng tăng <span style=\"color: #ff9900\">30%</span>.</td>\n<td style=\"text-align: center\">Trước khi đồng minh bị tấn công, nếu họ ở trong <span style=\"color: #ff9900\">bán kính 7 ô</span> quanh bản thân, gây <span style=\"color: #ff9900\">1 tầng</span> Yểm Hộ lên họ, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">6 lần</span>. Sabrina mỗi khi gây <span style=\"color: #ff9900\">1 lần</span> sát thương, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Khi Infection đầy, tiêu hao thêm <span style=\"color: #ff9900\">4 điểm</span> Infection Index, khiến sát thương của kỹ năng tăng <span style=\"color: #ff9900\">30%</span>. Sau khi dùng kỹ năng tấn công, tạo Dòng Ngầm trong phạm vi hiệu lực; Nếu trong phạm vi đã có ô địa hình hệ <span style=\"color: #00ccff\">Hydro</span>, kích hoạt phản ứng ô địa hình, xóa ô và gây <span style=\"color: #ff9900\">20%</span> Tấn công sát thương cố định lên kẻ địch trên ô đó.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Cải Tiến Linh Hoạt Lv.2</td>\n<td style=\"text-align: center\">Số lần kích hoạt áp dụng Che Chắn tăng 2 lần.</td>\n<td style=\"text-align: center\">Trước khi đơn vị đồng minh bị tấn công, nếu đơn vị đó ở trong phạm vi 7 ô xung quanh bản thân, áp dụng 1 tầng Che Chắn cho đơn vị đó, mỗi lượt kích hoạt tối đa 6 lần. Sabrina cứ gây 1 lần sát thương, nhận 1 điểm Infection Index. Sau khi dùng kỹ năng tấn công, tạo Dòng Ngầm trong phạm vi hiệu lực; nếu trong phạm vi đã có ô địa hình Hydro, kích hoạt phản ứng ô địa hình, loại bỏ ô địa hình và gây sát thương cố định bằng 20% Tấn Công cho mục tiêu địch trên ô địa hình.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Chuẩn Bị Trước Bữa Ăn Lv.2</td>\n<td style=\"text-align: center\">Hệ số Sát Thương tăng <span style=\"color:#f26c1c\">10%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây sát thương Hydro diện rộng bằng 80% Tấn Công cho tất cả mục tiêu địch trong phạm vi 3×6 ô phía trước, đồng thời áp dụng Giảm Di Chuyển II, kéo dài 2 lượt. Đồng thời phá hủy vật chắn có thể phá hủy trong phạm vi, ngoài phạm vi 3×3 ô xung quanh bản thân.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Bữa Tiệc Thịnh Soạn Lv.2</td>\n<td style=\"text-align: center\">Nếu chỉ đánh trúng 1 mục tiêu, hồi phục <span style=\"color:#f26c1c\">6 điểm</span> Chỉ Số Ổn Định.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh để phóng, gây sát thương Hydro diện rộng bằng 80% Tấn Công cho tất cả mục tiêu địch trong phạm vi 2 ô xung quanh, đồng thời áp dụng Giảm Di Chuyển II, kéo dài 2 lượt. Cứ trúng 1 mục tiêu, hồi 2 điểm Chỉ Số Ổn Định. Khi chỉ trúng 1 mục tiêu, hồi 6 điểm Chỉ Số Ổn Định.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Tinh Thần Nhà Ẩm Thực Lv.2</td>\n<td style=\"text-align: center\">Mức tăng Tấn Công của No Bụng tăng 10%. Sát thương Ổn Định của phản kích tăng 2 điểm.</td>\n<td style=\"text-align: center\">Áp dụng 2 tầng Che Chắn cho toàn thể mục tiêu đồng minh, đồng thời nhận No Bụng, kéo dài 3 lượt. Khi có No Bụng, nếu mục tiêu địch trong tầm bắn gây Sát Thương Đơn Mục Tiêu cho đơn vị đồng minh, phản kích mục tiêu đó, gây sát thương Physical bằng 80% Tấn Công và 6 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 3 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Tinh Thần Nhà Ẩm Thực Lv.3</td>\n<td style=\"text-align: center\">Không còn tiêu hao Infection Index, nhận 1 lần Chỉ lệnh thêm.</td>\n<td style=\"text-align: center\">Áp dụng 2 tầng Che Chắn cho toàn thể mục tiêu đồng minh, đồng thời nhận No Bụng, kéo dài 3 lượt. Nhận 1 lần Chỉ lệnh thêm. Khi có No Bụng, nếu mục tiêu địch trong tầm bắn gây Sát Thương Đơn Mục Tiêu cho đơn vị đồng minh, phản kích mục tiêu đó, gây sát thương Physical bằng 80% Tấn Công và 6 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 3 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Cải Tiến Linh Hoạt Lv.3</td>\n<td style=\"text-align: center\">Khi Chỉ Số Nhiên Liệu đầy, tiêu hao thêm <span style=\"color:#f26c1c\">4 điểm</span> Chỉ Số Nhiên Liệu, khiến Sát Thương kỹ năng gây ra tăng <span style=\"color:#f26c1c\">30%</span>.</td>\n<td style=\"text-align: center\">Trước khi đơn vị đồng minh bị tấn công, nếu đơn vị đó ở trong phạm vi 7 ô xung quanh bản thân, áp dụng 1 tầng Che Chắn cho đơn vị đó, mỗi lượt kích hoạt tối đa 6 lần. Sabrina cứ gây 1 lần sát thương, nhận 1 điểm Infection Index. Khi Infection đầy, tiêu hao thêm 4 điểm Infection Index, khiến sát thương kỹ năng gây ra tăng 30%. Sau khi dùng kỹ năng tấn công, tạo Dòng Ngầm trong phạm vi hiệu lực; nếu trong phạm vi đã có ô địa hình Hydro, kích hoạt phản ứng ô địa hình, loại bỏ ô địa hình và gây sát thương cố định bằng 20% Tấn Công cho mục tiêu địch trên ô địa hình.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -86,21 +86,21 @@
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599627015.png\"></td>\n<td>\n<h2>Fixed Key·Bữa Ăn Lành Mạnh Vị Lạ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Phạm vi tác dụng của kỹ năng chủ động Chuẩn Bị Trước Bữa Ăn sửa thành bán kính 5 ô quanh bản thân, không còn gây Giảm Di Chuyển II, gây hiệu ứng Khiêu Khích lên tối đa 2 mục tiêu, duy trì 1 hiệp. Thời gian hồi chiêu sửa thành 3 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599627015.png\"></td>\n<td>\n<h2>Fixed Key-Bữa Ăn Ngon Vị Lạ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Phạm vi hiệu lực của kỹ năng chủ động Chuẩn Bị Trước Bữa Ăn đổi thành phạm vi 5 ô xung quanh bản thân, không còn áp dụng Giảm Di Chuyển II, áp dụng hiệu ứng Khiêu Khích cho tối đa 2 mục tiêu, kéo dài 1 lượt. Thời gian hồi chiêu đổi thành 3 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599652147.png\"></td>\n<td>\n<h2>Common Key·Phòng Hộ Dầu Nóng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi gây sát thương đơn mục tiêu, gây Giảm Di Chuyển II lên mục tiêu, duy trì 1 hiệp.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599652147.png\"></td>\n<td>\n<h2>Khoá Chung-Phòng Hộ Nhiệt Độ Dầu Cao</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi gây Sát Thương Đơn Mục Tiêu, áp dụng Giảm Di Chuyển II cho mục tiêu, kéo dài 1 lượt.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599665660.png\"></td>\n<td>\n<h2>Expansion Key·Công Thức Trong Truyền Thuyết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương của phản công chuyển thành sát thương Hydro; Nếu kích hoạt phản ứng ô địa hình hệ Hydro, không còn xóa ô địa hình đó. Mỗi lần phản công, sát thương nhận vào của bản thân giảm 5%, chồng tối đa 30%, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599665660.png\"></td>\n<td>\n<h2>Expansion Key · Công Thức Truyền Thuyết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương gây ra bởi phản kích đổi thành sát thương Hydro; nếu kích hoạt phản ứng ô địa hình loại Hydro thì không còn xóa ô địa hình đó. Mỗi lần phản kích, sát thương bản thân phải chịu giảm 5%, cộng dồn tối đa đến 30%, kéo dài 2 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Support*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi bị kẻ địch có debuff Hydro tấn công, sát thương nhận vào giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*3 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*7 Support*5 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Hydro gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*9 Support*6 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi không được vật cản che chắn, sát thương phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*13 Support*6 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Phòng thủ tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*15 Support*9 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi Chỉ số ổn định lớn hơn 0 điểm, đồng minh (không gồm bản thân) chịu sát thương giảm 2%, cộng dồn tối đa 3 tầng.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763994183360.png\"></td>\n<td>\n<h1>Mezzaluna &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<strong><a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=11047\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng shotgun/Shotgun Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu shotgun hiệu năng cao được cấp cho Sabrina, lấy shotgun tự động đặc chủng làm nguyên mẫu, dùng thiết kế đặc biệt, tăng độ ổn định đồng thời tiện cất giữ và mang theo hơn, nhưng vẻ ngoài vẫn đầy uy hiếp. Không muốn làm người khác giật mình, Sabrina đặt tên cho nó theo các dụng cụ nhà bếp thường thấy trong ẩm thực Ý.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Mua sắm thường</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\"><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=160&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1717038761156.png\"></a></td>\n<td style=\"text-align: center\"><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=73&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1716879426467.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; T-Doll đam mê nghiên cứu và thưởng thức ẩm thực, căn bếp là chiến trường mới của cô. Thích chia sẻ quá trình nấu ăn của mình; hương thơm có lẽ có giới hạn, nhưng nụ cười của cô có thể theo mạng lan tới từng khán giả.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Là một Doll đam mê ẩm thực và sành sỏi về món ngon, gian bếp chính là chiến trường mới của cô. Cô yêu thích chia sẻ quá trình nấu nướng của mình, và dù Internet không thể truyền tải hết được sức hút của hương vị, nụ cười cuốn hút của cô vẫn lan tỏa niềm vui đến người xem trên toàn thế giới.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778312669339.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312669320.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778312726296.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312726338.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312716657.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312700405.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312700406.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312700446.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312716656.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312700404.png\"></p>"
     },
     {
@@ -136,128 +136,128 @@
   "voices": [
     {
       "id": 1148,
-      "title": "Thường ngày-01",
-      "text": "Ơ…… nhiệm vụ sắp không kịp rồi? Ôi, không sao đâu mà, ăn miếng sô-cô-la trước đã.",
+      "title": "Nhật ký-01",
+      "text": "Hả… sắp không kịp nhiệm vụ à? Không sao đâu, ăn miếng Socola đã.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Daily_001.wav"
     },
     {
       "id": 1150,
-      "title": "Thường ngày-02",
-      "text": "Chỉ huy, ở đây vừa đăng video ẩm thực mới, làm bánh táo mù tạt, nhớ giúp tớ thả tim nhé!",
+      "title": "Nhật ký-02",
+      "text": "Chỉ Huy, tôi đã tải video ẩm thực mới rồi, món bánh táo mù tạt đấy, nhớ nhấn like giúp tôi nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Daily_003.wav"
     },
     {
       "id": 1151,
-      "title": "Thường ngày-03",
-      "text": "Ch-Chỉ huy? Đ-đây đâu phải nguyên liệu để lén ăn bữa tối! Chỉ là phân tích tính chất nguyên liệu, tìm cách nấu phù hợp thôi…… hề…… hề hề.",
+      "title": "Nhật ký-03",
+      "text": "Chỉ... Chỉ Huy?... Đây không phải ăn vụng đâu! Tôi đang phân tích nguyên liệu để tìm cách nấu phù hợp thôi mà... hi... hi hi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Daily_004.wav"
     },
     {
       "id": 1152,
-      "title": "Thường ngày-04",
-      "text": "Đầu bếp…… tớ còn chưa phải đâu, bây giờ chỉ phụ bếp thôi…… nhưng cứ kiên trì luyện tập, một ngày nào đó tớ sẽ thành bếp trưởng!",
+      "title": "Nhật ký-04",
+      "text": "Đầu bếp... tôi vẫn chưa phải đâu, hiện tại chỉ là phụ bếp thôi... nhưng kiên trì luyện tập, sẽ có ngày tôi trở thành đại đầu bếp!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Daily_005.wav"
     },
     {
       "id": 1157,
-      "title": "Thường ngày-05",
-      "text": "Bữa tối hôm nay? Là món mới tớ cùng Groza phát triển đó, được đấy chứ! Chỉ huy…… anh ổn chứ? Anh ổn chứ Chỉ huy?!",
+      "title": "Nhật ký-05",
+      "text": "Bữa tối hôm nay là món mới do tôi và Groza sáng tạo đó, cũng không tệ chứ! Chỉ Huy... ngài vẫn ổn chứ? Ngài vẫn ổn chứ Chỉ Huy?!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Daily_010.wav"
     },
     {
       "id": 1158,
-      "title": "Nâng cấp-01",
-      "text": "Cái này…… ngon.",
+      "title": "Thăng cấp-01",
+      "text": "Cái này... ngon.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Up_001.wav"
     },
     {
       "id": 1159,
-      "title": "Nâng cấp-02",
+      "title": "Thăng cấp-02",
       "text": "Lượt thích tăng rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Up_002.wav"
     },
     {
       "id": 1160,
-      "title": "Nâng cấp-03",
-      "text": "Mau chia sẻ thôi!",
+      "title": "Thăng cấp-03",
+      "text": "Mau chia sẻ đi nào!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Up_003.wav"
     },
     {
       "id": 1161,
-      "title": "Nâng cấp-04",
+      "title": "Thăng cấp-04",
       "text": "Cải tạo nâng cấp.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Up_004.wav"
     },
     {
       "id": 1162,
-      "title": "Nâng cấp-05",
-      "text": "Công thức mới?",
+      "title": "Thăng cấp-05",
+      "text": "Thực Đơn mới?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Up_005.wav"
     },
     {
       "id": 1166,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Title_001.wav"
     },
     {
       "id": 1167,
       "title": "Đăng nhập",
-      "text": "Đây là Sabrina 12 nha, chúng ta lại gặp nhau rồi!",
+      "text": "Đây là Sabrina12, lại gặp ngài rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Login_001.wav"
     },
     {
       "id": 1169,
       "title": "Tâm sự-01",
-      "text": "Chỉ huy, anh đã vào diễn đàn chưa? Có muốn theo dõi nhau không?",
+      "text": "Chỉ Huy, ngài có vào diễn đàn không? Tương tác với nhau nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Friendliness_002.wav"
     },
     {
       "id": 1172,
       "title": "Tâm sự-02",
-      "text": "Hù…… lại thua rồi. Không được, Chỉ huy không được đi! Chúng ta chơi ván nữa!",
+      "text": "Phù... lại thua rồi. Không được, Chỉ Huy không được đi! Chúng ta làm ván nữa!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Friendliness_005.wav"
     },
     {
       "id": 1174,
       "title": "Tâm sự-03",
-      "text": "Th-thơm quá…… Chỉ huy lại giấu đồ ngon đi rồi.",
+      "text": "Thơm... mùi thơm quá... Chỉ Huy lại giấu đồ ngon đi rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Friendliness_007.wav"
     },
     {
       "id": 1176,
       "title": "Tâm sự-04",
-      "text": "Chỉ huy, có muốn làm một chương trình liên kết với chỗ này không? Ý là chúng ta cùng xuất hiện trên livestream đó.",
+      "text": "Chỉ Huy, có muốn cùng ta làm chương trình liên kết không? Ý ta là cùng xuất hiện trên livestream ấy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Friendliness_009.wav"
     },
     {
       "id": 1177,
       "title": "Tâm sự-05",
-      "text": "T-Doll ăn bao nhiêu cũng không béo đâu! Chỉ huy bắt nạt người ta! Ưm…… tớ…… trông béo thật sao?",
+      "text": "Doll ăn bao nhiêu cũng không béo đâu! Chỉ Huy bắt nạt ta! Ưm... ta thật sự... trông béo lắm sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Friendliness_010.wav"
     },
     {
       "id": 1178,
       "title": "Tâm sự-06",
-      "text": "Cảm ơn sự quan tâm của Chỉ huy, tớ chưa định đổi thân thể đâu. Tuy thân thể này hơi cũ rồi, nhưng đã dùng lâu như vậy, nói lời tạm biệt…… cảm giác sẽ rất buồn.",
+      "text": "Cảm ơn Chỉ Huy, ta chưa định thay cơ thể đâu. Dù cũ nhưng dùng lâu rồi, nếu phải tạm biệt sẽ... buồn lắm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Friendliness_011.wav"
     },
     {
       "id": 1179,
       "title": "Tâm sự-07",
-      "text": "Chỉ huy có thể chỉ tớ bí quyết nấu ăn không? T-Doll…… khác con người, chỉ có thể nấu theo chương trình, còn con người có trí tưởng tượng bay bổng, làm ra những ý tưởng mới mẻ chưa từng có.",
+      "text": "Chỉ Huy dạy ta bí quyết nấu ăn nhé? Doll chỉ nấu theo chương trình, còn con người lại có trí tưởng tượng mới mẻ, làm ra sáng tạo chưa từng có",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Friendliness_012.wav"
     },
     {
       "id": 1180,
       "title": "Tâm sự-08",
-      "text": "Cứ cảm thấy…… nấu ăn cho Chỉ huy, và nấu cho thực khách ở nhà hàng…… rất khác nhau.",
+      "text": "Luôn cảm thấy... nấu ăn cho Chỉ Huy và cho thực khách nhà hàng... rất khác biệt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Friendliness_013.wav"
     },
     {
       "id": 1182,
       "title": "Vào đội",
-      "text": "Chan chan! Đây là Sabrina, tớ đến \"khảo sát ẩm thực\" đây, giúp Chỉ huy quảng bá thì…… có thể…… à, miễn phí được không?",
+      "text": "Keeng keeng! Đây là Sabrina, tôi đến để “điều tra ẩm thực”, nếu giúp Chỉ Huy tuyên truyền... thì có thể... miễn phí không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -271,13 +271,13 @@
     {
       "id": 703,
       "title": "Ngữ khí-02",
-      "text": "Dò địch.",
+      "text": "Dò tìm kẻ địch.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Tone_Positive_002.wav"
     },
     {
       "id": 704,
       "title": "Ngữ khí-03",
-      "text": "Hố.",
+      "text": "Hô.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Tone_Positive_003.wav"
     },
     {
@@ -289,31 +289,31 @@
     {
       "id": 706,
       "title": "Ngữ khí-05",
-      "text": "Lên sóng!",
+      "text": "Bắt đầu lên sóng!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Tone_Positive_005.wav"
     },
     {
       "id": 707,
       "title": "Ngữ khí-06",
-      "text": "Lách tách——",
+      "text": "Bộp bộp chát chát——",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Tone_Positive_006.wav"
     },
     {
       "id": 708,
       "title": "Ngữ khí-07",
-      "text": "Dùng cái nào đây?",
+      "text": "Dùng cái nào thì tốt nhỉ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Tone_Positive_007.wav"
     },
     {
       "id": 709,
       "title": "Ngữ khí-08",
-      "text": "Cho vào chảo nào.",
+      "text": "Vào nồi rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Tone_Positive_008.wav"
     },
     {
       "id": 710,
       "title": "Ngữ khí-09",
-      "text": "Ăn được không?",
+      "text": "Có thể ăn không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Series_Tone_Positive_009.wav"
     },
     {
@@ -325,13 +325,13 @@
     {
       "id": 714,
       "title": "Kỹ năng-01",
-      "text": "Phô diễn thành quả cải tạo!",
+      "text": "Thể hiện thành quả cải tạo!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Skill_001.wav"
     },
     {
       "id": 715,
       "title": "Kỹ năng-02",
-      "text": "Nếm thử phát minh mới của tớ!",
+      "text": "Nếm thử phát minh mới của ta này!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Skill_002.wav"
     },
     {
@@ -343,31 +343,31 @@
     {
       "id": 721,
       "title": "Kỹ năng-04",
-      "text": "Chỉnh trang tạm thời!",
+      "text": "Chuẩn bị tạm thời!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Passive_SSR_001.wav"
     },
     {
       "id": 720,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Nguy hiểm, cẩn thận nha!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Nguy hiểm, phải cẩn thận đấy nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 717,
-      "title": "Hạ gục",
-      "text": "Dễ như bỡn!",
+      "title": "Diệt",
+      "text": "Nhẹ nhàng thôi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Kill_001.wav"
     },
     {
       "id": 718,
       "title": "Kết thúc trận-Thắng",
-      "text": "Tác chiến xong rồi, a…… không về là đồ ăn nguội hết mất!",
+      "text": "Tác chiến hoàn thành, a... không mau quay về là thức ăn nguội hết mất!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Win_001.wav"
     },
     {
       "id": 719,
       "title": "Kết thúc trận-Thua",
-      "text": "Phải rút lui sao? Xin lỗi…… lần sau tớ nhất định cố gắng gấp đôi!",
+      "text": "Phải rút lui sao? Xin lỗi... lần sau ta nhất định sẽ cố gắng gấp đôi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SabrinaCV/VO_Sabrina_Single_Lose_001.wav"
     }
   ]

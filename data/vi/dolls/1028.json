@@ -12,11 +12,11 @@
   "rarity": "T-Doll SSR",
   "role": "Support",
   "attr": "Burn",
-  "team": "Zucchero Café",
+  "team": "Quán Cà Phê Zucchero",
   "weapon": "Sturmgewehr 36",
   "model": "SSD-62D",
   "ammo_model": "AR",
-  "desc": "T-Doll khiêm nhường nhưng vẫn giữ vững nguyên tắc. Cô pha được cà phê thơm nức, cũng kiên định bảo vệ quán cà phê, đó chính là tấm lá chắn không thể thay thế của \"Sugar Cube\".",
+  "desc": "Một Doll khiêm tốn nhưng đầy nguyên tắc. Cô pha những ly cà phê thơm lừng và là người bảo vệ kiên định cho quán cà phê mà cô chính là lá chắn không thể thay thế — \"Zucchero\".",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/桑朵莱希pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/桑朵莱希移动端.png"
@@ -49,26 +49,26 @@
   "skills": [
     {
       "name": "Đánh thường · Giờ Dọn Dẹp",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594656411.png\"></p>\n</td>\n<td>\n<p>Giờ Dọn Dẹp Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764404507330.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594656411.png\"></p>\n</td>\n<td>\n<p>Thời Gian Dọn Dẹp Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764404507330.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 7 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Tiếp Đãi Tận Tâm",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594765296.png\"></p>\n</td>\n<td>\n<p>Tiếp Đãi Chu Đáo Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Hồi máu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764471562485.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Burn lên chúng; Sau khi tấn công, hồi <span style=\"color: #ff9900\">100%</span> Tấn công HP cho <span style=\"color: #ff9900\">1</span> đồng minh gần nhất (không gồm bản thân), đồng thời bản thân nhận <span style=\"color: #00ccff\">Heat Recovery</span>. Nếu kẻ địch có <span style=\"color: #00ccff\">Overflow Fire</span>, hồi máu thêm cho <span style=\"color: #ff9900\">1</span> đồng minh ngoài bản thân.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 6</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594765296.png\"></p>\n</td>\n<td>\n<p>Tận Tâm Tiếp Đãi Lv.1</p>\n<p>Chủ động / Chuẩn xác / Trị liệu / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764471562485.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, gây cho mục tiêu sát thương Burn bằng 130% Tấn Công; sau khi tấn công, hồi máu bằng 100% Tấn Công cho 1 mục tiêu đồng minh gần nhất (không bao gồm bản thân), đồng thời bản thân nhận Heat Recovery. Nếu mục tiêu địch có Overflow Fire, trị liệu thêm 1 mục tiêu đồng minh ngoài bản thân.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 6</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Thức Uống Đặc Biệt Đường Viên",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594780103.png\"></p>\n</td>\n<td>\n<p>Thức Uống Đặc Biệt Đường Viên Lv.1</p>\n<p>Chủ động/Diện rộng/Hồi máu/Xua tan</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764471633553.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, hồi tổng cộng <span style=\"color: #ff9900\">150%</span> Tấn công HP cho họ và tất cả đồng minh trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh họ, lượng hồi được chia đều cho mọi mục tiêu trong phạm vi, đồng thời gây <span style=\"color: #ff9900\">50%</span> Tấn công sát thương Physical diện rộng lên tất cả kẻ địch trong phạm vi. Nếu kẻ địch có <span style=\"color: #00ccff\">Overflow Fire</span>, xua tan <span style=\"color: #ff9900\">2</span> buff của nó.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594780103.png\"></p>\n</td>\n<td>\n<p>Đồ Uống Đặc Biệt Đường Viên Lv.1</p>\n<p>Chủ động / Diện Rộng / Trị liệu / Giải trừ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764471633553.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu đồng minh trong phạm vi 7 ô xung quanh, hồi tổng cộng máu bằng 150% Tấn Công cho mục tiêu đó và tất cả mục tiêu đồng minh trong phạm vi 3 ô xung quanh mục tiêu, lượng trị liệu này được chia đều cho tất cả mục tiêu trong phạm vi, đồng thời gây sát thương Physical diện rộng bằng 50% Tấn Công cho tất cả mục tiêu địch trong phạm vi. Nếu mục tiêu địch có Overflow Fire, xua tan 2 hiệu ứng buff của mục tiêu đó.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Nghỉ Giải Lao Buổi Chiều",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594793502.png\"></p>\n</td>\n<td>\n<p>Nghỉ Giải Lao Buổi Chiều Lv.1</p>\n<p>Quyết thắng/Hồi máu/Hồi ổn định/Xua tan/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764471706225.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Hồi <span style=\"color: #ff9900\">100%</span> Tấn công HP cho tất cả đồng minh trên sân, xua tan <span style=\"color: #ff9900\">2</span> debuff, gỡ Né Tránh, Choáng, đồng thời hồi tối đa <span style=\"color: #ff9900\">7 điểm</span> Chỉ số ổn định cho <span style=\"color: #ff9900\">1</span> đồng minh có Chỉ số ổn định thấp nhất. Sau khi hồi máu, gây <span style=\"color: #00ccff\">Heat Recovery</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 6</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594793502.png\"></p>\n</td>\n<td>\n<p>Trà Chiều Lv.1</p>\n<p>Quyết thắng / Trị liệu / Hồi phục ổn định / Giải trừ / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764471706225.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Hồi máu bằng 100% Tấn Công cho tất cả mục tiêu đồng minh trên toàn trường, xua tan 2 hiệu ứng debuff, giải trừ Né Tránh, Choáng, đồng thời hồi tối đa 7 điểm Chỉ Số Ổn Định cho 1 mục tiêu đồng minh có Chỉ Số Ổn Định thấp nhất. Sau khi trị liệu, áp dụng Heat Recovery.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 6</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Bổn Phận Hầu Gái",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594818156.png\"></p>\n</td>\n<td>\n<p>Bổn Phận Hầu Gái Lv.1</p>\n<p>Bị động/Buff/Debuff/Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764471767157.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, nhận <span style=\"color: #00ccff\">Heat Recovery</span>. Khi bản thân có <span style=\"color: #00ccff\">Heat Recovery</span>: sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>; Khi hồi máu, hồi thêm lượng bằng <span style=\"color: #ff9900\">10%</span> HP tối đa của bản thân; Sau khi tấn công chủ động, gây <span style=\"color: #00ccff\">Overflow Fire</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, đồng thời gây <span style=\"color: #00ccff\">Heat Recovery</span> lên đồng minh, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594818156.png\"></p>\n</td>\n<td>\n<p>Trách Nhiệm Hầu Gái Lv.1</p>\n<p>Bị động / Buff / Debuff / Hỗ trợ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764471767157.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, nhận Heat Recovery. Khi bản thân có Heat Recovery: sát thương gây ra tăng 20%; khi trị liệu, cộng thêm lượng trị liệu bằng 10% máu tối đa của bản thân; sau khi chủ động tấn công, áp dụng Overflow Fire, kéo dài 2 lượt. Khi đơn vị địch trong tầm bắn nhận Sát Thương Đơn Mục Tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời áp dụng Heat Recovery cho đơn vị đồng minh, bản thân nhận 1 điểm Infection Index, mỗi lượt kích hoạt tối đa 2 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Bổn Phận Hầu Gái Lv.2</strong></td>\n<td style=\"text-align: center\">Khi chi viện hành động, gây thêm Công Thế Nóng Rực II và Tăng Sát Thương II lên đồng minh, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, nhận <span style=\"color: #00ccff\">Heat Recovery</span>. Khi bản thân có <span style=\"color: #00ccff\">Heat Recovery</span>: sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>; Khi hồi máu, hồi thêm lượng bằng <span style=\"color: #ff9900\">10%</span> HP tối đa của bản thân; Sau khi tấn công chủ động, gây <span style=\"color: #00ccff\">Overflow Fire</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, đồng thời gây <span style=\"color: #00ccff\">Heat Recovery</span> lên đồng minh, gây Công Thế Nóng Rực II và Tăng Sát Thương II duy trì <span style=\"color: #ff9900\">1 hiệp</span>, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Bổn Phận Hầu Gái Lv.3</strong></td>\n<td style=\"text-align: center\">Khi có <span style=\"color: #00ccff\">Heat Recovery</span>: hiệu quả hồi máu tăng <span style=\"color: #ff9900\">20%</span>, hiệu quả tăng sát thương gây ra tăng lên <span style=\"color: #ff9900\">40%</span>. Nếu mục tiêu hồi máu có <span style=\"color: #00ccff\">Heat Recovery</span>, hiệu quả hồi máu tăng lên <span style=\"color: #ff9900\">50%</span>; Nếu mục tiêu tấn công có <span style=\"color: #00ccff\">Overflow Fire</span>, hiệu quả tăng sát thương gây ra tăng lên <span style=\"color: #ff9900\">50%</span>.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, nhận <span style=\"color: #00ccff\">Heat Recovery</span>. Khi bản thân có <span style=\"color: #00ccff\">Heat Recovery</span>: hiệu quả hồi máu tăng <span style=\"color: #ff9900\">20%</span>, sát thương gây ra tăng <span style=\"color: #ff9900\">40%</span>; Khi hồi máu, hồi thêm lượng bằng <span style=\"color: #ff9900\">10%</span> HP tối đa của bản thân; Sau khi tấn công chủ động, gây <span style=\"color: #00ccff\">Overflow Fire</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Nếu mục tiêu hồi máu có <span style=\"color: #00ccff\">Heat Recovery</span>, hiệu quả hồi máu tăng lên <span style=\"color: #ff9900\">50%</span>; Nếu mục tiêu tấn công có <span style=\"color: #00ccff\">Overflow Fire</span>, hiệu quả tăng sát thương gây ra tăng lên <span style=\"color: #ff9900\">50%</span>. Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, đồng thời gây <span style=\"color: #00ccff\">Heat Recovery</span> lên đồng minh, gây Công Thế Nóng Rực II và Tăng Sát Thương II duy trì <span style=\"color: #ff9900\">1 hiệp</span>, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Tiếp Đãi Chu Đáo Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu bản thân có <span style=\"color: #00ccff\">Heat Recovery</span>, nhận Tuần Hoàn Nhiệt.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Burn lên chúng; Sau khi tấn công, hồi <span style=\"color: #ff9900\">100%</span> Tấn công HP cho 1 đồng minh gần nhất (không gồm bản thân), đồng thời bản thân nhận <span style=\"color: #00ccff\">Heat Recovery</span>. Nếu kẻ địch có <span style=\"color: #00ccff\">Overflow Fire</span>, hồi máu thêm cho 1 đồng minh ngoài bản thân. Nếu bản thân có <span style=\"color: #00ccff\">Heat Recovery</span>, nhận Tuần Hoàn Nhiệt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Nghỉ Giải Lao Buổi Chiều Lv.2</strong></td>\n<td style=\"text-align: center\">Số debuff xua tan tăng <span style=\"color: #ff9900\">1</span>, gỡ Khiêu Khích, Né Tránh, Dụ Dẫn, Choáng.</td>\n<td style=\"text-align: center\">Hồi <span style=\"color: #ff9900\">100%</span> Tấn công HP cho tất cả đồng minh trên sân, xua tan <span style=\"color: #ff9900\">3</span> debuff, gỡ Khiêu Khích, Né Tránh, Dụ Dẫn, Choáng, đồng thời hồi tối đa <span style=\"color: #ff9900\">7 điểm</span> Chỉ số ổn định cho đồng minh có Chỉ số ổn định thấp nhất. Sau khi hồi máu, gây <span style=\"color: #00ccff\">Heat Recovery</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Thức Uống Đặc Biệt Đường Viên Lv.2</strong></td>\n<td style=\"text-align: center\">Mỗi đồng minh được hồi ít nhất <span style=\"color: #ff9900\">75%</span> Tấn công HP của Centaureissi.</td>\n<td style=\"text-align: center\">Chọn 1 đồng minh trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, hồi tổng cộng <span style=\"color: #ff9900\">150%</span> Tấn công HP cho họ và tất cả đồng minh trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh họ, lượng hồi được chia đều cho mọi mục tiêu trong phạm vi, mỗi đồng minh được hồi ít nhất <span style=\"color: #ff9900\">75%</span> Tấn công HP của Centaureissi, đồng thời gây <span style=\"color: #ff9900\">50%</span> Tấn công sát thương Physical diện rộng lên tất cả kẻ địch trong phạm vi. Nếu kẻ địch có <span style=\"color: #00ccff\">Overflow Fire</span>, xua tan <span style=\"color: #ff9900\">2</span> buff của nó.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Nghỉ Giải Lao Buổi Chiều Lv.3</strong></td>\n<td style=\"text-align: center\">Hồi Chỉ số ổn định cho <span style=\"color: #ff9900\">2</span> đồng minh có Chỉ số ổn định thấp nhất, lượng Chỉ số ổn định hồi tăng <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Hồi <span style=\"color: #ff9900\">100%</span> Tấn công HP cho tất cả đồng minh trên sân, xua tan <span style=\"color: #ff9900\">3</span> debuff, gỡ Khiêu Khích, Né Tránh, Dụ Dẫn, Choáng, đồng thời hồi tối đa <span style=\"color: #ff9900\">8 điểm</span> Chỉ số ổn định cho <span style=\"color: #ff9900\">2</span> đồng minh có Chỉ số ổn định thấp nhất. Sau khi hồi máu, gây <span style=\"color: #00ccff\">Heat Recovery</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Trách Nhiệm Hầu Gái Lv.2</td>\n<td style=\"text-align: center\">Khi Hỗ Trợ Hành Động, áp dụng thêm Thế Tấn Công Hỏa Nhiệt II và Tăng Sát Thương II cho đơn vị đồng minh, kéo dài 1 lượt.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, nhận Heat Recovery. Khi bản thân có Heat Recovery: sát thương gây ra tăng 20%; khi trị liệu, cộng thêm lượng trị liệu bằng 10% máu tối đa của bản thân; sau khi chủ động tấn công, áp dụng Overflow Fire, kéo dài 2 lượt. Khi đơn vị địch trong tầm bắn nhận Sát Thương Đơn Mục Tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời áp dụng Heat Recovery, Thế Tấn Công Hỏa Nhiệt II và Tăng Sát Thương II kéo dài 1 lượt cho đơn vị đồng minh, bản thân nhận 1 điểm Infection Index, mỗi lượt kích hoạt tối đa 2 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Trách Nhiệm Hầu Gái Lv.3</td>\n<td style=\"text-align: center\">Khi có Heat Recovery: hiệu quả trị liệu tăng 20%, mức tăng sát thương gây ra tăng lên 40%. Nếu mục tiêu trị liệu có Heat Recovery, mức tăng hiệu quả trị liệu tăng lên 50%; nếu mục tiêu tấn công có Overflow Fire, mức tăng sát thương gây ra tăng lên 50%.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, nhận Heat Recovery. Khi bản thân có Heat Recovery: hiệu quả trị liệu tăng 20%, sát thương gây ra tăng 40%; khi trị liệu, cộng thêm lượng trị liệu bằng 10% máu tối đa của bản thân; sau khi chủ động tấn công, áp dụng Overflow Fire, kéo dài 2 lượt. Nếu mục tiêu trị liệu có Heat Recovery, mức tăng hiệu quả trị liệu tăng lên 50%; nếu mục tiêu tấn công có Overflow Fire, mức tăng sát thương gây ra tăng lên 50%. Khi đơn vị địch trong tầm bắn nhận Sát Thương Đơn Mục Tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời áp dụng Heat Recovery, Thế Tấn Công Hỏa Nhiệt II và Tăng Sát Thương II kéo dài 1 lượt cho đơn vị đồng minh, bản thân nhận 1 điểm Infection Index, mỗi lượt kích hoạt tối đa 2 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Tận Tâm Tiếp Đãi Lv.2</td>\n<td style=\"text-align: center\">Nếu bản thân có Heat Recovery, nhận Vòng Tuần Hoàn Nhiệt.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, gây cho mục tiêu sát thương Burn bằng 130% Tấn Công; sau khi tấn công, hồi máu bằng 100% Tấn Công cho 1 mục tiêu đồng minh gần nhất (không bao gồm bản thân), đồng thời bản thân nhận Heat Recovery. Nếu mục tiêu địch có Overflow Fire, trị liệu thêm 1 mục tiêu đồng minh ngoài bản thân. Nếu bản thân có Heat Recovery, nhận Vòng Tuần Hoàn Nhiệt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Trà Chiều Lv.2</td>\n<td style=\"text-align: center\">Số hiệu ứng debuff xua tan tăng 1, giải trừ Khiêu Khích, Né Tránh, Dụ Dẫn, Choáng.</td>\n<td style=\"text-align: center\">Hồi máu bằng 100% Tấn Công cho tất cả mục tiêu đồng minh trên toàn trường, xua tan 3 hiệu ứng debuff, giải trừ Khiêu Khích, Né Tránh, Dụ Dẫn, Choáng, đồng thời hồi tối đa 7 điểm Chỉ Số Ổn Định cho mục tiêu đồng minh có Chỉ Số Ổn Định thấp nhất. Sau khi trị liệu, áp dụng Heat Recovery.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Đồ Uống Đặc Biệt Đường Viên Lv.2</td>\n<td style=\"text-align: center\">Mỗi mục tiêu đồng minh hồi phục HP ít nhất bằng <span style=\"color:#f26c1c\">75%</span> Tấn Công của Centaureissi.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh trong phạm vi 7 ô xung quanh, hồi tổng cộng máu bằng 150% Tấn Công cho mục tiêu đó và tất cả mục tiêu đồng minh trong phạm vi 3 ô xung quanh mục tiêu, lượng trị liệu này được chia đều cho tất cả mục tiêu trong phạm vi, mỗi mục tiêu đồng minh ít nhất hồi máu bằng 75% Tấn Công của Centaureissi, đồng thời gây sát thương Physical diện rộng bằng 50% Tấn Công cho tất cả mục tiêu địch trong phạm vi. Nếu mục tiêu địch có Overflow Fire, xua tan 2 hiệu ứng buff của mục tiêu đó.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Trà Chiều Lv.3</td>\n<td style=\"text-align: center\">Hồi phục Chỉ Số Ổn Định và tăng thêm <span style=\"color:#f26c1c\">1 điểm</span> Chỉ Số Ổn Định cho <span style=\"color:#f26c1c\">2</span> mục tiêu đồng minh có Chỉ Số Ổn Định thấp nhất.</td>\n<td style=\"text-align: center\">Hồi máu bằng 100% Tấn Công cho tất cả mục tiêu đồng minh trên toàn trường, xua tan 3 hiệu ứng debuff, giải trừ Khiêu Khích, Né Tránh, Dụ Dẫn, Choáng, đồng thời hồi tối đa 8 điểm Chỉ Số Ổn Định cho 2 mục tiêu đồng minh có Chỉ Số Ổn Định thấp nhất. Sau khi trị liệu, áp dụng Heat Recovery.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -99,18 +99,18 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594939572.png\"></td>\n<td>\n<h2>Fixed Key·Thực Đơn May Mắn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi hồi máu chủ động cho đồng minh, nếu mục tiêu có <span style=\"color: #00ccff\">Heat Recovery</span>, gây ngẫu nhiên 1 buff mạnh lên họ, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594957033.png\"></td>\n<td>\n<h2>Common Key·Thức Uống Nóng Cần Thiết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi kết thúc hành động, gây <span style=\"color: #00ccff\">Heat Recovery</span> lên 1 đồng minh gần nhất chưa có <span style=\"color: #00ccff\">Heat Recovery</span>. Hồi chiêu 2 hiệp.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594957033.png\"></td>\n<td>\n<h2>Khoá Chung-Đồ Uống Nóng Cần Thiết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi kết thúc hành động, áp dụng Heat Recovery cho 1 đơn vị đồng minh gần nhất không có Heat Recovery. Hồi chiêu 2 lượt.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594971869.png\"></td>\n<td>\n<h2>Expansion Key·Giác Ngộ Bảo Hộ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>[Bậc 1] Khi bắt đầu chiến đấu và sau khi dùng kỹ năng Quyết thắng Nghỉ Giải Lao Buổi Chiều, gây Trà Nóng Tỉnh Thần lên bản thân, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn. Sau khi dùng kỹ năng chủ động Thức Uống Đặc Biệt Đường Viên, gây Bảo Hộ Hoàn Mỹ lên tất cả đồng minh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi đồng minh gây sát thương Burn, bản thân tấn công chi viện, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.</p>\n<p>[Bậc 2] Tấn công của bản thân tăng <span style=\"color: #ff9900\">30%</span>, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">30%</span>.<br>Sau kỹ năng chủ động Thức Uống Đặc Biệt Đường Viên nhận Thêm Chỉ Lệnh. Nếu kỹ năng Quyết thắng Nghỉ Giải Lao Buổi Chiều gây hồi máu quá mức lên T-Doll đồng minh, gây Tâm Vực Kiên Cường lên họ, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn, lượng hấp thụ của Tâm Vực Kiên Cường bằng <span style=\"color: #ff9900\">50%</span> Tấn công của người gây, tối đa không vượt quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu.<br>Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, sát thương của chi viện hành động chuyển thành sát thương Burn, bản thân nhận thêm <span style=\"color: #ff9900\">1 điểm</span> Infection Index, đồng thời gây Tâm Vực Kiên Cường lên T-Doll đồng minh, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn.<br>Sau khi dùng kỹ năng chủ động, thực hiện chi viện hành động hoặc tấn công khóa mục tiêu, gây <span style=\"color: #ff9900\">7%</span> Tấn công sát thương Burn lên tất cả kẻ địch trong bán kính <span style=\"color: #ff9900\">150</span> ô xung quanh, nếu số mục tiêu trúng nhiều hơn <span style=\"color: #ff9900\">3</span>, gây <span style=\"color: #ff9900\">75%</span> Tấn công sát thương Burn.<br>Khi Cecilia có mặt, sau đòn đánh thường của cô, Centaureissi thực hiện <span style=\"color: #ff9900\">1 lần</span> tấn công khóa mục tiêu, nếu đòn đánh thường của cô gây sát thương đơn mục tiêu, tấn công khóa mục tiêu gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Burn lên mục tiêu; Nếu đòn đánh thường của cô gây sát thương diện rộng, tấn công khóa mục tiêu gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Burn diện rộng lên mục tiêu và tất cả kẻ địch trong 5×<span style=\"color: #ff9900\">5 ô</span> quanh nó; Bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, đồng thời gây Canh Gác lên Cecilia, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784594971869.png\"></td>\n<td>\n<h2>Expansion Key · Giác Ngộ Bảo Vệ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>【Bậc 1】Khi bắt đầu chiến đấu và sau khi dùng kỹ năng tất sát Trà Chiều, áp dụng Trà Nóng Tỉnh Thần cho bản thân, kéo dài 2 hiệp lớn. Sau khi dùng kỹ năng chủ động Đồ Uống Đặc Biệt Đường Viên, áp dụng Bảo Hộ Hoàn Mỹ cho tất cả đơn vị đồng minh, kéo dài 2 lượt. Đơn vị đồng minh gây sát thương Burn, khi bản thân thực hiện đòn tấn công chi viện, nhận 1 điểm Infection Index, mỗi lượt kích hoạt tối đa 1 lần.</p>\n<p>【Bậc 2】Tấn Công của bản thân tăng 30%, Tỷ lệ Bạo Kích tăng 30%. Sau kỹ năng chủ động Thức Uống Zucchero nhận Chỉ lệnh thêm. Nếu kỹ năng tất sát Tiệc Trà Chiều hồi máu vượt mức cho Doll đồng minh, áp dụng Tâm vực kiên định lên mục tiêu đó, kéo dài 2 hiệp lớn, lượng hấp thụ của Tâm vực kiên định bằng 50% Tấn Công của người áp dụng, tối đa không vượt quá 100% máu tối đa của mục tiêu. Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ đồng minh, sát thương gây ra khi Hành Động Chi Viện chuyển thành sát thương Burn, bản thân nhận thêm 1 điểm Infection Index và áp dụng Tâm vực kiên định cho Doll đồng minh, kéo dài 2 hiệp lớn. Sau khi dùng kỹ năng chủ động, Hành Động Chi Viện hoặc Khoá Tấn Công, gây sát thương Burn bằng 150% Tấn Công cho mọi đơn vị địch trong phạm vi bán kính 7 ô xung quanh, nếu số mục tiêu trúng nhiều hơn 3 thì gây sát thương Burn bằng 75% Tấn Công. Khi Cecilia có mặt, sau Đánh Thường của cô ấy, Centaureissi thực hiện 1 lần Khoá Tấn Công, nếu Đánh Thường đó gây Sát Thương Đơn Mục Tiêu, thì Khoá Tấn Công gây sát thương Burn bằng 150% Tấn Công cho mục tiêu; nếu Đánh Thường đó gây sát thương diện rộng, thì Khoá Tấn Công gây sát thương Burn diện rộng bằng 150% Tấn Công cho mục tiêu và mọi mục tiêu địch trong phạm vi 5×5 ô xung quanh mục tiêu; bản thân nhận 1 điểm Infection Index, đồng thời áp dụng Canh Giữ lên Cecilia, mỗi hiệp kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Support*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Trước khi đồng minh chịu sát thương chí tử, hồi 8% HP tối đa của bản thân, mỗi hiệp kích hoạt tối đa 1 lần. Hiệu quả này mỗi hiệp mỗi đơn vị chỉ có hiệu lực 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Support*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Support*9 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Burn gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*11 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*7 Support*15 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*8 Support*18 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Hiệu quả hồi máu của bản thân tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763991643354.png\"></td>\n<td>\n<h1><strong>Maid's Code &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10283\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng trường tấn công/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng trường tấn công hiệu năng cao được cấp cho Centaureissi, lấy Gewehr36 làm nguyên mẫu, dùng vật liệu đặc biệt, giống hệt chủ nhân, chính xác và tinh xảo, có thể hoàn thành xuất sắc công việc của mình. Khẩu súng này hẳn có thể quán triệt niềm tin và chuẩn tắc của người sử dụng.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=176&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1717141219205.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=134&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1716889583602.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=78&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1716889565033.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=1902&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1727424956897.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p> &nbsp; T-Doll khiêm nhường nhưng vẫn giữ vững nguyên tắc. Cô pha được cà phê thơm nức, cũng kiên định bảo vệ quán cà phê, đó chính là tấm lá chắn không thể thay thế của \"Sugar Cube\".</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll khiêm tốn nhưng đầy nguyên tắc. Cô pha những ly cà phê thơm lừng và là người bảo vệ kiên định cho quán cà phê mà cô chính là lá chắn không thể thay thế — \"Zucchero\".",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -131,7 +131,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778309085641.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778309085516.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778309147161.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778309147038.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778309147160.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1788226014236.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778309147039.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778309147162.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778309147205.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778309282001.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1788226002061.png\" style=\"max-width: 150px\"></p>"
     },
     {
@@ -146,128 +146,128 @@
   "voices": [
     {
       "id": 1184,
-      "title": "Thường ngày-01",
-      "text": "Tràn đầy sức sống là chuyện tốt, nhưng tôi vẫn hy vọng cô Sharkry có thể phân bổ đều tinh lực cho công việc và biểu diễn.",
+      "title": "Nhật ký-01",
+      "text": "Sức sống tràn trề là chuyện tốt, tôi vẫn hy vọng cô Sharkry phân bổ sức lực đồng đều cho cả công việc và biểu diễn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Daily_002.wav"
     },
     {
       "id": 1186,
-      "title": "Thường ngày-02",
-      "text": "Vì nhiệm vụ nên cô Makiatto luôn hành tung bất định…… Tuy tin tưởng năng lực của cô ấy, nhưng vẫn lo lắng cho cô ấy……",
+      "title": "Nhật ký-02",
+      "text": "Vì nhiệm vụ, cô Makiatto luôn hành tung bất định... Tuy ta tin tưởng năng lực của cô ấy, nhưng vẫn thấy lo lắng thay cho cô ấy...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Daily_004.wav"
     },
     {
       "id": 1187,
-      "title": "Thường ngày-03",
-      "text": "Cứ cảm thấy trên Elmo thiếu sức sống, Trưởng quan, để tôi chuẩn bị một chậu cây cho ngài nhé? Các loại như trầu bà rất dễ trồng đấy?",
+      "title": "Nhật ký-03",
+      "text": "Luôn cảm thấy Elmo thiếu đi sức sống, Chỉ Huy, tôi giúp ngài chuẩn bị một chậu cây cảnh thấy thế nào? Những loại thực vật như trầu bà rất dễ trồng đấy ạ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Daily_005.wav"
     },
     {
       "id": 1191,
-      "title": "Thường ngày-04",
-      "text": "Tôi đang vệ sinh sâu cho cầu tàu, Trưởng quan cứ yên tâm, tôi sẽ lau dọn từng góc sạch không một hạt bụi.",
+      "title": "Nhật ký-04",
+      "text": "Tôi đang tiến hành vệ sinh chuyên sâu cho cầu tàu, xin Chỉ Huy yên tâm, tôi sẽ dọn dẹp mọi ngóc ngách sạch không một vết bụi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Daily_009.wav"
     },
     {
       "id": 1192,
-      "title": "Thường ngày-05",
-      "text": "Trưởng quan, món tráng miệng của ngài, xin dùng chậm. Tôi còn chuẩn bị cả hồng trà và cà phê, ngài cứ tùy ý chọn.",
+      "title": "Nhật ký-05",
+      "text": "Chỉ Huy, món tráng miệng của ngài đây, mời ngài dùng. Tôi còn chuẩn bị cả hồng trà và cà phê nữa, ngài có thể tùy ý chọn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Daily_010.wav"
     },
     {
       "id": 1194,
-      "title": "Nâng cấp-01",
-      "text": "Nâng tiêu chuẩn lên chút nữa đi.",
+      "title": "Thăng cấp-01",
+      "text": "Nâng cao tiêu chuẩn lên chút nữa đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Up_002.wav"
     },
     {
       "id": 1195,
-      "title": "Nâng cấp-02",
+      "title": "Thăng cấp-02",
       "text": "Còn có thể tốt hơn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Up_003.wav"
     },
     {
       "id": 1196,
-      "title": "Nâng cấp-03",
+      "title": "Thăng cấp-03",
       "text": "Sẽ không làm ngài thất vọng.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Up_004.wav"
     },
     {
       "id": 1198,
-      "title": "Nâng cấp-04",
-      "text": "Để bảo vệ mọi người tốt hơn……",
+      "title": "Thăng cấp-04",
+      "text": "Để bảo vệ mọi người tốt hơn...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Up_006.wav"
     },
     {
       "id": 1200,
-      "title": "Nâng cấp-05",
-      "text": "Đây là bổn phận của hầu gái.",
+      "title": "Thăng cấp-05",
+      "text": "Đây là chức trách của Hầu Gái.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Up_008.wav"
     },
     {
       "id": 1201,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Title_001.wav"
     },
     {
       "id": 1202,
       "title": "Đăng nhập",
-      "text": "Chào mừng trở về, Trưởng quan. Hôm nay chuẩn bị cho ngài là hồng trà Darjeeling nuôi cấy trong phòng thí nghiệm, tương tự giống trồng tự nhiên ngày xưa, có hương nho thanh nhã, hy vọng ngài sẽ thích.",
+      "text": "Chào mừng ngài trở về, Chỉ Huy. Hôm nay chuẩn bị cho ngài hồng trà Darjeeling nuôi cấy trong phòng thí nghiệm, tương tự như giống cây trồng tự nhiên trước đây, có hương nho thanh nhã, hy vọng ngài thích.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Login_001.wav"
     },
     {
       "id": 1203,
       "title": "Tâm sự-01",
-      "text": "Trưởng quan, ngài có hài lòng với công việc gần đây của tôi không?",
+      "text": "Chỉ Huy, ngài có hài lòng với công việc gần đây của tôi không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Friendliness_001.wav"
     },
     {
       "id": 1204,
       "title": "Tâm sự-02",
-      "text": "Thấy Trưởng quan có vẻ mệt mỏi, cần tôi pha một tách cà phê cho ngài không?",
+      "text": "Có vẻ Chỉ Huy hơi mệt, tôi pha cho ngài một tách cà phê nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Friendliness_002.wav"
     },
     {
       "id": 1207,
       "title": "Tâm sự-03",
-      "text": "Trưởng quan, đến lúc nghỉ ngơi rồi, đặt tài liệu sang một bên, để tôi xoa bóp vai cho ngài nhé.",
+      "text": "Chỉ Huy, đến lúc nghỉ ngơi rồi, hãy để văn kiện sang một bên, tôi xoa bóp vai cho ngài nhé.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Friendliness_005.wav"
     },
     {
       "id": 1209,
       "title": "Tâm sự-04",
-      "text": "Thực đơn bữa tối hôm qua? Không thành vấn đề, rất vui được chia sẻ với ngài. Chỉ là…… Trưởng quan định nấu cho ai ăn vậy?",
+      "text": "Công thức bữa tối hôm qua sao? Không vấn đề gì, rất sẵn lòng chia sẻ với ngài. Chỉ là... Chỉ Huy định nấu cho ai ăn thế?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Friendliness_007.wav"
     },
     {
       "id": 1210,
       "title": "Tâm sự-05",
-      "text": "Trưởng quan, ngài luôn không cho tôi dọn phòng của ngài…… là tôi dọn chưa đủ tốt sao? Hay là, trong phòng ngài có thứ gì không thể để tôi thấy……",
+      "text": "Chỉ Huy, ngài luôn không cho tôi dọn dẹp phòng của ngài... là do tôi vệ sinh chưa tốt sao? Hay là trong phòng ngài có thứ gì đó không thể để tôi nhìn thấy...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Friendliness_008.wav"
     },
     {
       "id": 1213,
       "title": "Tâm sự-06",
-      "text": "Khi buộc phải chiến đấu, tôi sẽ cầm vũ khí lên. Nếu có ai muốn làm hại Trưởng quan và bạn bè trên Elmo, tôi sẽ không do dự bóp cò.",
+      "text": "Khi bắt buộc phải chiến đấu, ta sẽ cầm lấy vũ khí. Nếu có kẻ muốn làm hại Chỉ Huy và bạn bè trên Elmo, ta sẽ không ngần ngại bóp cò.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Friendliness_011.wav"
     },
     {
       "id": 1214,
       "title": "Tâm sự-07",
-      "text": "Nụ cười của Trưởng quan là ký ức tôi trân quý nhất, bất tri bất giác, tôi đã lưu giữ rất nhiều hồi ức về Trưởng quan…… Những hồi ức này khiến tôi cảm thấy, sự cống hiến của mình có ý nghĩa.",
+      "text": "Nụ cười của Chỉ Huy là ký ức mà ta trân trọng nhất, ta đã lưu trữ rất nhiều hồi ức liên quan đến Chỉ Huy... những hồi ức này khiến ta cảm thấy sự cống hiến của mình là có ý nghĩa.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Friendliness_012.wav"
     },
     {
       "id": 1215,
       "title": "Tâm sự-08",
-      "text": "Vì sao gọi là Trưởng quan? Từng chỉ là thói quen thời quân giáo, đại diện cho quan hệ cấp trên cấp dưới giữa tôi và ngài. Bây giờ…… ai cũng có thể gọi ngài là Chỉ huy, nhưng Trưởng quan…… lại là cách gọi…… thuộc về riêng mình tôi……",
+      "text": "Tại sao lại gọi là Chỉ Huy ư? Trước đây chỉ là thói quen từ thời kỳ trường quân đội, quan hệ cấp trên cấp dưới giữa tôi và ngài. Bây giờ... mọi người đều gọi ngài là Chỉ Huy, nhưng Chỉ Huy... lại là... cách xưng hô... thuộc về riêng mình tôi...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Friendliness_013.wav"
     },
     {
       "id": 1217,
       "title": "Vào đội",
-      "text": "Centaureissi, xin phục vụ ngài, Trưởng quan, hồng trà hôm nay xin cứ yên tâm giao cho tôi.",
+      "text": "Centaureissi phục vụ ngài, Chỉ Huy, hồng trà hôm nay cứ yên tâm giao cho tôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -275,7 +275,7 @@
     {
       "id": 722,
       "title": "Ngữ khí-01",
-      "text": "Xin ngài phân phó.",
+      "text": "Xin hãy sai bảo.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Tone_Positive_001.wav"
     },
     {
@@ -287,13 +287,13 @@
     {
       "id": 724,
       "title": "Ngữ khí-03",
-      "text": "Xin phục vụ ngài.",
+      "text": "Vì ngài phục vụ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Tone_Positive_003.wav"
     },
     {
       "id": 725,
       "title": "Ngữ khí-04",
-      "text": "Là bổn phận.",
+      "text": "Trách nhiệm của bản thân.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Tone_Positive_004.wav"
     },
     {
@@ -305,7 +305,7 @@
     {
       "id": 727,
       "title": "Ngữ khí-06",
-      "text": "Sẵn lòng phục vụ.",
+      "text": "Rất sẵn lòng phục vụ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Tone_Positive_006.wav"
     },
     {
@@ -317,31 +317,31 @@
     {
       "id": 729,
       "title": "Ngữ khí-08",
-      "text": "Đã rõ, Trưởng quan.",
+      "text": "Đã rõ, thưa ngài.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Tone_Positive_008.wav"
     },
     {
       "id": 730,
       "title": "Ngữ khí-09",
-      "text": "Không thành vấn đề.",
+      "text": "Không vấn đề gì.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Tone_Positive_009.wav"
     },
     {
       "id": 731,
       "title": "Ngữ khí-10",
-      "text": "Đang chờ lệnh.",
+      "text": "Đang đợi lệnh.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Series_Tone_Positive_010.wav"
     },
     {
       "id": 734,
       "title": "Kỹ năng-01",
-      "text": "Đến lúc dọn dẹp rồi!",
+      "text": "Nên dọn dẹp rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Skill_001.wav"
     },
     {
       "id": 735,
       "title": "Kỹ năng-02",
-      "text": "Phía sau cứ giao cho tôi!",
+      "text": "Phần phía sau để ta lo nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Skill_002.wav"
     },
     {
@@ -353,31 +353,31 @@
     {
       "id": 741,
       "title": "Kỹ năng-04",
-      "text": "Có tôi đây.",
+      "text": "Có ta ở đây.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Passive_SSR_001.wav"
     },
     {
       "id": 740,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Giờ trà chiều.",
+      "title": "Kỹ năng chí mạng",
+      "text": "Giờ nghỉ dùng trà.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 737,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Loại bỏ vết bẩn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Kill_001.wav"
     },
     {
       "id": 738,
       "title": "Kết thúc trận-Thắng",
-      "text": "So với chiến thắng, mọi người bình an vô sự khiến tôi vui hơn.",
+      "text": "So với thắng lợi, việc mọi người bình an vô sự càng khiến ta cảm thấy vui vẻ hơn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Win_001.wav"
     },
     {
       "id": 739,
       "title": "Kết thúc trận-Thua",
-      "text": "Trưởng quan, xin ngài rút lui trước…… tôi phải…… bảo vệ ngài……",
+      "text": "Chỉ Huy, xin ngài hãy rút lui... tôi nhất định phải... bảo vệ tốt cho ngài...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/CentaureissiCV/VO_Centaureissi_Single_Lose_001.wav"
     }
   ]

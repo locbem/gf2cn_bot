@@ -11,48 +11,13 @@
           "name": "Giới thiệu T-Doll",
           "filters": [
             {
-              "key": "attr",
-              "field": "attr_id",
-              "name": "Thuộc tính dị vị",
-              "options": [
-                {
-                  "id": 1,
-                  "name": "Physical"
-                },
-                {
-                  "id": 2,
-                  "name": "Burn"
-                },
-                {
-                  "id": 3,
-                  "name": "Electric"
-                },
-                {
-                  "id": 4,
-                  "name": "Freeze"
-                },
-                {
-                  "id": 5,
-                  "name": "Corrosion"
-                },
-                {
-                  "id": 6,
-                  "name": "Hydro"
-                },
-                {
-                  "id": 32,
-                  "name": "Resonance"
-                }
-              ]
-            },
-            {
               "key": "role",
               "field": "role_id",
               "name": "Nghề nghiệp",
               "options": [
                 {
                   "id": 1,
-                  "name": "Bulwark"
+                  "name": "Hộ Vệ"
                 },
                 {
                   "id": 2,
@@ -103,7 +68,7 @@
                 },
                 {
                   "id": 8,
-                  "name": "Zucchero Café"
+                  "name": "Quán Cà Phê Zucchero"
                 },
                 {
                   "id": 9,
@@ -139,7 +104,42 @@
                 },
                 {
                   "id": 17,
-                  "name": "Sangvis Ferri"
+                  "name": "Công nghiệp chế tạo Ironblood"
+                }
+              ]
+            },
+            {
+              "key": "attr",
+              "field": "attr_id",
+              "name": "Thuộc tính dị vị",
+              "options": [
+                {
+                  "id": 1,
+                  "name": "Physical"
+                },
+                {
+                  "id": 2,
+                  "name": "Burn"
+                },
+                {
+                  "id": 3,
+                  "name": "Electric"
+                },
+                {
+                  "id": 4,
+                  "name": "Freeze"
+                },
+                {
+                  "id": 5,
+                  "name": "Corrosion"
+                },
+                {
+                  "id": 6,
+                  "name": "Hydro"
+                },
+                {
+                  "id": 32,
+                  "name": "Resonance"
                 }
               ]
             }
@@ -151,32 +151,13 @@
           "name": "Giới thiệu Vũ khí",
           "filters": [
             {
-              "key": "rarity",
-              "field": "rarity",
-              "name": "Độ hiếm",
-              "options": [
-                {
-                  "id": 3,
-                  "name": "Vũ khí Cũ"
-                },
-                {
-                  "id": 4,
-                  "name": "Vũ khí Elite"
-                },
-                {
-                  "id": 5,
-                  "name": "Vũ khí SSR"
-                }
-              ]
-            },
-            {
               "key": "type",
               "field": "type",
               "name": "Loại",
               "options": [
                 {
                   "id": 1,
-                  "name": "HG"
+                  "name": "Súng Lục"
                 },
                 {
                   "id": 2,
@@ -201,6 +182,25 @@
                 {
                   "id": 7,
                   "name": "Blade"
+                }
+              ]
+            },
+            {
+              "key": "rarity",
+              "field": "rarity",
+              "name": "Độ hiếm",
+              "options": [
+                {
+                  "id": 3,
+                  "name": "Vũ khí Cũ"
+                },
+                {
+                  "id": 4,
+                  "name": "Vũ khí Elite"
+                },
+                {
+                  "id": 5,
+                  "name": "Vũ khí SSR"
                 }
               ]
             }

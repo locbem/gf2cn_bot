@@ -16,7 +16,7 @@
   "weapon": "Model Alpha",
   "model": "SST-05",
   "ammo_model": "AR",
-  "desc": "T-Doll yên tĩnh bầu bạn cùng bầu trời sao. Dưới sự trầm lặng là một nội tâm mảnh mai và nhạy cảm. Khi vạn vật say ngủ, cô gửi gắm mình vào dải ngân hà bao la, và bầu trời đêm vì cô mà biến ảo lấp lánh.",
+  "desc": "Một Doll tĩnh lặng, tìm thấy sự an ủi dưới bầu trời đầy sao. Ẩn sau sự ít nói của cô là một tâm hồn tinh tế và nhạy cảm. Khi thế giới chìm vào giấc ngủ, cô tâm sự với vũ trụ bao la và say mê những vì tinh tú dường như chỉ tỏa sáng cho riêng cô.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/托洛洛pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/托洛洛移动端.png"
@@ -45,26 +45,26 @@
   "skills": [
     {
       "name": "Đánh thường · Sao Rơi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599741141.png\"></p>\n</td>\n<td>\n<p>Sao Rơi Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495661376.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599741141.png\"></p>\n</td>\n<td>\n<p>Sao Rơi Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495661376.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Đảo Ngược Hố Đen",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600273963.png\"></p>\n</td>\n<td>\n<p>Nghịch Đảo Hố Đen Lv.1</p>\n<p>Chủ động/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495731271.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Hydro; Đồng thời gây Ứ Trệ, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Nếu tạo được khắc chế, nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600273963.png\"></p>\n</td>\n<td>\n<p>Đảo Ngược Hố Đen Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495731271.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây cho mục tiêu sát thương Hydro bằng 130% Tấn Công; đồng thời áp dụng Ứ Trệ, kéo dài 2 lượt. Nếu tạo khắc chế, nhận 2 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Xung Kích Siêu Tân Tinh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600311615.png\"></p>\n</td>\n<td>\n<p>Xung Kích Siêu Tân Tinh Lv.1</p>\n<p>Chủ động/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495786815.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Physical lên chúng; Nếu bản thân có từ <span style=\"color: #ff9900\">2</span> buff trở lên, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>, đồng thời nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index. Nếu có đồng minh tấn công chi viện trước đòn đánh của bản thân, gây Choáng lên mục tiêu, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600311615.png\"></p>\n</td>\n<td>\n<p>Xung Kích Siêu Tân Tinh Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495786815.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây cho mục tiêu sát thương Physical bằng 130% Tấn Công; nếu bản thân có từ 2 hiệu ứng buff trở lên, sát thương gây ra tăng 20%, đồng thời nhận 2 điểm Infection Index. Nếu có đơn vị đồng minh thực hiện đòn tấn công chi viện trước khi bản thân tấn công, áp dụng Choáng cho mục tiêu, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Tinh Huy Hủy Diệt",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600350423.png\"></p>\n</td>\n<td>\n<p>Tinh Quang Hủy Diệt Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495849193.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Hydro; Nếu bản thân có từ <span style=\"color: #ff9900\">3</span> buff trở lên, sát thương gây ra tăng <span style=\"color: #ff9900\">15%</span>, đồng thời thời gian hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600350423.png\"></p>\n</td>\n<td>\n<p>Ánh Sao Hủy Diệt Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495849193.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây <span style=\"color:#2caadb\">Sát Thương Hydro</span> bằng <span style=\"color:#f26c1c\">180%</span> Tấn Công; Nếu bản thân có từ <span style=\"color:#f26c1c\">3</span> hiệu ứng buff trở lên, Sát Thương gây ra sẽ tăng <span style=\"color:#f26c1c\">15%</span>, thời gian hồi chiêu kỹ năng này giảm <span style=\"color:#f26c1c\">2 hiệp</span>.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Màn Cực Quang",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600394474.png\"></p>\n</td>\n<td>\n<p>Màn Cực Quang Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495909539.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, nạp đầy Infection Index. Sau khi tấn công nếu Infection Index đầy, tiêu hao toàn bộ Infection Index, nhận <span style=\"color: #ff9900\">1 lần</span> hành động thêm. Khi bắt đầu hành động, mỗi <span style=\"color: #ff9900\">2 điểm</span> Infection Index đang có, nhận ngẫu nhiên <span style=\"color: #ff9900\">1</span> buff, duy trì đến khi kết thúc hành động lần này. Mỗi <span style=\"color: #ff9900\">1 lần</span> đồng minh gây sát thương Hydro, nhận <span style=\"color: #ff9900\">1 tầng</span> Gai Sáng.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600394474.png\"></p>\n</td>\n<td>\n<p>Màn Cực Quang Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764495909539.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, hồi đầy Infection Index. Sau khi tấn công, nếu Infection Index đầy, tiêu hao toàn bộ Infection Index, nhận 1 lần Hành Động Thêm. Khi bắt đầu hành động, cứ có 2 điểm Infection Index, nhận ngẫu nhiên 1 hiệu ứng buff, kéo dài đến khi hành động này kết thúc. Đơn vị đồng minh cứ gây 1 lần sát thương Hydro, nhận 1 tầng Gai Quang.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Nghịch Đảo Hố Đen Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu tạo được khắc chế, đòn đánh này bỏ qua <span style=\"color: #ff9900\">15%</span> giảm sát thương của vật cản.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Hydro; Nếu tạo được khắc chế, đòn đánh này bỏ qua <span style=\"color: #ff9900\">15%</span> giảm sát thương của vật cản, đồng thời nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 2</strong></td>\n<td><strong>Xung Kích Siêu Tân Tinh Lv.2</strong></td>\n<td>Nếu có từ <span style=\"color: #ff9900\">3</span> buff trở lên, đòn đánh này gây sát thương Hydro, đồng thời nhận thêm <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n<td>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Physical lên chúng; Nếu bản thân có từ <span style=\"color: #ff9900\">2</span> buff trở lên, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>, đồng thời nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index; Nếu có từ <span style=\"color: #ff9900\">3</span> buff trở lên, đòn đánh này gây sát thương Hydro, nhận thêm <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Tinh Quang Hủy Diệt Lv.2</strong></td>\n<td>Nếu có từ <span style=\"color: #ff9900\">3</span> buff trở lên, sát thương gây ra tăng lên <span style=\"color: #ff9900\">30%</span>, đồng thời thời gian hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">3 hiệp</span>.</td>\n<td>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Hydro; Nếu bản thân có từ <span style=\"color: #ff9900\">3</span> buff trở lên, sát thương gây ra tăng <span style=\"color: #ff9900\">30%</span>, đồng thời thời gian hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">3 hiệp</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 4</strong></td>\n<td><strong>Màn Cực Quang Lv.2</strong></td>\n<td>Khi hành động thêm, nhận Tăng Chính Xác II, Tăng Chí Mạng II, Tăng Dị Vị II, Xuyên Thấu II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br></td>\n<td>Khi bắt đầu chiến đấu, nạp đầy Infection Index. Sau khi tấn công nếu Infection Index đầy, tiêu hao toàn bộ Infection Index, nhận <span style=\"color: #ff9900\">1</span> lần hành động thêm. Khi hành động thêm, nhận Tăng Chính Xác II, Tăng Chí Mạng II, Tăng Dị Vị II, Xuyên Thấu II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi bắt đầu hành động, mỗi <span style=\"color: #ff9900\">2 điểm</span> Infection Index đang có, nhận ngẫu nhiên 1 buff, duy trì đến khi kết thúc hành động lần này. Mỗi 1 lần đồng minh gây sát thương Hydro, nhận <span style=\"color: #ff9900\">1 tầng</span> Gai Sáng.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Màn Cực Quang Lv.3</strong></td>\n<td>Hiệu quả Gai Sáng được nâng cao, tỉ lệ chí mạng và sát thương chí mạng tăng thêm <span style=\"color: #ff9900\">2%</span>.</td>\n<td>Khi bắt đầu chiến đấu, nạp đầy Infection Index. Sau khi tấn công nếu Infection Index đầy, tiêu hao toàn bộ Infection Index, nhận <span style=\"color: #ff9900\">1</span> lần hành động thêm. Khi hành động thêm, nhận Tăng Chính Xác II, Tăng Chí Mạng II, Tăng Dị Vị II, Xuyên Thấu II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi bắt đầu hành động, mỗi <span style=\"color: #ff9900\">2 điểm</span> Infection Index đang có, nhận ngẫu nhiên 1 buff, duy trì đến khi kết thúc hành động lần này. Mỗi 1 lần đồng minh gây sát thương Hydro, nhận <span style=\"color: #ff9900\">1 tầng</span> Gai Sáng.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Tinh Quang Hủy Diệt Lv.3</strong></td>\n<td>Nếu hạ gục, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n<td>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Hydro; Nếu bản thân có từ <span style=\"color: #ff9900\">3</span> buff trở lên, sát thương gây ra tăng <span style=\"color: #ff9900\">30%</span>, đồng thời thời gian hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">3 hiệp</span>; Nếu hạ gục, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Đảo Ngược Hố Đen Lv.2</td>\n<td style=\"text-align: center\">Nếu tạo ra khắc chế, lần tấn công này bỏ qua <span style=\"color:#f26c1c\">15%</span> Giảm Sát Thương của vật cản.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây <span style=\"color:#2caadb\">Sát Thương Hydro</span> bằng <span style=\"color:#f26c1c\">130%</span> Tấn Công; Nếu tạo ra khắc chế, Sát Thương lần này bỏ qua <span style=\"color:#f26c1c\">15%</span> Giảm Sát Thương của vật cản, đồng thời nhận <span style=\"color:#f26c1c\">2 điểm</span> Chỉ Số Nhiên Liệu.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-2</td>\n<td>Xung Kích Siêu Tân Tinh Lv.2</td>\n<td>Nếu có từ <span style=\"color:#f26c1c\">3</span> hiệu ứng buff trở lên, lần tấn công này gây ra <span style=\"color:#2caadb\">Sát Thương Hydro</span>. Nhận thêm <span style=\"color:#f26c1c\">1 điểm</span> Chỉ Số Nhiên Liệu.</td>\n<td>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">130%</span> Tấn Công; Nếu bản thân có <span style=\"color:#f26c1c\">từ 2</span> hiệu ứng buff trở lên, Sát Thương gây ra tăng <span style=\"color:#f26c1c\">20%</span> và nhận <span style=\"color:#f26c1c\">2 điểm</span> Chỉ Số Nhiên Liệu; Nếu có <span style=\"color:#f26c1c\">từ 3</span> hiệu ứng buff trở lên, gây <span style=\"color:#2caadb\">Sát Thương Hydro</span> cho lần tấn công này, nhận thêm <span style=\"color:#f26c1c\">1 điểm</span> Chỉ Số Nhiên Liệu.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Ánh Sao Hủy Diệt Lv.2</td>\n<td>Nếu có từ <span style=\"color:#f26c1c\">3</span> hiệu ứng buff trở lên, Sát Thương gây ra tăng <span style=\"color:#f26c1c\">30%</span>, thời gian hồi chiêu kỹ năng này giảm <span style=\"color:#f26c1c\">3 hiệp</span>.</td>\n<td>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây <span style=\"color:#2caadb\">Sát Thương Hydro</span> bằng <span style=\"color:#f26c1c\">180%</span> Tấn Công; Nếu bản thân có từ <span style=\"color:#f26c1c\">3</span> hiệu ứng buff trở lên, Sát Thương gây ra sẽ tăng <span style=\"color:#f26c1c\">30%</span>, thời gian hồi chiêu kỹ năng này giảm <span style=\"color:#f26c1c\">3 hiệp</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-4</td>\n<td>Màn Cực Quang Lv.2</td>\n<td>Khi Hành Động Thêm, nhận Tăng Chính Xác II, Tăng Bạo Kích II, Tăng Dị Vị II, Xuyên Thấu II, kéo dài 2 lượt.</td>\n<td>Khi bắt đầu chiến đấu, hồi đầy Infection Index. Sau khi tấn công, nếu Infection Index đầy thì tiêu hao toàn bộ Infection Index, nhận 1 lần Hành Động Thêm. Khi Hành Động Thêm, nhận Tăng Chính Xác II, Tăng Bạo Kích II, Tăng Dị Vị II, Xuyên Thấu II, kéo dài 2 lượt. Khi bắt đầu hành động, mỗi 2 điểm Infection Index sở hữu, ngẫu nhiên nhận 1 hiệu ứng Buff, kéo dài đến khi hành động này kết thúc. Mỗi khi đơn vị đồng minh gây 1 lần sát thương Hydro, nhận 1 tầng Gai Quang.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Màn Cực Quang Lv.3</td>\n<td>Hiệu ứng <span style=\"color:#3487e0\">Gai Ánh Sáng</span> tăng, TL Bạo Kích và Sát Thương Bạo Kích tăng <span style=\"color:#f26c1c\">2%</span>.</td>\n<td>Khi bắt đầu chiến đấu, hồi đầy Infection Index. Sau khi tấn công, nếu Infection Index đầy thì tiêu hao toàn bộ Infection Index, nhận 1 lần Hành Động Thêm. Khi Hành Động Thêm, nhận Tăng Chính Xác II, Tăng Bạo Kích II, Tăng Dị Vị II, Xuyên Thấu II, kéo dài 2 lượt. Khi bắt đầu hành động, mỗi 2 điểm Infection Index sở hữu, ngẫu nhiên nhận 1 hiệu ứng Buff, kéo dài đến khi hành động này kết thúc. Mỗi khi đơn vị đồng minh gây 1 lần sát thương Hydro, nhận 1 tầng Gai Quang.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Ánh Sao Hủy Diệt Lv.3</td>\n<td>Nếu gây tiêu diệt, nhận <span style=\"color:#f26c1c\">1 điểm</span> Chỉ Số Nhiên Liệu.</td>\n<td>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây <span style=\"color:#2caadb\">Sát Thương Hydro</span> bằng <span style=\"color:#f26c1c\">180%</span> Tấn Công; Nếu bản thân có từ <span style=\"color:#f26c1c\">3</span> hiệu ứng buff trở lên, Sát Thương gây ra sẽ tăng <span style=\"color:#f26c1c\">30%</span>, thời gian hồi chiêu kỹ năng này giảm <span style=\"color:#f26c1c\">3 hiệp</span>; Nếu gây tiêu diệt, nhận <span style=\"color:#f26c1c\">1 điểm</span> Chỉ Số Nhiên Liệu.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -72,19 +72,19 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600424609.png\"></td>\n<td>\n<h2>Fixed Key·Sao Chổi Đi Qua</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi hành động thêm, Điểm hành động tăng 1 ô.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600424609.png\"></td>\n<td>\n<h2>Fixed Key-Đuôi Sao Chổi Băng Qua</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi Hành Động Thêm, Điểm hành động tăng 1 ô.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600472806.png\"></td>\n<td>\n<h2>Fixed Key·Quy Luật Quan Trắc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Nghịch Đảo Hố Đen, gây Ứ Trệ lên mục tiêu, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600472806.png\"></td>\n<td>\n<h2>Fixed Key-Quy Tắc Quan Sát</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Đảo Ngược Hố Đen, áp dụng Ứ Trệ cho mục tiêu, kéo dài 2 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600496057.png\"></td>\n<td>\n<h2>Fixed Key·Tia Sáng Vô Hình</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi hành động thêm, nhận Tăng Tấn Công II và Tăng Sát Thương II, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600496057.png\"></td>\n<td>\n<h2>Fixed Key-Ánh Sáng Vô Hình</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi Hành Động Thêm, nhận Tăng Tấn Công II và Tăng Sát Thương II, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600511224.png\"></td>\n<td>\n<h2>Fixed Key·Quỹ Đạo Nghịch Hành</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Xung Kích Siêu Tân Tinh, nếu có đồng minh tấn công chi viện trước đòn đánh của bản thân, gây Choáng lên mục tiêu, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600511224.png\"></td>\n<td>\n<h2>Fixed Key-Quỹ Đạo Ngược Dòng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Xung Kích Siêu Tân Tinh, nếu có đơn vị đồng minh thực hiện đòn tấn công chi viện trước khi bản thân tấn công, áp dụng Choáng cho mục tiêu, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
@@ -95,7 +95,7 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600539880.png\"></td>\n<td>\n<h2>Fixed Key·Nhật Thực Che Sao</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi đầy HP và Chỉ số ổn định, bỏ qua 10% giảm sát thương của vật cản của mục tiêu.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784600554790.png\"></td>\n<td>\n<h2>Common Key·Ánh Chiều Tà</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764405202464.png\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi Infection Index chưa đầy, sát thương gây ra tăng 7%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
@@ -106,7 +106,7 @@
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*1 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Trong hiệp này khi liên tục tấn công chủ động cùng một kẻ địch, sát thương gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*2 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*3 Sentinel*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Hydro gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*4 Sentinel*11&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Vanguard*4 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Vanguard*6 Sentinel*18&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra khi tấn công chỉ trúng 1 kẻ địch tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763994421421.png\"></td>\n<td>\n<h1><strong>Thiên Thể &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=11038\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng trường tấn công/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng trường tấn công hiệu năng cao được cấp cho Tololo, lấy Kalash-Alpha làm nguyên mẫu, thân súng nhẹ hơn, độ chính xác khi bắn cao hơn. Phong cách thiết kế nhẹ nhàng và độc đáo, vừa có sự lý trí thực dụng vừa có sự lãng mạn khám phá điều chưa biết, rất giống chủ nhân của nó.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Mua sắm thường</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\"><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=177&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1717560363921.png\"></a></td>\n<td style=\"text-align: center\"><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=82&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1716878438158.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; T-Doll yên tĩnh bầu bạn cùng bầu trời sao. Dưới sự trầm lặng là một nội tâm mảnh mai và nhạy cảm. Khi vạn vật say ngủ, cô gửi gắm mình vào dải ngân hà bao la, và bầu trời đêm vì cô mà biến ảo lấp lánh.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll tĩnh lặng, tìm thấy sự an ủi dưới bầu trời đầy sao. Ẩn sau sự ít nói của cô là một tâm hồn tinh tế và nhạy cảm. Khi thế giới chìm vào giấc ngủ, cô tâm sự với vũ trụ bao la và say mê những vì tinh tú dường như chỉ tỏa sáng cho riêng cô.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -127,7 +127,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778312812444.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312812456.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312812437.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778312851456.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312851402.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312851440.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312851427.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312851399.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312851392.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312851405.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312851414.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312851449.png\"></p>"
     },
     {
@@ -142,128 +142,128 @@
   "voices": [
     {
       "id": 1289,
-      "title": "Thường ngày-01",
-      "text": "Những điều tưởng chừng xa vời không hẳn là không thể với tới, con người đã có thể lên vũ trụ hái sao, thì cũng có thể thực hiện lý tưởng tối thượng của mình.",
+      "title": "Nhật ký-01",
+      "text": "Những sự vật tưởng xa xôi không hẳn là ngoài tầm với, con người có thể lên không gian hái sao, cũng có thể thực hiện lý tưởng cuối cùng của cá nhân.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Daily_002.wav"
     },
     {
       "id": 1291,
-      "title": "Thường ngày-02",
-      "text": "Gặp rắc rối sao? Cùng suy nghĩ cho thật kỹ để tìm cách giải quyết nhé. Hửm? Tôi cũng không phải người hoàn toàn xa rời thực tế đâu.",
+      "title": "Nhật ký-02",
+      "text": "Gặp rắc rối rồi sao? Cùng nhau suy nghĩ tìm cách giải quyết. Ưm? Ta không phải là người hoàn toàn tách biệt với thực tế.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Daily_004.wav"
     },
     {
       "id": 1292,
-      "title": "Thường ngày-03",
-      "text": "Đây là kẹp tóc đội trưởng Qiongjiu tặng tôi, viên đá mặt trăng lấp lánh mang màu của bầu trời.",
+      "title": "Nhật ký-03",
+      "text": "Đây là phụ kiện tóc đội trưởng Qiongjiu tặng ta, đá mặt trăng lấp lánh mang màu sắc của bầu trời.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Daily_005.wav"
     },
     {
       "id": 1293,
-      "title": "Thường ngày-04",
-      "text": "Ngôi sao mất đi sự sống sẽ hóa thành thiên thạch, còn con người và T-Doll thì sao?",
+      "title": "Nhật ký-04",
+      "text": "Những vì sao khi mất đi sinh mệnh sẽ biến thành thiên thạch, còn nhân loại và Doll thì sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Daily_006.wav"
     },
     {
       "id": 1297,
-      "title": "Thường ngày-05",
-      "text": "Nói đến nơi muốn đến…… tôi muốn bước vào chính cái tên của mình——Đài thiên văn Cerro Tololo.",
+      "title": "Nhật ký-05",
+      "text": "Nói về nơi muốn đến... ta muốn bước vào cái tên của mình——Đài thiên văn Cerro Tololo.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Daily_010.wav"
     },
     {
       "id": 1299,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Năng lực đồng nghĩa với trách nhiệm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Up_002.wav"
     },
     {
       "id": 1300,
-      "title": "Nâng cấp-02",
-      "text": "Đẹp như các vì sao.",
+      "title": "Thăng cấp-02",
+      "text": "Tuyệt diệu như tinh tú.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Up_003.wav"
     },
     {
       "id": 1301,
-      "title": "Nâng cấp-03",
-      "text": "Tôi sẽ trân trọng.",
+      "title": "Thăng cấp-03",
+      "text": "Ta sẽ trân trọng.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Up_004.wav"
     },
     {
       "id": 1303,
-      "title": "Nâng cấp-04",
-      "text": "Tôi sẽ bảo vệ anh.",
+      "title": "Thăng cấp-04",
+      "text": "Ta sẽ bảo vệ ngươi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Up_006.wav"
     },
     {
       "id": 1305,
-      "title": "Nâng cấp-05",
-      "text": "Con đường phía trước sáng hơn rồi.",
+      "title": "Thăng cấp-05",
+      "text": "Con đường phía trước đã sáng sủa hơn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Up_008.wav"
     },
     {
       "id": 1306,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium",
+      "title": "Tiêu đề",
+      "text": "GFL2: Exilium",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Title_001.wav"
     },
     {
       "id": 1307,
       "title": "Đăng nhập",
-      "text": "Đến rồi, bắt đầu công việc hôm nay thôi.",
+      "text": "Đến đây, bắt đầu công việc của ngày hôm nay thôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Login_001.wav"
     },
     {
       "id": 1309,
       "title": "Tâm sự-01",
-      "text": "Lúc rảnh tôi sẽ ngắm sao và liên lạc với bạn bè. Những chuyện đã qua dạy tôi rằng, phải học cách thẳng thắn và tin tưởng.",
+      "text": "Vào thời gian rảnh rỗi, tôi sẽ ngắm nhìn bầu trời sao, liên lạc với bạn bè. Quá khứ dạy tôi phải học thành thật và tin tưởng.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Friendliness_002.wav"
     },
     {
       "id": 1310,
       "title": "Tâm sự-02",
-      "text": "Âm nhạc tuyệt vời và trí tưởng tượng phi thường đều giúp bộ não mệt mỏi được thư giãn, còn tôi thì——tôi chọn bia.",
+      "text": "Âm nhạc tuyệt diệu và trí tưởng tượng bay bổng đều có thể giúp bộ não mệt mỏi được thư giãn, còn ta——ta chọn bia.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Friendliness_003.wav"
     },
     {
       "id": 1311,
       "title": "Tâm sự-03",
-      "text": "Các vì sao và trái tim rất giống nhau, đều đủ xa xôi, đủ đẹp đẽ. Khi bạn hỏi các vì sao, cũng là đang hỏi chính mình.",
+      "text": "Vì sao cũng giống như trái tim vậy, đều xa xôi và rực rỡ. Khi bạn chiêm ngưỡng những vì sao, cũng chính là lúc bạn đang lắng nghe chính mình.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Friendliness_004.wav"
     },
     {
       "id": 1314,
       "title": "Tâm sự-04",
-      "text": "Nghe thử Mozart đi, cùng tôi, trong giai điệu ấy chỉ có niềm vui và hạnh phúc.",
+      "text": "Hãy nghe Mozart đi, cùng với ta, trong giai điệu ấy chỉ có niềm vui và hạnh phúc.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Friendliness_007.wav"
     },
     {
       "id": 1316,
       "title": "Tâm sự-05",
-      "text": "Những ngôi sao trong vũ trụ ở rất xa chúng ta, nhưng có vài ngôi sao lại rất gần tôi.",
+      "text": "Những vì sao trong không gian cách chúng ta rất xa, có vài ngôi sao lại ở rất gần ta.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Friendliness_009.wav"
     },
     {
       "id": 1317,
       "title": "Tâm sự-06",
-      "text": "Mỗi nguyên tử trong cơ thể chúng ta đều đến từ một ngôi sao đã tàn lụi. Tay trái và tay phải của con người có thể đến từ những ngôi sao khác nhau…… Trong quá khứ xa xôi, liệu cơ thể chúng ta từng thuộc về cùng một ngôi sao không?",
+      "text": "Mỗi nguyên tử trong cơ thể chúng ta đều đến từ một ngôi sao đã bị hủy diệt. Bàn tay trái và bàn tay phải của con người có thể đến từ những ngôi sao khác nhau... trong quá khứ xa xôi, liệu cơ thể chúng ta có từng thuộc về cùng một ngôi sao không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Friendliness_010.wav"
     },
     {
       "id": 1318,
       "title": "Tâm sự-07",
-      "text": "Tiểu thuyết khoa học viễn tưởng là sự thể hiện lý tưởng của tác giả. Tôi sẵn lòng cùng bạn sáng tác những câu chuyện như vậy, và biến chúng từ lý tưởng thành hiện thực.",
+      "text": "Tiểu thuyết khoa học viễn tưởng là biểu đạt lý tưởng của tác giả. Tôi sẵn lòng cùng ngài sáng tạo câu chuyện như thế, và khiến nó từ lý tưởng thành hiện thực.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Friendliness_011.wav"
     },
     {
       "id": 1320,
       "title": "Tâm sự-08",
-      "text": "\"Anh yêu em nồng nhiệt như ba nghìn mặt trời\", câu thơ của một tác giả vô danh, bạn có thích nó không?",
+      "text": "“Tôi yêu người nồng nhiệt như ba nghìn mặt trời”, câu thơ của một tác giả ẩn danh, ngài có thích không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Friendliness_013.wav"
     },
     {
       "id": 1322,
       "title": "Vào đội",
-      "text": "Lực hấp dẫn đã thay đổi quỹ đạo của ngôi sao, kéo tôi đến đây. Tololo, gia nhập đội.",
+      "text": "Trọng lực đã thay đổi quỹ đạo của tinh tú, dẫn dắt ta đến nơi này. Tololo, vào đội.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -277,7 +277,7 @@
     {
       "id": 783,
       "title": "Ngữ khí-02",
-      "text": "Ha.",
+      "text": "Hả.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Tone_Positive_002.wav"
     },
     {
@@ -295,7 +295,7 @@
     {
       "id": 786,
       "title": "Ngữ khí-05",
-      "text": "Đã hiểu.",
+      "text": "Rõ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Tone_Positive_005.wav"
     },
     {
@@ -319,19 +319,19 @@
     {
       "id": 791,
       "title": "Ngữ khí-09",
-      "text": "Không thoát được đâu.",
+      "text": "Không chạy thoát được.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Tone_Positive_010.wav"
     },
     {
       "id": 793,
       "title": "Ngữ khí-10",
-      "text": "Hãy tin tôi.",
+      "text": "Hãy tin ta.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Series_Tone_Negative_002.wav"
     },
     {
       "id": 794,
       "title": "Kỹ năng-01",
-      "text": "Hãy rơi rụng như sao băng.",
+      "text": "Hãy vỡ vụn như tinh tú đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Skill_001.wav"
     },
     {
@@ -349,31 +349,31 @@
     {
       "id": 801,
       "title": "Kỹ năng-04",
-      "text": "Cô tinh.",
+      "text": "Ngôi sao cô đơn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Passive_SSR_001.wav"
     },
     {
       "id": 800,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Ẩn giữa các vì sao.",
+      "title": "Kỹ năng chí mạng",
+      "text": "Ẩn mình giữa tinh tú.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 797,
-      "title": "Hạ gục",
-      "text": "Nỗi đau sẽ kết thúc.",
+      "title": "Diệt",
+      "text": "Đau khổ sẽ kết thúc.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Kill_001.wav"
     },
     {
       "id": 798,
       "title": "Kết thúc trận-Thắng",
-      "text": "Như vậy sẽ có thời gian làm điều mình thích rồi.",
+      "text": "Như vậy là đã có thời gian để làm việc mình thích rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Win_001.wav"
     },
     {
       "id": 799,
       "title": "Kết thúc trận-Thua",
-      "text": "Là tôi không bảo vệ được mọi người……",
+      "text": "Là do ta đã không bảo vệ tốt cho mọi người...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/TololoCV/VO_Tololo_Single_Lose_001.wav"
     }
   ]

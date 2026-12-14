@@ -16,7 +16,7 @@
   "weapon": "Type 95",
   "model": "SSD-62D",
   "ammo_model": "AR",
-  "desc": "T-Doll dịu dàng nội liễm, mang đàn tranh cùng các đồng đội của ban nhạc \"Gió Mùa\" phiêu bạt khắp nơi. Gảy dây đàn, đánh thức nguyện ước chôn sâu nhất trong lòng người nghe, cô lắng nghe tất cả, và cũng bao dung tất cả.",
+  "desc": "Một Doll dịu dàng và điềm đạm, lang thang qua những vùng đất cùng đàn cổ tranh và các đồng đội trong \"Monsoon\". Mỗi khi gảy lên cung đàn, cô khơi gợi những khát khao sâu thẳm nhất được chôn giấu trong lòng người nghe — lắng nghe tất cả, và bao dung tất cả.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/黛烟pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/黛烟移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 24,
       "name": "Ngọc Linh Lung",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/黛烟pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Daiyanpc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/黛烟移动.png"
     }
   ],
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Đánh thường · Phẩy Dây",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598097269.png\"></p>\n</td>\n<td>\n<p>Phất Huyền Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764491186358.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598097269.png\"></p>\n</td>\n<td>\n<p>Gảy Dây Đàn Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764491186358.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Tuyệt Điệu Kim Thanh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598241403.png\"></p>\n</td>\n<td>\n<p>Tuyệt Điệu Kim Thanh Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Xua tan</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764491909752.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, xua tan <span style=\"color: #ff9900\">1</span> buff và gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598241403.png\"></p>\n</td>\n<td>\n<p>Tuyệt Điệu Kim Thanh Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Giải trừ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764491909752.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, giải trừ <span style=\"color:#f26c1c\">1</span> hiệu ứng buff và gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">150%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Thanh Thương Hòa Minh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598256078.png\"></p>\n</td>\n<td>\n<p>Thanh Thương Hòa Minh Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764491977965.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận <span style=\"color: #ff9900\">3 tầng</span> Chỉnh Âm; Nhận Định Huyền, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. và nhận <span style=\"color: #ff9900\">1 lần</span> <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598256078.png\"></p>\n</td>\n<td>\n<p>Thanh Thương Hòa Minh Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764491977965.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận 3 tầng Hiệu Âm; nhận Định Huyền, kéo dài 1 lượt. Và nhận 1 lần Chỉ lệnh thêm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Dư Âm Nhập Thần",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598269692.png\"></p>\n</td>\n<td>\n<p>Dật Hưởng Nhập Thần Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764492038709.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">190%</span> Tấn công sát thương Physical lên chúng; Cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm đang có, hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">1 hiệp</span>. Sau khi tấn công, tiêu hao toàn bộ Chỉnh Âm, nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm vĩnh viễn, cộng dồn tối đa <span style=\"color: #ff9900\">3 tầng</span>.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598269692.png\"></p>\n</td>\n<td>\n<p>Dật Hưởng Nhập Thần Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764492038709.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương vật lý bằng 190% Tấn Công; mỗi 1 tầng Hiệu Âm sở hữu, thời gian hồi chiêu của kỹ năng này giảm 1 lượt. Sau khi tấn công, tiêu hao toàn bộ Hiệu Âm, nhận 1 tầng Hiệu Âm Vĩnh Cửu, cộng dồn tối đa 3 tầng.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Viện Tranh Cấp Tấu",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598283306.png\"></p>\n</td>\n<td>\n<p>Viện Tranh Tật Tấu Lv.1</p>\n<p>Bị động/Phục kích</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764492101932.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu hành động, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index và <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm. Khi tấn công chủ động mục tiêu không được vật cản che chắn, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Khi Chỉnh Âm lớn hơn <span style=\"color: #ff9900\">2 tầng</span>, trước khi nhận sát thương đơn mục tiêu từ đơn vị kẻ địch trong tầm bắn, phục kích nó, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical Light Ammo và <span style=\"color: #ff9900\">4 điểm</span> sát thương ổn định, đồng thời nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm vĩnh viễn, kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Khi Chỉnh Âm lớn hơn <span style=\"color: #ff9900\">3 tầng</span>, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598283306.png\"></p>\n</td>\n<td>\n<p>Viện Tranh Tật Tấu Lv.1</p>\n<p>Bị động/Phục Kích</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764492101932.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu hành động, nhận 1 điểm Infection Index và 1 tầng Hiệu Âm. Khi chủ động tấn công mục tiêu không được vật chắn bảo vệ, nhận 1 điểm Infection Index. Khi Hiệu Âm lớn hơn 2 tầng, trước khi chịu sát thương đơn mục tiêu từ đơn vị địch trong tầm bắn, phục kích nó, gây sát thương vật lý Light Ammo bằng 150% Tấn Công và 4 điểm sát thương Ổn Định, đồng thời nhận 1 tầng Hiệu Âm Vĩnh Cửu, mỗi lượt kích hoạt tối đa 1 lần. Khi Hiệu Âm lớn hơn 3 tầng, sát thương gây ra tăng 20%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Tuyệt Điệu Kim Thanh Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu khi tấn công mục tiêu không có buff có thể xua tan, sau khi tấn công nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, xua tan 1 buff và gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical. Nếu khi tấn công mục tiêu không có buff có thể xua tan, sau khi tấn công nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Thanh Thương Hòa Minh Lv.2</strong></td>\n<td style=\"text-align: center\">Chỉnh Âm nhận được tăng thêm <span style=\"color: #ff9900\">3 tầng</span>.</td>\n<td style=\"text-align: center\">Nhận <span style=\"color: #ff9900\">6 tầng</span> Chỉnh Âm; Nhận Định Huyền, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Và nhận <span style=\"color: #ff9900\">1 lần</span> <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Dật Hưởng Nhập Thần Lv.2</strong></td>\n<td style=\"text-align: center\">Giới hạn tầng Chỉnh Âm vĩnh viễn tăng <span style=\"color: #ff9900\">3 tầng</span>.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">190%</span> Tấn công sát thương Physical lên chúng; Cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm đang có, hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">1 hiệp</span>. Sau khi tấn công, tiêu hao toàn bộ Chỉnh Âm, nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm vĩnh viễn, cộng dồn tối đa <span style=\"color: #ff9900\">6 tầng</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Viện Tranh Tật Tấu Lv.2</strong></td>\n<td style=\"text-align: center\">Khi Chỉnh Âm lớn hơn <span style=\"color: #ff9900\">5 tầng</span>, mức tăng sát thương gây ra nâng lên <span style=\"color: #ff9900\">40%</span>, trước khi nhận sát thương đơn mục tiêu, sát thương ổn định gây cho kẻ tấn công tăng <span style=\"color: #ff9900\">2 điểm</span>, hệ số sát thương tăng <span style=\"color: #ff9900\">30%</span>.</td>\n<td style=\"text-align: center\">Khi bắt đầu hành động, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index và <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm. Khi tấn công chủ động mục tiêu không được vật cản che chắn, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Khi Chỉnh Âm lớn hơn <span style=\"color: #ff9900\">2 tầng</span>, trước khi nhận sát thương đơn mục tiêu từ đơn vị kẻ địch trong tầm bắn, phục kích nó, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical Light Ammo và <span style=\"color: #ff9900\">4 điểm</span> sát thương ổn định, đồng thời nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm vĩnh viễn, kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Khi Chỉnh Âm lớn hơn <span style=\"color: #ff9900\">3 tầng</span>, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>. Khi Chỉnh Âm lớn hơn <span style=\"color: #ff9900\">5 tầng</span>, mức tăng sát thương gây ra nâng lên <span style=\"color: #ff9900\">40%</span>, trước khi nhận sát thương đơn mục tiêu, sát thương ổn định gây cho kẻ tấn công tăng <span style=\"color: #ff9900\">2 điểm</span>, hệ số sát thương tăng <span style=\"color: #ff9900\">30%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Viện Tranh Tật Tấu Lv.3</strong></td>\n<td style=\"text-align: center\">Khi Chỉnh Âm vĩnh viễn đạt tối đa tầng, tấn công kẻ địch có Phơi Lộ sẽ bỏ qua <span style=\"color: #ff9900\">15%</span> giảm sát thương của vật cản.</td>\n<td style=\"text-align: center\">Khi bắt đầu hành động, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index và <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm. Khi tấn công chủ động mục tiêu không được vật cản che chắn, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Khi Chỉnh Âm lớn hơn <span style=\"color: #ff9900\">2 tầng</span>, trước khi nhận sát thương đơn mục tiêu từ đơn vị kẻ địch trong tầm bắn, phục kích nó, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Physical Light Ammo và <span style=\"color: #ff9900\">4 điểm</span> sát thương ổn định, đồng thời nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm vĩnh viễn, kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Khi Chỉnh Âm lớn hơn <span style=\"color: #ff9900\">3 tầng</span>, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>. Khi Chỉnh Âm lớn hơn <span style=\"color: #ff9900\">5 tầng</span>, mức tăng sát thương gây ra nâng lên <span style=\"color: #ff9900\">40%</span>, trước khi nhận sát thương đơn mục tiêu, sát thương ổn định gây cho kẻ tấn công tăng <span style=\"color: #ff9900\">2 điểm</span>, hệ số sát thương tăng <span style=\"color: #ff9900\">30%</span>. Khi Chỉnh Âm vĩnh viễn đạt tối đa tầng, tấn công kẻ địch có Phơi Lộ sẽ bỏ qua <span style=\"color: #ff9900\">15%</span> giảm sát thương của vật cản.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Dật Hưởng Nhập Thần Lv.3</strong></td>\n<td style=\"text-align: center\">Cứ mỗi <span style=\"color: #ff9900\">1</span> đơn vị kẻ địch chết trên chiến trường, nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm vĩnh viễn.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">190%</span> Tấn công sát thương Physical lên chúng; Cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm đang có, hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">1 hiệp</span>. Sau khi tấn công, tiêu hao toàn bộ Chỉnh Âm, nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm vĩnh viễn, cộng dồn tối đa <span style=\"color: #ff9900\">6 tầng</span>. Cứ mỗi 1 đơn vị kẻ địch chết trên chiến trường, nhận <span style=\"color: #ff9900\">1 tầng</span> Chỉnh Âm vĩnh viễn.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Tuyệt Điệu Kim Thanh Lv.2</td>\n<td style=\"text-align: center\">Nếu khi tấn công mục tiêu không có hiệu ứng buff có thể xua tan, thì sau khi tấn công nhận 1 tầng Hiệu Âm.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, xua tan 1 hiệu ứng buff, đồng thời gây cho nó sát thương vật lý bằng 150% Tấn Công. Nếu khi tấn công mục tiêu không có hiệu ứng buff có thể xua tan, thì sau khi tấn công nhận 1 tầng Hiệu Âm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Thanh Thương Hòa Minh Lv.2</td>\n<td style=\"text-align: center\">Hiệu Âm nhận được tăng thêm 3 tầng.</td>\n<td style=\"text-align: center\">Nhận 6 tầng Hiệu Âm; nhận Định Huyền, kéo dài 1 lượt. Và nhận 1 lần Chỉ lệnh thêm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Dật Hưởng Nhập Thần Lv.2</td>\n<td style=\"text-align: center\">Giới hạn số tầng của Hiệu Âm Vĩnh Cửu tăng thêm 3 tầng.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương vật lý bằng 190% Tấn Công; mỗi 1 tầng Hiệu Âm sở hữu, thời gian hồi chiêu của kỹ năng này giảm 1 lượt. Sau khi tấn công, tiêu hao toàn bộ Hiệu Âm, nhận 1 tầng Hiệu Âm Vĩnh Cửu, cộng dồn tối đa 6 tầng.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Viện Tranh Tật Tấu Lv.2</td>\n<td style=\"text-align: center\">Khi Hiệu Âm lớn hơn 5 tầng, mức tăng sát thương gây ra tăng lên 40%, sát thương Ổn Định gây cho kẻ tấn công trước khi chịu sát thương đơn mục tiêu tăng 2 điểm, hệ số sát thương tăng 30%.</td>\n<td style=\"text-align: center\">Khi bắt đầu hành động, nhận 1 điểm Infection Index và 1 tầng Hiệu Âm. Khi chủ động tấn công mục tiêu không được vật chắn bảo vệ, nhận 1 điểm Infection Index. Khi Hiệu Âm lớn hơn 2 tầng, trước khi chịu sát thương đơn mục tiêu từ đơn vị địch trong tầm bắn, phục kích nó, gây sát thương vật lý Light Ammo bằng 150% Tấn Công và 4 điểm sát thương Ổn Định, đồng thời nhận 1 tầng Hiệu Âm Vĩnh Cửu, mỗi lượt kích hoạt tối đa 1 lần. Khi Hiệu Âm lớn hơn 3 tầng, sát thương gây ra tăng 20%. Khi Hiệu Âm lớn hơn 5 tầng, mức tăng sát thương gây ra tăng lên 40%, sát thương Ổn Định gây cho kẻ tấn công trước khi chịu sát thương đơn mục tiêu tăng 2 điểm, hệ số sát thương tăng 30%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Viện Tranh Tật Tấu Lv.3</td>\n<td style=\"text-align: center\">Khi Hiệu Âm Vĩnh Cửu cộng dồn đến tầng tối đa, tấn công mục tiêu địch có Lộ Diện sẽ bỏ qua 15% giảm sát thương từ vật chắn.</td>\n<td style=\"text-align: center\">Khi bắt đầu hành động, nhận 1 điểm Infection Index và 1 tầng Hiệu Âm. Khi chủ động tấn công mục tiêu không được vật chắn bảo vệ, nhận 1 điểm Infection Index. Khi Hiệu Âm lớn hơn 2 tầng, trước khi chịu sát thương đơn mục tiêu từ đơn vị địch trong tầm bắn, phục kích nó, gây sát thương vật lý Light Ammo bằng 150% Tấn Công và 4 điểm sát thương Ổn Định, đồng thời nhận 1 tầng Hiệu Âm Vĩnh Cửu, mỗi lượt kích hoạt tối đa 1 lần. Khi Hiệu Âm lớn hơn 3 tầng, sát thương gây ra tăng 20%. Khi Hiệu Âm lớn hơn 5 tầng, mức tăng sát thương gây ra tăng lên 40%, sát thương Ổn Định gây cho kẻ tấn công trước khi chịu sát thương đơn mục tiêu tăng 2 điểm, hệ số sát thương tăng 30%. Khi Hiệu Âm Vĩnh Cửu cộng dồn đến tầng tối đa, tấn công mục tiêu địch có Lộ Diện sẽ bỏ qua 15% giảm sát thương từ vật chắn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Dật Hưởng Nhập Thần Lv.3</td>\n<td style=\"text-align: center\">Mỗi khi có 1 đơn vị địch trên sân chết, nhận 1 tầng Hiệu Âm Vĩnh Cửu.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương vật lý bằng 190% Tấn Công; mỗi 1 tầng Hiệu Âm sở hữu, thời gian hồi chiêu của kỹ năng này giảm 1 lượt. Sau khi tấn công, tiêu hao toàn bộ Hiệu Âm, nhận 1 tầng Hiệu Âm Vĩnh Cửu, cộng dồn tối đa 6 tầng. Mỗi khi có 1 đơn vị địch trên sân chết, nhận 1 tầng Hiệu Âm Vĩnh Cửu.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -93,18 +93,18 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598563448.png\"></td>\n<td>\n<h2>Fixed Key·Lưu Phương</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Thanh Thương Hòa Minh, nếu hiệp này hạ gục được địch, hồi 20% HP tối đa của bản thân và 2 điểm Chỉ số ổn định.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598608995.png\"></td>\n<td>\n<h2>Common Key·Kim Thạch Liệt Bạch</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764492465164.png\" width=\"20\"></sub>Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bắt đầu hành động, nhận Tăng di chuyển I, duy trì 1 hiệp. Hồi chiêu 1 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598608995.png\"></td>\n<td>\n<h2>Khoá Chung-Tiếng Vang Chấn Động</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Chí mạng 5%</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bắt đầu hành động, nhận Tăng Di Chuyển I, kéo dài 1 lượt. Hồi chiêu 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598623107.png\"></td>\n<td>\n<h2>Expansion Key·Vận Mây Trôi Nước Chảy</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>[Bậc <span style=\"color: #ff9900\">1</span>] Khi dùng kỹ năng Quyết thắng Dật Hưởng Nhập Thần và khi phục kích, nhận 1 tầng Chỉnh Âm vĩnh viễn. Khi kết thúc hiệp lớn, nếu chưa phục kích, nhận 2 tầng Chỉnh Âm vĩnh viễn và tăng hệ số sát thương của lần tấn công chủ động kế tiếp 150%, sát thương ổn định tăng 4 điểm. Sau khi dùng kỹ năng Quyết thắng Dật Hưởng Nhập Thần, tấn công thêm 1 lần vào mục tiêu, cứ mỗi 1 tầng Chỉnh Âm vĩnh viễn đang có, gây 100% Tấn công sát thương Physical và 1 điểm sát thương ổn định.</p>\n<p>[Bậc <span style=\"color: #ff9900\">2</span>] Khi dùng kỹ năng Quyết thắng Dật Hưởng Nhập Thần và khi phục kích, nhận 1 tầng Chỉnh Âm vĩnh viễn. Khi kết thúc hiệp lớn, nếu chưa phục kích, nhận 2 tầng Chỉnh Âm vĩnh viễn và tăng hệ số sát thương của lần tấn công chủ động kế tiếp 150%, sát thương ổn định tăng 4 điểm. Sau khi dùng kỹ năng Quyết thắng Dật Hưởng Nhập Thần, tấn công thêm 1 lần vào mục tiêu, cứ mỗi 1 tầng Chỉnh Âm vĩnh viễn đang có, gây 100% Tấn công sát thương Physical và 1 điểm sát thương ổn định.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784598623107.png\"></td>\n<td>\n<h2>Expansion Key · Điệu Hành Vân Lưu Thủy</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>【Bậc 1】Khi sử dụng kỹ năng tất sát Dật Hưởng Nhập Thần và khi phục kích, nhận 1 tầng Hiệu Âm Vĩnh Cửu. Khi kết thúc hiệp lớn, nếu chưa phục kích, thì nhận 2 tầng Hiệu Âm Vĩnh Cửu và khiến hệ số sát thương của lần tấn công chủ động tiếp theo tăng 150%, sát thương Ổn Định tăng 4 điểm. Sau khi sử dụng kỹ năng tất sát Dật Hưởng Nhập Thần, tấn công thêm mục tiêu 1 lần, mỗi 1 tầng Hiệu Âm Vĩnh Cửu sở hữu gây sát thương vật lý bằng 100% Tấn Công và 1 điểm sát thương Ổn Định.</p>\n<p>【Bậc 2】Khi sử dụng kỹ năng tất sát Dật Hưởng Nhập Thần và khi phục kích, nhận 1 tầng Hiệu Âm Vĩnh Cửu. Khi kết thúc hiệp lớn, nếu chưa phục kích, thì nhận 2 tầng Hiệu Âm Vĩnh Cửu và khiến hệ số sát thương của lần tấn công chủ động tiếp theo tăng 150%, sát thương Ổn Định tăng 4 điểm. Sau khi sử dụng kỹ năng tất sát Dật Hưởng Nhập Thần, tấn công thêm mục tiêu 1 lần, mỗi 1 tầng Hiệu Âm Vĩnh Cửu sở hữu gây sát thương vật lý bằng 100% Tấn Công và 1 điểm sát thương Ổn Định.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*5 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp; Sát thương gây ra của Phục kích tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*8 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*9 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*11 Sentinel*6&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch có HP từ 50% trở xuống tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*15 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*18 Sentinel*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sau khi chí mạng, gây 3 điểm sát thương ổn định cố định lên mục tiêu, mỗi hiệp kích hoạt tối đa 2 lần.</td>\n</tr>\n</tbody>\n</table>",
-  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763993104419.png\"></td>\n<td>\n<h1><strong>Trọng Xích &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=11053\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng trường tấn công/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng trường tấn công hiệu năng cao được cấp cho Daiyan, lấy Type 95 làm nguyên mẫu, vẫn giữ uy lực đồng thời có vẻ ngoài thanh nhã. Trong tay Daiyan, Trọng Huyền dù là vũ khí cũng thanh nhã như một nhạc cụ.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763993104419.png\"></td>\n<td>\n<h1><strong>Trọng Xích                                 </strong><strong><a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=11053\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">AR/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>AR hiệu năng cao được cấp cho Daiyan, dựa trên nguyên mẫu Type 95. Không chỉ sở hữu uy lực mạnh mẽ mà còn có vẻ ngoài thanh nhã. Trong tay Daiyan, Trọng Huyền, với tư cách vũ khí, cũng tao nhã như một loại nhạc cụ vậy.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận </span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=154&amp;hash_flag=2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community.cdn.sunborngame.com/prod/image/1717038606573.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=162&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1717038087647.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; T-Doll dịu dàng nội liễm, mang đàn tranh cùng các đồng đội của ban nhạc \"Gió Mùa\" phiêu bạt khắp nơi. Gảy dây đàn, đánh thức nguyện ước chôn sâu nhất trong lòng người nghe, cô lắng nghe tất cả, và cũng bao dung tất cả.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll dịu dàng và điềm đạm, lang thang qua những vùng đất cùng đàn cổ tranh và các đồng đội trong \"Monsoon\". Mỗi khi gảy lên cung đàn, cô khơi gợi những khát khao sâu thẳm nhất được chôn giấu trong lòng người nghe — lắng nghe tất cả, và bao dung tất cả.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -125,7 +125,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778311309568.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311285368.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778311331340.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311356551.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311331377.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311331379.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311331381.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311331341.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778311382950.png\"></p>"
     },
     {
@@ -140,128 +140,128 @@
   "voices": [
     {
       "id": 220,
-      "title": "Thường ngày-01",
-      "text": "……Tiếng đàn của tôi sẽ khiến người ta thư giãn? Ừm, giúp được ngài, tôi rất vui.",
+      "title": "Nhật ký-01",
+      "text": "…Tiếng đàn của tôi khiến người ta thư giãn sao? Giúp được ngài tôi rất vui.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Daily_001.wav"
     },
     {
       "id": 222,
-      "title": "Thường ngày-02",
-      "text": "Dù là sáng tác hay chiến đấu, Zhaohui đều giúp đỡ tôi rất nhiều, \"ngoài lạnh trong nóng\", có lẽ chính là như vậy nhỉ?",
+      "title": "Nhật ký-02",
+      "text": "Dù là sáng tác hay chiến đấu, Zhaohui đều giúp đỡ ta rất nhiều, “ngoài lạnh trong nóng”, là như vậy nhỉ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Daily_003.wav"
     },
     {
       "id": 223,
-      "title": "Thường ngày-03",
-      "text": "Cô Vepley mời tôi đệm nhạc cho buổi biểu diễn của cô ấy, ban đầu tưởng sẽ rất lạc quẻ, nhưng hiệu quả sân khấu cuối cùng lại tốt đến bất ngờ.",
+      "title": "Nhật ký-03",
+      "text": "Cô Vepley đã mời ta đệm nhạc cho buổi biểu diễn của cô ấy, vốn tưởng sẽ lạc quẻ, nhưng hiệu ứng trên sân khấu cuối cùng lại khá bất ngờ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Daily_004.wav"
     },
     {
       "id": 225,
-      "title": "Thường ngày-04",
-      "text": "Tôi hy vọng có thể du hành vòng quanh thế giới, ghi lại bằng nốt nhạc những phong cảnh đã thấy, những người và chuyện đã gặp dọc đường.",
+      "title": "Nhật ký-04",
+      "text": "Ta mong có thể du ngoạn thế giới, ghi chép lại phong cảnh, con người và sự việc đã gặp bằng những nốt nhạc.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Daily_006.wav"
     },
     {
       "id": 226,
-      "title": "Thường ngày-05",
-      "text": "Bản nhạc 《Chiến Đài Phong》 này, Trưởng quan đã nghe chưa? Bản nhạc của nó tôi thấy trong danh sách có thể mua do cô Mayling cung cấp, nhưng mà…… đắt quá!",
+      "title": "Nhật ký-05",
+      "text": "Khúc nhạc <Chống Bão>, Chỉ Huy đã nghe chưa? Tôi thấy bản nhạc của nó trong danh sách có thể mua do Mayling cung cấp, mà... đắt quá!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Daily_007.wav"
     },
     {
       "id": 230,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Làm phiền rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Up_001.wav"
     },
     {
       "id": 233,
-      "title": "Nâng cấp-02",
-      "text": "Từng bước một.",
+      "title": "Thăng cấp-02",
+      "text": "Tuần tự tiến dần lên.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Up_004.wav"
     },
     {
       "id": 234,
-      "title": "Nâng cấp-03",
+      "title": "Thăng cấp-03",
       "text": "Ừm, âm vận hài hòa.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Up_005.wav"
     },
     {
       "id": 236,
-      "title": "Nâng cấp-04",
-      "text": "Âm bồi trong trẻo.",
+      "title": "Thăng cấp-04",
+      "text": "Âm nhạc thanh thoát.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Up_007.wav"
     },
     {
       "id": 237,
-      "title": "Nâng cấp-05",
-      "text": "Cảm hứng giáng lâm!",
+      "title": "Thăng cấp-05",
+      "text": "Cảm hứng xuất hiện!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Up_008.wav"
     },
     {
       "id": 238,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Title_001.wav"
     },
     {
       "id": 239,
       "title": "Đăng nhập",
-      "text": "Hôm nay muốn nghe khúc nào đây?",
+      "text": "Hôm nay muốn nghe khúc nhạc nào đây?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Login_001.wav"
     },
     {
       "id": 240,
       "title": "Tâm sự-01",
-      "text": "Trưởng quan, có gì cần giúp không ạ?",
+      "text": "Chỉ Huy cần tôi giúp gì không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Friendliness_001.wav"
     },
     {
       "id": 242,
       "title": "Tâm sự-02",
-      "text": "Ngón tay con người rất mềm, nếu không dùng móng đàn thì rất dễ bị dây đàn cứa rách…… đã buộc xong rồi, thử gảy dây xem, Trưởng quan?",
+      "text": "Ngón tay của con người rất mềm, nếu không dùng móng giả sẽ dễ bị dây đàn làm trầy xước... đã buộc xong, tới thử gảy dây nào, Chỉ Huy?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Friendliness_003.wav"
     },
     {
       "id": 243,
       "title": "Tâm sự-03",
-      "text": "Trên \"Elmo\" luôn có bầu không khí rất quen thuộc, rất hoài niệm…… có phải vì Trưởng quan cũng ở đây không?",
+      "text": "Trên “Elmo” luôn có không khí rất quen thuộc, rất hoài niệm... là vì Chỉ Huy cũng ở đây sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Friendliness_004.wav"
     },
     {
       "id": 244,
       "title": "Tâm sự-04",
-      "text": "Ngài hỏi khó khăn khi sáng tác? Ừm…… thường xuyên cạn kiệt cảm hứng…… có tính không? Có điều, không ngừng mở rộng ranh giới tư duy cũng chính là niềm vui của sáng tác.",
+      "text": "Ngài hỏi tôi khó khăn khi sáng tác? Ừm... thường xuyên bị cạn kiệt cảm hứng... có tính không? Song, không ngừng mở rộng biên giới của tư duy cũng là niềm vui sáng tác.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Friendliness_005.wav"
     },
     {
       "id": 245,
       "title": "Tâm sự-05",
-      "text": "Nếu nhạc khúc của tôi có thể giúp người ta tìm được bình yên, dù chỉ là tạm thời, tôi cũng mãn nguyện…… suy nghĩ này, có lẽ hơi ngây thơ nhỉ.",
+      "text": "Nếu nhạc khúc của ta có thể giúp mọi người bình tĩnh, ta rất mãn nguyện... suy nghĩ như vậy, chắc hơi ngây thơ nhỉ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Friendliness_006.wav"
     },
     {
       "id": 248,
       "title": "Tâm sự-06",
-      "text": "Hả? Tr-Trưởng quan, ngài muốn nghe bài mới của tôi sao? Không có gì…… dạo này, chỉ cần Trưởng quan ở đó, tôi lại thấy hơi căng thẳng……",
+      "text": "Hả? Chỉ... Chỉ Huy, muốn nghe khúc nhạc mới của tôi? Không có gì... gần đây, chỉ cần có Chỉ Huy, tôi lại thấy căng thẳng...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Friendliness_009.wav"
     },
     {
       "id": 249,
       "title": "Tâm sự-07",
-      "text": "Trưởng quan, tôi đã gửi cho ngài một email, đính kèm là bản nhạc tôi mới viết——khoan đã! Ngài, ngài có thể về phòng rồi hẵng nghe không?",
+      "text": "Chỉ Huy, tôi đã gửi cho ngài một bức thư, đính kèm là khúc nhạc tôi mới viết... Khoan đã! Ngài, có thể về phòng rồi nghe không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Friendliness_010.wav"
     },
     {
       "id": 252,
       "title": "Tâm sự-08",
-      "text": "Trong tương lai tôi mong đợi, có ngài, có đàn tranh, vậy là tốt rồi.",
+      "text": "Trong tương lai mà tôi mong đợi, có ngài, có đàn tranh, vậy là đủ rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Friendliness_013.wav"
     },
     {
       "id": 254,
       "title": "Vào đội",
-      "text": "Cuộc trùng phùng với Trưởng quan, sẽ viết nên giai điệu thế nào đây? Tôi rất mong chờ.",
+      "text": "Cuộc hội ngộ với Chỉ Huy sẽ viết nên giai điệu như thế nào? Tôi rất mong chờ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -281,25 +281,25 @@
     {
       "id": 140,
       "title": "Ngữ khí-03",
-      "text": "Theo kịp nhịp!",
+      "text": "Theo sát nhịp điệu!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Tone_Positive_004.wav"
     },
     {
       "id": 141,
       "title": "Ngữ khí-04",
-      "text": "Suỵt……",
+      "text": "Suỵt...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Tone_Positive_005.wav"
     },
     {
       "id": 142,
       "title": "Ngữ khí-05",
-      "text": "Bình tĩnh.",
+      "text": "Giữ bình tĩnh.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Tone_Positive_006.wav"
     },
     {
       "id": 144,
       "title": "Ngữ khí-06",
-      "text": "Đột ngột quá.",
+      "text": "Quá đột ngột.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Tone_Positive_008.wav"
     },
     {
@@ -311,7 +311,7 @@
     {
       "id": 146,
       "title": "Ngữ khí-08",
-      "text": "Ổn không?",
+      "text": "Có ổn không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Tone_Positive_010.wav"
     },
     {
@@ -323,55 +323,55 @@
     {
       "id": 148,
       "title": "Ngữ khí-10",
-      "text": "Nhịp điệu…… loạn rồi……",
+      "text": "Nhịp điệu... loạn rồi...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Series_Tone_Negative_002.wav"
     },
     {
       "id": 149,
       "title": "Kỹ năng-01",
-      "text": "Tranh ngang làm nhạc, lập địa thành binh!",
+      "text": "Đàn tranh nằm ngang là nhạc cụ, dựng đứng thành binh khí",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Skill_001.wav"
     },
     {
       "id": 150,
       "title": "Kỹ năng-02",
-      "text": "Hãy lắng nghe thế trận thiên quân vạn mã này!",
+      "text": "Hãy lắng nghe khí thế của lực lượng đông đảo này!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Skill_002.wav"
     },
     {
       "id": 151,
       "title": "Kỹ năng-03",
-      "text": "Không có giải lao.",
+      "text": "Không có nghỉ giữa hiệp.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Hit_001.wav"
     },
     {
       "id": 156,
       "title": "Kỹ năng-04",
-      "text": "Sắp tàn cuộc rồi.",
+      "text": "Sắp tan cuộc rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Passive_SSR_001.wav"
     },
     {
       "id": 155,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Khúc tiễn biệt!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Bài hát chia tay!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 152,
-      "title": "Hạ gục",
-      "text": "Khúc dứt.",
+      "title": "Diệt",
+      "text": "Khúc nhạc kết thúc.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Kill_001.wav"
     },
     {
       "id": 153,
       "title": "Kết thúc trận-Thắng",
-      "text": "Chỉ huy xuất sắc, Trưởng quan, để tôi gảy một khúc mừng chiến thắng nhé?",
+      "text": "Màn chỉ huy xuất sắc, Chỉ Huy, ta gảy khúc nhạc mừng chiến thắng nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Win_001.wav"
     },
     {
       "id": 154,
       "title": "Kết thúc trận-Thua",
-      "text": "Dây đứt nhưng âm chẳng dứt. Lần này không được, chúng ta làm lại lần nữa.",
+      "text": "Dây đứt nhưng âm thanh chẳng dứt. Lần này không được, chúng ta làm lại.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/DaiyanCV/VO_Daiyan_Single_Lose_001.wav"
     }
   ]

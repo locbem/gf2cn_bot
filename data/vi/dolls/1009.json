@@ -15,8 +15,8 @@
   "team": "Groza Squad",
   "weapon": ".380 Curva",
   "model": "SSD-62D",
-  "ammo_model": "HG",
-  "desc": "Tuy trông thường rất nhiệt tình, nhưng đôi khi cũng lộ ra vẻ lạnh nhạt hoàn toàn khác. Ống tiêm trong tay cô, rốt cuộc là để cứu người hay để giết người?",
+  "ammo_model": "Súng Lục",
+  "desc": "Tuy thường tỏ ra vui vẻ và nhiệt tình, đôi khi khuôn mặt cô lại chợt lạnh băng như một người hoàn toàn khác. Chiếc ống tiêm trong tay cô — rốt cuộc là để cứu người, hay là để lấy mạng đây?",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/寇尔芙pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/寇尔芙移动端.png"
@@ -45,26 +45,26 @@
   "skills": [
     {
       "name": "Đánh thường · Phản Ứng Nhanh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784543821828.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Phản Ứng Nhanh Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764333543402.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784543821828.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Phản Ứng Nhanh Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764333543402.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Cứu Hộ Nguy Cấp",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544058084.png\"></p>\n</td>\n<td>\n<p>Cứu Hộ Nguy Cấp Lv.1</p>\n<p>Chủ động/Hồi máu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764503955025.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công và gây Hồi phục liên tục II và Ổn định liên tục I duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544058084.png\"></p>\n</td>\n<td>\n<p>Cứu Hộ Nguy Cấp Lv.1</p>\n<p>Chủ động/Trị Liệu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764503955025.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu đồng minh trong phạm vi 6 ô xung quanh, hồi cho nó lượng máu bằng 100% Tấn Công, đồng thời áp dụng Hồi Phục Liên Tục II và Ổn Định Liên Tục I lên nó, kéo dài 1 lượt. Nhận 1 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Ánh Sáng Nhỏ Chiến Trường",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544076498.png\"></p>\n</td>\n<td>\n<p>Ánh Sáng Chiến Trường Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Hồi máu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764504026077.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Hydro; và hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công cho đồng minh có HP thấp nhất.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544076498.png\"></p>\n</td>\n<td>\n<p>Ánh Sáng Nhỏ Chiến Trường Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Trị Liệu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764504026077.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô</span>, gây <span style=\"color:#2caadb\">Sát Thương Hydro</span> bằng <span style=\"color:#f26c1c\">130%</span> Tấn Công; đồng thời hồi phục HP bằng <span style=\"color:#f26c1c\">100%</span> Tấn Công cho đồng đội có HP thấp nhất.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Xử Lý Khẩn Cấp",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544092338.png\"></p>\n</td>\n<td>\n<p>Xử Lý Khẩn Cấp Lv.1</p>\n<p>Quyết thắng/Hồi máu/Hồi ổn định/Xua tan</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764504102810.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, hồi HP bằng <span style=\"color: #ff9900\">140%</span> Tấn công và <span style=\"color: #ff9900\">4 điểm</span> Chỉ số ổn định, xua tan <span style=\"color: #ff9900\">2</span> debuff, đồng thời giải trừ hiệu ứng khiêu khích và né tránh.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544092338.png\"></p>\n</td>\n<td>\n<p>Xử Lý Khẩn Cấp Lv.1</p>\n<p>Quyết thắng / Trị liệu / Hồi phục ổn định / Giải trừ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764504102810.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu đồng minh trong phạm vi 8 ô xung quanh, hồi cho nó lượng máu bằng 140% Tấn Công và 4 điểm Chỉ số ổn định, đồng thời xua tan 2 hiệu ứng Debuff cho nó, đồng thời giải trừ hiệu ứng Khiêu Khích, Né Tránh.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Phương Án Y Tế",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544113657.png\"></p>\n</td>\n<td>\n<p>Phương Án Y Tế Lv.1</p>\n<p>Bị động/Chi viện/Hồi ổn định</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764504159498.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, gây Tăng tấn công I lên đồng minh duy trì <span style=\"color: #ff9900\">2 hiệp</span>, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Khi chủ động hồi máu cho đồng minh, nếu mục tiêu đang Sụp Đổ Ổn Định, hồi thêm <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định, hồi chiêu <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544113657.png\"></p>\n</td>\n<td>\n<p>Phương Án Y Tế Lv.1</p>\n<p>Bị động / Hỗ trợ / Hồi phục ổn định</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764504159498.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ phe đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời áp dụng Tăng Tấn Công I cho đơn vị đồng minh, kéo dài 2 lượt, bản thân nhận 1 điểm Infection Index, mỗi lượt kích hoạt tối đa 1 lần. Khi chủ động hồi máu cho đơn vị đồng minh, nếu mục tiêu đang Sụp Đổ Ổn Định thì hồi thêm cho nó 2 điểm Chỉ số ổn định, hồi chiêu 2 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Cứu Hộ Nguy Cấp Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu sau khi hồi máu mục tiêu đầy HP, gây ngẫu nhiên <span style=\"color: #ff9900\">1</span> buff lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công, gây Hồi phục liên tục II và Ổn định liên tục I duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu sau khi hồi máu mục tiêu đầy HP, gây ngẫu nhiên 1 buff lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Ánh Sáng Chiến Trường Lv.2</strong></td>\n<td style=\"text-align: center\">Hiệp này nhận thêm <span style=\"color: #ff9900\">1 lần</span> chi viện hành động.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Hydro; và hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công cho đồng minh có HP thấp nhất. Hiệp này nhận thêm <span style=\"color: #ff9900\">1 lần</span> chi viện hành động.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Phương Án Y Tế Lv.2</strong></td>\n<td style=\"text-align: center\">Chỉ số ổn định hồi phục tăng <span style=\"color: #ff9900\">2 điểm</span>.</td>\n<td style=\"text-align: center\">Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, gây Tăng tấn công I lên đồng minh duy trì <span style=\"color: #ff9900\">2 hiệp</span>, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Khi chủ động hồi máu cho đồng minh, nếu mục tiêu đang Sụp Đổ Ổn Định, hồi thêm <span style=\"color: #ff9900\">4 điểm</span> Chỉ số ổn định, hồi chiêu <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Xử Lý Khẩn Cấp Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số lượng hồi máu tăng <span style=\"color: #ff9900\">10%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 đồng minh trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, hồi HP bằng <span style=\"color: #ff9900\">150%</span> Tấn công và <span style=\"color: #ff9900\">4 điểm</span> Chỉ số ổn định, xua tan <span style=\"color: #ff9900\">2</span> debuff, đồng thời giải trừ hiệu ứng khiêu khích và né tránh.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Phương Án Y Tế Lv.3</strong></td>\n<td style=\"text-align: center\">Thời gian hồi chiêu giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Khi kẻ địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định, gây Tăng tấn công I lên đồng minh duy trì <span style=\"color: #ff9900\">2 hiệp</span>, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Khi chủ động hồi máu cho đồng minh, nếu mục tiêu đang Sụp Đổ Ổn Định, hồi thêm <span style=\"color: #ff9900\">4 điểm</span> Chỉ số ổn định, hồi chiêu <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Xử Lý Khẩn Cấp Lv.3</strong></td>\n<td style=\"text-align: center\">Chỉ số ổn định hồi phục tăng <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Chọn 1 đồng minh trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, hồi HP bằng <span style=\"color: #ff9900\">150%</span> Tấn công và <span style=\"color: #ff9900\">5 điểm</span> Chỉ số ổn định, xua tan <span style=\"color: #ff9900\">2</span> debuff, đồng thời giải trừ hiệu ứng khiêu khích và né tránh.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Cứu Hộ Nguy Cấp Lv.2</td>\n<td style=\"text-align: center\">Nếu sau khi trị liệu HP của mục tiêu được hồi đầy, ngẫu nhiên áp dụng <span style=\"color:#f26c1c\">1</span> hiệu ứng buff cho mục tiêu, duy trì <span style=\"color:#f26c1c\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh trong phạm vi 6 ô xung quanh, hồi cho nó lượng máu bằng 100% Tấn Công, áp dụng Hồi Phục Liên Tục II và Ổn Định Liên Tục I lên nó, kéo dài 1 lượt. Nếu sau khi hồi máu, máu của mục tiêu đầy thì ngẫu nhiên áp dụng 1 hiệu ứng Buff lên nó, kéo dài 2 lượt. Nhận 1 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Ánh Sáng Nhỏ Chiến Trường Lv.2</td>\n<td style=\"text-align: center\">Lượt này nhận thêm 1 lần Hỗ Trợ Hành Động.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho nó sát thương Hydro bằng 130% Tấn Công; đồng thời hồi cho mục tiêu đồng minh có máu thấp nhất lượng máu bằng 100% Tấn Công. Lượt này nhận thêm 1 lần Hỗ Trợ Hành Động.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Phương Án Y Tế Lv.2</td>\n<td style=\"text-align: center\">Chỉ Số Ổn Định khôi phục tăng <span style=\"color:#f26c1c\">2 điểm</span>.</td>\n<td style=\"text-align: center\">Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ phe đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời áp dụng Tăng Tấn Công I cho đơn vị đồng minh, kéo dài 2 lượt, bản thân nhận 1 điểm Infection Index, mỗi lượt kích hoạt tối đa 1 lần. Khi chủ động hồi máu cho đơn vị đồng minh, nếu mục tiêu đang Sụp Đổ Ổn Định thì hồi thêm cho nó 4 điểm Chỉ số ổn định, hồi chiêu 2 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Xử Lý Khẩn Cấp Lv.2</td>\n<td style=\"text-align: center\">Hệ số trị liệu tăng <span style=\"color:#f26c1c\">10%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh trong phạm vi 8 ô xung quanh, hồi cho nó lượng máu bằng 150% Tấn Công và 4 điểm Chỉ số ổn định, đồng thời xua tan 2 hiệu ứng Debuff cho nó, đồng thời giải trừ hiệu ứng Khiêu Khích, Né Tránh.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Phương Án Y Tế Lv.3</td>\n<td style=\"text-align: center\">Thời gian hồi chiêu giảm <span style=\"color:#f26c1c\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ phe đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, gây sát thương Physical bằng 80% Tấn Công và 3 điểm sát thương Ổn Định, đồng thời áp dụng Tăng Tấn Công I cho đơn vị đồng minh, kéo dài 2 lượt, bản thân nhận 1 điểm Infection Index, mỗi lượt kích hoạt tối đa 1 lần. Khi chủ động hồi máu cho đơn vị đồng minh, nếu mục tiêu đang Sụp Đổ Ổn Định thì hồi thêm cho nó 4 điểm Chỉ số ổn định, hồi chiêu 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Xử Lý Khẩn Cấp Lv.3</td>\n<td style=\"text-align: center\">Chỉ Số Ổn Định khôi phục tăng <span style=\"color:#f26c1c\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu đồng minh trong phạm vi 8 ô xung quanh, hồi cho nó lượng máu bằng 150% Tấn Công và 5 điểm Chỉ số ổn định, đồng thời xua tan 2 hiệu ứng Debuff cho nó, đồng thời giải trừ hiệu ứng Khiêu Khích, Né Tránh.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -72,11 +72,11 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544148255.png\"></td>\n<td>\n<h2>Fixed Key·Tuân Theo Y Lệnh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Kỹ năng chủ động Cứu Hộ Nguy Cấp gây Tăng phòng thủ I và Yểm hộ lên mục tiêu, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544148255.png\"></td>\n<td>\n<h2>Fixed Key-Tuân Theo Lời Dặn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Kỹ năng chủ động Cứu Hộ Nguy Cấp áp dụng Tăng Phòng Thủ I và Yểm Hộ cho mục tiêu, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544168224.png\"></td>\n<td>\n<h2>Fixed Key·Phẫu Thuật Nhanh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu đồng minh bị tấn công rồi rơi vào Sụp Đổ Ổn Định, bản thân nhận Tăng di chuyển II duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544168224.png\"></td>\n<td>\n<h2>Fixed Key-Thủ Thuật Nhanh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nếu mục tiêu đồng minh sau khi bị tấn công rơi vào Sụp Đổ Ổn Định thì bản thân nhận Tăng Di Chuyển II, kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
@@ -95,18 +95,18 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544228981.png\"></td>\n<td>\n<h2>Fixed Key·Hồi Phục Tức Thì</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi chủ động hồi máu, nếu HP mục tiêu thấp hơn 50%, hiệu quả hồi máu lần này tăng 20%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544246023.png\"></td>\n<td>\n<h2>Common Key·Sinh Mệnh Hư Cấu</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764504507641.png\" width=\"20\"></sub>HP +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Trước khi chủ động hồi máu đơn mục tiêu, xua tan ngẫu nhiên 1 debuff trên mục tiêu.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544259699.png\"></td>\n<td>\n<h2>Expansion Key·Chuyên Gia Giải Tỏa Cảm Xúc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi chi viện hành động, hồi HP bằng 50% Tấn công và 1 điểm Chỉ số ổn định cho đồng minh đang tấn công.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544259699.png\"></td>\n<td>\n<h2>Expansion Key · Chuyên Gia Điều Tiết Cảm Xúc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi thực hiện Hỗ Trợ Hành Động, hồi cho đơn vị đồng minh thực hiện tấn công lượng máu bằng 50% Tấn Công và 1 điểm Chỉ số ổn định.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Support*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Đồng minh có HP từ 50% trở xuống nhận hiệu quả hồi máu tăng 8%, không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Support*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Support*9 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Hydro gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*11 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*7 Support*15 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*8 Support*18 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Hiệu quả hồi máu của bản thân tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763995205184.png\"></td>\n<td>\n<h1><strong>Papa-Figo &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; <a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10001\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng ngắn/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Súng ngắn hiệu năng cao, thiết kế tinh xảo và khéo léo. Tên do nhà thiết kế vũ khí đặt, nghe nói bắt nguồn từ một loài quái vật chuyên ăn thịt trẻ con không ngoan.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nhật ký viễn hành</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=251&amp;hash_flag=2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community.cdn.sunborngame.com/prod/image/1717560904483.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; Tuy trông thường rất nhiệt tình, nhưng đôi khi cũng lộ ra vẻ lạnh nhạt hoàn toàn khác. Ống tiêm trong tay cô, rốt cuộc là để cứu người hay để giết người?</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Tuy thường tỏ ra vui vẻ và nhiệt tình, đôi khi khuôn mặt cô lại chợt lạnh băng như một người hoàn toàn khác. Chiếc ống tiêm trong tay cô — rốt cuộc là để cứu người, hay là để lấy mạng đây?",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -127,7 +127,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778483554175.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778483554048.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778483554176.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778314554780.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778314478511.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778314554742.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778314554743.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778314478638.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778314554624.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778314554782.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778314554779.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778314564296.png\"></p>"
     },
     {
@@ -142,62 +142,62 @@
   "voices": [
     {
       "id": 531,
-      "title": "Thường ngày-01",
-      "text": "Hây hây~ Chỉ huy? Có cần em giúp gì không? Giờ em đang rảnh·rỗi·lắm đó nha——",
+      "title": "Nhật ký-01",
+      "text": "Này này~ Chỉ Huy? Có cần giúp gì không ạ? Tôi hiện đang rảnh nè——",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Daily_001.wav"
     },
     {
       "id": 532,
-      "title": "Thường ngày-02",
-      "text": "Chào buổi sáng Chỉ huy~ Ừm, trông ngài không được tỉnh táo nhỉ, cần thuốc tỉnh não không? Hoàn·toàn vô hại nha~",
+      "title": "Nhật ký-02",
+      "text": "Chào buổi sáng Chỉ Huy~ ưm, trông tinh thần không tốt lắm, có cần thuốc tỉnh táo không nhỉ? Hoàn-toàn-không-hại đâu~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Daily_002.wav"
     },
     {
       "id": 537,
-      "title": "Thường ngày-03",
-      "text": "Hây——a! Giật mình hả Chỉ huy? Hihi, xin lỗi mà…… Không sao đâu? Chỉ là rảnh——quá nên muốn đến quấy rầy Chỉ huy đang làm việc chăm·chỉ thôi~",
+      "title": "Nhật ký-03",
+      "text": "Hê——ya! Bị giật mình rồi, Chỉ Huy? Hi hi, xin lỗi... không sao chứ? Chỉ là quá——rảnh rỗi, nên muốn làm phiền Chỉ Huy thôi~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Daily_007.wav"
     },
     {
       "id": 539,
-      "title": "Thường ngày-05",
-      "text": "Tùy tiện xoa đầu em là phải trả giá đó nha? Dù là Chỉ huy—— cũng·không·ngoại·lệ~",
+      "title": "Nhật ký-05",
+      "text": "Tự tiện xoa đầu người ta là phải trả giá nhé? Cho dù là Chỉ Huy——cũng-không-được đâu~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Daily_009.wav"
     },
     {
       "id": 541,
-      "title": "Nâng cấp-01",
-      "text": "À, cảm ơn nha~",
+      "title": "Thăng cấp-01",
+      "text": "A, cảm ơn~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Up_001.wav"
     },
     {
       "id": 542,
-      "title": "Nâng cấp-02",
+      "title": "Thăng cấp-02",
       "text": "Ừm ừm!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Up_002.wav"
     },
     {
       "id": 543,
-      "title": "Nâng cấp-03",
-      "text": "Hả? Được sao~",
+      "title": "Thăng cấp-03",
+      "text": "Hả? Có được không~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Up_003.wav"
     },
     {
       "id": 544,
-      "title": "Nâng cấp-04",
+      "title": "Thăng cấp-04",
       "text": "Hihi~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Up_004.wav"
     },
     {
       "id": 545,
-      "title": "Nâng cấp-05",
-      "text": "Vẫn cần……mạnh hơn nữa……!",
+      "title": "Thăng cấp-05",
+      "text": "Cần phải... mạnh hơn...!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Up_005.wav"
     },
     {
       "id": 549,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls'——Frontline 2: Exilium~",
+      "title": "Tiêu đề",
+      "text": "Thiếu—— Tiền truyện 2: Lưu Vong~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765946777924.wav"
     },
     {
@@ -215,19 +215,19 @@
     {
       "id": 552,
       "title": "Tâm sự-02",
-      "text": "Không sao đâu, thương nặng cỡ nào em cũng——chữa được hết. À, điều kiện là phải còn sống mới được.",
+      "text": "Không sao đâu, bất kể vết thương nặng thế nào, ta đều——có thể trị liệu. A à, tiền đề là, phải còn sống mới được.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Friendliness_002.wav"
     },
     {
       "id": 553,
       "title": "Tâm sự-03",
-      "text": "Vật tư y tế sao lại không đủ rồi—— ừm, dạo này Chỉ huy hay bị thương…… Chỉ huy, dạo này hãy nghỉ ngơi cho tử tế nhé, cơ thể mà có vấn đề thì phiền phức lắm đó~",
+      "text": "Vật tư y tế sao không đủ dùng——ưm, gần đây Chỉ Huy thường bị thương... Chỉ Huy, ngài hãy nghỉ ngơi, nếu cơ thể xảy ra vấn đề sẽ có nhiều rắc rối~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Friendliness_003.wav"
     },
     {
       "id": 554,
       "title": "Tâm sự-04",
-      "text": "Sao lại làm mình tả tơi thế này nữa? Chỉ huy đâu thể thay thân thể gốc, cũng không thể giữ lại tâm trí…… Woa? Biểu cảm này? \"Chỉ huy đau đớn gục ngã\", em mong chờ lắm đó.",
+      "text": "Sao lại để bản thân tơi tả thế này? Chỉ Huy đâu thể thay đổi cơ thể cũng không thể lưu giữ tâm trí... Oa ồ? Biểu cảm này sao? “Chỉ Huy gục ngã trong đau đớn”, ta rất mong được xem đấy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Friendliness_004.wav"
     },
     {
@@ -257,7 +257,7 @@
     {
       "id": 565,
       "title": "Vào đội",
-      "text": "Ưm oa~ Có rắc rối to——đùng xuất hiện sao~? Em có thể cân nhắc giúp giải quyết nha~",
+      "text": "Wao~ Có phải có rắc rối lớn xuất hiện rồi không~? Tôi có thể cân nhắc giúp ngài giải quyết đấy~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Obtain_SR_001.wav"
     }
   ],
@@ -265,7 +265,7 @@
     {
       "id": 330,
       "title": "Ngữ khí-01",
-      "text": "Hà~",
+      "text": "Hừ~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Tone_Positive_001.wav"
     },
     {
@@ -277,13 +277,13 @@
     {
       "id": 332,
       "title": "Ngữ khí-03",
-      "text": "Ồ~?",
+      "text": "Ồ nha~?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Tone_Positive_003.wav"
     },
     {
       "id": 333,
       "title": "Ngữ khí-04",
-      "text": "Ừm……",
+      "text": "Ừm...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Tone_Positive_004.wav"
     },
     {
@@ -313,7 +313,7 @@
     {
       "id": 338,
       "title": "Ngữ khí-09",
-      "text": "Ở đây à.",
+      "text": "Ở đây sao.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Series_Tone_Positive_009.wav"
     },
     {
@@ -325,49 +325,49 @@
     {
       "id": 342,
       "title": "Kỹ năng-01",
-      "text": "Thiết bị trị liệu sẵn sàng.",
+      "text": "Thiết bị điều trị sẵn sàng.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Skill_001.wav"
     },
     {
       "id": 343,
       "title": "Kỹ năng-02",
-      "text": "Giết·ngươi·nha~",
+      "text": "Tiêu-diệt-ngươi-đó~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Skill_002.wav"
     },
     {
       "id": 344,
       "title": "Kỹ năng-03",
-      "text": "Ây da—— xin lỗi nhé.",
+      "text": "Ái chà——xin lỗi nhé.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Hit_001.wav"
     },
     {
       "id": 350,
       "title": "Kỹ năng-04",
-      "text": "Là mũi tiêm tăng cường đó~",
+      "text": "Là mũi tiêm tăng cường~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Passive_SSR_001.wav"
     },
     {
       "id": 348,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Đừng hòng lại gần!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Đừng hòng qua đây!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Ultimate_SR_001.wav"
     },
     {
       "id": 345,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Kết thúc rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Kill_001.wav"
     },
     {
       "id": 346,
       "title": "Kết thúc trận-Thắng",
-      "text": "Thắng rồi? Đương——nhiên rồi, em sẽ không nương tay đâu~ Đúng vậy, tất cả、những kẻ cản đường em……",
+      "text": "Thắng rồi? Lẽ——đương nhiên, ta không nương tay đâu~ Đúng vậy, tất cả, những kẻ cản đường ta...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Win_001.wav"
     },
     {
       "id": 347,
       "title": "Kết thúc trận-Thua",
-      "text": "Việc nhất định phải làm……vẫn chưa xong. Em chưa thể、dừng lại ở đây……tuyệt đối không——",
+      "text": "Việc bắt buộc phải làm... vẫn chưa hoàn thành. Ta chưa thể dừng lại... tuyệt đối không được——",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/ColphneCV/VO_Colphne_Single_Lose_001.wav"
     }
   ]

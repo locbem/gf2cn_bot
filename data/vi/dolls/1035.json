@@ -3,7 +3,7 @@
   "name": "Jiangyu",
   "en_name": "",
   "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1766045182830.png",
-  "icon": 0,
+  "icon": 2,
   "sort": 0,
   "attr_id": 3,
   "role_id": 3,
@@ -16,7 +16,7 @@
   "weapon": "Type 97",
   "model": "SSD-62D",
   "ammo_model": "AR",
-  "desc": "T-Doll sôi nổi nhiệt huyết như nhịp trống, vô tư theo bước chị cả. Cô cùng các đồng đội trong ban nhạc đi khắp nơi, mang đến \"Gió Mùa\" những nốt nhạc mới mẻ và nóng bỏng.",
+  "desc": "Một Doll năng động và nhiệt huyết, đi theo bước chân của chị gái với tinh thần vô tư. Cô chu du khắp chốn cùng những người bạn trong ban nhạc, mang đến những nốt nhạc tươi mới và rực lửa cho đội \"Monsoon\".",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/绛雨pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/绛雨移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 22,
       "name": "Song Kiếm Gột Mưa",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/绛雨pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Jiangyupc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/绛雨移动.png"
     }
   ],
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Đánh thường · Thẳng Tiến Hình Ý",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593256305.png\"></p>\n</td>\n<td>\n<p>Hình Ý Thẳng Tiến Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764431171395.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593256305.png\"></p>\n</td>\n<td>\n<p>Hình Ý Trực Tiến Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764431171395.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Diệu Thủ Kinh Lôi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784706119575.png\"></p>\n</td>\n<td>\n<p>Diệu Thủ Kinh Lôi Lv.1</p>\n<p>Chủ động / Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1784706051931.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong phạm vi <span style=\"color: #ff9900\">3x3 ô</span> xung quanh, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Electric diện rộng cận chiến lên nó và mọi mục tiêu kẻ địch trong phạm vi 3x<span style=\"color: #ff9900\">3 ô</span> quanh nó, đồng thời tạo ô điện áp, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Nếu tạo khắc chế dị vị, gây thêm <span style=\"color: #ff9900\">5 điểm</span> sát thương ổn định. Sau khi tấn công nhận <span style=\"color: #ff9900\">6 ô</span> di chuyển thêm và <span style=\"color: #ff9900\">1 lần</span> <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 5 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784706119575.png\"></p>\n</td>\n<td>\n<p>Diệu Thủ Kinh Lôi Lv.1</p>\n<p>Chủ động / Chuẩn xác</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1784706051931.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 3x3 ô xung quanh, gây cho nó và mọi mục tiêu địch trong phạm vi 3x3 ô xung quanh nó sát thương Electric diện rộng cận chiến bằng 90% Tấn Công, đồng thời tạo ô Điện Áp, kéo dài 3 lượt. Nếu tạo được khắc chế dị vị, gây thêm 5 điểm sát thương Ổn Định. Sau khi tấn công, nhận 6 ô Di Chuyển Thêm và 1 lần Chỉ lệnh thêm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Đình Nghê Vạn Quân",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784706200922.png\"></p>\n</td>\n<td>\n<p>Đình Nghê Vạn Quân Lv.1</p>\n<p>Chủ động / Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1784706272064.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">110%</span> Tấn công sát thương Electric. Nếu mục tiêu đang Sụp Đổ Ổn Định, trước kỹ năng bản thân nhận 1 tầng Khí Thế.<br>Bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784706200922.png\"></p>\n</td>\n<td>\n<p>Đình Nghê Vạn QuânLv.1</p>\n<p>Chủ động / Chuẩn xác</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1784706272064.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây cho nó sát thương Electric bằng 110% Tấn Công. Nếu mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, trước kỹ năng bản thân nhận 1 tầng Khí Thế. Bản thân nhận 2 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Dẫn Gió Chớp Điện",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593337548.png\"></p>\n</td>\n<td>\n<p>Dẫn Phong Xiết Điện Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764431375357.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, bản thân nhận <span style=\"color: #ff9900\">2 tầng</span> Khí Thế, và gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Electric bỏ qua vật cản lên mục tiêu. Gây điện tích dương lên toàn thể T-Doll đồng minh, duy trì <span style=\"color: #ff9900\">3 hiệp</span>, đồng thời xua tan <span style=\"color: #ff9900\">1</span> debuff, gỡ hiệu ứng Choáng và Khiêu khích.<br>Bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 4 Hồi chiêu (hiệp): 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593337548.png\"></p>\n</td>\n<td>\n<p>Dẫn Phong Triệt Điện Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764431375357.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, bản thân nhận 2 tầng Khí Thế, đồng thời gây cho mục tiêu sát thương Electric bỏ qua vật chắn bằng 130% Tấn Công. Gây Điện Tích Dương cho toàn bộ T-Doll đồng minh, kéo dài 3 lượt, đồng thời xua tan 1 hiệu ứng debuff, giải trừ hiệu ứng Choáng và Khiêu Khích. Bản thân nhận 1 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4 Hồi chiêu (hiệp): 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Khí Thế Như Cầu Vồng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593357104.png\"></p>\n</td>\n<td>\n<p>Khí Thế Như Cầu Vồng Lv.1</p>\n<p>Bị động/Chi viện</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764431438304.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu hiệp bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Khi kết thúc hành động, nếu bản thân đầy Infection Index, tiêu hao toàn bộ Infection Index, giảm hồi chiêu của kỹ năng Quyết thắng Dẫn Phong Xiết Điện <span style=\"color: #ff9900\">1 hiệp</span>.<br>Khi đơn vị kẻ địch nhận điện tích âm lặp lại, gây Nhược Điện Chồng Lỗi lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>; Khi đơn vị đồng minh nhận điện tích dương lặp lại, gây Cường Điện Bổ Trợ lên nó, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.<br>Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Khí Thế; Khi Chỉ số ổn định của mục tiêu lớn hơn <span style=\"color: #ff9900\">0</span>, gây <span style=\"color: #ff9900\">45%</span> Tấn công sát thương Electric và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định; Khi mục tiêu đang Sụp Đổ Ổn Định, gây <span style=\"color: #ff9900\">75%</span> Tấn công sát thương Electric; Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593357104.png\"></p>\n</td>\n<td>\n<p>Khí Thế Như Hồng Lv.1</p>\n<p>Bị động/Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764431438304.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu lượt, bản thân nhận 1 điểm Infection Index. Khi kết thúc hành động, nếu bản thân đầy Infection Index, thì tiêu hao toàn bộ Infection Index, khiến thời gian hồi chiêu của kỹ năng tất sát Dẫn Phong Triệt Điện giảm 1 lượt. Khi đơn vị địch nhận Điện Tích Âm lặp lại, gây Điện Yếu Lệch Tầng lên nó, kéo dài 2 lượt; khi đơn vị đồng minh nhận Điện Tích Dương lặp lại, gây Điện Mạnh Bổ Sung lên nó, kéo dài 3 lượt. Khi đơn vị địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện 1 lần Hỗ Trợ Hành Động, bản thân nhận 1 tầng Khí Thế; khi Chỉ số ổn định của mục tiêu lớn hơn 0, gây sát thương Electric bằng 45% Tấn Công và 3 điểm sát thương Ổn Định; khi mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, gây sát thương Electric bằng 75% Tấn Công; mỗi lượt kích hoạt tối đa 2 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Khí Thế Như Cầu Vồng Lv.2</strong></td>\n<td style=\"text-align: center\">Số lần chi viện hành động tăng <span style=\"color: #ff9900\">1 lần</span>.<br>Khi bắt đầu chiến đấu, gây <span style=\"color: #ff9900\">8</span> điểm sát thương ổn định cố định lên mọi đơn vị kẻ địch trong bán kính 4 ô quanh bản thân.<br>Thêm hiệu ứng mới cho Nhược Điện Chồng Lỗi: khi nhận hiệu ứng này, chịu sát thương cố định bằng số tầng hiện tại x<span style=\"color: #ff9900\">10%</span> Tấn công của người gây.<br>Thêm hiệu ứng mới cho Cường Điện Bổ Trợ: khi nhận hiệu ứng này, hồi <span style=\"color: #ff9900\">10%</span> HP tối đa.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, gây <span style=\"color: #ff9900\">8</span> điểm sát thương ổn định cố định lên mọi đơn vị kẻ địch trong bán kính <span style=\"color: #ff9900\">4</span> ô quanh bản thân. Khi bắt đầu hiệp bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Khi kết thúc hành động, nếu bản thân đầy Infection Index, tiêu hao toàn bộ Infection Index, giảm hồi chiêu của kỹ năng Quyết thắng Dẫn Phong Xiết Điện <span style=\"color: #ff9900\">1 hiệp</span>. Khi đơn vị kẻ địch nhận điện tích âm lặp lại, gây 1 tầng Nhược Điện Chồng Lỗi lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>; Khi đơn vị đồng minh nhận điện tích dương lặp lại, gây 1 tầng Cường Điện Bổ Trợ lên nó, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện chi viện hành động, bản thân nhận 1 tầng Khí Thế; Khi Chỉ số ổn định của mục tiêu lớn hơn 0, gây <span style=\"color: #ff9900\">45%</span> Tấn công sát thương Electric và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định; Khi mục tiêu đang Sụp Đổ Ổn Định, gây <span style=\"color: #ff9900\">75%</span> Tấn công sát thương Electric; Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Dẫn Phong Xiết Điện Lv.2</strong></td>\n<td style=\"text-align: center\">Hồi chiêu giảm <span style=\"color: #ff9900\">1 hiệp</span>, Infection Index nhận được tăng <span style=\"color: #ff9900\">1 điểm</span>. Hồi <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho toàn bộ T-Doll đồng minh, số debuff xua tan tăng <span style=\"color: #ff9900\">1</span>, và gỡ hiệu ứng Né Tránh và Dụ Dẫn.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, bản thân nhận <span style=\"color: #ff9900\">2</span> tầng Khí Thế, và gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Electric bỏ qua vật cản lên mục tiêu. Hồi <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho toàn thể T-Doll đồng minh, gây điện tích dương, duy trì <span style=\"color: #ff9900\">3 hiệp</span>, đồng thời xua tan 2 debuff, gỡ hiệu ứng Choáng, Khiêu khích, Né Tránh, Dụ Dẫn. Bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Đình Nghê Vạn Quân Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số kỹ năng tăng lên <span style=\"color: #ff9900\">140%</span>. Sát thương gây cho mục tiêu có Nhược Điện Chồng Lỗi tăng <span style=\"color: #ff9900\">30%</span>; Trước khi gây sát thương, xua tan <span style=\"color: #ff9900\">1</span> buff của mục tiêu.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">140%</span> Tấn công sát thương Electric. Sát thương gây cho mục tiêu có Nhược Điện Chồng Lỗi tăng <span style=\"color: #ff9900\">30%</span>. Trước khi gây sát thương, xua tan 1 buff của mục tiêu. Nếu mục tiêu đang Sụp Đổ Ổn Định, trước kỹ năng bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Khí Thế. Bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Diệu Thủ Kinh Lôi Lv.2</strong></td>\n<td style=\"text-align: center\">Trước khi tấn công bản thân nhận Tăng tấn công II, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Khi gây sát thương ổn định, gây <span style=\"color: #ff9900\">5 điểm</span> sát thương ổn định cố định lên mọi đơn vị kẻ địch có điện tích âm.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong phạm vi <span style=\"color: #ff9900\">3x3 ô</span> xung quanh, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Electric diện rộng cận chiến lên nó và mọi mục tiêu kẻ địch trong phạm vi <span style=\"color: #ff9900\">3x3 ô</span> quanh nó, đồng thời tạo ô điện áp, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Nếu tạo khắc chế dị vị, gây thêm <span style=\"color: #ff9900\">5 điểm</span> sát thương ổn định. Khi gây sát thương ổn định, gây <span style=\"color: #ff9900\">5 điểm</span> sát thương ổn định cố định lên mọi đơn vị kẻ địch có điện tích âm. Trước khi tấn công bản thân nhận Tăng tấn công II, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Sau khi tấn công nhận <span style=\"color: #ff9900\">6 ô</span> di chuyển thêm và <span style=\"color: #ff9900\">1 lần</span> <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Đình Nghê Vạn Quân Lv.3</strong></td>\n<td style=\"text-align: center\">Số buff xua tan tăng 1. Nếu mục tiêu đang Sụp Đổ Ổn Định, tấn công thêm một lần.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">140%</span> Tấn công sát thương Electric; Nếu mục tiêu đang Sụp Đổ Ổn Định, trước kỹ năng bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Khí Thế, và tấn công thêm một lần. Sát thương gây cho mục tiêu có Nhược Điện Chồng Lỗi tăng <span style=\"color: #ff9900\">30%</span>. Trước khi gây sát thương, xua tan <span style=\"color: #ff9900\">2</span> buff của mục tiêu. Bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Khí Thế Như Cầu Vồng Lv.3</strong></td>\n<td style=\"text-align: center\">Sát thương ổn định cố định gây ra khi bắt đầu chiến đấu tăng <span style=\"color: #ff9900\">4 điểm</span>. Khi bản thân có Khí Thế, sát thương Electric gây ra tăng <span style=\"color: #ff9900\">15%</span>. Giới hạn cộng dồn của Nhược Điện Chồng Lỗi tăng <span style=\"color: #ff9900\">3 tầng</span>. Sửa hiệu ứng Cường Điện Bổ Trợ: khi gây sát thương Electric, Phòng thủ bỏ qua tăng lên <span style=\"color: #ff9900\">10%</span>, hiệu quả hồi máu nhận vào tăng lên <span style=\"color: #ff9900\">10%</span>.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, gây <span style=\"color: #ff9900\">8 điểm</span> sát thương ổn định cố định lên mọi đơn vị kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> quanh bản thân. Khi bắt đầu hiệp bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Khi kết thúc hành động, nếu bản thân đầy Infection Index, tiêu hao toàn bộ Infection Index, giảm hồi chiêu của kỹ năng Quyết thắng Dẫn Phong Xiết Điện <span style=\"color: #ff9900\">1 hiệp</span>. Khi đơn vị kẻ địch nhận điện tích âm lặp lại, gây 1 tầng Nhược Điện Chồng Lỗi lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>; Khi đơn vị đồng minh nhận điện tích dương lặp lại, gây 1 tầng Cường Điện Bổ Trợ lên nó, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện chi viện hành động, bản thân nhận 1 tầng Khí Thế; Khi Chỉ số ổn định của mục tiêu lớn hơn 0, gây <span style=\"color: #ff9900\">45%</span> Tấn công sát thương Electric và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định; Khi mục tiêu đang Sụp Đổ Ổn Định, gây <span style=\"color: #ff9900\">75%</span> Tấn công sát thương Electric; Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>. Khi có Khí Thế, sát thương Electric gây ra tăng <span style=\"color: #ff9900\">15%</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Khí Thế Như Hồng Lv.2</td>\n<td style=\"text-align: center\">Số lần Hỗ Trợ Hành Động tăng 1 lần. Khi bắt đầu chiến đấu, gây 4 điểm sát thương Ổn Định cố định cho mọi đơn vị địch trong phạm vi 8 ô xung quanh bản thân. Điện Yếu Lệch Tầng thêm hiệu ứng mới, khi nhận hiệu ứng này, chịu sát thương cố định bằng số tầng hiện tại x10% Tấn Công của người gây. Điện Mạnh Bổ Sung thêm hiệu ứng mới, khi nhận hiệu ứng này, hồi máu bằng 10% máu tối đa.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, gây 4 điểm sát thương Ổn Định cố định cho mọi đơn vị địch trong phạm vi 8 ô xung quanh bản thân. Khi bắt đầu lượt, bản thân nhận 1 điểm Infection Index. Khi kết thúc hành động, nếu bản thân đầy Infection Index, thì tiêu hao toàn bộ Infection Index, khiến thời gian hồi chiêu của kỹ năng tất sát Dẫn Phong Triệt Điện giảm 1 lượt. Khi đơn vị địch nhận Điện Tích Âm lặp lại, gây 1 tầng Điện Yếu Lệch Tầng lên nó, kéo dài 2 lượt; khi đơn vị đồng minh nhận Điện Tích Dương lặp lại, gây 1 tầng Điện Mạnh Bổ Sung lên nó, kéo dài 3 lượt. Khi đơn vị địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện Hỗ Trợ Hành Động, bản thân nhận 1 tầng Khí Thế; khi Chỉ số ổn định của mục tiêu lớn hơn 0, gây sát thương Electric bằng 45% Tấn Công và 3 điểm sát thương Ổn Định; khi mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, gây sát thương Electric bằng 75% Tấn Công; mỗi lượt kích hoạt tối đa 3 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Dẫn Phong Triệt Điện Lv.2</td>\n<td style=\"text-align: center\">Thời gian hồi chiêu giảm 1 lượt, Infection Index nhận được tăng 1 điểm. Hồi 2 điểm Chỉ số ổn định cho mọi T-Doll đồng minh, hiệu ứng debuff được xua tan tăng 1, đồng thời giải trừ hiệu ứng Né Tránh và Dẫn Dụ.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, bản thân nhận 2 tầng Khí Thế, đồng thời gây cho mục tiêu sát thương Electric bỏ qua vật chắn bằng 130% Tấn Công. Hồi 2 điểm Chỉ số ổn định cho toàn bộ T-Doll đồng minh, gây Điện Tích Dương, kéo dài 3 lượt, đồng thời xua tan 2 hiệu ứng debuff, giải trừ hiệu ứng Choáng, Khiêu Khích, Né Tránh, Dẫn Dụ. Bản thân nhận 2 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Đình Nghê Vạn Quân Lv.2</td>\n<td style=\"text-align: center\">Hệ số kỹ năng tăng lên 140%. Sát thương gây cho mục tiêu có Điện Yếu Lệch Tầng tăng 30%; trước khi gây sát thương, xua tan 1 hiệu ứng buff của mục tiêu.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây cho nó sát thương Electric bằng 140% Tấn Công. Sát thương gây cho mục tiêu có Điện Yếu Lệch Tầng tăng 30%. Trước khi gây sát thương, xua tan 1 hiệu ứng buff của mục tiêu. Nếu mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, trước kỹ năng bản thân nhận 1 tầng Khí Thế. Bản thân nhận 2 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Diệu Thủ Kinh Lôi Lv.2</td>\n<td style=\"text-align: center\">Trước khi tấn công, bản thân nhận Tăng Tấn Công II, kéo dài 3 lượt. Khi gây sát thương Ổn Định, gây 5 điểm sát thương Ổn Định cố định cho mọi đơn vị địch có Điện Tích Âm.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 3x3 ô xung quanh, gây cho nó và mọi mục tiêu địch trong phạm vi 3x3 ô xung quanh nó sát thương Electric diện rộng cận chiến bằng 90% Tấn Công, đồng thời tạo ô Điện Áp, kéo dài 3 lượt. Nếu tạo được khắc chế dị vị, gây thêm 5 điểm sát thương Ổn Định. Khi gây sát thương Ổn Định, gây 5 điểm sát thương Ổn Định cố định cho mọi đơn vị địch có Điện Tích Âm. Trước khi tấn công, bản thân nhận Tăng Tấn Công II, kéo dài 3 lượt. Sau khi tấn công, nhận 6 ô Di Chuyển Thêm và 1 lần Chỉ lệnh thêm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Đình Nghê Vạn Quân Lv.3</td>\n<td style=\"text-align: center\">Hiệu ứng buff được xua tan tăng 1. Nếu mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, tấn công thêm một lần.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây cho nó sát thương Electric bằng 140% Tấn Công; nếu mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, trước kỹ năng bản thân nhận 1 tầng Khí Thế, đồng thời tấn công thêm một lần. Sát thương gây cho mục tiêu có Điện Yếu Lệch Tầng tăng 30%. Trước khi gây sát thương, xua tan 2 hiệu ứng buff của mục tiêu. Bản thân nhận 2 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Khí Thế Như Hồng Lv.3</td>\n<td style=\"text-align: center\">Sát thương Ổn Định cố định gây ra khi bắt đầu chiến đấu tăng 4 điểm. Khi bản thân có Khí Thế, sát thương Electric gây ra tăng 15%. Giới hạn cộng dồn của Điện Yếu Lệch Tầng tăng 3 tầng. Hiệu ứng Điện Mạnh Bổ Sung được sửa đổi, Phòng Thủ bị bỏ qua khi gây sát thương Electric tăng lên 10%, mức tăng hiệu quả hồi máu phải chịu tăng lên 10%.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, gây 8 điểm sát thương Ổn Định cố định cho mọi đơn vị địch trong phạm vi 8 ô xung quanh bản thân. Khi bắt đầu lượt, bản thân nhận 1 điểm Infection Index. Khi kết thúc hành động, nếu bản thân đầy Infection Index, thì tiêu hao toàn bộ Infection Index, khiến thời gian hồi chiêu của kỹ năng tất sát Dẫn Phong Triệt Điện giảm 1 lượt. Khi đơn vị địch nhận Điện Tích Âm lặp lại, gây 1 tầng Điện Yếu Lệch Tầng lên nó, kéo dài 2 lượt; khi đơn vị đồng minh nhận Điện Tích Dương lặp lại, gây 1 tầng Điện Mạnh Bổ Sung lên nó, kéo dài 3 lượt. Khi đơn vị địch trong tầm bắn chịu sát thương đơn mục tiêu từ đồng minh, ưu tiên thực hiện Hỗ Trợ Hành Động, bản thân nhận 1 tầng Khí Thế; khi Chỉ số ổn định của mục tiêu lớn hơn 0, gây sát thương Electric bằng 45% Tấn Công và 3 điểm sát thương Ổn Định; khi mục tiêu đang ở trạng thái Sụp Đổ Ổn Định, gây sát thương Electric bằng 75% Tấn Công; mỗi lượt kích hoạt tối đa 3 lần. Khi có Khí Thế, sát thương Electric gây ra tăng 15%.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -74,7 +74,7 @@
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593402710.png\"></td>\n<td>\n<h2>Fixed Key·Bất Ngờ Chế Thắng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi đơn vị kẻ địch trong bán kính 8 ô quanh bản thân tấn công chủ động, phục kích nó 1 lần, gây 60% Tấn công sát thương Electric và 2 điểm sát thương ổn định, trước kỹ năng gây Dẫn Điện lên mục tiêu, duy trì 1 hiệp. Mỗi hiệp kích hoạt tối đa 2 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593402710.png\"></td>\n<td>\n<h2>Fixed Key·Bất Ngờ Chế Thắng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi đơn vị kẻ địch trong bán kính 8 ô quanh bản thân tấn công chủ động, phục kích nó 1 lần, gây sát thương Electric bằng 60% Tấn Công và 2 điểm sát thương ổn định, trước kỹ năng gây Dẫn Điện lên mục tiêu, duy trì 1 hiệp. Mỗi hiệp kích hoạt tối đa 2 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
@@ -93,18 +93,18 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593557683.png\"></td>\n<td>\n<h2>Fixed Key·Thong Dong Của Tinh Anh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương ổn định mọi đơn vị đồng minh nhận vào giảm 1 điểm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593586662.png\"></td>\n<td>\n<h2>Common Key·Lấy Võ Phục Người</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764405202464.png\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sát thương gây lên đơn vị kẻ địch đang Sụp Đổ Ổn Định tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593604543.png\"></td>\n<td>\n<h2>Expansion Key·Khát Khao Thể Hiện Sôi Nổi</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Mỗi lần phục kích, hiệp kế tiếp nhận 2 điểm Infection Index. Khi phục kích mục tiêu có điện tích âm, sát thương gây ra tăng 20%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784593604543.png\"></td>\n<td>\n<h2>Expansion Key · Muốn Biểu Diễn Linh Hoạt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>【Bậc 1】Khi đơn vị địch Sụp Đổ Ổn Định, chịu sát thương Electric bằng 90% Tấn Công của Jiangyu (không kích hoạt hiệu ứng Điện Tích Âm). Khi đơn vị đồng minh có 3 tầng Điện Mạnh Bổ Sung gây sát thương, mục tiêu mỗi có 1 tầng Điện Yếu Lệch Tầng, Tỷ lệ Bạo Kích của đơn vị đồng minh tăng 2%, Sát Thương Bạo Kích tăng 3%.</p>\n<p>【Bậc 2】Tấn Công của bản thân tăng 30%. Sau khi sử dụng kỹ năng tất sát Dẫn Phong Triệt Điện, gây Tăng Tấn Công II cho toàn bộ T-Doll đồng minh, kéo dài 2 lượt. Khi bắt đầu chiến đấu, bản thân nhận Show Biểu Diễn Sáng Tạo. Khi kết thúc hành động, nếu trong phạm vi 8 ô xung quanh bản thân tồn tại đơn vị địch Sụp Đổ Ổn Định, thì gây Điện Tích Dương cho toàn bộ T-Doll đồng minh, kéo dài 3 lượt. Khi đơn vị địch nhận từ 3 tầng Điện Yếu Lệch Tầng trở lên, gây Điện Trường Quá Tải lên nó, kéo dài đến khi nó hồi Chỉ số ổn định.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*2 Support*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Mỗi khi bản thân gây 1 lần sát thương Electric, sát thương Electric của toàn bộ đồng minh tăng 1%, tối đa tăng 3%. Không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*3 Support*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*4 Support*9 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Electric gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*6 Support*11 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*7 Support*15 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*8 Support*18 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sau khi chí mạng, gây 3 điểm sát thương ổn định cố định lên mục tiêu, mỗi hiệp kích hoạt tối đa 2 lần.</td>\n</tr>\n</tbody>\n</table>",
-  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763991370037.png\"></td>\n<td>\n<h1><strong>Mãnh Hổ &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10353\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng trường tấn công/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng trường tấn công hiệu năng cao được cấp cho Jiangyu, lấy Type 97 làm nguyên mẫu, là vũ khí vô cùng đáng tin cậy. Tiếng đạn rời nòng dứt khoát nồng nhiệt, giống như nhịp trống dồn dập trong bản nhạc, được Jiangyu vô cùng yêu thích.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763991370037.png\"></td>\n<td>\n<h1><strong>Mãnh Hổ                                 </strong><strong><a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10353\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">AR/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>AR tính năng cao được cấp cho Jiangyu, lấy Type 97 làm nguyên mẫu, là vũ khí rất đáng tin cậy. Tiếng đạn rời nòng đanh gọn và rộn ràng như nhịp trống dồn dập trong một bản nhạc, điều này khiến Jiangyu vô cùng yêu thích.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận </span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=125373&amp;hash_flag=2\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1761213462428.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=149&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1717038530398.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=114&amp;hash_flag=2\"><img src=\"https://community.cdn.sunborngame.com/prod/image/1716871511495.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; T-Doll sôi nổi nhiệt huyết như nhịp trống, vô tư theo bước chị cả. Cô cùng các đồng đội trong ban nhạc đi khắp nơi, mang đến \"Gió Mùa\" những nốt nhạc mới mẻ và nóng bỏng.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll năng động và nhiệt huyết, đi theo bước chân của chị gái với tinh thần vô tư. Cô chu du khắp chốn cùng những người bạn trong ban nhạc, mang đến những nốt nhạc tươi mới và rực lửa cho đội \"Monsoon\".",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -125,7 +125,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778308633635.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308633638.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778308662360.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308662341.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308662348.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308662308.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308662359.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308662501.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778308662351.png\" style=\"max-width: 150px\"></p>"
     },
     {
@@ -140,128 +140,128 @@
   "voices": [
     {
       "id": 391,
-      "title": "Thường ngày-01",
-      "text": "Trưởng quan, cho em thêm cơ hội thể hiện đi mà, em sẽ ngoan ngoãn nghe lời Đội trưởng Groza!",
+      "title": "Nhật ký-01",
+      "text": "Chỉ Huy, cho tôi thêm cơ hội thể hiện đi, tôi sẽ nghe lời đội trưởng Groza!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959620686.wav"
     },
     {
       "id": 394,
-      "title": "Thường ngày-02",
-      "text": "Dạo này mọi người có vẻ áp lực và không vui nhỉ? Hì hì, đến lượt em làm không khí sôi nổi lên rồi!",
+      "title": "Nhật ký-02",
+      "text": "Gần đây, hình như mọi người đều gặp áp lực rất lớn và không vui? Hi hi, đến lượt ta khuấy động bầu không khí!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959673119.wav"
     },
     {
       "id": 397,
-      "title": "Thường ngày-03",
-      "text": "Câu đó nói sao nhỉ? \"Đến núi tự khắc có đường\"? Trưởng quan, đừng lúc nào cũng cau có nữa mà.",
+      "title": "Nhật ký-03",
+      "text": "Câu đó nói thế nào nhỉ? “Xe đến trước núi ắt có đường”? Chỉ Huy, ngài đừng cứ luôn căng mặt như thế.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959707386.wav"
     },
     {
       "id": 398,
-      "title": "Thường ngày-04",
-      "text": "Trưởng quan, cho Nemesis xem bói một chút được không, bao giờ ban nhạc tụi em mới nổi đình đám? Hả? Em nghiêm túc đó, anh đang lườm em đấy à……",
+      "title": "Nhật ký-04",
+      "text": "Chỉ Huy, có thể bảo Nemesis bói một quẻ xem ban nhạc chúng ta khi nào thì có thể nổi tiếng không? Ế? Tôi nghiêm túc mà, ngài lườm tôi đấy à...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959727917.wav"
     },
     {
       "id": 400,
-      "title": "Thường ngày-05",
+      "title": "Nhật ký-05",
       "text": "Em cũng theo chị đi nhiều nơi rồi, nhưng Elmo là chỗ ở thoải mái nhất!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959753345.wav"
     },
     {
       "id": 402,
-      "title": "Nâng cấp-01",
-      "text": "Được lắm được lắm~",
+      "title": "Thăng cấp-01",
+      "text": "Tốt tốt~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959817990.wav"
     },
     {
       "id": 404,
-      "title": "Nâng cấp-02",
-      "text": "Không hổ là em~",
+      "title": "Thăng cấp-02",
+      "text": "Không hổ danh là ta~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959848161.wav"
     },
     {
       "id": 406,
-      "title": "Nâng cấp-03",
-      "text": "Em siêu mạnh!",
+      "title": "Thăng cấp-03",
+      "text": "Ta siêu mạnh!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959867850.wav"
     },
     {
       "id": 407,
-      "title": "Nâng cấp-04",
-      "text": "Cực·kỳ·cảm·ơn!",
+      "title": "Thăng cấp-04",
+      "text": "Vô-cùng-cảm-ơn!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959879000.wav"
     },
     {
       "id": 408,
-      "title": "Nâng cấp-05",
-      "text": "Chị chắc chắn sẽ ngạc nhiên cho xem!",
+      "title": "Thăng cấp-05",
+      "text": "Chị nhất định sẽ kinh ngạc!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959891633.wav"
     },
     {
       "id": 409,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium!",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959915901.wav"
     },
     {
       "id": 410,
       "title": "Đăng nhập",
-      "text": "Yo~ Trưởng quan, hôm nay có tinh thần nhỉ? Hì hì, em cũng vậy!",
+      "text": "Yô hô~ Chỉ Huy, hôm nay rất có tinh thần? Hi hi, ta cũng vậy!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765959932150.wav"
     },
     {
       "id": 411,
       "title": "Tâm sự-01",
-      "text": "Ái chà, đừng xoa đầu em, em đâu còn là trẻ con nữa……",
+      "text": "Ôi, đừng xoa đầu, tôi đâu phải con nít…",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960354602.wav"
     },
     {
       "id": 414,
       "title": "Tâm sự-02",
-      "text": "Chị đã dặn em phải đặc biệt chú ý giờ giấc của trưởng quan! Tối nay, cấm thức khuya!",
+      "text": "Chị đã dặn ta, phải chú ý đến giờ giấc của Chỉ Huy! Đêm nay, không được thức khuya!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960455070.wav"
     },
     {
       "id": 415,
       "title": "Tâm sự-03",
-      "text": "Ừm……Trưởng quan, có cách nào tăng thu nhập không? Dạo này ban nhạc không ổn lắm, em cũng muốn góp sức.",
+      "text": "Ưm... Chỉ Huy, có cách nào tăng thêm thu nhập không? Gần đây tình hình ban nhạc không tốt, ta muốn góp chút sức.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960474683.wav"
     },
     {
       "id": 417,
       "title": "Tâm sự-04",
-      "text": "Hôm nay là ngày nghỉ đó, sao Trưởng quan vẫn ôm thiết bị đầu cuối thế, tịch thu tịch thu!",
+      "text": "Hôm nay là ngày nghỉ, Chỉ Huy sao cứ ôm khư khư máy liên lạc, tịch thu hết!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960518721.wav"
     },
     {
       "id": 418,
       "title": "Tâm sự-05",
-      "text": "Trưởng quan, sao lần nào gặp anh cũng thấy ngồi hoặc nằm vậy? Cơ thể sẽ gỉ mất! Mau dậy! Theo em ra ngoài vận động đi!",
+      "text": "Chỉ Huy, sao mỗi lần thấy ngài, ngài không ngồi thì cũng là nằm vậy? Cơ thể sẽ rỉ sét đó! Mau dậy đi! Ra ngoài vận động nào!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/JiangyuCV/VO_Jiangyu_Single_Friendliness_008.wav"
     },
     {
       "id": 420,
       "title": "Tâm sự-06",
-      "text": "Khụ khụ, Trưởng quan, em đã là T-Doll tinh anh trưởng thành rồi, anh có phiền muộn thì cứ nói với em đi mà.",
+      "text": "Ừm hừm, Chỉ Huy, tôi đã là một Doll Tinh Anh trưởng thành, ngài có phiền não có thể nói với tôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960556887.wav"
     },
     {
       "id": 422,
       "title": "Tâm sự-07",
-      "text": "Bài trắc nghiệm tính cách này lạ thật, sao mục \"đối tượng yêu thích\" chỉ điền được một cái tên vậy? Em thích chị Daiyan, cũng thích Trưởng quan……ây da! Không làm nữa không làm nữa! Em không chọn nổi!",
+      "text": "Câu hỏi trong bài kiểm tra tính cách này lạ thật, tại sao ở mục “Đối tượng yêu thích” chỉ được điền một cái tên? Tôi thích Daiyan, cũng thích Chỉ Huy nữa... Ư a a! Không làm nữa! Tôi không chọn được!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960580601.wav"
     },
     {
       "id": 423,
       "title": "Tâm sự-08",
-      "text": "Trưởng quan, có em đây, anh cứ yên tâm! Dù là Sinh Hài hay băng Varangian, em đều đánh cho tơi bời! Nên——đừng cau mày nữa! Cười lên nào! Hì hì.",
+      "text": "Chỉ Huy, có tôi ở đây, ngài yên tâm! Bất kể là ELID hay Varjager, tôi đều có thể đánh cho tơi bời! Nên——đừng nhíu mày mãi thế! Cười đi nào! Hì hì.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960638009.wav"
     },
     {
       "id": 425,
       "title": "Vào đội",
-      "text": "Trưởng quan, gặp rắc rối rồi à? Cứ yên tâm giao cho em!",
+      "text": "Chỉ Huy, gặp rắc rối rồi sao? Cứ tin tưởng giao cho ta!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960667020.wav"
     }
   ],
@@ -269,13 +269,13 @@
     {
       "id": 250,
       "title": "Ngữ khí-01",
-      "text": "Tới đây!",
+      "text": "Đến đây!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960691600.wav"
     },
     {
       "id": 251,
       "title": "Ngữ khí-02",
-      "text": "Hừm hừm~",
+      "text": "Hừm~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960702957.wav"
     },
     {
@@ -287,13 +287,13 @@
     {
       "id": 253,
       "title": "Ngữ khí-04",
-      "text": "Hà……",
+      "text": "Hà…",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960730032.wav"
     },
     {
       "id": 254,
       "title": "Ngữ khí-05",
-      "text": "Đến lượt em à?",
+      "text": "Đến lượt ta rồi?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960743592.wav"
     },
     {
@@ -305,19 +305,19 @@
     {
       "id": 256,
       "title": "Ngữ khí-07",
-      "text": "Cứ giao cho tôi!",
+      "text": "Giao cho tôi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960767880.wav"
     },
     {
       "id": 257,
       "title": "Ngữ khí-08",
-      "text": "Cứ thế mà làm!",
+      "text": "Làm như vậy đi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960779380.wav"
     },
     {
       "id": 258,
       "title": "Ngữ khí-09",
-      "text": "Để em mở đường~",
+      "text": "Để ta mở đường~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960822644.wav"
     },
     {
@@ -329,49 +329,49 @@
     {
       "id": 262,
       "title": "Kỹ năng-01",
-      "text": "1——2——3——không được động!",
+      "text": "1——2——3——đứng yên!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960912078.wav"
     },
     {
       "id": 263,
       "title": "Kỹ năng-02",
-      "text": "Chỉ có vậy thôi? Một mình em là đủ!",
+      "text": "Chỉ bấy nhiêu thôi? Một mình ta đủ rồi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960926728.wav"
     },
     {
       "id": 264,
       "title": "Kỹ năng-03",
-      "text": "Xem tớ này!",
+      "text": "Xem tôi đây!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960945094.wav"
     },
     {
       "id": 269,
       "title": "Kỹ năng-04",
-      "text": "Hê! Không trúng đâu!",
+      "text": "Hi! Đánh không trúng!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960958228.wav"
     },
     {
       "id": 268,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Tránh ra! Xem em——đây!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Tránh ra! Xem chiêu của——ta!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960971126.wav"
     },
     {
       "id": 265,
-      "title": "Hạ gục",
-      "text": "Trúng hết~",
+      "title": "Diệt",
+      "text": "Toàn trúng~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960984335.wav"
     },
     {
       "id": 266,
       "title": "Kết thúc trận-Thắng",
-      "text": "Đã bảo rồi mà——em là T-Doll tinh anh một địch trăm đó! Hihi!",
+      "text": "Đã nói rồi——Ta chính là Doll Tinh Anh có thể lấy một địch trăm! Hi hi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765960995998.wav"
     },
     {
       "id": 267,
       "title": "Kết thúc trận-Thua",
-      "text": "Hỏng rồi hỏng rồi……lại phạm lỗi cấp thấp thế này, về chắc chắn bị chị cằn nhằn!",
+      "text": "Hỏng rồi hỏng rồi... lại phạm phải sai lầm sơ đẳng, về nhà sẽ bị chị cằn nhằn!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765961010148.wav"
     }
   ]

@@ -15,21 +15,21 @@
   "team": "POL-03 Cục quản lý trị an",
   "weapon": "Nagant M1895",
   "model": "SSD-62D",
-  "ammo_model": "HG",
-  "desc": "T-Doll thích làm ra vẻ trưởng thành. Ngưỡng mộ anh hùng, muốn trở thành anh hùng. Dù rời khỏi chiến trường, cô vẫn sẽ tiếp tục tỏa sáng với tư cách T-Doll trị an. Những cư dân được cô bảo vệ tận hưởng từng đêm yên bình.",
+  "ammo_model": "Súng Lục",
+  "desc": "Một Doll thích đóng vai người lớn chững chạc nhưng trong lòng vẫn ngưỡng mộ những vị anh hùng và cũng khát khao trở thành một trong số họ. Dù đã rời chiến trường, cô vẫn tiếp tục tỏa sáng với vai trò một Doll an ninh, gìn giữ những đêm yên bình.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/纳甘pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/纳甘移动端.png"
   },
   "modeling": {
-    "pc": "",
-    "mobile": ""
+    "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1795157641698.png",
+    "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1795157658624.png"
   },
   "skins": [
     {
       "id": 21,
       "name": "Cầu Thủ Ném Bóng Mùa Hè",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/纳甘pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Nagantpc.png",
       "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1763950119365.png"
     }
   ],
@@ -39,26 +39,26 @@
   "skills": [
     {
       "name": "Đánh thường · Bắn Điểm Tốc Độ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599119719.png\"></p>\n</td>\n<td>\n<p>Xạ Kích Nhanh Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493894163.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599119719.png\"></p>\n</td>\n<td>\n<p>Điểm Xạ Thần Tốc Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493894163.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Lời Khuyên Của Tiền Bối",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599138326.png\"></p>\n</td>\n<td>\n<p>Lời Khuyên Của Tiền Bối Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493948427.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Physical lên chúng; Sau khi tấn công, nếu kẻ địch Sụp Đổ Ổn Định, gây Ăn Mòn Axit Đặc II lên nó, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599138326.png\"></p>\n</td>\n<td>\n<p>Lời Khuyên Của Tiền Bối Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493948427.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Physical bằng 130% Tấn Công; sau khi tấn công, nếu mục tiêu địch đang trong trạng thái Sụp Đổ Ổn Định, áp dụng Ăn Mòn Axit Đặc II cho mục tiêu, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Bạn Đồng Hành Chính Nghĩa",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599153195.png\"></p>\n</td>\n<td>\n<p>Bạn Đồng Hành Của Chính Nghĩa Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493997311.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">70%</span> Tấn công sát thương Physical. Nếu trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân không có kẻ địch, tấn công thêm một lần vào mục tiêu ban đầu, đồng thời gây Ăn Mòn Axit Đặc II, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599153195.png\"></p>\n</td>\n<td>\n<p>Đồng Đội Chính Nghĩa Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764493997311.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Physical bằng 70% Tấn Công. Nếu trong phạm vi 4 ô xung quanh bản thân không có đơn vị địch, tấn công thêm 1 lần vào mục tiêu ban đầu, đồng thời áp dụng Ăn Mòn Axit Đặc II, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Tuyên Cáo Chế Tài",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599169621.png\"></p>\n</td>\n<td>\n<p>Tuyên Cáo Chế Tài Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494061289.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Corrosion. Nếu mục tiêu có debuff phòng thủ, trước khi tấn công gây Dễ Tổn Thương I lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, sát thương ổn định của đòn này tăng <span style=\"color: #ff9900\">2 điểm</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 4 Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599169621.png\"></p>\n</td>\n<td>\n<p>Tuyên Cáo Trừng Phạt Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494061289.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Corrosion bằng 150% Tấn Công. Nếu mục tiêu có debuff phòng thủ, trước khi tấn công áp dụng Dễ Tổn Thương I cho mục tiêu, kéo dài 2 lượt, sát thương Ổn Định gây ra trong lần tấn công này tăng 2 điểm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4  Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Kỹ Thuật Lão Binh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599184342.png\"></p>\n</td>\n<td>\n<p>Kỹ Xảo Lão Binh Lv.1</p>\n<p>Bị động/Debuff/Khống chế</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494114878.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Mỗi <span style=\"color: #ff9900\">1 lần</span> gây sát thương, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index; Nếu có kẻ địch sau khi di chuyển nằm trong tầm bắn của Nagant, gây lên nó <span style=\"color: #ff9900\">50%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">2 điểm</span> sát thương ổn định. Nếu mục tiêu có debuff phòng thủ, gây Choáng lên nó, duy trì <span style=\"color: #ff9900\">1 hiệp</span>, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599184342.png\"></p>\n</td>\n<td>\n<p>Kỹ Thuật Lão Binh Lv.1</p>\n<p>Bị động/Debuff/Điều khiển</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764494114878.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Cứ gây 1 lần sát thương, nhận 1 điểm Infection Index; nếu có đơn vị địch sau khi di chuyển nằm trong tầm bắn của Nagant, gây cho đơn vị đó sát thương Physical bằng 50% Tấn Công, 2 điểm sát thương Ổn Định. Nếu mục tiêu có debuff phòng thủ, áp dụng Choáng cho mục tiêu, kéo dài 1 lượt, mỗi lượt kích hoạt tối đa 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Bạn Đồng Hành Của Chính Nghĩa Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu mục tiêu có debuff phòng thủ, thời gian hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">70%</span> Tấn công sát thương Physical. Nếu trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân không có kẻ địch, tấn công thêm một lần vào mục tiêu ban đầu, đồng thời gây Ăn Mòn Axit Đặc II, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu mục tiêu có debuff phòng thủ, thời gian hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Tuyên Cáo Chế Tài Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu mục tiêu có debuff phòng thủ, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">20%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Corrosion. Nếu mục tiêu có debuff phòng thủ, trước khi tấn công gây Dễ Tổn Thương I lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, sát thương ổn định của đòn này tăng <span style=\"color: #ff9900\">2 điểm</span>, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">20%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Bạn Đồng Hành Của Chính Nghĩa Lv.3</strong></td>\n<td style=\"text-align: center\">Nếu trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh bản thân không có kẻ địch, tấn công thêm một lần vào mục tiêu ban đầu.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">70%</span> Tấn công sát thương Physical. Nếu trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh bản thân không có kẻ địch, tấn công thêm một lần vào mục tiêu ban đầu, đồng thời gây Ăn Mòn Axit Đặc II, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu mục tiêu có debuff phòng thủ, thời gian hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Tuyên Cáo Chế Tài Lv.3</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng <span style=\"color: #ff9900\">10%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">160%</span> Tấn công sát thương Corrosion. Nếu mục tiêu có debuff phòng thủ, trước khi tấn công gây Dễ Tổn Thương I lên nó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, sát thương ổn định của đòn này tăng <span style=\"color: #ff9900\">2 điểm</span>, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">20%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Kỹ Xảo Lão Binh Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng <span style=\"color: #ff9900\">30%</span>, đồng thời gây <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định.</td>\n<td style=\"text-align: center\">Mỗi <span style=\"color: #ff9900\">1 lần</span> gây sát thương, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index; Nếu có kẻ địch sau khi di chuyển nằm trong tầm bắn của Nagant, gây lên nó <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định. Nếu mục tiêu có debuff phòng thủ, gây Choáng lên nó, duy trì <span style=\"color: #ff9900\">1 hiệp</span>, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Kỹ Xảo Lão Binh Lv.3</strong></td>\n<td style=\"text-align: center\">Số lần kích hoạt mỗi hiệp tăng <span style=\"color: #ff9900\">1 lần</span>.</td>\n<td style=\"text-align: center\">Mỗi <span style=\"color: #ff9900\">1 lần</span> gây sát thương, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index; Nếu có kẻ địch sau khi di chuyển nằm trong tầm bắn của Nagant, gây lên nó <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">3 điểm</span> sát thương ổn định. Nếu mục tiêu có debuff phòng thủ, gây Choáng lên nó, duy trì <span style=\"color: #ff9900\">1 hiệp</span>, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Đồng Đội Chính Nghĩa Lv.2</td>\n<td style=\"text-align: center\">Nếu mục tiêu có Debuff loại Phòng Thủ, thời gian hồi chiêu KN này giảm <span style=\"color:#f26c1c\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Physical bằng 70% Tấn Công. Nếu trong phạm vi 4 ô xung quanh bản thân không có đơn vị địch, tấn công thêm 1 lần vào mục tiêu ban đầu, đồng thời áp dụng Ăn Mòn Axit Đặc II, kéo dài 1 lượt. Nếu mục tiêu có debuff phòng thủ, thời gian hồi chiêu của kỹ năng này giảm 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Tuyên Cáo Trừng Phạt Lv.2</td>\n<td style=\"text-align: center\">Nếu mục tiêu có Debuff loại Phòng Thủ, TL Bạo Kích tăng <span style=\"color:#f26c1c\">20%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Corrosion bằng 150% Tấn Công. Nếu mục tiêu có debuff phòng thủ, trước khi tấn công áp dụng Dễ Tổn Thương I cho mục tiêu, kéo dài 2 lượt, sát thương Ổn Định gây ra trong lần tấn công này tăng 2 điểm, Tỷ lệ Bạo Kích tăng 20%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Đồng Đội Chính Nghĩa Lv.3</td>\n<td style=\"text-align: center\">Nếu <span style=\"color:#f26c1c\">trong phạm vi 3 ô xung quanh</span> bản thân không có đơn vị địch, tiến hành thêm 1 lần tấn công với mục tiêu cũ.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Physical bằng 70% Tấn Công. Nếu trong phạm vi 3 ô xung quanh bản thân không có đơn vị địch, tấn công thêm 1 lần vào mục tiêu ban đầu, đồng thời áp dụng Ăn Mòn Axit Đặc II, kéo dài 1 lượt. Nếu mục tiêu có debuff phòng thủ, thời gian hồi chiêu của kỹ năng này giảm 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Tuyên Cáo Trừng Phạt Lv.3</td>\n<td style=\"text-align: center\">Hệ số Sát Thương tăng <span style=\"color:#f26c1c\">10%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 6 ô xung quanh, gây cho mục tiêu sát thương Corrosion bằng 160% Tấn Công. Nếu mục tiêu có debuff phòng thủ, trước khi tấn công áp dụng Dễ Tổn Thương I cho mục tiêu, kéo dài 2 lượt, sát thương Ổn Định gây ra trong lần tấn công này tăng 2 điểm, Tỷ lệ Bạo Kích tăng 20%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Kỹ Thuật Lão Binh Lv.2</td>\n<td style=\"text-align: center\">Hệ số Sát Thương tăng <span style=\"color:#f26c1c\">30%</span>, đồng thời gây <span style=\"color:#f26c1c\">3 điểm</span> Sát Thương Ổn Định.</td>\n<td style=\"text-align: center\">Cứ gây 1 lần sát thương, nhận 1 điểm Infection Index; nếu có đơn vị địch sau khi di chuyển nằm trong tầm bắn của Nagant, gây cho đơn vị đó sát thương Physical bằng 80% Tấn Công, 3 điểm sát thương Ổn Định. Nếu mục tiêu có debuff phòng thủ, áp dụng Choáng cho mục tiêu, kéo dài 1 lượt, mỗi lượt kích hoạt tối đa 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Kỹ Thuật Lão Binh Lv.3</td>\n<td style=\"text-align: center\">Số lượt kích hoạt mỗi hiệp tăng <span style=\"color:#f26c1c\">1 lần</span>.</td>\n<td style=\"text-align: center\">Cứ gây 1 lần sát thương, nhận 1 điểm Infection Index; nếu có đơn vị địch sau khi di chuyển nằm trong tầm bắn của Nagant, gây cho đơn vị đó sát thương Physical bằng 80% Tấn Công, 3 điểm sát thương Ổn Định. Nếu mục tiêu có debuff phòng thủ, áp dụng Choáng cho mục tiêu, kéo dài 1 lượt, mỗi lượt kích hoạt tối đa 2 lần.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -78,7 +78,7 @@
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599317722.png\"></td>\n<td>\n<h2>Fixed Key·Truyền Thuyết Người Bảo Hộ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Bạn Đồng Hành Của Chính Nghĩa, nếu tấn công 2 lần, lần đầu gây 10%, lần hai gây 130% Tấn công sát thương Physical.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599317722.png\"></td>\n<td>\n<h2>Fixed Key·Truyền Thuyết Người Bảo Hộ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Bạn Đồng Hành Của Chính Nghĩa, nếu tấn công 2 lần, lần đầu gây 10%, lần hai gây sát thương Physical bằng 130% Tấn Công.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
@@ -89,18 +89,18 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599365322.png\"></td>\n<td>\n<h2>Fixed Key·Viên Đạn Chính Nghĩa</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Lời Khuyên Của Tiền Bối, nếu khiến kẻ địch Sụp Đổ Ổn Định, gây thêm một lần sát thương cố định bằng 50% Tấn công lên nó.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599386164.png\"></td>\n<td>\n<h2>Common Key·Lời Tiền Bối Thường Nói</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764405202464.png\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Nếu Chỉ số ổn định của mục tiêu thấp hơn bản thân, sát thương gây lên nó tăng 7%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599400900.png\"></td>\n<td>\n<h2>Expansion Key·Lời Dặn Của Tiền Bối</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi tấn công chủ động, gây Choáng lên mục tiêu, duy trì 2 hiệp; Trong trận này, nếu kích hoạt hiệu quả này nhiều lần lên cùng một mục tiêu, Choáng đổi thành duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784599400900.png\"></td>\n<td>\n<h2>Expansion Key · Lời Dặn Tiền Bối</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi chủ động tấn công, áp dụng Choáng cho mục tiêu, kéo dài 2 lượt; trong trận chiến này, nếu hiệu ứng đó kích hoạt nhiều lần lên cùng một mục tiêu, Choáng đổi thành kéo dài 1 lượt.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Support*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Mỗi khi bản thân gây 1 lần sát thương Corrosion, sát thương Corrosion của tất cả đồng minh tăng 1%, tăng tối đa 3%. Không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Support*6 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Support*7 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Corrosion gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*9 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*13 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*9 Support*15 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi bắt đầu chiến đấu, 2 đồng minh có Tấn công ban đầu cao nhất nhận Tấn công tăng 3%, không cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
-  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763994071512.png\"></td>\n<td>\n<h1><strong>Nagant M1895 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=11049\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng ngắn/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng có độ tương thích cao với Nagant, được cải tiến theo sở thích tác chiến của cô, sơ tốc đạn cao hơn, cũng bền hơn.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Mua sắm thường</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763994071512.png\"></td>\n<td>\n<h1><strong>Nagant M1895                           </strong><strong><a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=11049\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng Lục/Light Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Loại súng có độ tương thích cao với Nagant, đã được cải tạo theo sở thích chiến đấu của Nagant, vận tốc đầu đạn cao hơn, cũng bền bỉ hơn.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận </span> <span style=\"color: #ff6600\">▶  Mua sắm thường</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=249&amp;hash_flag=2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community.cdn.sunborngame.com/prod/image/1717560824762.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; T-Doll thích làm ra vẻ trưởng thành. Ngưỡng mộ anh hùng, muốn trở thành anh hùng. Dù rời khỏi chiến trường, cô vẫn sẽ tiếp tục tỏa sáng với tư cách T-Doll trị an. Những cư dân được cô bảo vệ tận hưởng từng đêm yên bình.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll thích đóng vai người lớn chững chạc nhưng trong lòng vẫn ngưỡng mộ những vị anh hùng và cũng khát khao trở thành một trong số họ. Dù đã rời chiến trường, cô vẫn tiếp tục tỏa sáng với vai trò một Doll an ninh, gìn giữ những đêm yên bình.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778312626784.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312627021.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778312553433.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312533916.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312553471.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312534038.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312553439.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312553464.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778312553499.png\"></p>"
     },
     {
@@ -136,80 +136,80 @@
   "voices": [
     {
       "id": 896,
-      "title": "Thường ngày-01",
-      "text": "Làm việc gì cũng phải đường đường chính chính, đây là đạo xử thế mà tiền bối như tôi đúc kết đấy nhé!",
+      "title": "Nhật ký-01",
+      "text": "Làm bất cứ việc gì cũng phải đường hoàng, đây chính là đạo lý đối nhân xử thế mà tiền bối này đúc kết được!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Daily_001.wav"
     },
     {
       "id": 900,
-      "title": "Thường ngày-02",
-      "text": "Dạo này có chút không hiểu bọn trẻ nói chuyện gì nữa…… Có lẽ nên xem thêm tin tức xu hướng nhỉ?",
+      "title": "Nhật ký-02",
+      "text": "Gần đây có vài nội dung trò chuyện của đám trẻ đó ta nghe không hiểu... có phải nên xem thêm tin tức xu hướng gì đó?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Daily_005.wav"
     },
     {
       "id": 899,
-      "title": "Thường ngày-03",
-      "text": "Mấy đứa nhóc cứ bảo chiến thuật của bà già này đã lỗi thời, nhưng tôi sẽ cho chúng biết, không nghe lời người già, thiệt thòi ngay trước mắt!",
+      "title": "Nhật ký-03",
+      "text": "Mấy nhóc luôn bảo chiến thuật của người già này đã lỗi thời, ta phải cho chúng biết, không nghe người lớn, chịu thiệt thòi ngay!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Daily_004.wav"
     },
     {
       "id": 901,
-      "title": "Thường ngày-04",
-      "text": "Stechkin…… à không, bây giờ phải gọi là Ksenia, tại cô ta mà ví tiền của tôi chưa bao giờ đầy lên được!",
+      "title": "Nhật ký-04",
+      "text": "Stechkin... à không đúng, giờ phải gọi là Ksenia, đều tại cô ta mà ví tiền của ta chưa bao giờ căng lên nổi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Daily_006.wav"
     },
     {
       "id": 904,
-      "title": "Thường ngày-05",
-      "text": "Này này này, mấy đứa hậu bối các cô coi thường kinh nghiệm xã hội của tôi quá rồi đấy! Sao tôi có thể bị lừa được chứ! Hả? Kh-không phải chứ?",
+      "title": "Nhật ký-05",
+      "text": "Này này, đám hậu bối các ngươi đừng nên không tin tưởng vào kinh nghiệm xã hội của ta? Làm sao ta có thể bị lừa chứ! Ế? Không phải chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Daily_009.wav"
     },
     {
       "id": 906,
-      "title": "Nâng cấp-01",
-      "text": "Cũng khá đấy chứ!",
+      "title": "Thăng cấp-01",
+      "text": "Cũng khá đấy!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Up_001.wav"
     },
     {
       "id": 908,
-      "title": "Nâng cấp-02",
-      "text": "Ồ~ Cảm giác tới rồi!",
+      "title": "Thăng cấp-02",
+      "text": "Ồ~ cảm giác đến rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Up_003.wav"
     },
     {
       "id": 909,
-      "title": "Nâng cấp-03",
+      "title": "Thăng cấp-03",
       "text": "Cảm ơn nhé, hậu bối!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Up_004.wav"
     },
     {
       "id": 912,
-      "title": "Nâng cấp-04",
-      "text": "Cứ giao cho tôi!",
+      "title": "Thăng cấp-04",
+      "text": "Giao cho tôi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Up_007.wav"
     },
     {
       "id": 913,
-      "title": "Nâng cấp-05",
-      "text": "Chiều cao…… vẫn không thay đổi nhỉ.",
+      "title": "Thăng cấp-05",
+      "text": "Chiều cao... không thay đổi nhỉ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Up_008.wav"
     },
     {
       "id": 914,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium!",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Single_Title_001.wav"
     },
     {
       "id": 915,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, hôm nay đến sớm nhỉ, tốt lắm, tốt lắm.",
+      "text": "Chỉ Huy, hôm nay đến sớm nhỉ, tốt lắm, tốt lắm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Single_Login_001.wav"
     },
     {
       "id": 930,
       "title": "Vào đội",
-      "text": "Lão binh Nagant, đến báo danh! Không tệ không tệ, Chỉ huy trông cũng trưởng thành hơn nhiều rồi nhỉ.",
+      "text": "Cựu binh Nagant đến báo danh! Tốt tốt, Chỉ Huy trông cũng đã trưởng thành hơn nhiều.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Single_Obtain_SR_001.wav"
     }
   ],
@@ -217,7 +217,7 @@
     {
       "id": 548,
       "title": "Ngữ khí-01",
-      "text": "Khụ……",
+      "text": "Hừm...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Tone_Positive_001.wav"
     },
     {
@@ -235,25 +235,25 @@
     {
       "id": 551,
       "title": "Ngữ khí-04",
-      "text": "Ôi chà.",
+      "text": "Ồ nha.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Tone_Positive_004.wav"
     },
     {
       "id": 552,
       "title": "Ngữ khí-05",
-      "text": "Hù……",
+      "text": "Phù...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Tone_Positive_005.wav"
     },
     {
       "id": 553,
       "title": "Ngữ khí-06",
-      "text": "Hừm hừm~",
+      "text": "Hừm~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Tone_Positive_006.wav"
     },
     {
       "id": 554,
       "title": "Ngữ khí-07",
-      "text": "Sữa sao……",
+      "text": "Sữa sao...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Tone_Positive_007.wav"
     },
     {
@@ -265,25 +265,25 @@
     {
       "id": 556,
       "title": "Ngữ khí-09",
-      "text": "Chào~",
+      "text": "Xin chào~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Tone_Positive_009.wav"
     },
     {
       "id": 557,
       "title": "Ngữ khí-10",
-      "text": "Coi chừng!",
+      "text": "Cẩn thận!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Series_Tone_Positive_010.wav"
     },
     {
       "id": 560,
       "title": "Kỹ năng-01",
-      "text": "Đừng coi thường tiền bối!",
+      "text": "Chớ có xem thường tiền bối!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Single_Skill_001.wav"
     },
     {
       "id": 561,
       "title": "Kỹ năng-02",
-      "text": "Còn kém xa lắm, nhóc con.",
+      "text": "Còn kém xa lắm, nhóc con ạ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Single_Skill_002.wav"
     },
     {
@@ -294,26 +294,26 @@
     },
     {
       "id": 566,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Để bà già này dạy cho ngươi một bài học!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Hãy để ta dạy cho ngươi một bài học",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Single_Ultimate_SR_001.wav"
     },
     {
       "id": 563,
-      "title": "Hạ gục",
-      "text": "Xong rồi!",
+      "title": "Diệt",
+      "text": "Kết thúc rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Single_Kill_001.wav"
     },
     {
       "id": 564,
       "title": "Kết thúc trận-Thắng",
-      "text": "Hừm hừm, thấy chưa? Đây chính là khoảng cách giữa tiền bối và những người mới như các cô.",
+      "text": "Hừ hừ, thấy chưa? Đây chính là khoảng cách giữa tiền bối và đám người mới các ngươi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Single_Win_001.wav"
     },
     {
       "id": 565,
       "title": "Kết thúc trận-Thua",
-      "text": "Mấy tên này, có biết thế nào là kính già yêu trẻ không hả! U, mũ của tôi……",
+      "text": "Mấy đứa này, có biết kính già yêu trẻ là gì không hả! Ư, mũ của ta...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/NagantCV/VO_Nagant_Single_Lose_001.wav"
     }
   ]

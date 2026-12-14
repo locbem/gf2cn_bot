@@ -10,13 +10,13 @@
   "team_id": 7,
   "rarity_level": 4,
   "rarity": "T-Doll Elite",
-  "role": "Bulwark",
+  "role": "Hộ Vệ",
   "attr": "Physical",
   "team": "Groza Squad",
   "weapon": "OTs-14",
   "model": "SST-05A2",
   "ammo_model": "AR",
-  "desc": "T-Doll tinh anh chín chắn điềm đạm, xứng đáng là hạt nhân của tiểu đội. Dù các thành viên tiểu đội tính cách khác biệt, cô vẫn thống hợp sức mạnh của mọi người rất tốt. Chỉ cần có cô ở đó, mọi chuyện đều không thành vấn đề.",
+  "desc": "Một Doll tinh anh trưởng thành và điềm tĩnh, cô là linh hồn không thể phủ nhận của cả đội. Dù các thành viên mang những cá tính muôn hình vạn trạng, cô vẫn khéo léo quy tụ sức mạnh của từng người thành một khối. Có cô ở đây, mọi chuyện rồi sẽ ổn thôi.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/闪电pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/闪电移动端.png"
@@ -51,26 +51,26 @@
   "skills": [
     {
       "name": "Đánh thường · Lệnh Xạ Kích",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542752741.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Chỉ Lệnh Xạ Kích Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764313911929.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542752741.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Chỉ Lệnh Xạ Kích Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764313911929.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 7 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Áp Chế Mạnh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542775458.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Áp Chế Mạnh Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764313860293.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Physical và gây Giảm di chuyển II duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu gây Sụp Đổ Ổn Định, gây Khiêu khích lên nó duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 3 Sát thương ổn định: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542775458.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Áp Chế Mạnh Mẽ Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764313860293.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, gây sát thương Physical bằng 130% Tấn Công lên mục tiêu, đồng thời áp dụng Giảm Di Chuyển II, kéo dài 1 lượt. Nếu gây Sụp Đổ Ổn Định, áp dụng Khiêu Khích lên mục tiêu, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 3  Sát thương ổn định: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Yểm Hộ Hoàn Hảo",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542814344.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Yểm Hộ Hoàn Hảo Lv.1</p>\n<p>Chủ động/Buff/Phòng hộ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764314024410.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây <span style=\"color: #ff9900\">2 tầng</span> Yểm hộ và Tăng phòng thủ II lên mọi đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cứ mỗi <span style=\"color: #ff9900\">1</span> đồng minh trong phạm vi, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Số lần phản công của hiệp này tăng <span style=\"color: #ff9900\">2 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542814344.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Yểm Hộ Hoàn Hảo Lv.1</p>\n<p>Chủ động/Buff/Phòng Hộ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764314024410.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Áp dụng 2 tầng Yểm Hộ và Tăng Phòng Thủ II lên mọi mục tiêu đồng minh trong phạm vi 6 ô xung quanh, kéo dài 2 lượt. Mỗi 1 mục tiêu đồng minh tồn tại trong phạm vi khiến bản thân nhận 1 điểm Infection Index. Số lần phản công trong lượt này tăng 2 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Oanh Tạc Phá Hủy",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542837610.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Oanh Tạc Nổ Phá Lv.1</p>\n<p>Quyết thắng/Diện rộng/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764314090091.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 7 ô</span> để phóng tới, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Physical diện rộng lên mọi kẻ địch trong phạm vi 3×<span style=\"color: #ff9900\">3 ô</span> xung quanh, và gây Giảm di chuyển II duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 4 Sát thương ổn định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542837610.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Oanh Kích Phá Nổ Lv.1</p>\n<p>Quyết thắng/diện rộng/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764314090091.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong phạm vi 7 ô xung quanh để ném tới, gây sát thương diện rộng Physical bằng 90% Tấn Công lên mọi mục tiêu địch trong phạm vi 3×3 ô xung quanh, đồng thời áp dụng Giảm Di Chuyển II, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 4  Sát thương ổn định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Trang Bị Tức Thì",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542856357.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Trang Bị Tức Thời Lv.1</p>\n<p>Bị động/Buff/Phản công</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764314179514.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi đồng minh (không gồm bản thân) kết thúc hành động, nếu đứng trong <span style=\"color: #ff9900\">bán kính 7 ô</span> quanh bản thân, Groza nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, và gây <span style=\"color: #ff9900\">1 tầng</span> Yểm hộ lên nó và bản thân. Cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> Yểm hộ của Groza, sát thương gây ra tăng <span style=\"color: #ff9900\">5%</span>. Nếu có kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân gây sát thương đơn mục tiêu lên đồng minh, sẽ phản công nó, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">4 điểm</span> sát thương ổn định, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784542856357.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Trang Bị Tức Thời Lv.1</p>\n<p>Bị động/Buff/Phản Kích</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764314179514.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi đơn vị đồng minh (không bao gồm bản thân) kết thúc hành động, nếu dừng lại trong phạm vi 7 ô xung quanh bản thân, Groza nhận 1 điểm Infection Index, đồng thời áp dụng 1 tầng Yểm Hộ lên đơn vị đó và bản thân. Mỗi 1 tầng Yểm Hộ Groza sở hữu khiến sát thương gây ra tăng 5%. Nếu trong phạm vi 6 ô xung quanh bản thân có mục tiêu địch gây Sát Thương Đơn Mục Tiêu lên đơn vị đồng minh, phản công mục tiêu đó, gây sát thương Physical bằng 80% Tấn Công và 4 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Áp Chế Mạnh Lv.2</strong></td>\n<td style=\"text-align: center\">Nếu gây Sụp Đổ Ổn Định, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, hồi <span style=\"color: #ff9900\">4 điểm</span> Chỉ số ổn định.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Physical và gây Giảm di chuyển II duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu gây Sụp Đổ Ổn Định, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, hồi <span style=\"color: #ff9900\">4 điểm</span> Chỉ số ổn định.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Yểm Hộ Hoàn Hảo Lv.2</strong></td>\n<td style=\"text-align: center\">Bản thân hồi <span style=\"color: #ff9900\">5 điểm</span> Chỉ số ổn định.</td>\n<td style=\"text-align: center\">Bản thân hồi <span style=\"color: #ff9900\">5 điểm</span> Chỉ số ổn định, gây <span style=\"color: #ff9900\">2 tầng</span> Yểm hộ và Tăng phòng thủ II lên mọi đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cứ mỗi 1 đồng minh trong phạm vi, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Số lần phản công của hiệp này tăng <span style=\"color: #ff9900\">2 lần</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Oanh Tạc Nổ Phá Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng <span style=\"color: #ff9900\">10%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong <span style=\"color: #ff9900\">bán kính 7 ô</span> để phóng tới, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Physical diện rộng lên mọi kẻ địch trong phạm vi 3×<span style=\"color: #ff9900\">3 ô</span> xung quanh, và gây Giảm di chuyển II duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Chỉnh Bị Tức Thời Lv.2</strong></td>\n<td style=\"text-align: center\">Khi kết thúc hành động, gây Giảm tấn công I lên kẻ địch có Tấn công cao nhất trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Khi đồng minh (không gồm bản thân) kết thúc hành động, nếu đứng trong <span style=\"color: #ff9900\">bán kính 7 ô</span> quanh bản thân, Groza nhận <span style=\"color: #ff9900\">1 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>, và gây <span style=\"color: #ff9900\">1 tầng</span> Yểm hộ lên nó và bản thân. Cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> Yểm hộ của Groza, sát thương gây ra tăng <span style=\"color: #ff9900\">5%</span>. Nếu có kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân gây sát thương đơn mục tiêu lên đồng minh, sẽ phản công nó, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">4 điểm</span> sát thương ổn định, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>. Khi kết thúc hành động, gây Giảm tấn công I lên kẻ địch có Tấn công cao nhất trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Oanh Tạc Nổ Phá Lv.3</strong></td>\n<td style=\"text-align: center\">Thời gian Giảm di chuyển II kéo dài thêm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 7 ô</span> để phóng tới, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Physical diện rộng lên mọi kẻ địch trong phạm vi 3×<span style=\"color: #ff9900\">3 ô</span> xung quanh, và gây Giảm di chuyển II duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Chỉnh Bị Tức Thời Lv.3</strong></td>\n<td style=\"text-align: center\">Khi có Yểm hộ, sát thương ổn định phải nhận giảm <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Khi đồng minh (không gồm bản thân) kết thúc hành động, nếu đứng trong <span style=\"color: #ff9900\">bán kính 7 ô</span> quanh bản thân, Groza nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, và gây <span style=\"color: #ff9900\">1 tầng</span> Yểm hộ lên nó và bản thân. Khi Groza có Yểm hộ, sát thương ổn định phải nhận giảm <span style=\"color: #ff9900\">1 điểm</span>, cứ mỗi <span style=\"color: #ff9900\">1 tầng</span>, sát thương gây ra tăng <span style=\"color: #ff9900\">5%</span>. Nếu có kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân gây sát thương đơn mục tiêu lên đồng minh, sẽ yểm hộ, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical và <span style=\"color: #ff9900\">4 điểm</span> sát thương ổn định, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>. Khi kết thúc hành động, gây Giảm tấn công I lên kẻ địch có Tấn công cao nhất trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Áp Chế Mạnh Mẽ Lv.2</td>\n<td style=\"text-align: center\">Nếu gây Sụp Đổ Ổn Định, bản thân nhận <span style=\"color:#f26c1c\">1 điểm</span> Chỉ Số Nhiên Liệu, hồi phục <span style=\"color:#f26c1c\">4 điểm</span> Chỉ Số Ổn Định.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 7 ô xung quanh, gây sát thương Physical bằng 130% Tấn Công lên mục tiêu, đồng thời áp dụng Giảm Di Chuyển II, kéo dài 1 lượt. Nếu gây Sụp Đổ Ổn Định, bản thân nhận 1 điểm Infection Index, hồi 4 điểm Chỉ số Ổn Định.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Yểm Hộ Hoàn Hảo Lv.2</td>\n<td style=\"text-align: center\">Bản thân hồi phục <span style=\"color:#f26c1c\">5 điểm</span> Chỉ Số Ổn Định.</td>\n<td style=\"text-align: center\">Bản thân hồi 5 điểm Chỉ số Ổn Định, áp dụng 2 tầng Yểm Hộ và Tăng Phòng Thủ II lên mọi mục tiêu đồng minh trong phạm vi 6 ô xung quanh, kéo dài 2 lượt. Mỗi 1 mục tiêu đồng minh tồn tại trong phạm vi khiến bản thân nhận 1 điểm Infection Index. Số lần phản công trong lượt này tăng 2 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Oanh Kích Phá Nổ Lv.2</td>\n<td style=\"text-align: center\">Hệ số Sát Thương tăng <span style=\"color:#f26c1c\">10%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong phạm vi 7 ô xung quanh để ném tới, gây sát thương diện rộng Physical bằng 100% Tấn Công lên mọi mục tiêu địch trong phạm vi 3×3 ô xung quanh, đồng thời áp dụng Giảm Di Chuyển II, kéo dài 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Chỉnh Đốn Tức Thời Lv.2</td>\n<td style=\"text-align: center\">Khi kết thúc hành động, áp dụng Giảm Tấn Công I lên mục tiêu địch có Tấn Công cao nhất trong phạm vi 7 ô xung quanh, kéo dài 1 lượt.</td>\n<td style=\"text-align: center\">Khi đơn vị đồng minh (không bao gồm bản thân) kết thúc hành động, nếu dừng lại trong phạm vi 7 ô xung quanh bản thân, Groza nhận 1 điểm Infection Index, đồng thời áp dụng 1 tầng Yểm Hộ lên đơn vị đó và bản thân. Mỗi 1 tầng Yểm Hộ Groza sở hữu khiến sát thương gây ra tăng 5%. Nếu trong phạm vi 6 ô xung quanh bản thân có mục tiêu địch gây Sát Thương Đơn Mục Tiêu lên đơn vị đồng minh, phản công mục tiêu đó, gây sát thương Physical bằng 80% Tấn Công và 4 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 1 lần. Khi kết thúc hành động, áp dụng Giảm Tấn Công I lên mục tiêu địch có Tấn Công cao nhất trong phạm vi 7 ô xung quanh, kéo dài 1 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Oanh Kích Phá Nổ Lv.3</td>\n<td style=\"text-align: center\">Thời gian kéo dài của Giảm Di Chuyển II tăng thêm 1 lượt.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong phạm vi 7 ô xung quanh để ném tới, gây sát thương diện rộng Physical bằng 100% Tấn Công lên mọi mục tiêu địch trong phạm vi 3×3 ô xung quanh, đồng thời áp dụng Giảm Di Chuyển II, kéo dài 2 lượt.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Chỉnh Đốn Tức Thời Lv.3</td>\n<td style=\"text-align: center\">Khi sở hữu Yểm Hộ, sát thương Ổn Định phải nhận giảm 1 điểm.</td>\n<td style=\"text-align: center\">Khi đơn vị đồng minh (không bao gồm bản thân) kết thúc hành động, nếu dừng lại trong phạm vi 7 ô xung quanh bản thân, Groza nhận 1 điểm Infection Index, đồng thời áp dụng 1 tầng Yểm Hộ lên đơn vị đó và bản thân. Khi Groza sở hữu Yểm Hộ, sát thương Ổn Định phải nhận giảm 1 điểm, mỗi 1 tầng sở hữu khiến sát thương gây ra tăng 5%. Nếu trong phạm vi 6 ô xung quanh bản thân có mục tiêu địch gây Sát Thương Đơn Mục Tiêu lên đơn vị đồng minh, yểm hộ đơn vị đó, gây sát thương Physical bằng 80% Tấn Công và 4 điểm sát thương Ổn Định, mỗi lượt kích hoạt tối đa 1 lần. Khi kết thúc hành động, áp dụng Giảm Tấn Công I lên mục tiêu địch có Tấn Công cao nhất trong phạm vi 7 ô xung quanh, kéo dài 1 lượt.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -78,11 +78,11 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542529326.png\"></td>\n<td>\n<h2>Fixed Key·Cân Nhắc Đa Phương Diện</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Nếu gây Sụp Đổ Ổn Định, gây Giảm phòng thủ I và Giảm tấn công I lên nó duy trì 1 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542529326.png\"></td>\n<td>\n<h2>Fixed Key-Suy Xét Nhiều Mặt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Nếu gây Sụp Đổ Ổn Định, áp dụng Giảm Phòng Thủ I và Giảm Tấn Công I lên mục tiêu, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542549080.png\"></td>\n<td>\n<h2>Fixed Key·Chỉ Lệnh Tiến Quân Vững Chắc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi dùng kỹ năng chủ động Yểm Hộ Hoàn Hảo, đồng thời gây Tăng tấn công I duy trì 1 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542549080.png\"></td>\n<td>\n<h2>Fixed Key-Chỉ Lệnh Tiến Quân Vững Chắc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi dùng kỹ năng chủ động Yểm Hộ Hoàn Hảo, đồng thời áp dụng Tăng Tấn Công I, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
@@ -90,29 +90,29 @@
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542578507.png\"></td>\n<td>\n<h2>Fixed Key·Chiến Thuật Ưu Thế Hỏa Lực</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi dùng kỹ năng chủ động Áp Chế Mạnh làm kẻ địch Sụp Đổ Ổn Định, gây Khiêu khích lên mục tiêu duy trì 1 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542578507.png\"></td>\n<td>\n<h2>Fixed Key-Chiến Thuật Uy Thế Hỏa Lực</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi dùng kỹ năng chủ động Áp Chế Mạnh Mẽ, khi gây Sụp Đổ Ổn Định cho mục tiêu địch, áp dụng Khiêu Khích lên mục tiêu, kéo dài 1 lượt.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542594797.png\"></td>\n<td>\n<h2>Fixed Key·Hành Động Bền Vững</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi có Yểm hộ, sát thương diện rộng phải nhận giảm 20%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542594797.png\"></td>\n<td>\n<h2>Fixed Key-Hành Động Bền Vững</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bản thân sở hữu Yểm Hộ, sát thương diện rộng phải nhận giảm 20%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1784542609529.png\"></td>\n<td>\n<h2>Fixed Key·Quy Tắc Né Tránh Tiêu Chuẩn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi Sụp Đổ Ổn Định, hồi 20% HP tối đa của bản thân, 5 điểm Chỉ số ổn định, đồng thời xua tan 4 debuff của bản thân, mỗi trận chiến kích hoạt tối đa 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542688152.png\"></td>\n<td>\n<h2>Common Key·Bền Bỉ Trường Kỳ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi có Yểm hộ, miễn nhiễm 1 lần di chuyển cưỡng chế, hồi chiêu 1 hiệp.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542688152.png\"></td>\n<td>\n<h2>Khoá Chung-Duy Trì Bền Bỉ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi sở hữu Yểm Hộ, miễn nhiễm 1 lần di chuyển cưỡng chế, hồi chiêu 1 lượt.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542703395.png\"></td>\n<td>\n<h2>Expansion Key·Cốt Lõi Phòng Thủ Tuyệt Đối</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong> <img src=\"https://gf2.mcc.wiki/image/misc/Icon_Crit.png\" width=\"17\" height=\"17\">Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi dùng kỹ năng chủ động Yểm Hộ Hoàn Hảo, bản thân nhận Phòng Thủ Tuyệt Đối.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784542703395.png\"></td>\n<td>\n<h2>Expansion Key · Ý Nghĩa Phòng Thủ Tuyệt Đối</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Chí mạng 5%</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi dùng kỹ năng chủ động Yểm Hộ Hoàn Hảo, bản thân nhận Phòng Thủ Tuyệt Đối.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Support*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Phòng thủ của mọi đồng minh có Yểm hộ tăng 5%. Không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*8 Support*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*9 Support*4 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*11 Support*6 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi không được vật cản che chắn, sát thương phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*15 Support*7 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;HP tối đa tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*18 Support*8 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi Chỉ số ổn định lớn hơn 0 điểm, đồng minh (không gồm bản thân) chịu sát thương giảm 2%, cộng dồn tối đa 3 tầng.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1763803456164.png\"></td>\n<td>\n<h1><strong>Guerno &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;<a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10004\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng trường tấn công/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Súng trường tấn công hiệu năng cao, dễ dàng ứng phó mọi tình huống thực chiến. Mang tên Nữ Thần Chiến Binh Valkyrie Groza, hẳn nó cũng mong được người cao khiết cầm trong tay.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nhật ký viễn hành</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=233&amp;hash_flag=2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community.cdn.sunborngame.com/prod/image/1717560665236.png\"></a></td>\n</tr>\n</tbody>\n</table>",
-  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; T-Doll tinh anh chín chắn điềm đạm, xứng đáng là hạt nhân của tiểu đội. Dù các thành viên tiểu đội tính cách khác biệt, cô vẫn thống hợp sức mạnh của mọi người rất tốt. Chỉ cần có cô ở đó, mọi chuyện đều không thành vấn đề.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "story": "Một Doll tinh anh trưởng thành và điềm tĩnh, cô là linh hồn không thể phủ nhận của cả đội. Dù các thành viên mang những cá tính muôn hình vạn trạng, cô vẫn khéo léo quy tụ sức mạnh của từng người thành một khối. Có cô ở đây, mọi chuyện rồi sẽ ổn thôi.",
   "gifts": [
     {
       "name": "+75% Affinity",
@@ -133,7 +133,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778316591112.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316591136.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316591134.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316591111.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778316679719.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316663838.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316679708.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316654933.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316654967.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316654812.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316654931.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316654932.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316654970.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778316663831.png\"></p>"
     },
     {
@@ -148,68 +148,68 @@
   "voices": [
     {
       "id": 1219,
-      "title": "Thường ngày-01",
-      "text": "Lịch trình hôm nay vẫn chưa hoàn thành. Ngài có cần xem lại ngay bây giờ không, Chỉ huy?",
+      "title": "Nhật ký-01",
+      "text": "Lịch trình hôm nay vẫn chưa hoàn thành. Cần xem ngay bây giờ không, Chỉ Huy?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Daily_002.wav"
     },
     {
       "id": 1222,
-      "title": "Thường ngày-02",
-      "text": "Mối quan hệ tin cậy vững chắc sẽ mang lại chiến thắng hoàn hảo.",
+      "title": "Nhật ký-02",
+      "text": "Quan hệ tin cậy ổn định có thể mang lại thắng lợi hoàn mỹ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Daily_005.wav"
     },
     {
       "id": 1223,
-      "title": "Thường ngày-03",
-      "text": "Chỉ huy, Mayling đang tìm bộ sưu tập của cô ấy, ngài có thấy—— xin hỏi, thứ ngài giấu sau lưng là gì vậy?",
+      "title": "Nhật ký-03",
+      "text": "Chỉ Huy, Mayling đang tìm đồ sưu tập của cô ấy, ngài có thấy——xin hỏi, sau lưng ngài giấu gì thế?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Daily_006.wav"
     },
     {
       "id": 1226,
-      "title": "Thường ngày-04",
-      "text": "Thu chi tháng này cân bằng. Thở phào chưa? Có thể thoải mái hơn một chút rồi, Chỉ huy.",
+      "title": "Nhật ký-04",
+      "text": "Thu chi tháng này đã cân bằng, nhẹ nhõm hơn chút nào chưa? Có thể thoải mái hơn rồi, Chỉ Huy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Daily_009.wav"
     },
     {
       "id": 1227,
-      "title": "Thường ngày-05",
-      "text": "Là bộ trà cụ đặt làm mới. Chỉ huy, nghỉ ngơi một chút, uống tách trà nhé?",
+      "title": "Nhật ký-05",
+      "text": "Đây là bộ ấm trà đặt làm mới. Chỉ Huy, nghỉ ngơi một chút, uống một tách trà nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Daily_010.wav"
     },
     {
       "id": 1228,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Đã rõ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Up_001.wav"
     },
     {
       "id": 1229,
-      "title": "Nâng cấp-02",
-      "text": "Mạnh lên rồi……?",
+      "title": "Thăng cấp-02",
+      "text": "Trở nên mạnh hơn...?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Up_002.wav"
     },
     {
       "id": 1230,
-      "title": "Nâng cấp-03",
-      "text": "Thuần thục hơn nhiều.",
+      "title": "Thăng cấp-03",
+      "text": "Thành thục hơn nhiều.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Up_003.wav"
     },
     {
       "id": 1231,
-      "title": "Nâng cấp-04",
+      "title": "Thăng cấp-04",
       "text": "Vô cùng cảm ơn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Up_004.wav"
     },
     {
       "id": 1234,
-      "title": "Nâng cấp-05",
-      "text": "Đã sẵn sàng.",
+      "title": "Thăng cấp-05",
+      "text": "Sẵn sàng.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Up_007.wav"
     },
     {
       "id": 1236,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Title_001.wav"
     },
     {
@@ -227,37 +227,37 @@
     {
       "id": 1239,
       "title": "Tâm sự-02",
-      "text": "Để tôi đoán thử……biểu cảm này, có phải gặp rắc rối không?……À, trước đây tôi cũng từng nói câu tương tự?",
+      "text": "Để ta đoán xem... biểu cảm này, có phải là gặp rắc rối rồi?...À, ta trước đây cũng từng nói lời tương tự sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Friendliness_002.wav"
     },
     {
       "id": 1241,
       "title": "Tâm sự-03",
-      "text": "Đêm khuya tăng ca rất hợp để nạp calo cao, miếng bánh này thế nào? Yên tâm, lần này tôi đã kiềm chế ham muốn sáng tạo.",
+      "text": "Đêm khuya tăng ca làm việc, rất thích hợp để nạp lượng calo cao, miếng bánh kem này thế nào? Yên tâm, lần này ta đã kiềm chế ham muốn sáng tạo của mình rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Friendliness_004.wav"
     },
     {
       "id": 1243,
       "title": "Tâm sự-04",
-      "text": "Thời gian ban đêm rất hợp để tập trung vào việc của mình. Nhưng cùng Chỉ huy trải qua cũng là một lựa chọn không tồi.",
+      "text": "Thời gian ban đêm rất thích hợp để tập trung vào việc của bản thân. Nhưng cùng trải qua với Chỉ Huy, cũng không tồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Friendliness_006.wav"
     },
     {
       "id": 1244,
       "title": "Tâm sự-05",
-      "text": "Chỉ huy, gần đây tôi nghiên cứu cách làm bánh sô-cô-la mới, thành phẩm thử nghiệm trông khá ổn……đã nhờ Mayling xác nhận hương vị. Chỉ huy, mời nếm thử.",
+      "text": "Chỉ Huy, gần đây ta đã nghiên cứu cách làm mới cho Bánh Kem Socola, thành phẩm sau khi thử nghiệm trông khá ổn... đã xác nhận hương vị với Mayling rồi. Chỉ Huy, mời nếm thử.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Friendliness_007.wav"
     },
     {
       "id": 1246,
       "title": "Tâm sự-06",
-      "text": "Nhiệt độ đêm qua là 4 độ C, với Chỉ huy thì thuộc phạm trù \"lạnh\". Chỉ huy, ngài đã giữ ấm chưa? Khăn quàng mới mua đã về rồi, đang ở phòng chỉ huy. Khi đêm xuống lạnh, tôi sẽ nhắc ngài quàng vào.",
+      "text": "Nhiệt độ tối qua là 4 độ C, đối với Chỉ Huy mà nói, chắc hẳn “rét đậm”. Chỉ Huy, ngài đã chuẩn bị biện pháp giữ ấm chưa? Chiếc khăn quàng cổ mới mua đã về rồi, đang ở trong phòng chỉ huy. Khi nhiệt độ hạ thấp vào ban đêm, tôi sẽ nhắc ngài quàng vào.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Friendliness_009.wav"
     },
     {
       "id": 1249,
       "title": "Tâm sự-07",
-      "text": "Được ngài tin tưởng……là vinh hạnh của tôi. Từ nay xin cứ tiếp tục dựa vào tôi, Chỉ huy.",
+      "text": "Có thể được ngài tin tưởng... là vinh hạnh của tôi. Sau này hãy tiếp tục dựa dẫm vào tôi, Chỉ Huy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Friendliness_012.wav"
     },
     {
@@ -269,7 +269,7 @@
     {
       "id": 1252,
       "title": "Vào đội",
-      "text": "Mọi thứ đều trong tầm kiểm soát, có tôi ở đây, Chỉ huy không cần lo.",
+      "text": "Mọi chuyện đều nằm trong tầm kiểm soát, có ta ở đây, Chỉ Huy đừng lo.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Obtain_SR_001.wav"
     }
   ],
@@ -289,13 +289,13 @@
     {
       "id": 744,
       "title": "Ngữ khí-03",
-      "text": "Hà.",
+      "text": "Hừ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Tone_Positive_003.wav"
     },
     {
       "id": 745,
       "title": "Ngữ khí-04",
-      "text": "Đã hiểu.",
+      "text": "Rõ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Tone_Positive_004.wav"
     },
     {
@@ -313,7 +313,7 @@
     {
       "id": 748,
       "title": "Ngữ khí-07",
-      "text": "Chạy thoát được sao?",
+      "text": "Chạy thoát được không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Tone_Positive_007.wav"
     },
     {
@@ -325,7 +325,7 @@
     {
       "id": 750,
       "title": "Ngữ khí-09",
-      "text": "Kết thúc đi.",
+      "text": "Kết thúc thôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Series_Tone_Positive_009.wav"
     },
     {
@@ -337,13 +337,13 @@
     {
       "id": 754,
       "title": "Kỹ năng-01",
-      "text": "Yểm hộ cứ giao cho tôi.",
+      "text": "Yểm hộ giao cho ta.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Skill_001.wav"
     },
     {
       "id": 755,
       "title": "Kỹ năng-02",
-      "text": "Còn kẻ nào muốn kháng cự?",
+      "text": "Vẫn còn kẻ muốn phản kháng sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Skill_002.wav"
     },
     {
@@ -354,20 +354,20 @@
     },
     {
       "id": 760,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Bắt đầu phá nổ.",
+      "title": "Kỹ năng chí mạng",
+      "text": "Bắt đầu phá hủy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Ultimate_SR_001.wav"
     },
     {
       "id": 757,
-      "title": "Hạ gục",
-      "text": "Dọn dẹp hoàn tất.",
+      "title": "Diệt",
+      "text": "Đã quét sạch hoàn toàn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Kill_001.wav"
     },
     {
       "id": 758,
       "title": "Kết thúc trận-Thắng",
-      "text": "Nhiệm vụ kết thúc. Các vị, giữ cảnh giác. Chưa về đến nơi an toàn thì chưa được thả lỏng.",
+      "text": "Nhiệm vụ kết thúc. Các vị, duy trì cảnh giác. Trước khi trở về an toàn, tuyệt đối không được lơ là.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/GrozaCV/VO_Groza_Single_Win_001.wav"
     },
     {
