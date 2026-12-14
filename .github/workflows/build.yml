@@ -10,12 +10,46 @@ on:
       - 'data/**'
       - '**.md'
 
+# Không chạy 2 lượt build cùng nhánh chồng nhau (tránh bản cũ ghi đè asset
+# release của bản mới). Lượt mới xếp hàng chờ lượt đang chạy xong.
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   android:
     name: Android APK
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      # APK release phải ký bằng keystore cố định (GitHub Secrets), nếu không
+      # mỗi lượt CI ký một debug key khác nhau và người dùng không cài đè được.
+      # Thiếu secret thì dừng ngay, không âm thầm build bản debug-signed.
+      - name: Chuẩn bị keystore ký release
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          missing=""
+          [ -z "$ANDROID_KEYSTORE_BASE64" ] && missing="$missing ANDROID_KEYSTORE_BASE64"
+          [ -z "$ANDROID_KEYSTORE_PASSWORD" ] && missing="$missing ANDROID_KEYSTORE_PASSWORD"
+          [ -z "$ANDROID_KEY_ALIAS" ] && missing="$missing ANDROID_KEY_ALIAS"
+          [ -z "$ANDROID_KEY_PASSWORD" ] && missing="$missing ANDROID_KEY_PASSWORD"
+          if [ -n "$missing" ]; then
+            echo "::error::Thiếu GitHub Secrets để ký APK release:$missing"
+            echo "Vào Settings > Secrets and variables > Actions của repo, thêm đủ 4 secret:"
+            echo "  ANDROID_KEYSTORE_BASE64   (keystore PKCS12 mã hoá base64)"
+            echo "  ANDROID_KEYSTORE_PASSWORD (mật khẩu keystore)"
+            echo "  ANDROID_KEY_ALIAS         (alias của key)"
+            echo "  ANDROID_KEY_PASSWORD      (mật khẩu key)"
+            exit 1
+          fi
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/gf2-wiki-release.p12"
+          chmod 600 "$RUNNER_TEMP/gf2-wiki-release.p12"
+          echo "ANDROID_KEYSTORE_PATH=$RUNNER_TEMP/gf2-wiki-release.p12" >> "$GITHUB_ENV"
 
       - uses: actions/setup-java@v4
         with:
@@ -40,8 +74,15 @@ jobs:
           flutter test
 
       # Tách APK theo kiến trúc CPU cho nhẹ (đa số điện thoại dùng arm64-v8a).
+      # build-number = số thứ tự lượt chạy CI, tăng dần nên versionCode luôn
+      # mới hơn bản trước (versionName vẫn lấy từ pubspec.yaml).
+      # Mật khẩu/alias truyền qua env cho gradle (xem tool/patch_platforms.dart).
       - name: Build APK
-        run: flutter build apk --release --split-per-abi
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: flutter build apk --release --split-per-abi --build-number=${{ github.run_number }}
 
       - uses: actions/upload-artifact@v4
         with:
