@@ -16,7 +16,7 @@
   "weapon": "AR 12",
   "model": "GOL-Loki-00",
   "ammo_model": "AR",
-  "desc": "Thủ lĩnh sói ngày xưa của Task Force DEFY, sau ngày tồi tệ nhất đã gánh trách nhiệm dẫn dắt đồng đội đứng nốt ca gác cuối cùng, cuối cùng trao trách nhiệm và danh hiệu thủ lĩnh cho người đồng đội đáng tin cậy, còn bản thân chọn một cách khác để tiếp tục chiến đấu. Cho đến hôm nay, cô vẫn là AK-12 mà bạn quen thuộc, nhưng xin hãy hết sức cẩn thận — giờ đây cô còn nguy hiểm hơn.\n“Một con sói tuyết xuất sắc sẽ dùng tuyết trắng để ẩn mình, còn tôi giỏi hơn — dù toàn thân trắng muốt, tôi vẫn có thể ẩn vào bóng tối.”",
+  "desc": "Từng là thủ lĩnh Đội Defy, sau ngày tồi tệ nhất, cô chịu trách nhiệm dẫn dắt đồng đội đứng vững đến phút cuối cùng, cuối cùng giao lại danh hiệu thủ lĩnh cho người đồng hành tin cậy, cô chọn con đường khác để tiếp tục chiến đấu, cho đến nay, cô vẫn là AK-12 quen thuộc, nhưng hãy cẩn trọng——cô ấy giờ đây nguy hiểm hơn nhiều.\n“Sói Tuyết giỏi sẽ biết dùng tuyết trắng để ẩn mình, còn ta thì giỏi hơn——dù mang trên mình một màu tuyết trắng, vẫn có thể hòa mình vào bóng đêm.”",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1782373081643.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1782373742372.png"
@@ -43,11 +43,11 @@
   "skills": [
     {
       "name": "Đánh thường·Bản Năng Truy Săn",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773628647201.png\"><br></p>\n</td>\n<td>\n<p>Bản Năng Truy Săn Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380372341.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Hydro.<br><span style=\"color: #00ccff\">Tội nhân</span> nhận <span style=\"color: #00ccff\">Số N</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773628647201.png\"><br></p>\n</td>\n<td>\n<p>Bản Năng Truy SănLv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380372341.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Hydro bằng 80% Tấn Công. Tội nhân nhận Số N.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Mắt Sói Tuyết",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782380436354.png\"><br></p>\n</td>\n<td>\n<p>Mắt Sói Tuyết Lv.1</p>\n<p>Chủ động / Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380446992.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Hydro. Trước kỹ năng nhận <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Sau kỹ năng nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.<br>Tội nhân nhận <span style=\"color: #00ccff\">Số S+</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782380436354.png\"><br></p>\n</td>\n<td>\n<p>Mắt Sói TuyếtLv.1</p>\n<p>Chủ động / Chuẩn xác</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380446992.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Hydro bằng 150% Tấn Công. Trước kỹ năng nhận 1 tầng Thăng cấp, duy trì 3 hiệp. Sau kỹ năng nhận 1 điểm Infection Index. Tội nhân nhận Số S+.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Lộ Thư Chiến Thuật",
@@ -55,30 +55,30 @@
     },
     {
       "name": "Quyết thắng·Ảo Giác",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782380594179.png\"><br></p>\n</td>\n<td>\n<p>Ảo Giác Lv.1</p>\n<p>Quyết thắng / Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380662156.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô trống trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh bản thân, triệu hồi <span style=\"color: #00ccff\">Tội nhân</span>, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, và đổi kỹ năng hiện tại thành <span style=\"color: #00ccff\">Kẻ thắng</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782380594179.png\"><br></p>\n</td>\n<td>\n<p>Ảo GiácLv.1</p>\n<p>Quyết thắng / Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380662156.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong phạm vi 3 ô xung quanh bản thân, triệu hồi Tội Nhân Ẩn, nhận Chỉ lệnh thêm, đồng thời thay kỹ năng hiện tại thành Người Chiến Thắng.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Tội nhân",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782380813585.png\"><br></p>\n</td>\n<td>\n<p>Tội nhân Lv.1</p>\n<p>Bị động / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380825072.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu hiệp nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index. <span style=\"color: #ff9900\">50%</span> sát thương gốc Koleda phải nhận được <span style=\"color: #00ccff\">Tội nhân</span> chia sẻ, và không bị ảnh hưởng bởi các hiệu ứng chia sẻ sát thương khác.<br>Khi <span style=\"color: #00ccff\">Tội nhân</span> kết thúc hành động, Koleda nhận <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, duy trì <span style=\"color: #ff9900\">3 hiệp</span>; nếu đang ở <span style=\"color: #00ccff\">Số S+</span>, nhận thêm <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>. Khi Koleda và Tội nhân cùng có mặt, nhận Hậu viện di chuyển; hiệu ứng này bị gỡ khi một trong hai chết.<br>Sau khi dùng kỹ năng chủ động Lộ Thư Chiến Thuật và khi kết thúc hành động, tung <span style=\"color: #ff9900\">1 lần</span> Giải phóng động năng+.<br>Koleda khi <span style=\"color: #00ccff\">Tội nhân</span> tung kỹ năng chủ động Đi Dạo Thôi!, nhận Tấn công cơ bản và sát thương chí mạng của <span style=\"color: #00ccff\">Tội nhân</span>; hiệu ứng này bị gỡ khi Tội nhân chết.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782380813585.png\"><br></p>\n</td>\n<td>\n<p>Tội nhânLv.1</p>\n<p>Bị động / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380825072.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu hiệp nhận 1 điểm Infection Index. 50% sát thương gốc Koleda phải chịu do Tội nhân chia sẻ, và không chịu ảnh hưởng của hiệu ứng chia sẻ sát thương khác. Khi Tội nhân kết thúc hành động, Koleda nhận 1 tầng Thăng cấp, duy trì 3 hiệp; nếu đang ở Số S+ thì nhận thêm 1 tầng Thăng cấp. Khi Koleda và Tội nhân cùng có mặt trên sân, nhận Hỗ Trợ Di Chuyển, khi bất kỳ bên nào chết thì hiệu ứng này bị loại bỏ. Sau khi dùng kỹ năng chủ động Sổ Lộ Trình Chiến Thuật và khi kết thúc hành động, tung 1 lần Giải Phóng Động Năng+. Khi Tội nhân tung kỹ năng chủ động Đi Hóng Gió Nào!, Koleda nhận Tấn Công cơ bản và sát thương Chí mạng của Tội nhân, hiệu ứng này bị loại bỏ khi Tội nhân chết.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Kỹ năng vật triệu hồi·Đi Dạo Thôi!",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782442190221.png\"><br></p>\n</td>\n<td>\n<p>Đi Dạo Thôi! Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> T-Doll đồng minh (không gồm Koleda) trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh bản thân, gây Đi Dạo Thôi! lên họ. 。 Sau kỹ năng nhận Di chuyển thêm <span style=\"color: #ff9900\">9 ô</span>, và có thể dùng chỉ lệnh <span style=\"color: #ff9900\">1 lần</span>.</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782442190221.png\"><br></p>\n</td>\n<td>\n<p>Hóng Gió Nào!Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 T-Doll đồng minh trong bán kính 3 ô xung quanh bản thân (không bao gồm Koleda), áp dụng Hóng Gió Nào! lên cô ấy. Sau kỹ năng nhận 9 ô Di chuyển thêm, và có thể dùng 1 lần chỉ lệnh.</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Kỹ năng vật triệu hồi·Drift Thôi!",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782442601732.png\"><br></p>\n</td>\n<td>\n<p>Chơi Drift Thôi! Lv.1</p>\n<p>Chủ động / Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây <span style=\"color: #ff9900\">5%</span> Tấn công sát thương Hydro diện rộng lên toàn bộ kẻ địch trong bán kính <span style=\"color: #ff9900\">90</span> ô quanh bản thân, kéo chúng về trung tâm <span style=\"color: #ff9900\">5 ô</span>. Sau kỹ năng nhận Di chuyển thêm <span style=\"color: #ff9900\">9 ô</span> và có thể dùng <span style=\"color: #ff9900\">1 lần</span> kỹ năng chủ động Tăng Tốc Hết Cỡ Thôi! 。</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782442601732.png\"><br></p>\n</td>\n<td>\n<p>Lướt Bánh Thôi!Lv.1</p>\n<p>Chủ động / Phạm vi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây sát thương Hydro diện rộng bằng 90% Tấn Công lên toàn bộ đơn vị kẻ địch trong bán kính 5 ô xung quanh bản thân, kéo chúng về trung tâm 5 ô. Sau kỹ năng nhận 9 ô Di chuyển thêm và có thể dùng 1 lần kỹ năng chủ động Tăng Tốc Hết Ga Nào!.</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Kỹ năng vật triệu hồi·Tăng Tốc Hết Cỡ Thôi!",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782442656645.png\"><br></p>\n</td>\n<td>\n<p>Tăng Tốc Hết Cỡ Thôi! Lv.1</p>\n<p>Chủ động / Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong vùng chữ thập từ 4 đến <span style=\"color: #ff9900\">8 ô</span> xung quanh, hạ xuống ô đó, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Hydro diện rộng lên toàn bộ kẻ địch trong chiều rộng <span style=\"color: #ff9900\">3 ô</span> trên đường đi. Nếu đang ở <span style=\"color: #00ccff\">Số S</span> hoặc <span style=\"color: #00ccff\">Số S+</span>, gây thêm <span style=\"color: #ff9900\">60%</span> hoặc <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Hydro diện rộng.</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782442656645.png\"><br></p>\n</td>\n<td>\n<p>Tăng Tốc Hết Cỡ!Lv.1</p>\n<p>Chủ động / Phạm vi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong phạm vi hình chữ thập từ 4 đến 8 ô xung quanh, đáp xuống ô địa hình đó, gây sát thương Hydro diện rộng bằng 90% Tấn Công lên toàn bộ mục tiêu kẻ địch trong phạm vi rộng 3 ô trên đường đi. Nếu đang ở Số S hoặc Số S+ thì gây thêm sát thương Hydro diện rộng bằng 60% hoặc 90% Tấn Công.</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Kỹ năng vật triệu hồi·Chuyển Số",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782442713343.png\"><br></p>\n</td>\n<td>\n<p>Chuyển Số Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu hiệp nhận <span style=\"color: #00ccff\">Số D</span>, khi kết thúc hành động lần cuối gỡ toàn bộ cấp số và nhận <span style=\"color: #00ccff\">Số P</span>. Cùng lúc chỉ nhận được <span style=\"color: #ff9900\">1</span> cấp số.<br>Bỏ qua cản trở của kẻ địch, miễn nhiễm Choáng, Khiêu khích, Chặn đánh, Di chuyển và debuff loại di chuyển, sát thương phải nhận giảm <span style=\"color: #ff9900\">35%</span>, trước khi nhận sát thương hồi HP bằng <span style=\"color: #ff9900\">15%</span> HP tối đa của bản thân.<br>Khi kết thúc hành động, nếu đang ở <span style=\"color: #00ccff\">Số S</span>, tung Giải phóng động năng; nếu đang ở <span style=\"color: #00ccff\">Số S+</span>, tung Giải phóng động năng+.</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1782442713343.png\"><br></p>\n</td>\n<td>\n<p>Chuyển sốLv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu hiệp nhận Số D, khi kết thúc hành động lần cuối loại bỏ toàn bộ cấp số và nhận Số P. Cùng lúc chỉ có thể nhận 1 cấp số. Bỏ qua chặn đường của kẻ địch, miễn dịch hiệu ứng Choáng, khiêu khích, chặn đánh, dịch chuyển vị trí và debuff hệ di chuyển, sát thương phải chịu giảm 35%, trước khi chịu sát thương hồi HP bằng 15% HP tối đa của bản thân. Khi kết thúc hành động, nếu đang ở Số S thì tung Giải Phóng Động Năng; nếu đang ở Số S+ thì tung Giải Phóng Động Năng+.</p>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp kỹ năng</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng kỹ năng thêm</strong></span></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Mắt Sói Tuyết Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên <span style=\"color: #ff9900\">180%</span>, mỗi có <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, hệ số sát thương tăng <span style=\"color: #ff9900\">15%</span>.<br>Hiệu quả <span style=\"color: #00ccff\">Thăng cấp</span> tăng, sát thương Hydro gây ra tăng lên thành <span style=\"color: #ff9900\">15%</span>; khi cộng dồn đến <span style=\"color: #ff9900\">5 tầng</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">30%</span>, sát thương phải nhận giảm <span style=\"color: #ff9900\">30%</span>.<br>Trước kỹ năng, bản thân và <span style=\"color: #00ccff\">Tội nhân</span> nhận Tăng Áp Turbo, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Hydro lên chúng, mỗi có <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, hệ số sát thương tăng <span style=\"color: #ff9900\">15%</span>. Trước kỹ năng nhận <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, duy trì <span style=\"color: #ff9900\">3 hiệp</span>, và bản thân cùng Tội nhân nhận Tăng Áp Turbo, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Sau kỹ năng nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.<br><span style=\"color: #00ccff\">Tội nhân</span> nhận <span style=\"color: #00ccff\">Số S+</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td><strong>Tội nhân Lv.2</strong></td>\n<td>Infection Index nhận khi bắt đầu hiệp tăng thêm <span style=\"color: #ff9900\">1 điểm</span>.<br>Sau khi dùng kỹ năng chủ động Lộ Thư Chiến Thuật và khi kết thúc hành động, đổi thành tung <span style=\"color: #ff9900\">1 lần</span> Giải phóng động năng+.<br>Hệ số sát thương của Giải phóng động năng và Giải phóng động năng+ tăng <span style=\"color: #ff9900\">30%</span>.</td>\n<td>Khi bắt đầu hiệp nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index. <span style=\"color: #ff9900\">50%</span> sát thương gốc Koleda phải nhận được <span style=\"color: #00ccff\">Tội nhân</span> chia sẻ, và không bị ảnh hưởng bởi các hiệu ứng chia sẻ sát thương khác.<br>Khi <span style=\"color: #00ccff\">Tội nhân</span> kết thúc hành động, Koleda nhận <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, duy trì <span style=\"color: #ff9900\">3 hiệp</span>; nếu đang ở <span style=\"color: #00ccff\">Số S+</span>, nhận thêm <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>. Khi Koleda và <span style=\"color: #00ccff\">Tội nhân</span> cùng có mặt, nhận Hậu viện di chuyển; hiệu ứng này bị gỡ khi một trong hai chết.<br>Sau khi dùng kỹ năng chủ động Lộ Thư Chiến Thuật và khi kết thúc hành động, tung <span style=\"color: #ff9900\">1 lần</span> Giải phóng động năng+.<br>Koleda khi <span style=\"color: #00ccff\">Tội nhân</span> tung kỹ năng chủ động Đi Dạo Thôi!, nhận Tấn công cơ bản và sát thương chí mạng của <span style=\"color: #00ccff\">Tội nhân</span>; hiệu ứng này bị gỡ khi <span style=\"color: #00ccff\">Tội nhân</span> chết.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Tội nhân Lv.3</strong></td>\n<td>Sát thương <span style=\"color: #00ccff\">Tội nhân</span> chia sẻ thay Koleda tăng lên <span style=\"color: #ff9900\">80%</span>, HP hồi trước khi nhận sát thương tăng lên <span style=\"color: #ff9900\">25%</span> HP tối đa.<br>Hiệu quả <span style=\"color: #00ccff\">Số P</span> tăng, sát thương đơn mục tiêu và diện rộng phải nhận giảm tăng lên <span style=\"color: #ff9900\">30%</span>; Hiệu quả <span style=\"color: #00ccff\">Số N</span> tăng, sát thương phải nhận giảm tăng lên <span style=\"color: #ff9900\">150%</span>, Phòng thủ tăng lên <span style=\"color: #ff9900\">150%</span>, và hiệu quả hồi máu nhận được tăng <span style=\"color: #ff9900\">150%</span>; Hiệu quả <span style=\"color: #00ccff\">Số D</span>, <span style=\"color: #00ccff\">Số S</span> và <span style=\"color: #00ccff\">Số S+</span> tăng, sát thương Hydro gây ra tăng lên thành <span style=\"color: #ff9900\">30%</span>; Hiệu quả <span style=\"color: #00ccff\">Số S</span> và <span style=\"color: #00ccff\">Số S+</span> tăng, sát thương chí mạng tăng lên thành <span style=\"color: #ff9900\">30%</span>; Hiệu quả <span style=\"color: #00ccff\">Số S+</span> tăng, bỏ qua Phòng thủ mục tiêu tăng lên <span style=\"color: #ff9900\">30%</span>, hệ số sát thương của mọi kỹ năng gây sát thương tăng <span style=\"color: #ff9900\">30%</span>.</td>\n<td>Khi bắt đầu hiệp nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index. <span style=\"color: #ff9900\">80%</span> sát thương gốc Koleda phải nhận được <span style=\"color: #00ccff\">Tội nhân</span> chia sẻ, và không bị ảnh hưởng bởi các hiệu ứng chia sẻ sát thương khác.<br>Khi <span style=\"color: #00ccff\">Tội nhân</span> kết thúc hành động, Koleda nhận <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, duy trì <span style=\"color: #ff9900\">3 hiệp</span>; nếu đang ở <span style=\"color: #00ccff\">Số S+</span>, nhận thêm <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>. Khi Koleda và <span style=\"color: #00ccff\">Tội nhân</span> cùng có mặt, nhận Hậu viện di chuyển; hiệu ứng này bị gỡ khi một trong hai chết.<br>Sau khi dùng kỹ năng chủ động Lộ Thư Chiến Thuật và khi kết thúc hành động, tung <span style=\"color: #ff9900\">1 lần</span> Giải phóng động năng+.<br>Koleda khi <span style=\"color: #00ccff\">Tội nhân</span> tung kỹ năng chủ động Đi Dạo Thôi!, nhận Tấn công cơ bản và sát thương chí mạng của <span style=\"color: #00ccff\">Tội nhân</span>; hiệu ứng này bị gỡ khi <span style=\"color: #00ccff\">Tội nhân</span> chết.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Lộ Thư Chiến Thuật Lv.2</strong></td>\n<td style=\"text-align: center\">Hiệu quả <span style=\"color: #00ccff\">Thu hồi động năng</span> tăng, Tấn công, sát thương chí mạng và hiệu quả hồi máu nhận được tăng lên thành <span style=\"color: #ff9900\">25%</span>.<br>Kỹ năng chủ động Chơi Drift Thôi! của <span style=\"color: #00ccff\">Tội nhân</span> Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>, phạm vi hiệu lực tăng lên <span style=\"color: #ff9900\">7 ô</span>, phạm vi kéo tăng lên <span style=\"color: #ff9900\">7 ô</span>, và gây Cản Xe, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Nhận <span style=\"color: #ff9900\">2 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Bản thân và <span style=\"color: #00ccff\">Tội nhân</span> nhận <span style=\"color: #00ccff\">Thu hồi động năng</span>, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.<br><span style=\"color: #00ccff\">Tội nhân</span> nhận <span style=\"color: #00ccff\">Số S</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Ảo Giác Lv.2</strong></td>\n<td>Hiệu quả <span style=\"color: #00ccff\">Kẻ thắng</span> tăng, hồi cho <span style=\"color: #00ccff\">Tội nhân</span> HP bằng <span style=\"color: #ff9900\">100%</span> HP tối đa cùng toàn bộ Chỉ số ổn định, và xua tan toàn bộ debuff.<br>Kỹ năng chủ động Tăng Tốc Hết Cỡ Thôi! của <span style=\"color: #00ccff\">Tội nhân</span> Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>, chiều rộng tăng <span style=\"color: #ff9900\">5 ô</span>. Hệ số sát thương thêm của <span style=\"color: #00ccff\">Số S</span> và <span style=\"color: #00ccff\">Số S+</span> tăng lên <span style=\"color: #ff9900\">90%</span> và <span style=\"color: #ff9900\">120%</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> ô trống trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh bản thân, triệu hồi <span style=\"color: #00ccff\">Tội nhân</span>, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, và đổi kỹ năng hiện tại thành <span style=\"color: #00ccff\">Kẻ thắng</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Mắt Sói Tuyết Lv.3</strong></td>\n<td>Hiệu quả Tăng Áp Turbo tăng, Tấn công tăng lên thành <span style=\"color: #ff9900\">45%</span>.<br>Đi Dạo Thôi! Hiệu quả tăng, thuộc tính <span style=\"color: #00ccff\">Tội nhân</span> nhận thêm tăng lên <span style=\"color: #ff9900\">70%</span>. Khi <span style=\"color: #00ccff\">Tội nhân</span> tung Tăng Tốc Hết Cỡ Thôi!, dựa theo Đi Dạo Thôi! chọn thuộc tính dị vị của T-Doll, gây ô địa hình dị vị của thuộc tính tương ứng.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Hydro lên chúng, mỗi có <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, hệ số sát thương tăng <span style=\"color: #ff9900\">15%</span>. Trước kỹ năng nhận <span style=\"color: #ff9900\">1 tầng</span> <span style=\"color: #00ccff\">Thăng cấp</span>, duy trì <span style=\"color: #ff9900\">3 hiệp</span>, và bản thân cùng <span style=\"color: #00ccff\">Tội nhân</span> nhận Tăng Áp Turbo, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Sau kỹ năng nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index.<br><span style=\"color: #00ccff\">Tội nhân</span> nhận <span style=\"color: #00ccff\">Số S+</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Mắt Sói TuyếtLv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên 180%, mỗi khi có 1 tầng Thăng cấp, hệ số sát thương tăng 15%. Thăng cấp hiệu ứng tăng cường, sát thương Hydro gây ra tăng thêm lên 15%, khi cộng dồn đến 5 tầng, sát thương Chí mạng tăng 30%, sát thương phải chịu giảm 30%. Trước kỹ năng, bản thân và Tội nhân nhận Tăng Áp Turbo, duy trì 1 hiệp.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây cho nó sát thương Hydro bằng 180% Tấn Công, mỗi 1 tầng Thăng Cấp sở hữu, hệ số sát thương tăng 15%. Trước kỹ năng nhận 1 tầng Thăng Cấp, kéo dài 3 lượt, đồng thời bản thân và Tội Nhân Ẩn nhận Tăng Áp Turbo, kéo dài 1 lượt. Sau kỹ năng nhận 1 điểm Infection Index. Tội Nhân Ẩn nhận số S+.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td><strong>Tội nhânLv.2</strong></td>\n<td>Infection Index nhận được khi bắt đầu hiệp tăng 1 điểm. Sau khi dùng kỹ năng chủ động Sổ Lộ Trình Chiến Thuật và khi kết thúc hành động, đổi thành tung 1 lần Giải Phóng Động Năng+. Hệ số sát thương của Giải Phóng Động Năng và Giải Phóng Động Năng+ tăng 30%.</td>\n<td>Khi bắt đầu hiệp nhận 2 điểm Infection Index. 50% sát thương gốc Koleda phải chịu do Tội nhân chia sẻ, và không chịu ảnh hưởng của hiệu ứng chia sẻ sát thương khác. Khi Tội nhân kết thúc hành động, Koleda nhận 1 tầng Thăng cấp, duy trì 3 hiệp; nếu đang ở Số S+ thì nhận thêm 1 tầng Thăng cấp. Khi Koleda và Tội nhân cùng có mặt trên sân, nhận Hỗ Trợ Di Chuyển, khi bất kỳ bên nào chết thì hiệu ứng này bị loại bỏ. Sau khi dùng kỹ năng chủ động Sổ Lộ Trình Chiến Thuật và khi kết thúc hành động, tung 1 lần Giải Phóng Động Năng+. Khi Tội nhân tung kỹ năng chủ động Đi Hóng Gió Nào!, Koleda nhận Tấn Công cơ bản và sát thương Chí mạng của Tội nhân, hiệu ứng này bị loại bỏ khi Tội nhân chết.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td><strong>Tội nhânLv.3</strong></td>\n<td>Giá trị sát thương Tội nhân chia sẻ thay Koleda tăng lên 80%, HP hồi phục trước khi chịu sát thương tăng lên 25% HP tối đa. Số P hiệu ứng tăng cường, Sát Thương Đơn Mục Tiêu và sát thương diện rộng phải chịu giảm tăng thêm lên 30%; Số N hiệu ứng tăng cường, sát thương phải chịu giảm tăng thêm lên 150%, Phòng Thủ tăng tăng thêm lên 150%, và hiệu quả hồi máu phải chịu tăng 150%; Số D, Số S và Số S+ hiệu ứng tăng cường, sát thương Hydro gây ra tăng thêm lên 30%; Số S và Số S+ hiệu ứng tăng cường, sát thương Chí mạng tăng tăng thêm lên 30%; Số S+ hiệu ứng tăng cường, bỏ qua Phòng Thủ của mục tiêu tăng thêm lên 30%, hệ số sát thương của toàn bộ kỹ năng hệ sát thương tăng 30%.</td>\n<td>Khi bắt đầu hiệp nhận 2 điểm Infection Index. 80% sát thương gốc Koleda phải chịu do Tội nhân chia sẻ, và không chịu ảnh hưởng của hiệu ứng chia sẻ sát thương khác. Khi Tội nhân kết thúc hành động, Koleda nhận 1 tầng Thăng cấp, duy trì 3 hiệp; nếu đang ở Số S+ thì nhận thêm 1 tầng Thăng cấp. Khi Koleda và Tội nhân cùng có mặt trên sân, nhận Hỗ Trợ Di Chuyển, khi bất kỳ bên nào chết thì hiệu ứng này bị loại bỏ. Sau khi dùng kỹ năng chủ động Sổ Lộ Trình Chiến Thuật và khi kết thúc hành động, tung 1 lần Giải Phóng Động Năng+. Khi Tội nhân tung kỹ năng chủ động Đi Hóng Gió Nào!, Koleda nhận Tấn Công cơ bản và sát thương Chí mạng của Tội nhân, hiệu ứng này bị loại bỏ khi Tội nhân chết.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Sổ Lộ Trình Chiến ThuậtLv.2</td>\n<td style=\"text-align: center\">Thu Hồi Động Năng hiệu ứng tăng cường, Tấn Công, sát thương Chí mạng và hiệu quả hồi máu phải chịu tăng tăng thêm lên 25%. Kỹ năng chủ động Chơi Drift Nào! của Tội nhân hệ số sát thương tăng lên 120%, phạm vi tác dụng tăng lên 7 ô, phạm vi kéo tăng lên 7 ô, đồng thời áp dụng Cản Xe, duy trì 2 hiệp.</td>\n<td style=\"text-align: center\">Nhận 2 tầng Thăng cấp, duy trì 3 hiệp. Bản thân và Tội nhân nhận Thu Hồi Động Năng, duy trì 3 hiệp. Tội nhân nhận Số S.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Ảo GiácLv.2</td>\n<td>Kẻ thắng hiệu ứng tăng cường, hồi HP bằng 100% HP tối đa và toàn bộ Chỉ số ổn định của Tội nhân, đồng thời xua tan toàn bộ hiệu ứng debuff. Kỹ năng chủ động Tăng Tốc Hết Ga Nào! của Tội nhân hệ số sát thương tăng lên 120%, độ rộng tăng 5 ô. Hệ số sát thương bổ sung của Số S và Số S+ tăng lên 90% và 120%.</td>\n<td>Chọn 1 ô trống trong phạm vi 3 ô xung quanh bản thân, triệu hồi Tội Nhân Ẩn, nhận Chỉ lệnh thêm, đồng thời thay kỹ năng hiện tại thành Người Chiến Thắng.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Mắt Sói TuyếtLv.3</td>\n<td>Tăng Áp Turbo hiệu ứng tăng cường, tăng Tấn Công tăng thêm lên 45%. Hóng Gió Nào! hiệu ứng tăng cường, thuộc tính Tội nhân nhận thêm tăng lên 70%. Khi Tội nhân tung Tăng Tốc Hết Ga Nào!, dựa theo thuộc tính dị vị của T-Doll được Hóng Gió Nào! chọn, áp dụng ô địa hình dị vị thuộc tính tương ứng.</td>\n<td>Chọn 1 mục tiêu địch trong phạm vi 8 ô xung quanh, gây cho nó sát thương Hydro bằng 180% Tấn Công, mỗi 1 tầng Thăng Cấp sở hữu, hệ số sát thương tăng 15%. Trước kỹ năng nhận 1 tầng Thăng Cấp, kéo dài 3 lượt, đồng thời bản thân và Tội Nhân Ẩn nhận Tăng Áp Turbo, kéo dài 1 lượt. Sau kỹ năng nhận 1 điểm Infection Index. Tội Nhân Ẩn nhận số S+.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -102,14 +102,14 @@
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782457960093.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Biết tên ta</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi bản thân và <span style=\"color: #00ccff\">Tội nhân</span> tung đánh thường hoặc kỹ năng chủ động, gây Giảm phòng thủ II lên kẻ địch mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782457960093.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key-Phải Biết Tên Ta</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi bản thân và Tội nhân tung đánh thường hoặc kỹ năng chủ động, áp dụng Giảm Phòng Thủ II lên mục tiêu kẻ địch, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782458174611.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Chọn chết cầu sống</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi <span style=\"color: #00ccff\">Tội nhân</span> ở <span style=\"color: #00ccff\">Số S</span> hoặc <span style=\"color: #00ccff\">Số S+</span>, mỗi <span style=\"color: #ff9900\">1</span> đơn vị kẻ địch chết, Tấn công của <span style=\"color: #00ccff\">Tội nhân</span> tăng <span style=\"color: #ff9900\">4%</span>, tối đa tăng <span style=\"color: #ff9900\">20%</span>.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782458198270.png\" style=\"max-width: 75px\"></td>\n<td>\n<h2>Common Key · Tầm Nhìn Sát Lục</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1780972525252.png\" width=\"20\" height=\"20\"></sub>Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Nếu Điểm hành động của bản thân hoặc vật triệu hồi thực thể của bản thân lớn hơn hoặc bằng mục tiêu, sát thương gây ra tăng 10%.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
@@ -137,7 +137,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782374487925.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782374511791.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782374529713.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782374529716.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782374529746.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782374529717.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782374529725.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782374529740.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782374529718.png\"></p>"
     },
     {
@@ -152,122 +152,122 @@
   "voices": [
     {
       "id": 1771,
-      "title": "Thường ngày-01",
-      "text": "Anh nên biết là thật ra tôi nhìn thấy được biểu cảm và ánh mắt của anh, đúng không~?",
+      "title": "Nhật ký-01",
+      "text": "Ngài nên biết là tôi thực sự nhìn thấy biểu cảm và ánh mắt của ngài mà, đúng không~?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723776825.wav"
     },
     {
       "id": 1772,
-      "title": "Thường ngày-02",
-      "text": "Cái tên Koleda thật ra là tự tôi đặt, chỉ là ban đầu coi như tuyên bố chắc chắn tôi sẽ hồi sinh, còn bây giờ thì, coi như trình bày sự thật?",
+      "title": "Nhật ký-02",
+      "text": "Cái tên Kreida thực ra là do tôi tự đặt, ban đầu thì coi như lời tuyên bố rằng tôi chắc chắn sẽ hồi sinh, còn bây giờ thì... coi như là một sự thật hiển nhiên?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723785447.wav"
     },
     {
       "id": 1773,
-      "title": "Thường ngày-03",
-      "text": "Rốt cuộc lúc đầu anh lái chiếc xe này một mình kiểu gì vậy? Tôi đi dạo thôi cũng mất hai ba ngày mà vẫn chưa đi hết.",
+      "title": "Nhật ký-03",
+      "text": "Rốt cuộc thì lúc đầu Chỉ huy đã lái chiếc xe này một mình như thế nào vậy? Tôi chỉ đi dạo thôi mà đã mất hai ba ngày rồi, vẫn chưa đi hết nữa.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723794268.wav"
     },
     {
       "id": 1774,
-      "title": "Thường ngày-04",
-      "text": "Nói cho anh một kiến thức ít người biết, Chỉ huy, tôi mới là người nhỏ tuổi nhất trong Task Force DEFY, tức là thật ra tôi là em gái đó, nhớ nhường tôi nhiều hơn nhé.",
+      "title": "Nhật ký-04",
+      "text": "Bật mí cho Chỉ huy một sự thật thú vị này, tôi mới là người trẻ nhất trong Đội Defy, nghĩa là tôi thực ra là em gái đấy, nhớ nhường nhịn tôi chút nhé.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723804310.wav"
     },
     {
       "id": 1775,
-      "title": "Thường ngày-05",
-      "text": "Không được……vừa nghĩ đến việc đùa kiểu này nghĩa là phải thừa nhận Voymastina là chị tôi là thấy buồn nôn rồi, coi như tôi chưa nói gì đi.",
+      "title": "Nhật ký-05",
+      "text": "Không được... cứ nghĩ đến việc đùa kiểu đó đồng nghĩa với việc phải thừa nhận Voymastina là chị gái mình là tôi lại thấy buồn nôn, coi như tôi chưa nói gì đi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723812433.wav"
     },
     {
       "id": 1776,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Cảm ơn nhé.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723829553.wav"
     },
     {
       "id": 1777,
-      "title": "Nâng cấp-02",
-      "text": "Quả nhiên tôi là nhất.",
+      "title": "Thăng cấp-02",
+      "text": "Quả nhiên tôi là tuyệt nhất.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723839115.wav"
     },
     {
       "id": 1778,
-      "title": "Nâng cấp-03",
-      "text": "Việc khai thác cơ thể này vẫn chưa tới giới hạn đâu……",
+      "title": "Thăng cấp-03",
+      "text": "Việc phát triển Cơ thể này vẫn chưa đạt đến giới hạn đâu...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723846896.wav"
     },
     {
       "id": 1779,
-      "title": "Nâng cấp-04",
-      "text": "Đánh gục hết mọi người thì không gọi là thâm nhập đâu.",
+      "title": "Thăng cấp-04",
+      "text": "Đánh gục hết người ta thì không tính là xâm nhập đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723854884.wav"
     },
     {
       "id": 1780,
-      "title": "Nâng cấp-05",
-      "text": "Sao nào? Nhìn đến ngẩn người rồi à?",
+      "title": "Thăng cấp-05",
+      "text": "Thế nào? Nhìn đến ngẩn người rồi sao?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723863807.wav"
     },
     {
       "id": 1781,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723879688.wav"
     },
     {
       "id": 1782,
       "title": "Đăng nhập",
-      "text": "Ôi chao, cuối cùng cũng tỉnh rồi? Có muốn cùng trốn việc lười biếng chút không? Không được? Hả~ anh nghiêm túc quá đó.",
+      "text": "Á, cuối cùng cũng tỉnh rồi à? Có muốn cùng tôi trốn việc đi chơi chút không? Không được sao? Ê~ Chỉ huy nghiêm túc quá rồi đấy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723899033.wav"
     },
     {
       "id": 1783,
       "title": "Tâm sự-01",
-      "text": "Sao nào? Chỉ huy? Lúc tôi vắng mặt có lén lút thân thiết hơn với Alva và Voymastina không?",
+      "text": "Thế nào? Chỉ huy? Có nhân lúc tôi không có ở đây mà lén lút thân thiết với Alva và Voymastina không đấy?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723968786.wav"
     },
     {
       "id": 1784,
       "title": "Tâm sự-02",
-      "text": "Mà nói, lâu vậy không gặp, anh có phải không chú ý bảo dưỡng lắm không? Đến tôi còn gắn da phỏng sinh cho cơ thể này đó nha? Dù là Alva làm.",
+      "text": "Mà này, lâu rồi không gặp, ngài có chú ý chăm sóc bản thân không đấy? Ngay cả tôi còn lắp thêm da sinh học cho Cơ thể này rồi đây này? Dù là do Alva làm.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723976955.wav"
     },
     {
       "id": 1785,
       "title": "Tâm sự-03",
-      "text": "Tội nhân không liên quan đến Tiêu Khả, chỉ là tôi quen dùng cách của Tiêu để đặt tên cho nó thôi, thật ra là tôi nhờ Naile làm giúp, thiết kế cũng do cô ấy tự nghĩ, nói ra thì quyền đặt tên nên thuộc về cô ấy mới đúng, nhưng chính cô ấy cũng không bận tâm.",
+      "text": "Kẻ mang tội không liên quan gì đến Xiao, chỉ là tôi quen đặt tên theo cách của Xiao thôi. Thực ra là tôi nhờ Nele giúp làm, thiết kế cũng là do cô ấy tự suy nghĩ. Nếu nói về quyền đặt tên thì nên thuộc về cô ấy mới đúng, nhưng bản thân cô ấy cũng không bận tâm lắm.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723985478.wav"
     },
     {
       "id": 1786,
       "title": "Tâm sự-04",
-      "text": "Anna? Tôi cũng lâu rồi không gặp cô ấy, dù sao tôi cũng ít khi về, nhưng chắc không có thay đổi gì đâu, dù sao cơ thể của cô ấy cũng sẽ không còn đổi gì nữa, chỉ có tinh thần là luôn lớn lên……bây giờ cô ấy không còn là đứa bé cần người bảo vệ nữa rồi.",
+      "text": "Anna ư? Tôi cũng lâu rồi không gặp con bé, dù sao tôi cũng ít khi quay về, nhưng chắc không có gì thay đổi đâu. Dù sao Cơ thể của con bé cũng sẽ không thay đổi gì nữa, chỉ là về mặt tinh thần thì vẫn đang lớn lên... Giờ con bé không còn là đứa trẻ cần người bảo vệ nữa rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782723994867.wav"
     },
     {
       "id": 1787,
       "title": "Tâm sự-05",
-      "text": "Nói thật tôi không tin tưởng National Security Bureau đâu, hợp tác với họ chỉ là bất đắc dĩ, dù sao truy ngược lại thì tiền nghiên cứu bọn tôi hồi đó đều do họ chi, dù bình thường tôi không quan tâm có mắc nợ hay không, nhưng danh tiếng sau khi mất của Tiêu vẫn nằm trong tay họ……hứ, sớm muộn gì tôi cũng sẽ cho họ biết hậu quả của việc cố nắm thóp bọn tôi.",
+      "text": "Thú thật là tôi không tin tưởng Cục An ninh Quốc gia, hợp tác với họ chỉ là bất đắc dĩ thôi. Dù sao truy ngược lại thì tiền nghiên cứu chúng ta lúc đầu đều là do họ chi trả. Tuy tôi thường không quan tâm đến việc có chịu thiệt hay không, nhưng danh tiếng của Xiao vẫn còn nằm trong tay họ... Hừ, sớm muộn gì tôi cũng sẽ cho họ biết hậu quả của việc cố gắng thao túng chúng tôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724003638.wav"
     },
     {
       "id": 1788,
       "title": "Tâm sự-06",
-      "text": "Muốn biết vì sao tôi biến thành người khác được ư? Ừm, nhờ cơ thể này và phụ kiện của nó thôi, dù đã bao nhiêu năm, Naile vẫn chưa hiểu nguyên lý, đây chắc chắn không phải công nghệ hiện có của loài người……ừm, đúng vậy, tôi đang dùng thành quả của di tích, rốt cuộc, tôi mới là người ngỗ nghịch với Tiêu nhất.",
+      "text": "Muốn biết tại sao tôi có thể biến thành người khác? Ừm, nhờ vào Cơ thể này và các phụ kiện của nó đấy. Dù đã mất bao nhiêu năm, Nele vẫn chưa hiểu rõ nguyên lý. Đây chắc chắn không phải công nghệ hiện có của con người... Ừm, đúng vậy, tôi đang sử dụng thành quả từ di tích. Cuối cùng thì, tôi mới là kẻ nghịch ngợm nhất với Xiao.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724012321.wav"
     },
     {
       "id": 1789,
       "title": "Tâm sự-07",
-      "text": "Nếu chuyện của An Khiết dạy cho tôi điều gì, thì đó là bất kể lúc nào cũng phải đảm bảo trong tay mình có con bài, anh có thể nói tôi trở nên lạnh lùng hơn, nhưng tôi tuyệt đối không để mình có thêm một lần cảm giác bất lực nào nữa, cảm giác đó thật là……đáng ghét.",
+      "text": "Nếu chuyện của Ange dạy cho tôi điều gì, thì đó là dù ở bất cứ thời điểm nào, cũng phải đảm bảo mình có quân bài trong tay. Ngài có thể nói tôi trở nên lạnh lùng hơn, nhưng tôi tuyệt đối sẽ không để bản thân rơi vào cảm giác bất lực thêm một lần nào nữa, điều đó thật... đáng ghét.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724022231.wav"
     },
     {
       "id": 1790,
       "title": "Tâm sự-08",
-      "text": "Tôi rất mong chờ đó, Chỉ huy, anh sẽ đi được đến nơi xa đến đâu nhỉ? Hãy để tôi dùng đôi mắt này nhìn đến cuối cùng, yên tâm, trước khi chứng kiến kết cục của anh, tôi sẽ không rời đi.",
+      "text": "Tôi rất mong chờ đấy, Chỉ huy, ngài sẽ đi được bao xa? Hãy để tôi dùng đôi mắt này nhìn đến cuối cùng nhé. Yên tâm, trước khi chứng kiến kết cục của ngài, tôi sẽ không rời đi đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724030784.wav"
     }
   ],
@@ -275,7 +275,7 @@
     {
       "id": 1180,
       "title": "Ngữ khí-01",
-      "text": "Ngầu chứ nhỉ?",
+      "text": "Trông ngầu lắm đúng không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724049018.wav"
     },
     {
@@ -287,7 +287,7 @@
     {
       "id": 1182,
       "title": "Ngữ khí-03",
-      "text": "Tới lượt anh.",
+      "text": "Đến lượt Chỉ huy rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724127211.wav"
     },
     {
@@ -299,7 +299,7 @@
     {
       "id": 1184,
       "title": "Ngữ khí-05",
-      "text": "Sắp xong rồi.",
+      "text": "Sẽ kết thúc ngay thôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724275965.wav"
     },
     {
@@ -311,19 +311,19 @@
     {
       "id": 1186,
       "title": "Ngữ khí-07",
-      "text": "Anh chọn đúng rồi.",
+      "text": "Chỉ huy chọn đúng rồi đấy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724447366.wav"
     },
     {
       "id": 1187,
       "title": "Ngữ khí-08",
-      "text": "Vẫn chưa xong đâu……",
+      "text": "Vẫn chưa xong đâu...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724461700.wav"
     },
     {
       "id": 1188,
       "title": "Ngữ khí-09",
-      "text": "Bây giờ mới chỉ bắt đầu.",
+      "text": "Bây giờ mới chỉ là bắt đầu thôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724473687.wav"
     },
     {
@@ -335,49 +335,49 @@
     {
       "id": 1190,
       "title": "Kỹ năng-01",
-      "text": "Anh chướng mắt quá.",
+      "text": "Ngài quá chướng mắt rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724787069.wav"
     },
     {
       "id": 1191,
       "title": "Kỹ năng-02",
-      "text": "Anh tưởng anh có cơ hội sao?",
+      "text": "Ngài nghĩ mình có cơ hội sao?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724810185.wav"
     },
     {
       "id": 1192,
       "title": "Kỹ năng-03",
-      "text": "Thấy anh rồi.",
+      "text": "Thấy ngài rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724880290.wav"
     },
     {
       "id": 1193,
       "title": "Kỹ năng-04",
-      "text": "Anh không chạy thoát đâu.",
+      "text": "Ngài không thoát được đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724928145.wav"
     },
     {
       "id": 1194,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Nào! Cùng chạy một vòng thôi!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Đến đây! Cùng đi chạy một vòng nào!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724955718.wav"
     },
     {
       "id": 1195,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Tiếp theo.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724969866.wav"
     },
     {
       "id": 1196,
       "title": "Kết thúc trận-Thắng",
-      "text": "Kết quả đương nhiên, Chỉ huy, anh chưa từng nghĩ tôi sẽ thua nhỉ?",
+      "text": "Kết quả tất yếu thôi, Chỉ huy, ngài không nghĩ là tôi sẽ thua chứ?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782724989949.wav"
     },
     {
       "id": 1197,
       "title": "Kết thúc trận-Thua",
-      "text": "……Chưa tính là kết thúc đâu.",
+      "text": "...Đây chưa tính là kết thúc đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1782725002570.wav"
     }
   ]

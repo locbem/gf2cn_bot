@@ -3,7 +3,7 @@
   "name": "Asteria",
   "en_name": "",
   "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1784260053590.png",
-  "icon": 2,
+  "icon": 0,
   "sort": 0,
   "attr_id": 1,
   "role_id": 3,
@@ -16,7 +16,7 @@
   "weapon": "Súng trường tấn công Armalite kiểu 15",
   "model": "SST-05A3 ST",
   "ammo_model": "AR",
-  "desc": "Là một thành viên của AR Team, cô ấy hiện nay điềm tĩnh trầm ổn hơn trước. Sau khi lần lượt trải qua việc M4 rời đi và chia tay Chỉ huy, cô càng trân trọng đồng đội bên cạnh. Cô hành sự lấy kết quả làm định hướng, không quá bận tâm quá trình; thêm vào đó ít nói, không thích biện minh nên thường bị hiểu lầm. Thường phải đến khi cô lặng lẽ cống hiến rất nhiều, mọi người mới nhận ra nỗi khổ tâm của cô. Và đó chính là cách đối đãi dịu dàng với người khác độc nhất thuộc về cô.",
+  "desc": "Là một trong các thành viên của Tiểu đội AR, hiện tại cô điềm tĩnh và bình tĩnh hơn so với trước đây. Sau khi trải qua lần lượt việc M4 rời đi và chia tay với chỉ huy, cô ngày càng trân trọng những đồng đội bên cạnh mình. Cô hành động theo định hướng kết quả, không quá quan tâm đến quá trình; thêm vào đó lại ít nói, không thích biện minh, nên thường chuốc lấy sự hiểu lầm. Thường thì cho đến khi cô âm thầm trả giá rất nhiều, mọi người mới có thể nhận ra dụng ý sâu xa của cô. Và đây chính là cách đối xử dịu dàng với người khác vốn dĩ chỉ thuộc về một mình cô.",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1784260062677.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1784260095169.png"
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Đánh thường·Cò Súng Tĩnh Lặng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773628647201.png\"><br></p>\n</td>\n<td>\n<p>Cò Súng Lặng Im Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380372341.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.<br><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773628647201.png\"><br></p>\n</td>\n<td>\n<p>Cò Súng Tĩnh LặngLv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1782380372341.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Tập Trung Đột Kích",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1784535555368.png\"><br></p>\n</td>\n<td>\n<p>Tập Kích Tập Trung Lv.1</p>\n<p>Chủ động / Di chuyển / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784535516423.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 5 ô</span> xung quanh, hạ xuống ô đó, nhận Điềm Tĩnh, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu quanh ô đáp có vật cản, hiệu quả Điềm Tĩnh tăng lên <span style=\"color: #ff9900\">40%</span> và gây Đồng Điệu lên đơn vị mang Liên Kết, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn.<br><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1784535555368.png\"><br></p>\n</td>\n<td>\n<p>Tập Trung Đột KíchLv.1</p>\n<p>Chủ động / Di chuyển / Tăng ích</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784535516423.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong bán kính 5 ô xung quanh, đáp xuống ô địa hình đó, nhận Điềm Tĩnh, duy trì 1 hiệp. Nếu xung quanh điểm đáp có vật cản thì hiệu ứng Điềm Tĩnh tăng lên 40% và áp dụng Đồng Điệu lên đơn vị có Ràng Buộc, duy trì 1 hiệp lớn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Thanh Toán Bằng Nổ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1784535615720.png\"><br></p>\n</td>\n<td>\n<p>Thanh Toán Phá Hủy Lv.1</p>\n<p>Chủ động / Diện rộng / Debuff / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784535605912.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong vùng chữ thập <span style=\"color: #ff9900\">8 ô</span> xung quanh để phóng tới, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical diện rộng lên toàn bộ kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> xung quanh và gây Giảm di chuyển II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Nếu số mục tiêu trúng lớn hơn hoặc bằng <span style=\"color: #ff9900\">2</span> hoặc trúng đơn vị thủ lĩnh, nhận Di chuyển thêm <span style=\"color: #ff9900\">6 ô</span> và gây Đồng Điệu lên đơn vị mang Liên Kết, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn.<br><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2 Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1784535615720.png\"><br></p>\n</td>\n<td>\n<p>Thanh Toán NổLv.1</p>\n<p>Chủ động / Phạm vi / Suy yếu / Cường hóa</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784535605912.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong phạm vi hình chữ thập 8 ô xung quanh để ném, gây sát thương Physical diện rộng bằng 80% Tấn Công lên toàn bộ mục tiêu kẻ địch trong bán kính 3 ô xung quanh và áp dụng Giảm Di Chuyển II, duy trì 2 hiệp. Nếu số mục tiêu trúng lớn hơn hoặc bằng 2 hoặc trúng đơn vị Thủ lĩnh, nhận 6 ô Di chuyển thêm và áp dụng Đồng Điệu lên đơn vị có Ràng Buộc, duy trì 1 hiệp lớn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2  Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng·Phán Quyết Pháo Ray",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1784535752109.png\"><br></p>\n</td>\n<td>\n<p>Phán Quyết Pháo Ray Lv.1</p>\n<p>Quyết thắng / Diện rộng / Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784535715058.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây Dấu Ấn Kẻ Minh Oan duy trì <span style=\"color: #ff9900\">3 hiệp lớn</span> và Giảm phòng thủ II duy trì 8 hiệp lên toàn bộ kẻ địch trong vùng <span style=\"color: #ff9900\">2</span>×<span style=\"color: #ff9900\">3 ô</span> phía trước, đồng thời gây <span style=\"color: #ff9900\">240%</span> Tấn công sát thương Physical diện rộng bỏ qua vật cản. Khi tấn công, bỏ qua <span style=\"color: #ff9900\">100%</span> Phòng thủ của mục tiêu.<br><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 5 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1784535752109.png\"><br></p>\n</td>\n<td>\n<p>Phán Quyết Pháo Quỹ ĐạoLv.1</p>\n<p>Quyết thắng / Diện Rộng / Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784535715058.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, áp dụng Dấu Ấn Kẻ Kêu Oan duy trì 2 hiệp lớn và Giảm Phòng Thủ II duy trì 3 hiệp lên toàn bộ mục tiêu kẻ địch trong phạm vi 3×8 ô phía trước, đồng thời gây sát thương Physical diện rộng bỏ qua vật cản bằng 240% Tấn Công. Khi tấn công bỏ qua 100% Phòng Thủ của mục tiêu.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5  Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Liên Kết Ràng Buộc",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1784535836283.png\"><br></p>\n</td>\n<td>\n<p>Liên Kết Ràng Buộc Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784535852342.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, chọn <span style=\"color: #ff9900\">1</span> T-Doll đồng minh loại Physical, gây Liên Kết lên họ; Khi đơn vị đồng minh gây sát thương Physical không thuộc loại đạn, kèm loại đạn của vũ khí bản thân đang dùng.<br>Khi bắt đầu chiến đấu, tung Tội Và Phạt. Khi kết thúc hiệp lớn sau khi dùng kỹ năng Quyết thắng Phán Quyết Pháo Ray, đơn vị mang Liên Kết nhận Tội Và Phạt, và tăng thuộc tính của nó giảm <span style=\"color: #ff9900\">50%</span>, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn.<br><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1784535836283.png\"><br></p>\n</td>\n<td>\n<p>Kết Nối Ràng BuộcLv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784535852342.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, chọn 1 T-Doll đồng minh hệ Physical, áp dụng Ràng Buộc lên cô ấy; khi đơn vị đồng minh gây sát thương Physical không theo loại đạn, đính kèm loại đạn của vũ khí bản thân đang dùng. Khi bắt đầu chiến đấu, tung Tội Và Phạt. Khi kết thúc hiệp lớn sau khi dùng kỹ năng tất sát Phán Quyết Pháo Quỹ Đạo, đơn vị giữ Ràng Buộc nhận Tội Và Phạt, đồng thời mức tăng thuộc tính của cô ấy giảm 50%, kéo dài 1 hiệp lớn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp kỹ năng</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng kỹ năng thêm</strong></span></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\">\n<p><strong>Phán Quyết Pháo Ray Lv.2</strong></p>\n</td>\n<td style=\"text-align: center\">\n<p>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">300%</span>; Khi tấn công, bỏ qua Phòng thủ của mục tiêu tăng lên <span style=\"color: #ff9900\">200%</span> và làm vô hiệu mọi hiệu ứng cộng phần trăm Phòng thủ của mục tiêu; Hiệu quả Dấu Ấn Kẻ Minh Oan tăng, khi nhận sát thương Physical, phải nhận thêm sát thương cố định bằng <span style=\"color: #ff9900\">10%</span> sát thương cuối cùng.</p>\n</td>\n<td style=\"text-align: center\">\n<p>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây Dấu Ấn Kẻ Minh Oan duy trì <span style=\"color: #ff9900\">3 hiệp lớn</span> và Giảm phòng thủ II duy trì 8 hiệp lên toàn bộ kẻ địch trong vùng <span style=\"color: #ff9900\">2</span>×<span style=\"color: #ff9900\">3 ô</span> phía trước, đồng thời gây <span style=\"color: #ff9900\">300%</span> Tấn công sát thương Physical diện rộng bỏ qua vật cản. Khi tấn công, bỏ qua <span style=\"color: #ff9900\">200%</span> Phòng thủ của mục tiêu và làm vô hiệu mọi hiệu ứng cộng phần trăm Phòng thủ của mục tiêu.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td><strong>Thanh Toán Phá Hủy Lv.2</strong></td>\n<td>Gây Choáng lên mục tiêu, duy trì <span style=\"color: #ff9900\">1 hiệp</span>; Hiệu quả Đồng Điệu tăng, đơn vị có Liên Kết nhận thêm <span style=\"color: #ff9900\">30%</span> sát thương chí mạng ban đầu của Asteria.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong vùng chữ thập <span style=\"color: #ff9900\">8 ô</span> xung quanh để phóng tới, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical diện rộng lên toàn bộ kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> xung quanh và gây Giảm di chuyển II duy trì <span style=\"color: #ff9900\">2 hiệp</span> cùng Choáng duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu số mục tiêu trúng lớn hơn hoặc bằng <span style=\"color: #ff9900\">2</span> hoặc trúng đơn vị thủ lĩnh, nhận Di chuyển thêm <span style=\"color: #ff9900\">6 ô</span> và gây Đồng Điệu lên đơn vị mang Liên Kết, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Liên Kết Ràng Buộc Lv.2</strong></td>\n<td>Khi có Tội Và Phạt, khi tấn công vô hiệu hiệu ứng cộng phần trăm Phòng thủ <span style=\"color: #ff9900\">150%</span> của mục tiêu; Hệ số sát thương của Lưỡi Dao Tội do Tội Và Phạt tung ra tăng lên <span style=\"color: #ff9900\">100%</span>, và khi tấn công bỏ qua <span style=\"color: #ff9900\">50%</span> Phòng thủ của mục tiêu; Lưỡi Dao Tội kích hoạt bởi sát thương Physical không giới hạn số lần, nhưng mỗi đơn vị mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>; Số lần tung Khiên Phạt tăng <span style=\"color: #ff9900\">1 lần</span>.</td>\n<td>Khi bắt đầu chiến đấu, chọn <span style=\"color: #ff9900\">1</span> T-Doll đồng minh loại Physical, gây Liên Kết lên họ; Khi đơn vị đồng minh gây sát thương Physical không thuộc loại đạn, kèm loại đạn của vũ khí bản thân đang dùng.<br>Khi bắt đầu chiến đấu, tung Tội Và Phạt. Khi kết thúc hiệp lớn sau khi dùng kỹ năng Quyết thắng Phán Quyết Pháo Ray, đơn vị mang Liên Kết nhận Tội Và Phạt, và tăng thuộc tính của nó giảm <span style=\"color: #ff9900\">50%</span>, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Tập Kích Tập Trung Lv.2</strong></td>\n<td style=\"text-align: center\">Thêm hiệu quả Đồng Điệu: khi tấn công, vô hiệu tối đa <span style=\"color: #ff9900\">100%</span> hiệu ứng giảm phần trăm Tấn công của bản thân.<br>Khi gây Đồng Điệu, gây Giảm sát thương II lên toàn bộ đơn vị đồng minh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 5 ô</span> xung quanh, hạ xuống ô đó, nhận Điềm Tĩnh, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Nếu quanh ô đáp có vật cản, hiệu quả Điềm Tĩnh tăng lên <span style=\"color: #ff9900\">40%</span> và gây Đồng Điệu lên đơn vị mang Liên Kết, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn; Gây Giảm sát thương II lên toàn bộ đơn vị đồng minh, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Liên Kết Ràng Buộc Lv.2</strong></td>\n<td>Khi Lưỡi Dao Tội do Tội Và Phạt tung ra tấn công, gây Chuộc Tội lên mục tiêu, duy trì <span style=\"color: #ff9900\">3 hiệp</span>;<br>Sau khi dùng kỹ năng chủ động (không tính Liên Kết Ràng Buộc) hoặc đánh thường, đơn vị mang Liên Kết nhận Tội Và Phạt và đặt lại số lần tấn công của Lưỡi Dao Tội, duy trì đến hết hiệp lớn này; và Asteria nhận Tội Và Phạt chỉ có thể tung Khiên Phạt.</td>\n<td>Khi bắt đầu chiến đấu, chọn <span style=\"color: #ff9900\">1</span> T-Doll đồng minh loại Physical, gây Liên Kết lên họ; Khi đơn vị đồng minh gây sát thương Physical không thuộc loại đạn, kèm loại đạn của vũ khí bản thân đang dùng.<br>Khi bắt đầu chiến đấu, tung Tội Và Phạt. Sau khi dùng kỹ năng chủ động (không tính Liên Kết Ràng Buộc) hoặc đánh thường, đơn vị mang Liên Kết nhận Tội Và Phạt, và tăng thuộc tính của nó giảm <span style=\"color: #ff9900\">50%</span>, đồng thời đặt lại số lần tấn công của Lưỡi Dao Tội, duy trì đến hết hiệp lớn này. Asteria nhận Tội Và Phạt chỉ có thể tung Khiên Phạt.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Phán Quyết Pháo Ray Lv.3</strong></td>\n<td>Gây Giảm phòng thủ III lên mục tiêu, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.<br>Khi Asteria nhận lại Tội Và Phạt, Tấn công trong hiệp này tăng <span style=\"color: #ff9900\">80%</span>.<br>Mỗi có <span style=\"color: #ff9900\">1 tầng</span> Chuộc Tội trên mục tiêu, hệ số sát thương của kỹ năng Quyết thắng Phán Quyết Pháo Ray của Asteria và Lưỡi Dao Tội do Tội Và Phạt của cô tung ra tăng <span style=\"color: #ff9900\">50%</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây Dấu Ấn Kẻ Minh Oan duy trì <span style=\"color: #ff9900\">3 hiệp lớn</span> và Giảm phòng thủ III duy trì <span style=\"color: #ff9900\">8</span> hiệp lên toàn bộ kẻ địch trong vùng <span style=\"color: #ff9900\">2</span>×3 ô phía trước, đồng thời gây <span style=\"color: #ff9900\">300%</span> Tấn công sát thương Physical diện rộng bỏ qua vật cản. Khi tấn công, bỏ qua <span style=\"color: #ff9900\">200%</span> Phòng thủ của mục tiêu và làm vô hiệu mọi hiệu ứng cộng phần trăm Phòng thủ của mục tiêu.<br>Khi Asteria nhận lại Tội Và Phạt, Tấn công trong hiệp này tăng <span style=\"color: #ff9900\">80%</span>. Mỗi có <span style=\"color: #ff9900\">1 tầng</span> Chuộc Tội trên mục tiêu, hệ số sát thương của kỹ năng Quyết thắng Phán Quyết Pháo Ray của Asteria và Lưỡi Dao Tội do Tội Và Phạt của cô tung ra tăng <span style=\"color: #ff9900\">50%</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">\n<p>Phán Quyết Pháo Quỹ ĐạoLv.2</p>\n</td>\n<td style=\"text-align: center\">\n<p>Hệ số sát thương tăng lên 300%; khi tấn công bỏ qua Phòng Thủ của mục tiêu tăng lên 200% và khiến toàn bộ hiệu ứng tăng Phòng Thủ theo phần trăm của mục tiêu mất hiệu lực; Dấu Ấn Kẻ Kêu Oan hiệu ứng tăng cường, khi chịu sát thương Physical, chịu thêm sát thương cố định bằng 10% sát thương cuối cùng.</p>\n</td>\n<td style=\"text-align: center\">\n<p>Chọn 1 hướng xung quanh, áp dụng Dấu Ấn Kẻ Kêu Oan duy trì 2 hiệp lớn và Giảm Phòng Thủ II duy trì 3 hiệp lên toàn bộ mục tiêu kẻ địch trong phạm vi 3×8 ô phía trước, đồng thời gây sát thương Physical diện rộng bỏ qua vật cản bằng 300% Tấn Công. Khi tấn công bỏ qua 200% Phòng Thủ của mục tiêu và khiến toàn bộ hiệu ứng tăng Phòng Thủ theo phần trăm của mục tiêu mất hiệu lực.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td>Thanh Toán NổLv.2</td>\n<td>Áp dụng Choáng lên mục tiêu, duy trì 1 hiệp; Đồng Điệu hiệu ứng tăng cường, đơn vị có Ràng Buộc nhận thêm 30% sát thương Chí mạng ban đầu của Asteria.</td>\n<td>Chọn 1 ô địa hình trong phạm vi hình chữ thập 8 ô xung quanh để ném, gây sát thương Physical diện rộng bằng 80% Tấn Công lên toàn bộ mục tiêu kẻ địch trong bán kính 3 ô xung quanh và áp dụng Giảm Di Chuyển II duy trì 2 hiệp cùng Choáng duy trì 1 hiệp. Nếu số mục tiêu trúng lớn hơn hoặc bằng 2 hoặc trúng đơn vị Thủ lĩnh, nhận 6 ô Di chuyển thêm và áp dụng Đồng Điệu lên đơn vị có Ràng Buộc, duy trì 1 hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Kết Nối Ràng Buộc Lv.2</td>\n<td>Khi có Tội Và Phạt, khi tấn công vô hiệu hóa hiệu ứng tăng Phòng Thủ theo phần trăm 150% của mục tiêu; hệ số sát thương của Lưỡi Kiếm Tội Lỗi do Tội Và Phạt tung ra tăng lên 100%, và khi tấn công bỏ qua 50% Phòng Thủ của mục tiêu, Lưỡi Kiếm Tội Lỗi kích hoạt bởi sát thương Physical không giới hạn số lần, nhưng mỗi hiệp mỗi đơn vị tối đa kích hoạt 1 lần; số lần tung Khiên Trừng Phạt tăng 1 lần.</td>\n<td>Khi bắt đầu chiến đấu, chọn 1 T-Doll đồng minh hệ Physical, áp dụng Ràng Buộc lên cô ấy; khi đơn vị đồng minh gây sát thương Physical không theo loại đạn, đính kèm loại đạn của vũ khí bản thân đang dùng. Khi bắt đầu chiến đấu, tung Tội Và Phạt. Khi kết thúc hiệp lớn sau khi dùng kỹ năng tất sát Phán Quyết Pháo Quỹ Đạo, đơn vị giữ Ràng Buộc nhận Tội Và Phạt, đồng thời mức tăng thuộc tính của cô ấy giảm 50%, kéo dài 1 hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Tập Trung Đột Kích Lv.2</td>\n<td style=\"text-align: center\">Đồng Điệu thêm hiệu ứng, khi tấn công, tối đa vô hiệu hóa hiệu ứng giảm Tấn Công theo phần trăm 100% của bản thân. Khi áp dụng Đồng Điệu, áp dụng Giảm Sát Thương II lên toàn bộ đơn vị đồng minh, duy trì 2 hiệp.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong bán kính 5 ô xung quanh, đáp xuống ô địa hình đó, nhận Điềm Tĩnh, duy trì 1 hiệp. Nếu xung quanh điểm đáp có vật cản thì hiệu ứng Điềm Tĩnh tăng lên 40% và áp dụng Đồng Điệu lên đơn vị có Ràng Buộc, duy trì 1 hiệp lớn; áp dụng Giảm Sát Thương II lên toàn bộ đơn vị đồng minh, duy trì 2 hiệp.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Kết Nối Ràng Buộc Lv.2</td>\n<td>Lưỡi Kiếm Tội Lỗi do Tội Và Phạt tung ra khi tấn công áp dụng Xá Tội lên mục tiêu, duy trì 3 hiệp; sau khi dùng kỹ năng chủ động (không bao gồm Kết Nối Ràng Buộc) hoặc đánh thường, đơn vị có Ràng Buộc nhận Tội Và Phạt và đặt lại số lần tấn công của Lưỡi Kiếm Tội Lỗi, duy trì đến khi kết thúc hiệp lớn này; đồng thời Asteria nhận Tội Và Phạt chỉ có thể tung Khiên Trừng Phạt.</td>\n<td>Khi bắt đầu chiến đấu, chọn 1 T-Doll đồng minh hệ Physical, áp dụng Ràng Buộc lên cô ấy; khi đơn vị đồng minh gây sát thương Physical không thuộc loại đạn, đính kèm loại đạn của vũ khí bản thân đang dùng. Khi bắt đầu chiến đấu, tung Tội Và Phạt. Sau khi dùng kỹ năng chủ động (không bao gồm Kết Nối Ràng Buộc) hoặc đánh thường, đơn vị có Ràng Buộc nhận Tội Và Phạt, đồng thời tăng thuộc tính của cô ấy giảm 50%, và đặt lại số lần tấn công của Lưỡi Kiếm Tội Lỗi, duy trì đến khi kết thúc hiệp lớn này; Asteria nhận Tội Và Phạt chỉ có thể tung Khiên Trừng Phạt.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Phán Quyết Pháo Quỹ ĐạoLv.3</td>\n<td>Áp dụng Giảm Phòng Thủ III lên mục tiêu, duy trì 3 hiệp. Khi Asteria nhận lại Tội Và Phạt, Tấn Công trong hiệp này tăng 80%. Mục tiêu mỗi khi có 1 tầng Xá Tội, hệ số sát thương của kỹ năng Quyết thắng Phán Quyết Pháo Quỹ Đạo của Asteria và Lưỡi Kiếm Tội Lỗi do Tội Và Phạt cô ấy có tung ra tăng 50%.</td>\n<td>Chọn 1 hướng xung quanh, áp dụng Dấu Ấn Kẻ Kêu Oan duy trì 2 hiệp lớn và Giảm Phòng Thủ III duy trì 3 hiệp lên toàn bộ mục tiêu kẻ địch trong phạm vi 3×8 ô phía trước, đồng thời gây sát thương Physical diện rộng bỏ qua vật cản bằng 300% Tấn Công. Khi tấn công bỏ qua 200% Phòng Thủ của mục tiêu và khiến toàn bộ hiệu ứng tăng Phòng Thủ theo phần trăm của mục tiêu mất hiệu lực. Khi Asteria nhận lại Tội Và Phạt, Tấn Công trong hiệp này tăng 80%. Mục tiêu mỗi khi có 1 tầng Xá Tội, hệ số sát thương của kỹ năng Quyết thắng Phán Quyết Pháo Quỹ Đạo của Asteria và Lưỡi Kiếm Tội Lỗi do Tội Và Phạt cô ấy có tung ra tăng 50%.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -74,15 +74,15 @@
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784539253106.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Kẻ Minh Oan</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi gây Đồng Điệu, làm mới thời gian duy trì của mọi Dấu Ấn Kẻ Minh Oan trên toàn sân.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784539253106.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Cố kiện · Người Báo Oán</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi áp dụng Đồng Điệu, làm mới thời gian duy trì của toàn bộ Dấu Ấn Kẻ Kêu Oan trên sân.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784539201824.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Lãnh Địa Goliath</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi đơn vị đồng minh tấn công mục tiêu có Dấu Ấn Kẻ Minh Oan, nhận Tăng sát thương phản phòng, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784539201824.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Cố kiện · Vùng Goliaths</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi đơn vị đồng minh tấn công mục tiêu có Dấu Ấn Kẻ Kêu Oan, nhận Tăng Sát Thương Phá Phòng Thủ, duy trì 3 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784539300229.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Lời Hứa Tái Ngộ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi đơn vị có Dấu Ấn Kẻ Minh Oan chết, gây Dấu Ấn Kẻ Minh Oan lên <span style=\"color: #ff9900\">1</span> đơn vị kẻ địch gần nhất, duy trì <span style=\"color: #ff9900\">2 hiệp lớn</span>.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784539300229.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Cố kiện · Lời Hứa Ngày Gặp Lại</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi đơn vị có Dấu Ấn Kẻ Kêu Oan chết, áp dụng Dấu Ấn Kẻ Kêu Oan lên 1 đơn vị kẻ địch gần nhất, duy trì 2 hiệp lớn.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
@@ -93,11 +93,11 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784539358875.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Con Đường Truy Tìm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Kỹ năng Quyết thắng Phán Quyết Pháo Ray đổi thành gây sát thương Cận chiến, và sát thương lên đơn vị Paradeus tăng <span style=\"color: #ff9900\">80%</span>.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784539433312.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Common Key · Người Ngước Nhìn Trời Xanh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1784539489447.png\" width=\"20\" height=\"20\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Khi dùng kỹ năng Quyết thắng, sát thương gây ra trong hiệp này tăng <span style=\"color: #ff9900\">10%</span>.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hình thái hiển tượng</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp mở khóa</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Nhân tố hiển tượng</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu quả</strong></span></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">Support x5, Sentinel x2</td>\n<td style=\"text-align: center\">Khi đơn vị đồng minh gây sát thương Physical loại đạn, sát thương gây ra tăng 5%. Không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">Support x8, Sentinel x3</td>\n<td style=\"text-align: center\">Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">Phòng vệ x1, Support x9, Hỏa lực x4</td>\n<td style=\"text-align: center\">Sát thương Physical gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">Phòng vệ x2, Support x11, Hỏa lực x6</td>\n<td style=\"text-align: center\">Sát thương mọi đồng minh gây ra tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">Phòng vệ x2, Support x15, Hỏa lực x7</td>\n<td style=\"text-align: center\">Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">Phòng vệ x3, Support x18, Hỏa lực x8</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, tăng 3% ATK cho 2 đồng minh có ATK ban đầu cao nhất, không thể cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
+  "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Hình Thái Hiển Thị</td>\n<td style=\"text-align: center\">Cấp mở khóa</td>\n<td style=\"text-align: center\">Nhân tố hiển thị</td>\n<td style=\"text-align: center\">Hiệu ứng</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Sống</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">Supportx5，Sentinelx2</td>\n<td style=\"text-align: center\">Khi đơn vị phe ta gây sát thương vật lý loại đạn, sát thương gây ra tăng <span style=\"color:#f26c1c\">5%</span>. Không thể cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Non</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">Supportx8，Sentinelx3</td>\n<td style=\"text-align: center\">Sát Thương Dị Vị và Sát Thương Physical phải chịu giảm <span style=\"color:#f26c1c\">5%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Hoa</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">Bulwarkx1，Supportx9，Sentinelx4</td>\n<td style=\"text-align: center\">Sát Thương Physical gây ra tăng <span style=\"color:#f26c1c\">5%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Nụ Hoa</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">Bulwarkx2，Supportx11，Sentinelx6</td>\n<td style=\"text-align: center\">Sát Thương tất cả đơn vị đồng minh gây ra tăng <span style=\"color:#f26c1c\">4%</span>, tối đa cộng dồn <span style=\"color:#f26c1c\">3 lớp</span>, khi cộng dồn, hiệu ứng lần lượt giảm <span style=\"color:#f26c1c\">1%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Đài Hoa</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">Bulwarkx2，Supportx15，Sentinelx7</td>\n<td style=\"text-align: center\">Tấn Công và HP tối đa tăng <span style=\"color:#f26c1c\">4%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Đóa Hoa</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">Bulwarkx3，Supportx18，Sentinelx8</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, tăng Tấn Công của <span style=\"color:#f26c1c\">2</span> đơn vị đồng minh có Tấn Công ban đầu cao nhất thêm <span style=\"color:#f26c1c\">3%</span>, không thể cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784284676902.png\"></td>\n<td>\n<h1><strong>La bàn sám hối &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10803\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng trường tấn công/Medium Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Súng trường tấn công hiệu năng cao được cấp cho Asteria, lấy súng trường tự động Amalite kiểu 15 làm nguyên mẫu; sau khi kết hợp dữ liệu \"Tội\" và \"Phạt\", tầm bắn, độ chính xác và khả năng điều khiển đều được nâng lên cực hạn. Chỉ cần là hướng nòng súng chỉ tới, phán xét ắt sẽ giáng xuống.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶&nbsp; </span><span style=\"color: #ff6600\">Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=135494&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1784688052546.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=135477&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1784688111859.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=135230&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1784609518477.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=135337&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1784624073709.png\"></a></td>\n</tr>\n</tbody>\n</table>",
   "story": "<table>\n<tbody>\n<tr>\n<td>\n<div>\n<p>&nbsp; &nbsp;Là thành viên của AR Team, cô điềm tĩnh, vững vàng, rất có trách nhiệm, vô cùng coi trọng đồng đội nhưng lại không giỏi bày tỏ tình cảm trực tiếp. Sau khi trải qua sự ra đi của M4 và Chỉ Huy, bản năng bảo vệ đồng đội và những người cô quan tâm ngày càng mạnh mẽ. Trong mắt người không quen, cô thường tỏ ra ít nói và khó gần. Làm việc chỉ chú trọng kết quả, dù quá trình phải hy sinh bản thân, miễn kết quả tốt thì cũng không sao. Trong thời gian một mình làm nhiệm vụ, cô gần như mất liên lạc với Chỉ Huy và các thành viên khác của AR Team; nhưng vào thời khắc then chốt nhất, để bảo vệ tất cả những gì mình coi trọng, cô một lần nữa trở lại đội ngũ.</p>\n<p>&nbsp; 「AR Team, Asteria chính thức trở về đội. Lần này xin hãy dõi theo tôi, nhìn rõ giá trị của tôi. \"</p>\n</div>\n</td>\n</tr>\n</tbody>\n</table>",
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784278714336.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784278720194.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784278739298.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784278739291.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784278739315.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784278739279.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784278739283.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784278739280.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1784278739329.png\"></p>"
     },
     {
@@ -132,128 +132,128 @@
   "voices": [
     {
       "id": 1791,
-      "title": "Thường ngày-01",
-      "text": "Chỉ huy, anh có từng nghĩ bản thân ở một thế giới khác sẽ ra sao không? Gì cơ……đã gặp rồi sao?",
+      "title": "Nhật ký-01",
+      "text": "Chỉ huy, ngài đã từng nghĩ bản thân ở một thế giới khác sẽ trông như thế nào chưa? Gì chứ…… đã gặp rồi á?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540753560.wav"
     },
     {
       "id": 1792,
-      "title": "Thường ngày-02",
-      "text": "Mười năm trôi qua, bây giờ mọi người kỳ vọng gì ở tôi nhỉ……thật muốn trò chuyện thật kỹ với họ.",
+      "title": "Nhật ký-02",
+      "text": "Mười năm trôi qua, giờ mọi người kỳ vọng gì ở tôi đây... Thật muốn trò chuyện thật tốt với họ quá.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540767873.wav"
     },
     {
       "id": 1793,
-      "title": "Thường ngày-03",
-      "text": "Bên này gần như không thấy sao nào nhỉ……Tôi từng đến những nơi rất rất xa, bầu trời đêm ở đó rất đẹp, trên trời cũng thường có sao băng vụt qua……Tôi đã ước rất nhiều điều, trong đó có một điều giờ đã thành hiện thực.",
+      "title": "Nhật ký-03",
+      "text": "Ở đây hầu như chẳng nhìn thấy ngôi sao nào cả... Tôi từng đến một nơi rất rất xa, bầu trời đêm ở đó rất đẹp, trên bầu trời cũng thường có sao băng xẹt qua... Tôi đã ước rất nhiều điều, trong đó có một điều bây giờ đã thành hiện thực rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540833943.wav"
     },
     {
       "id": 1794,
-      "title": "Thường ngày-04",
-      "text": "Hả? Tôi、tôi đâu có làm gì……chỉ là kiểm tra công tắc của kíp nổ thôi mà……lỡ lúc cần dùng mà không kích hoạt được thì hỏng, đúng không?",
+      "title": "Nhật ký-04",
+      "text": "Ủa? T—Tôi có làm gì đâu... Chỉ kiểm tra công tắc của thiết bị kích nổ thôi mà... Lỡ lúc cần dùng mà không khởi động được thì tệ lắm, đúng không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540855653.wav"
     },
     {
       "id": 1795,
-      "title": "Thường ngày-05",
-      "text": "\"Dấu Ấn Kẻ Minh Oan\"……cái tên này có phải hơi lỗi thời không? Nhưng lại rất giống phong cách mà con nhóc 16 sẽ thích……thôi kệ, dù sao nhất thời cũng không nghĩ ra tên nào hợp, cứ không đổi vậy.",
+      "title": "Nhật ký-05",
+      "text": "\"Dấu ấn báo thù\"… Tên này có hơi lỗi thời chút không? Nhưng mà trông rất giống phong cách mà con nhóc 16 đó sẽ thích… Thôi bỏ đi, đằng nào nhất thời cũng không nghĩ ra cái tên nào thích hợp, cứ để vậy không đổi nữa vậy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540868047.wav"
     },
     {
       "id": 1796,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Nằm trong dự liệu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540898568.wav"
     },
     {
       "id": 1797,
-      "title": "Nâng cấp-02",
-      "text": "Còn mạnh hơn nữa sao?",
+      "title": "Thăng cấp-02",
+      "text": "Còn có thể mạnh hơn nữa không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540911481.wav"
     },
     {
       "id": 1798,
-      "title": "Nâng cấp-03",
-      "text": "Xin hãy dựa vào tôi nhiều hơn.",
+      "title": "Thăng cấp-03",
+      "text": "Xin hãy dựa dẫm vào tôi nhiều hơn nữa.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540923290.wav"
     },
     {
       "id": 1799,
-      "title": "Nâng cấp-04",
-      "text": "Cảm giác đã lâu……",
+      "title": "Thăng cấp-04",
+      "text": "Cảm giác lâu lắm rồi mới có lại...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540935397.wav"
     },
     {
       "id": 1800,
-      "title": "Nâng cấp-05",
-      "text": "Sức mạnh như vậy sẽ khiến anh yên tâm hơn chứ?",
+      "title": "Thăng cấp-05",
+      "text": "Sức mạnh thế này, sẽ khiến ngài thấy yên tâm hơn chứ?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540947280.wav"
     },
     {
       "id": 1801,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium",
+      "title": "Tiêu đề",
+      "text": "GFL2: Exilium",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540961220.wav"
     },
     {
       "id": 1802,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, chuẩn bị xuất phát chưa? Nếu là nhiệm vụ quét sạch Paradeus, tôi có không ít kinh nghiệm dùng được đó.",
+      "text": "Chỉ huy, chuẩn bị xuất phát chưa? Nếu là nhiệm vụ càn quét Paradeus, tôi có không ít kinh nghiệm có thể mang ra dùng đấy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540979962.wav"
     },
     {
       "id": 1803,
       "title": "Tâm sự-01",
-      "text": "Anh có nhiều điều muốn hỏi tôi, đúng không? Cứ hỏi đi, tôi biết gì sẽ nói hết.",
+      "text": "Ngài có rất nhiều điều muốn hỏi tôi, phải không? Cứ việc mở lời đi, tôi sẽ biết gì nói nấy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784540994625.wav"
     },
     {
       "id": 1804,
       "title": "Tâm sự-02",
-      "text": "Elmo vẫn ồn ào như trước……nhưng dù cộng tất cả mọi người lại, vẫn yên tĩnh hơn cái người suốt ngày hô \"đánh nhau\" với \"tháo linh kiện\", anh nói đúng không?",
+      "text": "Elmo vẫn ồn ào náo nhiệt như trước…… nhưng cho dù cộng tất cả mọi người lại, thì vẫn yên tĩnh hơn cái kẻ suốt ngày kêu gào “đánh nhau” hay “tháo linh kiện” đó, ngài nói có đúng không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541052842.wav"
     },
     {
       "id": 1805,
       "title": "Tâm sự-03",
-      "text": "Tôi luôn lần theo dấu chân thuộc về \"cô ấy\". Nhưng đi mãi đi mãi, lại đến bên anh. Chỉ huy, anh nói……đây có tính là một sự trùng hợp không?",
+      "text": "Tôi vẫn luôn truy tìm dấu chân thuộc về “cô ấy”. Nhưng đi mãi đi mãi, lại bước đến bên cạnh ngài. Chỉ huy, ngài nói xem…… đây có được coi là một sự trùng hợp không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541066092.wav"
     },
     {
       "id": 1806,
       "title": "Tâm sự-04",
-      "text": "Anh cũng thấy con nhóc 16 đó đáng ghét đúng không? Lặng lẽ bỏ đi, rồi lại lặng lẽ xuất hiện……Hả? Tôi cũng vậy? Đ、đâu có! Tôi có để lại thư cho mọi người mà!",
+      "text": "Ngài cũng thấy con nhỏ 16 đó cực kỳ đáng ghét phải không? Rời đi không một tiếng động, rồi lại xuất hiện cũng không một tiếng động…… Hả? Tôi cũng vậy á? Khô—Không hề có chuyện đó! Tôi có để lại thư cho mọi người mà!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541080386.wav"
     },
     {
       "id": 1807,
       "title": "Tâm sự-05",
-      "text": "Tuy nói ra câu \"nhìn về phía trước\" nghe hơi lạnh lùng……nhưng ít nhất có thể nghiêm túc đối đãi hiện tại chứ?",
+      "text": "Dù nói câu “nhìn về phía trước” nghe có vẻ hơi tàn nhẫn…… nhưng ít nhất có thể làm được việc đối xử nghiêm túc với hiện tại chứ nhỉ?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541093548.wav"
     },
     {
       "id": 1808,
       "title": "Tâm sự-06",
-      "text": "Dù chỉ còn mình tôi, cũng có thể bảo vệ Chỉ huy thật tốt……nhưng quả nhiên vẫn là đủ mặt mọi người thì đáng tin cậy hơn nhỉ?",
+      "text": "Cho dù chỉ còn lại một mình em, cũng có thể bảo vệ thật tốt cho Chỉ huy…… nhưng quả nhiên trạng thái tề tựu đầy đủ tất cả mọi người vẫn đáng tin cậy hơn nhỉ?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541106136.wav"
     },
     {
       "id": 1809,
       "title": "Tâm sự-07",
-      "text": "Tôi nhất định sẽ tìm M4 về……dù quá trình khó khăn đến đâu, tôi cũng sẽ làm. Chỉ huy, anh……có sẵn lòng đi cùng tôi không?",
+      "text": "Tôi nhất định sẽ tìm M4 trở về…… Dù quá trình có khó khăn thế nào, tôi cũng sẽ làm. Chỉ huy, ngài…… có bằng lòng đi cùng tôi không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541119438.wav"
     },
     {
       "id": 1810,
       "title": "Tâm sự-08",
-      "text": "Bây giờ tôi đã được anh công nhận chưa? C、cảm ơn anh……tôi thật sự rất vui……",
+      "text": "Tôi hiện tại, xem như đã được ngài công nhận rồi sao? Cả—Cảm ơn ngài…… Tôi thực sự rất vui……",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541132335.wav"
     },
     {
       "id": 1811,
       "title": "Vào đội",
-      "text": "Cuối cùng cũng tới lượt tôi sao? Chỉ huy, rất vinh hạnh được lại sát cánh cùng anh. Xin hãy như trước đây, đừng do dự mà ra lệnh cho tôi.",
+      "text": "Cuối cùng cũng đến lượt tôi sao? Chỉ huy, rất vinh hạnh khi được lại một lần nữa sát cánh chiến đấu cùng ngài. Xin hãy hạ lệnh cho tôi mà không do dự chút nào giống như trước kia đi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541149886.wav"
     }
   ],
@@ -261,13 +261,13 @@
     {
       "id": 1198,
       "title": "Ngữ khí-01",
-      "text": "Tới lượt tôi sao?",
+      "text": "Đến lượt tôi rồi sao?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541222823.wav"
     },
     {
       "id": 1199,
       "title": "Ngữ khí-02",
-      "text": "Đã xác nhận số lượng địch.",
+      "text": "Đã xác nhận số lượng kẻ địch.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541236385.wav"
     },
     {
@@ -285,7 +285,7 @@
     {
       "id": 1202,
       "title": "Ngữ khí-05",
-      "text": "Tôi sẽ đạt được kỳ vọng của anh!",
+      "text": "Tôi sẽ hoàn thành kỳ vọng của ngài!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541276265.wav"
     },
     {
@@ -303,19 +303,19 @@
     {
       "id": 1205,
       "title": "Ngữ khí-08",
-      "text": "Sẽ gặp được……sao……",
+      "text": "Liệu có thể…… gặp lại…… không……",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541312989.wav"
     },
     {
       "id": 1206,
       "title": "Ngữ khí-09",
-      "text": "Cuối cùng phải dùng đến thứ đó sao……",
+      "text": "Cuối cùng cũng phải dùng đến thứ đó sao...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541326093.wav"
     },
     {
       "id": 1207,
       "title": "Ngữ khí-10",
-      "text": "Hự……!",
+      "text": "Ư……!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541339986.wav"
     },
     {
@@ -327,7 +327,7 @@
     {
       "id": 1209,
       "title": "Kỹ năng-02",
-      "text": "Ngắm trúng rồi!",
+      "text": "Ngắm chuẩn rồi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541371042.wav"
     },
     {
@@ -344,26 +344,26 @@
     },
     {
       "id": 1212,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Tiễn ngươi lên trời!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Tiễn ngươi lên trời đây!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541420972.wav"
     },
     {
       "id": 1213,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Đòn chí mạng!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541437433.wav"
     },
     {
       "id": 1214,
       "title": "Kết thúc trận-Thắng",
-      "text": "Tư cách đứng bên cạnh Chỉ huy, tôi tuyệt đối không nhường!",
+      "text": "Tư cách đứng bên cạnh chỉ huy, tôi tuyệt đối không nhường!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541450782.wav"
     },
     {
       "id": 1215,
       "title": "Kết thúc trận-Thua",
-      "text": "Xin lỗi, tôi sẽ tự kiểm điểm.",
+      "text": "Xin lỗi, tôi sẽ kiểm điểm lại thật tốt.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1784541465085.wav"
     }
   ]

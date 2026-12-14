@@ -1,0 +1,374 @@
+{
+  "id": 1085,
+  "name": "Igla",
+  "en_name": "",
+  "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1791612530133.png",
+  "icon": 0,
+  "sort": 0,
+  "attr_id": 1,
+  "role_id": 3,
+  "team_id": 16,
+  "rarity_level": 5,
+  "rarity": "T-Doll SSR",
+  "role": "Support",
+  "attr": "Physical",
+  "team": "Elmo - 3rd Gen Doll Squad",
+  "weapon": "Vãn Ca",
+  "model": "STR-03A482",
+  "ammo_model": "Blade",
+  "desc": "T-Doll khí chất cao quý, giọng điệu tao nhã, khả năng học tập và thích ứng cực mạnh. Quyền hạn từng thuộc về tập đoàn Orlog, tâm trí trải qua nhiều lần tẩy xóa, sau bao thăng trầm đã chọn gia nhập Elmo. Giờ đây, cô xem anh là người giúp mình tái sinh, khao khát dùng sự hầu hạ để bày tỏ lòng ngưỡng mộ và trung thành, phụng sự anh đến cuối đời.",
+  "portrait": {
+    "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1791612534830.png",
+    "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1791612541428.png"
+  },
+  "modeling": {
+    "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1791856299882.png",
+    "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1791856308641.png"
+  },
+  "skins": [
+    {
+      "id": 92,
+      "name": "Hoa Hồng Rực Lửa",
+      "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1791612592754.png",
+      "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1791612598256.png"
+    }
+  ],
+  "gifs": [
+    "https://community-cdn.exiliumgf.com/prod/wiki/1791612814457.gif",
+    "https://community-cdn.exiliumgf.com/prod/wiki/1791612822664.gif",
+    "https://community-cdn.exiliumgf.com/prod/wiki/1791612827241.gif"
+  ],
+  "cv": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p>CV tiếng Trung</p>\n</td>\n<td style=\"text-align: center\">\n<p>Jiang He</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p>CV tiếng Nhật</p>\n</td>\n<td style=\"text-align: center\">\n<p>Kawasumi Ayako</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\" colspan=\"2\">Xem PV nhân vật</td>\n</tr>\n</tbody>\n</table>",
+  "prop": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763859677671.png\" width=\"20\" height=\"20\"></sub><strong>Tấn công:</strong>757</td>\n<td style=\"text-align: center\"><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763860031149.png\" width=\"20\" height=\"20\"></sub>Chỉ số ổn định:</strong>10</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763859730621.png\" width=\"20\" height=\"20\"></sub><strong>Phòng Thủ:</strong>544</td>\n<td style=\"text-align: center\"><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763859827989.png\" width=\"20\" height=\"20\"></sub>Điểm hành động:</strong>9</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763860138667.png\" width=\"21\" height=\"21\"></sub>HP:</strong>1997<sub><br></sub></td>\n<td style=\"text-align: center\"><strong>Weakness:</strong>Medium Ammo  <span style=\"color: #00ffff\">Hydro</span></td>\n</tr>\n</tbody>\n</table>",
+  "skills": [
+    {
+      "name": "Đánh Thường·Thường nhật quản gia",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1791618334436.png\"></p>\n</td>\n<td>\n<p>Thường Ngày Của Quản Gia Lv.1</p>\n<p>Đánh thường / Chuẩn xác</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1791788869308.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Chủ động·Điệu nhảy tròn",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1791618392427.png\"></p>\n</td>\n<td>\n<p>Điệu Waltz Lv.1</p>\n<p>Chủ động / diện rộng / Cận chiến / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1791788792698.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Gây sát thương Physical bằng 120% Tấn Công cận chiến diện rộng lên toàn bộ kẻ địch trong bán kính 5 ô xung quanh. Bản thân và T-Doll dùng đao trong phạm vi hiệu lực nhận Giảm sát thương II, duy trì 2 hiệp. Nếu bản thân có Chế Độ Nhịp Điệu, sau kỹ năng hoàn trả toàn bộ Infection Index.</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 4 Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Chủ động·Hợp tấu hợp âm",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791618463544.png\"></p>\n</td>\n<td>\n<p>Hiệp Tấu Hòa Âm Lv.1</p>\n<p>Chủ động / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1791788897590.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Nhận 1 tầng Cộng Hưởng Tế Bào, duy trì 2 hiệp. Sau kỹ năng có thể dùng kỹ năng chủ động Hợp Âm Ba Trưởng, Hợp Âm Ba Thứ và Hợp Âm Ba Giảm.</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Quyết thắng·Vũ Khúc Màn Cuối",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791789126632.png\"></p>\n</td>\n<td>\n<p>Điệu Waltz Màn Cuối Lv.1</p>\n<p>Quyết Thắng / Diện Rộng / Cận Chiến / Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1791789137793.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Chọn 1 ô địa hình trong bán kính 5 ô xung quanh để phóng, gây sát thương Physical bằng 150% Tấn Công cận chiến diện rộng lên toàn bộ kẻ địch trong bán kính 5 ô xung quanh. Nếu có Chế Độ Nhịp Điệu, hệ số sát thương nhân đôi, khi tấn công bỏ qua 100% Phòng Thủ của mục tiêu, và áp dụng Vết Cắt, duy trì 2 hiệp. Sau kỹ năng có thể dùng kỹ năng chủ động Điệu Waltz, và có thể di chuyển 9 ô</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Bị động·Nhịp điệu Bohem",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791618550582.png\"></p>\n</td>\n<td>\n<p>Nhịp Điệu Böhm Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1791789232507.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu lượt nhận 2 điểm Infection Index. Khi dùng kỹ năng chủ động Hợp Âm Trưởng, Hợp Âm Thứ hoặc Hợp Âm Giảm để nhận 2 loại hợp âm khác nhau thì nhận Chế Độ Nhịp Điệu, kéo dài 1 hiệp lớn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Trảm Vực·Sonata Nhập Liệm",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791858596341.png\"></p>\n</td>\n<td>\n<p>Sonata Nhập Liệm Lv.1</p>\n<p>Chủ động / Domain Slash / Diện rộng / Cận chiến</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1791859972707.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng, gây sát thương Physical cận chiến diện rộng với hệ số Trảm Vực nhất định lên toàn bộ kẻ địch trong phạm vi 3x9 ô ở hai bên và phía trước bản thân; nếu mục tiêu có Dư Âm, dựa theo số tầng Dư Âm gây thêm sát thương Physical cận chiến với hệ số Trảm Vực nhất định, và loại bỏ toàn bộ Dư Âm. Bị động: Khi bắt đầu chiến đấu, toàn bộ T-Doll đồng minh dùng đao nhận Âm Nhận, hệ số sát thương của Vết Cắt tăng lên 45%. Khi bắt đầu hiệp nhận 2 điểm Chỉ Số Thông Thấu. Sau kỹ năng, toàn bộ T-Doll đồng minh dùng đao nhận 2 điểm Chỉ Số Thông Thấu. Khi kết thúc hành động, nếu có 6 điểm Chỉ Số Thông Thấu, có thể dùng kỹ năng Trảm Vực Sonata Nhập Liệm, và có thể di chuyển 9 ô, mỗi hiệp kích hoạt tối đa 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Thấu suốt: 6</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">\n<p>Hiệp Tấu Hòa ÂmLv.2</p>\n</td>\n<td style=\"text-align: center\">Số tầng Cộng Hưởng Tế Bào nhận được tăng lên 2 tầng. Hiệu quả Cộng Hưởng Tế Bào tăng, Tấn công tăng thành 5%, hệ số sát thương kỹ năng Quyết thắng tăng thành 10%, cộng dồn tối đa 8 tầng. Khi thi triển kỹ năng chủ động Hợp Âm Ba Trưởng, Hợp Âm Ba Thứ và Hợp Âm Ba Giảm, toàn bộ T-Doll đồng minh dùng đao (không bao gồm bản thân) lần lượt nhận Hợp Âm Ba Trưởng · Đồng Minh, Hợp Âm Ba Thứ · Đồng Minh và Hợp Âm Ba Giảm · Đồng Minh.</td>\n<td style=\"text-align: center\">Nhận 2 tầng Cộng Hưởng Tế Bào, kéo dài 2 lượt. Sau kỹ năng có thể dùng kỹ năng chủ động Hợp Âm Trưởng, Hợp Âm Thứ và Hợp Âm Giảm.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td>Nhịp Điệu BöhmLv.2</td>\n<td>Hiệu quả Chế Độ Nhịp Điệu tăng, sát thương gây ra tăng thành 60%, Phòng Thủ của mục tiêu bị bỏ qua tăng thành 50%; hiệu quả Kích Tấu tăng, hệ số sát thương tăng 30%, phạm vi hiệu lực mở rộng thành 2 ô; hiệu quả Bi Ca tăng, sát thương gây ra giảm thành 30%, hiệu quả giảm Điểm hành động đổi thành không thể di chuyển, không thể chủ động dịch chuyển; Hồi Âm tăng, sát thương cận chiến phải nhận tăng thành 30%.</td>\n<td>Khi bắt đầu lượt nhận 2 điểm Infection Index. Khi dùng kỹ năng chủ động Hợp Âm Trưởng, Hợp Âm Thứ hoặc Hợp Âm Giảm để nhận 2 loại hợp âm khác nhau thì nhận Chế Độ Nhịp Điệu, kéo dài 1 hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Điệu Waltz Màn CuốiLv.2</td>\n<td>Hệ số sát thương tăng 30%, khi có Chế Độ Nhịp Điệu, Phòng Thủ của mục tiêu bị bỏ qua tăng thành 200%, và áp dụng Choáng, duy trì 2 hiệp.</td>\n<td>Chọn 1 ô địa hình trong bán kính 5 ô xung quanh để phóng, gây sát thương Physical bằng 180% Tấn Công cận chiến diện rộng lên toàn bộ kẻ địch trong bán kính 5 ô xung quanh. Nếu có Chế Độ Nhịp Điệu, hệ số sát thương nhân đôi, khi tấn công bỏ qua 200% Phòng Thủ của mục tiêu, và áp dụng Vết Cắt và Choáng, duy trì 2 hiệp. Sau kỹ năng có thể dùng kỹ năng chủ động Điệu Waltz, và có thể di chuyển 9 ô.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Điệu WaltzLv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng 30%, Giảm sát thương II thay thế thành Giảm sát thương III, duy trì 2 hiệp.</td>\n<td style=\"text-align: center\">Gây sát thương Physical bằng 150% Tấn Công cận chiến diện rộng lên toàn bộ kẻ địch trong bán kính 5 ô xung quanh. Bản thân và T-Doll dùng đao trong phạm vi hiệu lực nhận Giảm sát thương III, duy trì 2 hiệp. Nếu bản thân có Chế Độ Nhịp Điệu, sau kỹ năng hoàn trả toàn bộ Infection Index.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Hiệp Tấu Hòa ÂmLv.3</td>\n<td>\n<p>Hiệu quả Hợp Âm Ba Trưởng tăng, tỉ lệ chí mạng, sát thương chí mạng tăng thành 25%, giới hạn chuyển tỉ lệ chí mạng thành sát thương chí mạng tăng thành 25%; hiệu quả Hợp Âm Ba Thứ tăng, HP hồi phục tăng lên 100% HP tối đa, xua tan toàn bộ Debuff và hồi toàn bộ Chỉ số ổn định; hiệu quả Hợp Âm Ba Giảm tăng, Phòng Thủ của mục tiêu bị bỏ qua tăng thành 30%; hiệu quả Hợp Âm Ba Trưởng · Đồng Minh tăng, tỉ lệ chí mạng, sát thương chí mạng tăng thành 10%, giới hạn chuyển tỉ lệ chí mạng thành sát thương chí mạng tăng thành 10%; hiệu quả Hợp Âm Ba Thứ · Đồng Minh tăng, HP tối đa hồi phục tăng thành 50%, số Debuff được xua tan tăng thành 2, hồi 6 điểm Chỉ số ổn định;</p>\n<p>Hiệu quả Hợp Âm Ba Giảm · Đồng Minh tăng, Phòng Thủ của mục tiêu bị bỏ qua tăng thành 12.5%;</p>\n</td>\n<td>Nhận 2 tầng Cộng Hưởng Tế Bào, kéo dài 2 lượt. Sau kỹ năng có thể dùng kỹ năng chủ động Hợp Âm Trưởng, Hợp Âm Thứ và Hợp Âm Giảm.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Nhịp Điệu BöhmLv.3</td>\n<td>Khi dùng kỹ năng chủ động Hợp Âm Ba Trưởng, Hợp Âm Ba Thứ hoặc Hợp Âm Ba Giảm nhận được 2 loại hợp âm khác nhau, nhận Giao Hưởng, duy trì 1 hiệp lớn. Khi kỹ năng Trảm Vực kích hoạt, hệ số sát thương của Vết Cắt tăng thành 55%.</td>\n<td>Khi bắt đầu hiệp nhận 2 điểm Infection Index. Khi dùng kỹ năng chủ động Hợp Âm Ba Trưởng, Hợp Âm Ba Thứ hoặc Hợp Âm Ba Giảm nhận được 2 loại hợp âm khác nhau, nhận Chế Độ Nhịp Điệu và Giao Hưởng, duy trì 1 hiệp lớn.</td>\n</tr>\n</tbody>\n</table>",
+  "talents": [
+    {
+      "name": "Affinity Key",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791618028327.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Phím cộng hưởng - Nước Mắt Jacqueline</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><span style=\"color: #808080\"><span style=\"color: #999999\"><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1789977803397.png\" width=\"20\" height=\"20\"></sub> Sát thương chí mạng 3%<sub><img src=\"https://community-cdn.exiliumgf.com/prod/1789977785770.png\" width=\"20\" height=\"20\"></sub> Tấn công +3%<sub><img src=\"https://community-cdn.exiliumgf.com/prod/1791789539790.png\" width=\"20\" height=\"20\"></sub> HP +3%</span></span></strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>▶ Đạt cấp Affinity 5</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 1",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791617934538.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Chào buổi sáng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu chiến đấu, nhận <span style=\"color:#f26c1c\">1 điểm</span> Infection Index, bản thân và T-Dollđồng minhnhận sử dụng dao ở gần bản thân nhất <span style=\"color:#f26c1c\">2 điểm</span> Confectance Index.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 2",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791617959007.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Quản gia hầu cận</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Toàn bộ T-Doll đồng minh dùng đao gây sát thương tăng 7%, khi Cộng Hưởng Tế Bào cộng dồn đầy tầng, sát thương gây ra tăng lên 14%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 3",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791617971511.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Thời gian thanh lịch</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi kỹ năng chủ động gây sát thương, nếu có Chế Độ Nhịp Điệu, áp dụng Giảm phòng thủ II lên mục tiêu, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 4",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791617988077.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Nghệ sĩ tiệc trà</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Chế Độ Nhịp Điệu, nhận Tăng Thương Phản Ngự, duy trì 3 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 5",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791618001203.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Chăm sóc cận kề</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi T-Doll đồng minh kích hoạt Rung Động Âm Nhận của Igla, T-Doll đó hồi HP bằng 25% HP tối đa, và nhận Chăm Sóc Sát Bên.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 6",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791618015115.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Tế bào kiên cường</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>bản thân có xác suất <span style=\"color:#f26c1c\">30%</span> miễn dịch <span style=\"color:#f26c1c\">1 lần</span> sát thương.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791617918385.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Common Key·Hân hạnh được phục vụ quý khách</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Chí mạng 5%</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Nếu tiêu hao Infection Index, sát thương do hiệp này gây ra tăng <span style=\"color:#f26c1c\">10%</span>.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Hình Thái Hiển Thị</td>\n<td style=\"text-align: center\">Cấp mở khóa</td>\n<td style=\"text-align: center\">Nhân tố hiển thị</td>\n<td style=\"text-align: center\">Hiệu ứng</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Sống</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">Supportx5，Sentinelx2</td>\n<td style=\"text-align: center\">Khi gây Sát Thương cận chiến, Sát Thương gây ra tăng <span style=\"color:#f26c1c\">8%</span></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Non</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">Supportx8，Sentinelx3</td>\n<td style=\"text-align: center\">Sát Thương Dị Vị và Sát Thương Physical phải chịu giảm <span style=\"color:#f26c1c\">5%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Hoa</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">Bulwarkx1，Supportx9，Sentinelx4</td>\n<td style=\"text-align: center\">Sát Thương Physical gây ra tăng <span style=\"color:#f26c1c\">5%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Nụ Hoa</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">Bulwarkx2，Supportx11，Sentinelx6</td>\n<td style=\"text-align: center\">Sát Thương tất cả đơn vị đồng minh gây ra tăng <span style=\"color:#f26c1c\">4%</span>, tối đa cộng dồn <span style=\"color:#f26c1c\">3 lớp</span>, khi cộng dồn, hiệu ứng lần lượt giảm <span style=\"color:#f26c1c\">1%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Đài Hoa</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">Bulwarkx2，Supportx15，Sentinelx7</td>\n<td style=\"text-align: center\">Tấn Công và HP tối đa tăng <span style=\"color:#f26c1c\">4%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Đóa Hoa</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">Bulwarkx3，Supportx18，Sentinelx8</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, tăng Tấn Công của <span style=\"color:#f26c1c\">2</span> đơn vị đồng minh có Tấn Công ban đầu cao nhất thêm <span style=\"color:#f26c1c\">3%</span>, không thể cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
+  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791614334245.png\"></td>\n<td>\n<h1><strong>Thiên Nga Chi Tử                         <a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10853\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Blade/Cận Chiến</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Vũ khí cận chiến hiệu suất cao được cấp cho Igla, cô đọng đường cong bi ai thành quỹ đạo của lưỡi kiếm, mỗi một cú vung đều là sự tiếc thương tĩnh lặng.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận </span> <span style=\"color: #ff6600\">▶&nbsp; </span><span style=\"color: #ff6600\">Nâng Cấp Quân Bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=146887&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1791872765929.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=147178&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1791944909631.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=146928&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1791872531982.png\"></a></td>\n</tr>\n</tbody>\n</table>",
+  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>T-Doll thế hệ ba thanh lịch, hiên ngang, vừa là tiểu thư quản gia lễ độ, vừa là lưỡi dao bách chiến bách thắng trên chiến trường, đúng là sát thủ chiến trường. Mức độ quan tâm của cô dành cho anh không hề thua kém Orphelune. Giờ đây do cơ duyên xảo hợp gia nhập Elmo, cô thề trở thành mũi kiếm của anh, quét sạch mọi chướng ngại cho anh.</p>\n<p>「Lấy toàn bộ của em thề với ngài, thưa ngài, em sẽ như đối với đại tiểu thư, bảo vệ ngài đến tận cùng thời gian.」</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "gifts": [
+    {
+      "name": "+75% Affinity",
+      "html": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567748825.png\"></p>\n<p>Devotion Ring</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567780168.png\"></p>\n<p>Eternal Pendant</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567799901.png\"></p>\n<p>Melancholy Earrings</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567827510.png\"></p>\n<p>Themed Bracelet</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567851385.png\" style=\"max-width: 100px\"></p>\n<p>Heavy Metal Necklace</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567883552.png\" style=\"max-width: 100px\"></p>\n<p>Metal-Framed Glasses</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567903334.png\" style=\"max-width: 100px\"></p>\n<p>Straw Woven Bracelet</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567922851.png\" style=\"max-width: 100px\"></p>\n<p>Colorful Hair Accessories</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "+50% Affinity",
+      "html": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567519530.png\"></p>\n<p>Hot Spring Vacation Voucher</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567551202.png\"></p>\n<p>Exhibition Hall Ticket</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567593548.png\"></p>\n<p>Museum Souvenir</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567620495.png\"></p>\n<p>Theater Discount Coupon</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567645754.png\" style=\"max-width: 100px\"></p>\n<p>Concert Ticket</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567671166.png\" style=\"max-width: 100px\"></p>\n<p>Camping Gear</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567697219.png\" style=\"max-width: 100px\"></p>\n<p>Ceramic Doll</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567716154.png\" style=\"max-width: 100px\"></p>\n<p>Cookie Cutter</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "+25% Affinity",
+      "html": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568057253.png\"></p>\n<p>Organic Cat Food</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568081126.png\"></p>\n<p>Refined Tea Set</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568104028.png\"></p>\n<p>Elegant Small Mirror</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568125763.png\"></p>\n<p>Worry-Free Cleaning Kit</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778568143710.png\" style=\"max-width: 100px\"></p>\n<p>Ultra-Long Life Battery</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778568165655.png\" style=\"max-width: 100px\"></p>\n<p>Exquisite Pen</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778568198913.png\" style=\"max-width: 100px\"></p>\n<p>Synthetic Seasoning</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778568215268.png\" style=\"max-width: 100px\"></p>\n<p>Body Maintenance Liquid</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "gallery": [
+    {
+      "name": "Hình vẽ",
+      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1791613333458.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791613333525.png\"></p>"
+    },
+    {
+      "name": "Avatar",
+      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1791613377653.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791613358672.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791613358696.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791613358671.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791613358702.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791613358738.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791613401286.png\"></p>"
+    },
+    {
+      "name": "Biểu cảm",
+      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1792144169862.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1792144169845.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1792144169883.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1792144241212.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1792144169863.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1792144169881.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1792144169871.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1792144169895.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1792144169899.png\"></p>"
+    }
+  ],
+  "voices": [
+    {
+      "id": 1895,
+      "title": "Nhật ký-01",
+      "text": "Tôi là quản gia của đại tiểu thư, đồng thời cũng là kỵ sĩ của ngài, thưa gác hạ, bất kỳ yêu cầu nào ngài cũng có thể giao phó cho tôi làm.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616495034.wav"
+    },
+    {
+      "id": 1896,
+      "title": "Nhật ký-02",
+      "text": "Quản gia và người hầu, hình như thường có người dùng hai nghề nghiệp này để so sánh... nhưng tôi không nghĩ mình sẽ thua vị Agent kia đâu.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616526910.wav"
+    },
+    {
+      "id": 1897,
+      "title": "Nhật ký-03",
+      "text": "Từ khi cơ thể trở nên nhỏ bé, đại tiểu thư cũng trở nên đáng yêu hơn trước nhiều, ngài chắc chắn cũng nghĩ vậy phải không?",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616539427.wav"
+    },
+    {
+      "id": 1898,
+      "title": "Nhật ký-04",
+      "text": "Tôi từng rất chấp nhất với danh hiệu “kẻ mạnh nhất”... Thế nhưng, sau khi thực chiến giao đấu với Voymastina, tôi mới phát hiện ra, sự mạnh mẽ thực sự không chỉ thể hiện ở hiệu năng.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791856562469.wav"
+    },
+    {
+      "id": 1899,
+      "title": "Nhật ký-05",
+      "text": "Các thành viên của Elmo tất nhiên rất ưu tú, nhưng khi đối mặt với một số kẻ địch cường đại, phần lớn mọi người chỉ chuốc lấy phiền phức... Có phải tôi nói quá thẳng thắn rồi không?",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791856574985.wav"
+    },
+    {
+      "id": 1900,
+      "title": "Thăng cấp-01",
+      "text": "Tuân lệnh.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616576151.wav"
+    },
+    {
+      "id": 1901,
+      "title": "Thăng cấp-02",
+      "text": "Như ngài mong muốn.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616587451.wav"
+    },
+    {
+      "id": 1902,
+      "title": "Thăng cấp-03",
+      "text": "Không ngờ ngài lại nhọc lòng thế này.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616599025.wav"
+    },
+    {
+      "id": 1903,
+      "title": "Thăng cấp-04",
+      "text": "Tôi sẽ thực hiện sứ mệnh của mình.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616609979.wav"
+    },
+    {
+      "id": 1904,
+      "title": "Thăng cấp-05",
+      "text": "Xin hãy để tôi dâng hiến tất cả cho ngài.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616621412.wav"
+    },
+    {
+      "id": 1905,
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616634219.wav"
+    },
+    {
+      "id": 1906,
+      "title": "Đăng nhập",
+      "text": "Thưa ngài, hôm nay đại tiểu thư bảo tôi đến hỗ trợ công việc của ngài, xin hãy để tôi đi cùng hành động với ngài nhé.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616646180.wav"
+    },
+    {
+      "id": 1907,
+      "title": "Tâm sự-01",
+      "text": "Ưm…… thưa ngài, mặc dù đáng lẽ tôi nên phục vụ ngài, nhưng nếu gặp rắc rối, tôi…… cũng có thể bàn bạc với ngài chứ? Dạo gần đây tôi có vài nỗi lo lắng về đại tiểu thư……",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616661076.wav"
+    },
+    {
+      "id": 1908,
+      "title": "Tâm sự-02",
+      "text": "Đại tiểu thư nói không được bám lấy cô ấy mọi lúc, còn nói bản thân không phải là đứa trẻ cần được chăm sóc nữa…… thế nên nếu ngài cũng có mặt, tôi có thể đồng thời phục vụ ngài và đại tiểu thư rồi, thưa ngài.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616673823.wav"
+    },
+    {
+      "id": 1909,
+      "title": "Tâm sự-03",
+      "text": "Tôi biết, ngài không muốn làm bẩn đôi tay của mình, nhưng kẻ nào đe dọa đến ngài và đại tiểu thư thì tôi tuyệt đối không dung tha…… chỉ cần một danh sách, tôi sẽ đi tiêu diệt toàn bộ bọn chúng…… là tôi vượt quyền rồi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616688558.wav"
+    },
+    {
+      "id": 1910,
+      "title": "Tâm sự-04",
+      "text": "Thưa ngài, ngài có chú ý đến thực lực mà tôi thể hiện không? Các T-Doll của Elmo đều đang tranh nhau thể hiện trước mặt ngài, nhưng tôi có sự tự tin để khiến ánh mắt ngài chỉ tập trung vào một mình tôi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616702574.wav"
+    },
+    {
+      "id": 1911,
+      "title": "Tâm sự-05",
+      "text": "Nghe nói công việc lần này vô cùng quan trọng? Xin hãy chắc chắn cho tôi đi cùng ngài, nếu mất đi ngài thì không chỉ đại tiểu thư, mà ngay cả tôi cũng không thể chịu nổi……",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616715319.wav"
+    },
+    {
+      "id": 1912,
+      "title": "Tâm sự-06",
+      "text": "Nhìn vào đôi mắt ngài, lại muốn thổ lộ mọi thứ trong lòng…… cho dù biết tôi từng là T-Doll bị vứt bỏ, ngài cũng sẽ dịu dàng đón nhận tôi giống như đại tiểu thư vậy nhỉ.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616732266.wav"
+    },
+    {
+      "id": 1913,
+      "title": "Tâm sự-07",
+      "text": "Xin ngài đừng buông lỏng cảnh giác với tôi, càng là đối tượng bận tâm, thì lại càng dễ khiến tôi mất đi sự bình tĩnh…… Để giành lấy thêm nhiều thời gian ở bên ngài, nói không chừng lần này tôi lại gây ra đại họa đấy.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616744809.wav"
+    },
+    {
+      "id": 1914,
+      "title": "Tâm sự-08",
+      "text": "Thưa gác miên, dù tôi đã tuyên thệ trung thành với ngài với tư cách là một hiệp sĩ, nhưng đôi khi có phải cũng nên cho ngài thấy một mặt khác không? Vậy thì, xin ngài hãy để ý đến nhé…… đây là chân tâm của tôi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616756684.wav"
+    },
+    {
+      "id": 1915,
+      "title": "Vào đội",
+      "text": "Lấy tất cả của tôi để thề với ngài, thưa ngài, tôi sẽ bảo vệ ngài cho đến tận cùng thời gian, giống như cách đối xử với đại tiểu thư vậy.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616800996.wav"
+    }
+  ],
+  "battle_voices": [
+    {
+      "id": 1289,
+      "title": "Ngữ khí-01",
+      "text": "Ngài có muốn tôi trưng bày nó cho ngài xem không?",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616826140.wav"
+    },
+    {
+      "id": 1290,
+      "title": "Ngữ khí-02",
+      "text": "Đừng chiếm dụng thời gian hầu hạ của tôi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616837622.wav"
+    },
+    {
+      "id": 1291,
+      "title": "Ngữ khí-03",
+      "text": "Hãy yên nghỉ nhé.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616850408.wav"
+    },
+    {
+      "id": 1292,
+      "title": "Ngữ khí-04",
+      "text": "Ý chí của ngài, chính là lưỡi kiếm của tôi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616862723.wav"
+    },
+    {
+      "id": 1293,
+      "title": "Ngữ khí-05",
+      "text": "Tôi sẽ chiến đấu vì ngài, thưa bệ hạ.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616875759.wav"
+    },
+    {
+      "id": 1294,
+      "title": "Ngữ khí-06",
+      "text": "Như ngài mong muốn.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616885774.wav"
+    },
+    {
+      "id": 1295,
+      "title": "Ngữ khí-07",
+      "text": "Trách nhiệm của bản thân.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616895963.wav"
+    },
+    {
+      "id": 1296,
+      "title": "Ngữ khí-08",
+      "text": "Đại tiểu thư, thưa bệ hạ, xin hãy tha thứ cho tôi...",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616907883.wav"
+    },
+    {
+      "id": 1297,
+      "title": "Ngữ khí-09",
+      "text": "……Sức mạnh ấn tượng thật.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616926652.wav"
+    },
+    {
+      "id": 1298,
+      "title": "Ngữ khí-10",
+      "text": "Không tệ chút nào.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616937779.wav"
+    },
+    {
+      "id": 1299,
+      "title": "Kỹ năng-01",
+      "text": "Lưỡi kiếm của tôi sẽ không bao giờ gãy.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616957306.wav"
+    },
+    {
+      "id": 1300,
+      "title": "Kỹ năng-02",
+      "text": "Tôi đến để tiễn các vị.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616971853.wav"
+    },
+    {
+      "id": 1301,
+      "title": "Kỹ năng-03",
+      "text": "Tránh ra, đồ dơ bẩn.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616985425.wav"
+    },
+    {
+      "id": 1302,
+      "title": "Kỹ năng-04",
+      "text": "Sự hủy diệt của ngươi chẳng đáng bận tâm.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791616997186.wav"
+    },
+    {
+      "id": 1303,
+      "title": "Kỹ năng chí mạng",
+      "text": "Vì người được phụng sự, tôi sẽ hóa thân thành sự tuyệt vọng của các người.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791617011059.wav"
+    },
+    {
+      "id": 1304,
+      "title": "Diệt",
+      "text": "Người tiếp theo.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791617026119.wav"
+    },
+    {
+      "id": 1305,
+      "title": "Kết thúc trận-Thắng",
+      "text": "Chỉ là chút chuyện nhỏ thôi, không cần khách sáo.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791617038687.wav"
+    },
+    {
+      "id": 1306,
+      "title": "Kết thúc trận-Thua",
+      "text": "Đây là sự xao lãng của tôi, thực sự rất xin lỗi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1791617052385.wav"
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "id": 1088,
+  "name": "Destroyer",
+  "en_name": "",
+  "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1793232174621.png",
+  "icon": 0,
+  "sort": 0,
+  "attr_id": 4,
+  "role_id": 4,
+  "team_id": 17,
+  "rarity_level": 5,
+  "rarity": "T-Doll SSR",
+  "role": "Sentinel",
+  "attr": "Freeze",
+  "team": "Công nghiệp chế tạo Ironblood",
+  "weapon": "",
+  "model": "DESTROYER",
+  "ammo_model": "SG",
+  "desc": "T-Doll Sanguine chanh chua và thẳng thắn, là tâm huyết được Lyco dồn chứa tình cảm đặc biệt và ban cho cái tên \"Maria\". Từ chiến trường khi Sanguine sụp đổ cho đến khu vực màu đỏ bị lưu đày đẵng cay, với tâm tư đơn thuần, cô ấy chỉ trao trọn vẹn lòng tin không chút giữ gìn cho người mà cô ấy đã công nhận là bạn.\n\"Em đương nhiên sẽ vô điều kiện phục tùng mệnh lệnh của Chỉ huy rồi, có gì mà lạ chứ? Chẳng lẽ anh đến việc chỉ huy nhỏ thế này cũng làm không nên hồn sao!\"",
+  "portrait": {
+    "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1793232185493.png",
+    "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1793232190732.png"
+  },
+  "modeling": {
+    "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1793671923620.png",
+    "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1793671930761.png"
+  },
+  "skins": [
+    {
+      "id": 94,
+      "name": "Socola đen nhung",
+      "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1793601319160.png",
+      "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1793601324340.png"
+    }
+  ],
+  "gifs": [
+    "https://community-cdn.exiliumgf.com/prod/wiki/1793340725038.gif",
+    "https://community-cdn.exiliumgf.com/prod/wiki/1793340731596.gif",
+    "https://community-cdn.exiliumgf.com/prod/wiki/1793340737459.gif"
+  ],
+  "cv": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p>CV tiếng Trung</p>\n</td>\n<td style=\"text-align: center\">\n<p>A Vọng</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p>CV tiếng Nhật</p>\n</td>\n<td style=\"text-align: center\">\n<p>Takada Yuuki</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\" colspan=\"2\">Xem PV nhân vật</td>\n</tr>\n</tbody>\n</table>",
+  "prop": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763859677671.png\" width=\"20\" height=\"20\"></sub><strong>Tấn công:</strong>844</td>\n<td style=\"text-align: center\"><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763860031149.png\" width=\"20\" height=\"20\"></sub>Chỉ số ổn định:</strong>9</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763859730621.png\" width=\"20\" height=\"20\"></sub><strong>Phòng Thủ:</strong>535</td>\n<td style=\"text-align: center\"><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763859827989.png\" width=\"20\" height=\"20\"></sub>Điểm hành động:</strong>8</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763860138667.png\" width=\"21\" height=\"21\"></sub>HP:</strong>2004<sub><br></sub></td>\n<td style=\"text-align: center\"><strong>Weakness:</strong>Heavy Ammo  <span style=\"color: #ff6600\">Burn</span></td>\n</tr>\n</tbody>\n</table>",
+  "skills": [
+    {
+      "name": "Đánh Thường·Cắn Xé",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1793347388544.png\"></p>\n</td>\n<td>\n<p>Cắn Xé Lv.1</p>\n<p>Đánh thường / Chuẩn xác</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1793347399632.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây sát thương <span style=\"color:#42cce0\">Freeze</span> bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Chủ động·Mệnh lệnh hủy diệt",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1793347475359.png\"></p>\n</td>\n<td>\n<p>Mệnh Lệnh Hủy Diệt Lv.1</p>\n<p>Chủ động / Diện Rộng / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1793347516760.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao lượng HP bằng 20% HP ban đầu của bản thân, chọn 1 ô địa hình trong phạm vi chữ thập 1 đến 5 ô xung quanh, đáp xuống ô đó, gây sát thương Freeze diện rộng bằng 60% Tấn Công lên 1 kẻ địch gần nhất trong bán kính 1 ô xung quanh. Sau khi trúng mục tiêu có thể dùng kỹ năng chủ động Mệnh Lệnh Hủy Diệt, và có thể di chuyển 6 ô.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Chủ động·Mưa đạn tận thế",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1793347558493.png\"></p>\n</td>\n<td>\n<p>Mưa Đạn Tận Thế Lv.1</p>\n<p>Chủ động / Phạm vi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1793347575930.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao lượng HP bằng 30% HP ban đầu của bản thân, chọn 1 hướng xung quanh, gây sát thương Freeze diện rộng bằng 30% Tấn Công lên toàn bộ kẻ địch trong phạm vi 5×3 ô phía trước, phá hủy vật cản có thể phá hủy trong phạm vi, và nhận 1 tầng Nanh Chó. Nếu tiêu hao từ 3 viên đạn lựu trở lên, sát thương chí mạng tăng 50%, mỗi 1 viên đạn lựu tiêu hao thêm, sát thương tăng 20%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Quyết thắng·Thời gian cuồng hoan",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1793347631443.png\"></p>\n</td>\n<td>\n<p>Thời Gian Cuồng Hoan Lv.1</p>\n<p>Quyết thắng / diện rộng / Hồi máu / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1793347619702.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Chọn 1 ô địa hình trong phạm vi chữ thập 1 đến 6 ô xung quanh, đáp xuống ô đó, gây sát thương Freeze diện rộng bằng 150% Tấn Công lên toàn bộ kẻ địch trong phạm vi rộng 3 ô trên đường đi, phá hủy vật cản có thể phá hủy trong phạm vi, và nhận đạn lựu đến giới hạn. Mỗi lần trúng 1 mục tiêu, bản thân nhận 1 tầng Cuồng Táo và hồi HP bằng 20% HP tối đa của bản thân; nếu mục tiêu là Thủ lĩnh, nhận 3 tầng Cuồng Táo và hồi HP bằng 100% HP tối đa của bản thân. Sau kỹ năng nhận 1 tầng Nanh Chó.</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Số hiệp hồi chiêu: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Bị động·Cuồng nhiệt đạn dược",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1793347699704.png\"></p>\n</td>\n<td>\n<p>Cuồng Nhiệt Đạn Dược Lv.1</p>\n<p>Bị động / Chủ động / Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1793347877818.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao 3 tầng Răng nanh để chủ động dùng kỹ năng này, chọn 1 mục tiêu địch trong phạm vi cả trận, gây sát thương Freeze diện rộng bằng 400% Tấn Công cho mục tiêu đó và mọi mục tiêu địch trong phạm vi bán kính 8 ô xung quanh nó, sát thương này chia đều cho mọi mục tiêu trong phạm vi, phá hủy vật che chắn phá hủy được trong phạm vi, đồng thời áp dụng Lệnh Săn Lùng, kéo dài 2 hiệp. Sau kỹ năng nhận Chỉ lệnh thêm. Trên sân cứ có 1 Doll đồng minh có Sangvis Ferri, sát thương bản thân gây ra tăng 50%, tối đa tăng 250%. Bản thân sẽ không nhận Infection Index. Khi bắt đầu chiến đấu, nhận 3 quả Lựu đạn và giới hạn là 3 quả; bản thân nhận Sangvis Ferri, trên sân cứ có 1 Doll đồng minh có Sangvis Ferri (không tính bản thân), bản thân nhận thêm 1 quả Lựu đạn và giới hạn tăng 1 quả, tối đa tăng lên 6 quả. Khi có Lựu đạn và dùng kỹ năng chủ động Mệnh lệnh hủy diệt, tiêu hao 1 quả Lựu đạn, khi dùng kỹ năng chủ động Mưa đạn tận thế, tiêu hao toàn bộ Lựu đạn; cứ tiêu hao 1 quả Lựu đạn, hệ số sát thương tăng 40%. Khi bắt đầu chiến đấu, coi 1 đơn vị địch gần nhất là đơn vị cơ giới, nếu đơn vị đó là đơn vị cơ giới, áp dụng Vết Vuốt lên nó. Trên sân cứ tồn tại 1 đơn vị cơ giới, sát thương bản thân gây ra tăng 5%, tối đa tăng 50%. Sau khi dùng kỹ năng chủ động gây sát thương, nếu mục tiêu là đơn vị cơ giới không phải thủ lĩnh, gây thêm cho nó Sát Thương cố định bằng 10% máu tối đa. Sát thương phải chịu từ đơn vị cơ giới giảm 30%, nếu phải chịu sát thương chí mạng, nhận Từ Chối Rời Sân, kéo dài 1 hiệp lớn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Mệnh Lệnh Hủy DiệtLv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng 30%. Mỗi lần sau kỹ năng nhận Chỉ Công Không Thủ.</td>\n<td style=\"text-align: center\">Tiêu hao lượng HP bằng 20% HP ban đầu của bản thân, chọn 1 ô địa hình trong phạm vi chữ thập 1 đến 5 ô xung quanh, đáp xuống ô đó, gây sát thương Freeze diện rộng bằng 90% Tấn Công lên 1 kẻ địch gần nhất trong bán kính 1 ô xung quanh. Sau kỹ năng nhận Chỉ Công Không Thủ, sau khi trúng mục tiêu có thể dùng kỹ năng chủ động Mệnh Lệnh Hủy Diệt, và có thể di chuyển 6 ô.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Mệnh Lệnh Hủy DiệtLv.3</td>\n<td style=\"text-align: center\">Nếu trong hiệp này Mệnh Lệnh Hủy Diệt gây sát thương lên cùng một mục tiêu 3 lần, gây thêm sát thương Freeze bằng 200% Tấn Công lên nó, nếu kẻ địch mục tiêu có Mệnh Lệnh Săn Giết, bỏ qua 30% Phòng Thủ của nó.</td>\n<td style=\"text-align: center\">Tiêu hao lượng HP bằng 20% HP ban đầu của bản thân, chọn 1 ô địa hình trong phạm vi chữ thập 1 đến 5 ô xung quanh, đáp xuống ô đó, gây sát thương Freeze diện rộng bằng 90% Tấn Công lên 1 kẻ địch gần nhất trong bán kính 1 ô xung quanh. Sau kỹ năng nhận Chỉ Công Không Thủ, sau khi trúng mục tiêu có thể dùng kỹ năng chủ động Mệnh Lệnh Hủy Diệt, và có thể di chuyển 6 ô. Nếu trong hiệp này Mệnh Lệnh Hủy Diệt gây sát thương lên cùng một mục tiêu 3 lần, gây thêm sát thương Freeze bằng 200% Tấn Công lên nó, nếu kẻ địch mục tiêu có Mệnh Lệnh Săn Giết, bỏ qua 30% Phòng Thủ của nó.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Thời Gian Cuồng HoanLv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng 30%, thời gian hồi chiêu giảm 1 hiệp. Thêm hiệu ứng bị động, khi bắt đầu chiến đấu nhận 3 tầng Cuồng Táo. Hiệu quả Cuồng Táo tăng, khi tiêu hao hiệu ứng này dùng kỹ năng chủ động Mệnh Lệnh Hủy Diệt hoặc kỹ năng chủ động Mưa Đạn Tận Thế, sát thương tăng thành 60%, và nhận 1 viên đạn lựu.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong phạm vi chữ thập 1 đến 6 ô xung quanh, đáp xuống ô đó, gây sát thương Freeze diện rộng bằng 180% Tấn Công lên toàn bộ kẻ địch trong phạm vi rộng 3 ô trên đường đi, phá hủy vật cản có thể phá hủy trong phạm vi, và nhận đạn lựu đến giới hạn. Mỗi lần trúng 1 mục tiêu, bản thân nhận 1 tầng Cuồng Táo và hồi HP bằng 20% HP tối đa của bản thân; nếu mục tiêu là Thủ lĩnh, nhận 3 tầng Cuồng Táo và hồi HP bằng 100% HP tối đa của bản thân. Sau kỹ năng nhận 1 tầng Nanh Chó. Bị động: Khi bắt đầu chiến đấu nhận 3 tầng Cuồng Táo.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Mưa Đạn Tận ThếLv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng 30%, mỗi 1 viên đạn lựu tiêu hao thêm sát thương tăng thành 50%. Nếu tiêu hao 6 viên đạn lựu, sát thương chí mạng tăng 100%, và nhận thêm 1 tầng Nanh Chó.</td>\n<td style=\"text-align: center\">Tiêu hao lượng HP bằng 30% HP ban đầu của bản thân, chọn 1 hướng xung quanh, gây sát thương Freeze diện rộng bằng 60% Tấn Công lên toàn bộ kẻ địch trong phạm vi 5×3 ô phía trước, phá hủy vật cản có thể phá hủy trong phạm vi, và nhận 1 tầng Nanh Chó. Nếu tiêu hao từ 3 viên đạn lựu trở lên, sát thương chí mạng tăng 50%, mỗi 1 viên đạn lựu tiêu hao thêm, sát thương tăng 50%; nếu tiêu hao 6 viên đạn lựu, sát thương chí mạng tăng 100%, và nhận thêm 1 tầng Nanh Chó.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Cuồng Nhiệt Đạn DượcLv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng 100%. Hiệu quả Mệnh Lệnh Săn Giết tăng, khi phải nhận sát thương Freeze từ Destroyer, Phòng thủ giảm 20%. Hiệu quả Từ Chối Rời Sân tăng, thời gian hồi chiêu giảm 1 hiệp, khi thời gian duy trì hiệu ứng kết thúc hồi HP bằng 100% HP tối đa của bản thân.</td>\n<td style=\"text-align: center\">Tiêu hao 3 tầng Răng nanh để chủ động dùng kỹ năng này, chọn 1 mục tiêu địch trong phạm vi cả trận, gây sát thương Freeze diện rộng bằng 500% Tấn Công cho mục tiêu đó và mọi mục tiêu địch trong phạm vi bán kính 8 ô xung quanh nó, sát thương này chia đều cho mọi mục tiêu trong phạm vi, phá hủy vật che chắn phá hủy được trong phạm vi, đồng thời áp dụng Lệnh Săn Lùng, kéo dài 2 hiệp. Sau kỹ năng nhận Chỉ lệnh thêm. Trên sân cứ có 1 Doll đồng minh có Sangvis Ferri, sát thương bản thân gây ra tăng 50%, tối đa tăng 250%. Bản thân sẽ không nhận Infection Index. Khi bắt đầu chiến đấu, nhận 3 quả Lựu đạn và giới hạn là 3 quả; bản thân nhận Sangvis Ferri, trên sân cứ có 1 Doll đồng minh có Sangvis Ferri (không tính bản thân), bản thân nhận thêm 1 quả Lựu đạn và giới hạn tăng 1 quả, tối đa tăng lên 6 quả. Khi có Lựu đạn và dùng kỹ năng chủ động Mệnh lệnh hủy diệt, tiêu hao 1 quả Lựu đạn, khi dùng kỹ năng chủ động Mưa đạn tận thế, tiêu hao toàn bộ Lựu đạn; cứ tiêu hao 1 quả Lựu đạn, hệ số sát thương tăng 40%. Khi bắt đầu chiến đấu, coi 1 đơn vị địch gần nhất là đơn vị cơ giới, nếu đơn vị đó là đơn vị cơ giới, áp dụng Vết Vuốt lên nó. Trên sân cứ tồn tại 1 đơn vị cơ giới, sát thương bản thân gây ra tăng 5%, tối đa tăng 50%. Sau khi dùng kỹ năng chủ động gây sát thương, nếu mục tiêu là đơn vị cơ giới không phải thủ lĩnh, gây thêm cho nó Sát Thương cố định bằng 10% máu tối đa. Sát thương phải chịu từ đơn vị cơ giới giảm 30%, nếu phải chịu sát thương chí mạng, nhận Từ Chối Rời Sân, kéo dài 1 hiệp lớn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Cuồng Nhiệt Đạn DượcLv.3</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, coi 2 đơn vị kẻ địch không phải máy móc gần nhất là đơn vị máy móc; mỗi 1 đơn vị máy móc tồn tại trên sân, sát thương bản thân gây ra tăng thành 15%, tối đa tăng thành 150%. HP bản thân mỗi khi mất 1%, sát thương Freeze gây ra tăng 1%, hiệu quả hồi máu phải nhận tăng 1%, sát thương phải nhận giảm 0.5%.</td>\n<td style=\"text-align: center\">Tiêu hao 3 tầng Răng nanh để chủ động dùng kỹ năng này, chọn 1 mục tiêu địch trong phạm vi cả trận, gây sát thương Freeze diện rộng bằng 500% Tấn Công cho mục tiêu đó và mọi mục tiêu địch trong phạm vi bán kính 8 ô xung quanh nó, sát thương này chia đều cho mọi mục tiêu trong phạm vi, phá hủy vật che chắn phá hủy được trong phạm vi, đồng thời áp dụng Lệnh Săn Lùng, kéo dài 2 hiệp. Sau kỹ năng nhận Chỉ lệnh thêm. Máu của bản thân cứ mất 1%, sát thương Freeze gây ra tăng 1%, hiệu quả hồi máu nhận được tăng 1%, sát thương phải chịu giảm 0,5%. Trên sân cứ có 1 Doll đồng minh có Sangvis Ferri, sát thương bản thân gây ra tăng 50%, tối đa tăng 250%. Bản thân sẽ không nhận Infection Index. Khi bắt đầu chiến đấu, nhận 3 quả Lựu đạn và giới hạn là 3 quả; bản thân nhận Sangvis Ferri, trên sân cứ có 1 Doll đồng minh có Sangvis Ferri (không tính bản thân), bản thân nhận thêm 1 quả Lựu đạn và giới hạn tăng 1 quả, tối đa tăng lên 6 quả. Khi có Lựu đạn và dùng kỹ năng chủ động Mệnh lệnh hủy diệt, tiêu hao 1 quả Lựu đạn, khi dùng kỹ năng chủ động Mưa đạn tận thế, tiêu hao toàn bộ Lựu đạn; cứ tiêu hao 1 quả Lựu đạn, hệ số sát thương tăng 40%. Khi bắt đầu chiến đấu, coi 2 đơn vị địch gần nhất là đơn vị cơ giới, nếu đơn vị đó là đơn vị cơ giới, áp dụng Vết Vuốt lên nó. Trên sân cứ tồn tại 1 đơn vị cơ giới, sát thương bản thân gây ra tăng 15%, tối đa tăng 150%. Sau khi dùng kỹ năng chủ động gây sát thương, nếu mục tiêu là đơn vị cơ giới không phải thủ lĩnh, gây thêm cho nó Sát Thương cố định bằng 10% máu tối đa. Sát thương phải chịu từ đơn vị cơ giới giảm 30%, nếu phải chịu sát thương chí mạng, nhận Từ Chối Rời Sân, kéo dài 1 hiệp lớn.</td>\n</tr>\n</tbody>\n</table>",
+  "talents": [
+    {
+      "name": "Khoá Tương Thích",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793350057361.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Contract Key·Nghệ Sĩ Xúc Phạm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><span style=\"color: #808080\"><span style=\"color: #999999\">Chí mạng 3%/Tấn công +3%/HP +3%</span></span></strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>▶ Đạt cấp Affinity 5</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 1",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793350144987.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Chuyên gia phá hoại</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu chiến đấu, nhận thêm 3 viên đạn lựu và giới hạn tăng 3 viên.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 2",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793350232369.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Màn độc thoại lạc lõng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động, tạo ô địa hình Sương Giá trong phạm vi hiệu lực, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 3",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793350250622.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Tấn công vô phân biệt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi chủ động dùng Cuồng Nhiệt Đạn Dược, nhận Lấy Máu Trả Máu, duy trì 3 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 4",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793350267180.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Maria được ban phước</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Mệnh Lệnh Hủy Diệt hoặc kỹ năng chủ động Mưa Đạn Tận Thế, nhận Khiên Băng Giá, duy trì 3 hiệp, lượng hấp thụ của Khiên Băng Giá là 65% Tấn công ban đầu, tối đa không quá 60% HP tối đa.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 5",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793350284144.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Ma khuyển thiết huyết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu chiến đấu, mỗi 1 T-Doll đồng minh đang có Sangvis trên sân, sát thương chí mạng bản thân gây ra tăng 5%, tối đa 25%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 6",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793350299692.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Bất chấp mọi giá</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi sử dụng kỹ năng Chủ động <span style=\"color:#3487e0\">Lệnh Hủy Diệt</span> hoặc <span style=\"color:#3487e0\">Đạn Mạc Tận Thế</span>, giá trị HP tiêu hao giảm xuống <span style=\"color:#f26c1c\">5%</span>, nhưng mỗi Khi bắt đầu hiệp lớn sẽ tiêu hao giá trị HP bằng <span style=\"color:#f26c1c\">70%</span> lực HP ban đầu của bản thân. Sát thương phải chịu từ đơn vị máy móc giảm <span style=\"color:#f26c1c\">50%</span>.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793350316724.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Common Key · Cuồng loạn cuối cùng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Chí mạng 5%</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Khi chỉ số bản thân HP nhỏ hơn hoặc bằng <span style=\"color:#f26c1c\">80%</span>, sát thương gây ra tăng <span style=\"color:#f26c1c\">10%</span>.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Hình Thái Hiển Thị</td>\n<td style=\"text-align: center\">Cấp mở khóa</td>\n<td style=\"text-align: center\">Nhân tố hiển thị</td>\n<td style=\"text-align: center\">Hiệu ứng</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Sống</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">Vanguardx2，Sentinelx5</td>\n<td style=\"text-align: center\">Sát Thương gây ra từ tấn công chủ động tăng <span style=\"color:#f26c1c\">8%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Non</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">Vanguardx3，Sentinelx8</td>\n<td style=\"text-align: center\">Sát Thương Dị Vị và Sát Thương Physical phải chịu giảm <span style=\"color:#f26c1c\">5%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Hoa</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">Bulwarkx1，Vanguardx4，Sentinelx9</td>\n<td style=\"text-align: center\"><span style=\"color:#42cce0\">Sát Thương Freeze</span> gây ra tăng <span style=\"color:#f26c1c\">5%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Nụ Hoa</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">Bulwarkx2，Vanguardx6，Sentinelx11</td>\n<td style=\"text-align: center\">Sát Thương gây cho đơn vị địch Sụp Đổ Ổn Định tăng <span style=\"color:#f26c1c\">10%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Đài Hoa</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">Bulwarkx2，Vanguardx7，Sentinelx15</td>\n<td style=\"text-align: center\">Tấn Công tăng <span style=\"color:#f26c1c\">8%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Đóa Hoa</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">Bulwarkx3，Vanguardx8，Sentinelx18</td>\n<td style=\"text-align: center\">Khi tấn công đánh trúng <span style=\"color:#f26c1c\">từ 2</span> đơn vị địch trở lên, Sát Thương gây ra tăng <span style=\"color:#f26c1c\">12%</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793508274622.png\"></td>\n<td>\n<h1><strong>Cái Á Chung Kết                          <a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10883\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">SG/SG</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Vũ khí đặc chế nghiên cứu phát triển bằng công nghệ Sangvis Ferri, thân súng và đạn đều đã qua cải tạo đặc biệt, để phù hợp với yêu cầu trang bị phá hoại của Destroyer. Khi mặt đất rung chuyển theo tiếng gầm của đại bác, chính là thời khắc tuyên bố cái chết chấm dứt đối với kẻ thù.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận </span> <span style=\"color: #ff6600\">▶&nbsp; </span><span style=\"color: #ff6600\">Nâng Cấp Quân Bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=151151&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1793689739778.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=151138&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1793689808737.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=151452&amp;hash_flag=1\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1793791799293.png\"></a></td>\n</tr>\n</tbody>\n</table>",
+  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>T-Doll Sangvis độc miệng, hiếu chiến, là tác phẩm tâm huyết từng được Lyco gửi gắm tình cảm đặc biệt, ban cho cái tên “Maria”, Destroyer sở hữu sự thẳng thắn và trung thành hoàn toàn trái ngược với vẻ ngoài phô trương. Từ chiến trường Sangvis sụp đổ, đến Vùng Đỏ bị lưu đày dài lâu, lần lượt mất đi chỗ dựa, cô như chó săn cắn xé bằng bản năng, cố chấp truy tìm nơi nương tựa khiến mình toàn tâm tin tưởng——giờ đây, vượt qua muôn trùng khói lửa, cô cuối cùng đã như nguyện trở về bên cạnh anh.</p>\n<p>「Cứ việc ra lệnh cho em đi, Chỉ Huy! Nòng súng của em đang chờ lý do để chiến đấu!」</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "gifts": [
+    {
+      "name": "+75% Affinity",
+      "html": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567519530.png\"></p>\n<p>Hot Spring Vacation Voucher</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567551202.png\"></p>\n<p>Exhibition Hall Ticket</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567593548.png\"></p>\n<p>Museum Souvenir</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567620495.png\"></p>\n<p>Theater Discount Coupon</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567645754.png\" style=\"max-width: 100px\"></p>\n<p>Concert Ticket</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567671166.png\" style=\"max-width: 100px\"></p>\n<p>Camping Gear</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567697219.png\" style=\"max-width: 100px\"></p>\n<p>Ceramic Doll</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567716154.png\" style=\"max-width: 100px\"></p>\n<p>Cookie Cutter</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "+50% Affinity",
+      "html": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567748825.png\"></p>\n<p>Devotion Ring</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567780168.png\"></p>\n<p>Eternal Pendant</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567799901.png\"></p>\n<p>Melancholy Earrings</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567827510.png\"></p>\n<p>Themed Bracelet</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567851385.png\" style=\"max-width: 100px\"></p>\n<p>Heavy Metal Necklace</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567883552.png\" style=\"max-width: 100px\"></p>\n<p>Metal-Framed Glasses</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567903334.png\" style=\"max-width: 100px\"></p>\n<p>Straw Woven Bracelet</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778567922851.png\" style=\"max-width: 100px\"></p>\n<p>Colorful Hair Accessories</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "+25% Affinity",
+      "html": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568057253.png\"></p>\n<p>Organic Cat Food</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568081126.png\"></p>\n<p>Refined Tea Set</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568104028.png\"></p>\n<p>Elegant Small Mirror</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568125763.png\"></p>\n<p>Worry-Free Cleaning Kit</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778568143710.png\" style=\"max-width: 100px\"></p>\n<p>Ultra-Long Life Battery</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778568165655.png\" style=\"max-width: 100px\"></p>\n<p>Exquisite Pen</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778568198913.png\" style=\"max-width: 100px\"></p>\n<p>Synthetic Seasoning</p>\n</td>\n<td style=\"text-align: center\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778568215268.png\" style=\"max-width: 100px\"></p>\n<p>Body Maintenance Liquid</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "gallery": [
+    {
+      "name": "Hình vẽ",
+      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1793348080964.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793348095345.png\"></p>"
+    },
+    {
+      "name": "Avatar",
+      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1793348127182.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793348127196.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793348127224.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793348127194.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793348127219.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793348127195.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1793348127191.png\"></p>"
+    }
+  ],
+  "voices": [
+    {
+      "id": 1916,
+      "title": "Nhật ký-01",
+      "text": "Này, sao cậu cứ cúi đầu nhìn tôi thế, coi thường ai đấy hả!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350731825.wav"
+    },
+    {
+      "id": 1917,
+      "title": "Nhật ký-02",
+      "text": "Cậu chớp mắt rồi kìa! Yeah, đại nhân Destroyer thắng rồi! Cậu đang ngạc nhiên gì thế? Kể từ khoảnh khắc chúng ta nhìn nhau, trận đấu không chớp mắt đã bắt đầu rồi cơ mà!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350744565.wav"
+    },
+    {
+      "id": 1918,
+      "title": "Nhật ký-03",
+      "text": "Gâu! Gâu, gâu... gâu? Ấy dà? A ha ha, hóa ra bây giờ tôi không phải là ác khuyển tận thế à...",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350770757.wav"
+    },
+    {
+      "id": 1919,
+      "title": "Nhật ký-04",
+      "text": "Sao cậu lại có nhiều việc làm không hết thế? Rõ ràng là những thứ rất đơn giản mà! Ấy dà~ hết cách rồi, để đại nhân Destroyer giúp cậu vậy nhé! Làm xong việc là có thể ra ngoài chơi rồi, đúng không? Đúng thế!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350784122.wav"
+    },
+    {
+      "id": 1920,
+      "title": "Nhật ký-05",
+      "text": "Nhà mộng tưởng lại đi làm nhiệm vụ rồi ư?! Sao không dẫn tôi theo! Hừ, tên đó chắc chắn sẽ làm hỏng việc cho xem!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350796612.wav"
+    },
+    {
+      "id": 1921,
+      "title": "Thăng cấp-01",
+      "text": "Chỉ đơn giản vậy thôi sao?",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350808179.wav"
+    },
+    {
+      "id": 1922,
+      "title": "Thăng cấp-02",
+      "text": "Vui quá! Thích chơi quá!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350833842.wav"
+    },
+    {
+      "id": 1923,
+      "title": "Thăng cấp-03",
+      "text": "Tôi muốn có thêm nhiều đối thủ nữa!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350845486.wav"
+    },
+    {
+      "id": 1924,
+      "title": "Thăng cấp-04",
+      "text": "Bằng! Bằng! Đùng!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793674480595.wav"
+    },
+    {
+      "id": 1925,
+      "title": "Thăng cấp-05",
+      "text": "Thấy sự lợi hại của Sangvis Ferri chưa!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350869128.wav"
+    },
+    {
+      "id": 1926,
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350885501.wav"
+    },
+    {
+      "id": 1927,
+      "title": "Đăng nhập",
+      "text": "Chỉ Huy, cậu đang ngẩn ngơ cái gì thế, mau ra lệnh cho tôi đi chứ!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350900525.wav"
+    },
+    {
+      "id": 1928,
+      "title": "Tâm sự-01",
+      "text": "Chỉ Huy! Cô xem, Mayling dạy tôi gấp máy bay giấy đấy, siêu lắm chứ hoạt!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350914758.wav"
+    },
+    {
+      "id": 1929,
+      "title": "Tâm sự-02",
+      "text": "Nói cho ta biết ai là kẻ thù của ngươi! Hừ, lũ khốn đó sẽ không có ngày tháng tốt đẹp đâu!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350934753.wav"
+    },
+    {
+      "id": 1930,
+      "title": "Tâm sự-03",
+      "text": "Sao mà thở hồng hộc thế, Chỉ Huy? Vô dụng thật đấy, mới chơi có một chút đã mệt rồi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350952921.wav"
+    },
+    {
+      "id": 1931,
+      "title": "Tâm sự-04",
+      "text": "Lại xoa đầu tôi nữa, cậu chỉ biết mỗi cách làm hòa này thôi à? Đợi đã, tôi không nói là không được xoa đâu...",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350967701.wav"
+    },
+    {
+      "id": 1932,
+      "title": "Tâm sự-05",
+      "text": "Đau đớn thì có gì đáng sợ chứ, hỏng hóc, hư hại, phế thải những chuyện đó sớm đã khiến người ta tê dại rồi. Dù sao thì sớm muộn gì tôi cũng sẽ quên hết mọi thứ, ừm, chẳng có gì có thể tổn thương tôi cả!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350980140.wav"
+    },
+    {
+      "id": 1933,
+      "title": "Tâm sự-06",
+      "text": "Cơ thể của Chỉ Huy mềm mại quá đi, không giống những kẻ cứng ngắc bên cạnh tôi chút nào. Hóa ra thân xác máu thịt yếu ớt lại có công dụng diệu kỳ thế này... Khụ khụ, không phải đang khen cậu đâu! Nhụ... Nhưng mà cậu có thể vui mừng đấy!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793350993443.wav"
+    },
+    {
+      "id": 1934,
+      "title": "Tâm sự-07",
+      "text": "Tôi đương nhiên sẽ vô điều kiện phục tùng mệnh lệnh của Chỉ Huy rồi, có gì mà phải kỳ lạ? Cậu không đến mức ngay cả chuyện chỉ huy cỏn con này cũng làm không tốt chứ.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351006054.wav"
+    },
+    {
+      "id": 1935,
+      "title": "Tâm sự-08",
+      "text": "Chỉ Huy, cho cậu xem cuốn sổ của tôi này. Mơ Mộng Gia nói, đây là phương thức ghi nhớ đáng tin cậy hơn cả tâm trí của tôi. Cứ vẽ bậy gì lên đó đi, dù sao thì... hừ, cũng chẳng có gì đáng để ghi nhớ hơn cậu cả...",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351019101.wav"
+    },
+    {
+      "id": 1936,
+      "title": "Vào đội",
+      "text": "Cứ thoải mái ra lệnh cho tôi đi, Chỉ Huy! Nòng súng của tôi đang chờ đợi lý do chiến đấu!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351034034.wav"
+    }
+  ],
+  "battle_voices": [
+    {
+      "id": 1307,
+      "title": "Ngữ khí-01",
+      "text": "Gâu! Hừm…… Chào?",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351062655.wav"
+    },
+    {
+      "id": 1308,
+      "title": "Ngữ khí-02",
+      "text": "Hãy quy phục đại nhân Destroyer đi!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351078641.wav"
+    },
+    {
+      "id": 1309,
+      "title": "Ngữ khí-03",
+      "text": "Mau lên, đánh tôi đi!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351088482.wav"
+    },
+    {
+      "id": 1310,
+      "title": "Ngữ khí-04",
+      "text": "Coi như ngươi có mắt nhìn đấy.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351100955.wav"
+    },
+    {
+      "id": 1311,
+      "title": "Ngữ khí-05",
+      "text": "Khai chiến! Khai chiến!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351111833.wav"
+    },
+    {
+      "id": 1312,
+      "title": "Ngữ khí-06",
+      "text": "Không biết ngươi đang do dự cái gì!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351122358.wav"
+    },
+    {
+      "id": 1313,
+      "title": "Ngữ khí-07",
+      "text": "Ta muốn đánh nhau!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351132814.wav"
+    },
+    {
+      "id": 1314,
+      "title": "Ngữ khí-08",
+      "text": "Kiêu ngạo cái gì chứ! Đại nhân Destroyer sẽ không thua đâu!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351145375.wav"
+    },
+    {
+      "id": 1315,
+      "title": "Ngữ khí-09",
+      "text": "Tao với mày không xong đâu!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351156306.wav"
+    },
+    {
+      "id": 1316,
+      "title": "Ngữ khí-10",
+      "text": "Phải, thế này mới gọi là chiến đấu chứ!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351200094.wav"
+    },
+    {
+      "id": 1317,
+      "title": "Kỹ năng-01",
+      "text": "Đác, đác, đác, đác, đác, đác!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351211962.wav"
+    },
+    {
+      "id": 1318,
+      "title": "Kỹ năng-02",
+      "text": "Còn ai muốn thử nữa không?",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351225312.wav"
+    },
+    {
+      "id": 1319,
+      "title": "Kỹ năng-03",
+      "text": "Hứa với tôi là sẽ sống sót nhé, được không?",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351240792.wav"
+    },
+    {
+      "id": 1320,
+      "title": "Kỹ năng-04",
+      "text": "Đánh tiếp đi chứ, sợ hãi thì mất vui rồi!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351257342.wav"
+    },
+    {
+      "id": 1321,
+      "title": "Kỹ năng chí mạng",
+      "text": "Tôi muốn hủy diệt cả chiến trường này luôn!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351278053.wav"
+    },
+    {
+      "id": 1322,
+      "title": "Diệt",
+      "text": "Thứ vô tích sự.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351292777.wav"
+    },
+    {
+      "id": 1323,
+      "title": "Kết thúc trận-Thắng",
+      "text": "Hừ hừ, kết quả là điều hiển nhiên!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351305758.wav"
+    },
+    {
+      "id": 1324,
+      "title": "Kết thúc trận-Thua",
+      "text": "Vẫn chưa kết thúc……tôi vẫn có thể chiến đấu!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1793351321376.wav"
+    }
+  ]
+}

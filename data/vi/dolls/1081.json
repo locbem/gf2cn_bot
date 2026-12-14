@@ -15,8 +15,8 @@
   "team": "Elmo - Combined Echelon",
   "weapon": "Desert Eagle",
   "model": "SSD-62D",
-  "ammo_model": "HG",
-  "desc": "Từ T-Doll biểu diễn của Truyền Thông Cyber, đến T-Doll chiến thuật của Griffin, rồi đến thợ săn tiền thưởng của B.R.I.E.F. — trên hành trình tìm kiếm bản thân, Eagletta chưa từng ngừng bước khám phá. Dù đối mặt vở diễn khó khăn đến đâu, cô độc lập kiên định cũng luôn diễn tốt vai trầm ổn đáng tin cậy.\n“Dù không còn dưới ánh đèn sân khấu nữa, tôi vẫn tự nhận mình là một diễn viên, chỉ là giờ đây, sân khấu của tôi là cả thế giới.”",
+  "ammo_model": "Súng Lục",
+  "desc": "Từ T-doll biểu diễn của Cyber Media, đến T-doll chiến thuật của Griffin, cho tới thợ săn tiền thưởng của B.R.I.E.F.—trên sân khấu theo đuổi cái tôi, Eagletta chưa từng dừng lại bước chân khám phá. Dù đối mặt với vở kịch khó khăn nào, một người độc lập kiên định như cô ấy, cũng luôn có thể diễn trọn vẹn vai diễn điềm tĩnh đáng tin cậy.\n\"Dù đã không còn dưới ánh đèn sân khấu, nhưng tôi tự cho mình vẫn là một diễn viên, chỉ là bây giờ, sân khấu của tôi là cả thế giới.\"",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1786083071081.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1786083078601.png"
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Đánh thường·Tuần Săn Tốc Hành",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786343783296.png\"></p>\n</td>\n<td>\n<p>Tuần Săn Cấp Tốc Lv.1</p>\n<p>Đánh thường</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786343768748.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tùy theo tư thế đối địch, dùng đánh thường Ưng Kích Mãnh Liệt hoặc đánh thường Vuốt Nặng Xé Toạc.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786343783296.png\"></p>\n</td>\n<td>\n<p>Tuần Săn Tốc Độ Lv.1</p>\n<p>Đánh Thường</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786343768748.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Dựa theo tư thế ứng địch, dùng đánh thường Ưng Kích Nhanh Mạnh hoặc đánh thường Vuốt Nặng Xé Toạc.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Sách Lược Lui Địch",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786343855714.png\"></p>\n</td>\n<td>\n<p>Sách Lược Lui Địch Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786343768748.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chuyển đổi tư thế đối địch. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Kỹ năng này dùng tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp.</p>\n<p>Bị động: Khi bắt đầu hiệp lớn, chuyển sang trạng thái Ưng Kích.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786343855714.png\"></p>\n</td>\n<td>\n<p>Chiến Lược Đẩy Lui Kẻ Địch Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786343768748.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chuyển Tư Thế Đối Địch. Sau kỹ năng nhận Chỉ lệnh thêm. Kỹ năng này mỗi lượt dùng tối đa 1 lần.</p>\n<p>Bị động: Khi bắt đầu hiệp lớn, chuyển sang trạng thái Ưng Kích.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Treo Lơ Lửng Đâm Xuống",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786526683093.png\"></p>\n</td>\n<td>\n<p>Treo Lơ Lửng Lao Đâm Lv.1</p>\n<p>Chủ động / Đơn mục tiêu / Debuff / Khống chế</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786343940412.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, hạ xuống ô đó, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Freeze lên kẻ địch gần nhất trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh đó và gây Dễ tổn thương II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Sau kỹ năng, gây Vương Giả Trời Lạnh và Khiêu khích lên toàn bộ đơn vị kẻ địch không phải thủ lĩnh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Đồng thời nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786526683093.png\"></p>\n</td>\n<td>\n<p>Lơ Lửng Đâm Xuống Lv.1</p>\n<p>Chủ động / Chuẩn xác / Debuff / Khống chế</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786343940412.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 ô địa hình trong bán kính 6 ô xung quanh, đáp xuống ô địa hình đó, gây sát thương Freeze bằng 100% Tấn Công lên mục tiêu kẻ địch gần nhất trong bán kính 4 ô xung quanh và áp dụng Dễ Bị Thương II, duy trì 2 hiệp. Sau kỹ năng, áp dụng Vương Giả Lẫm Không và khiêu khích lên toàn bộ đơn vị kẻ địch không phải Thủ lĩnh trong bán kính 4 ô xung quanh bản thân, duy trì 2 hiệp. Đồng thời nhận Chỉ lệnh thêm.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng·Tiệc Lông Vũ Bùng Nổ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786344038039.png\"></p>\n</td>\n<td>\n<p>Tiệc Lông Vũ Bùng Nổ Lv.1</p>\n<p>Chủ động / Đơn mục tiêu / Debuff / Khống chế</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786343940412.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Freeze. Tiêu hao toàn bộ Chiến Vũ; khi tiêu hao <span style=\"color: #ff9900\">1 điểm</span> Chiến Vũ, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>; Khi tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ, sát thương chí mạng tăng <span style=\"color: #ff9900\">35%</span>, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">4 điểm</span>; Khi tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Chiến Vũ, hệ số sát thương tăng <span style=\"color: #ff9900\">50%</span>, Tấn công tăng <span style=\"color: #ff9900\">10%</span>. Nếu hạ gục mục tiêu, kỹ năng và hiệu ứng kích hoạt khi nó chết sẽ không có hiệu lực. Sau kỹ năng chuyển sang trạng thái Vuốt Nặng. Khi kết thúc hiệp lớn, nhận <span style=\"color: #ff9900\">7 điểm</span> Chiến Vũ.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2 Hồi chiêu (hiệp): 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786344038039.png\"></p>\n</td>\n<td>\n<p>Yến Tiệc Lông Vũ Bùng Nổ Lv.1</p>\n<p>Chủ động / Chuẩn xác / Debuff / Khống chế</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786343940412.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 6 ô xung quanh, gây sát thương Freeze bằng 120% Tấn Công. Tiêu hao toàn bộ Lông Vũ Chiến Đấu, khi tiêu hao 1 điểm Lông Vũ Chiến Đấu, sát thương gây ra tăng 20%; khi tiêu hao 2 điểm Lông Vũ Chiến Đấu, sát thương Chí mạng tăng 35%, sát thương ổn định gây ra tăng 4 điểm; khi tiêu hao 3 điểm Lông Vũ Chiến Đấu, hệ số sát thương tăng 50%, Tấn Công tăng 10%. Nếu hạ gục mục tiêu thì kỹ năng và hiệu ứng kích hoạt khi nó chết sẽ không có hiệu lực. Sau kỹ năng chuyển sang trạng thái Vuốt Nặng. Khi kết thúc hiệp lớn, nhận 7 điểm Lông Vũ Chiến Đấu.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2 Hồi chiêu (hiệp): 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Tiếng Gọi Hoang Dã",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786344168024.png\"></p>\n</td>\n<td>\n<p>Tiếng Gọi Hoang Dã Lv.1</p>\n<p>Bị động / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786344150189.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Bản thân không nhận Infection Index. Khi bắt đầu chiến đấu, nhận <span style=\"color: #ff9900\">7 điểm</span> Chiến Vũ. Khi kết thúc hiệp phe ta, tạo ô địa hình Sương Giá trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">12%</span>; Nếu mục tiêu tấn công không nằm trong vùng 3×<span style=\"color: #ff9900\">3 ô</span> quanh bản thân, mỗi cách mục tiêu <span style=\"color: #ff9900\">1 ô</span>, sát thương gây ra giảm <span style=\"color: #ff9900\">5%</span>, tối đa giảm <span style=\"color: #ff9900\">20%</span>, sát thương chí mạng giảm <span style=\"color: #ff9900\">3%</span>, tối đa giảm <span style=\"color: #ff9900\">12%</span>; Nếu mục tiêu có hiệu ứng loại khống chế, Cứng Lạnh, Tê liệt hoặc là đơn vị cỡ lớn, sát thương và sát thương chí mạng gây ra không bị giảm.</p>\n<p>Ở trạng thái Vuốt Nặng, nếu kẻ địch sắp di chuyển, trước khi tấn công hoặc khi kết thúc hành động nằm trong vùng 3×<span style=\"color: #ff9900\">3 ô</span> quanh bản thân và chưa có Chấn Nhiếp, sẽ kích hoạt kỹ năng bị động Cướp Sát thực hiện <span style=\"color: #ff9900\">1 lần</span> tấn công khóa mục tiêu, mỗi hiệp lớn kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>.<br>Mỗi khi tiêu hao <span style=\"color: #ff9900\">7 điểm</span> Chiến Vũ, nhận <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai. Khi có từ <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai trở lên, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">25%</span>; và khi dùng đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Cướp Sát, nhận <span style=\"color: #ff9900\">1 điểm</span> Chiến Vũ. Khi có từ <span style=\"color: #ff9900\">4 tầng</span> Mối Đe Dọa Ngoại Lai trở lên và dùng đánh thường Ưng Kích Mãnh Liệt, tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ, gây hiệu ứng kỹ năng của kỹ năng Quyết thắng Tiệc Lông Vũ Bùng Nổ, nhận mọi hiệu ứng của việc tiêu hao Chiến Vũ của kỹ năng đó; Tiệc Lông Vũ Bùng Nổ do hiệu ứng này kích hoạt chỉ được coi là đánh thường, và sau kỹ năng sẽ không chuyển sang trạng thái Vuốt Nặng cũng như không có hiệu ứng nhận Chiến Vũ. Mỗi hiệp lớn kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1786344168024.png\"></p>\n</td>\n<td>\n<p>Triệu Hồi Hoang Dã Lv.1</p>\n<p>Bị động / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1786344150189.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Bản thân sẽ không nhận Infection Index. Khi bắt đầu chiến đấu, nhận 7 điểm Lông Vũ Chiến Đấu. Khi kết thúc hiệp của phe ta, tạo ô địa hình Sương Giá trong bán kính 3 ô xung quanh bản thân, duy trì 2 hiệp. Sát thương gây ra tăng 20%, sát thương Chí mạng tăng 12%; nếu mục tiêu tấn công không ở trong phạm vi 3×3 ô xung quanh bản thân thì mỗi 1 ô cách mục tiêu, sát thương gây ra giảm 5%, tối đa giảm 20%, sát thương Chí mạng giảm 3%, tối đa giảm 12%; nếu mục tiêu có hiệu ứng hệ khống chế, Cứng Lạnh, Tê Liệt hoặc là đơn vị thể hình lớn thì sát thương gây ra và sát thương Chí mạng sẽ không giảm.</p>\n<p>Khi ở trạng thái Vuốt Nặng, nếu đơn vị kẻ địch sắp di chuyển, trước khi tấn công hoặc khi kết thúc hành động ở trong phạm vi 3×3 ô xung quanh bản thân và chưa có Chấn Nhiếp thì kích hoạt kỹ năng bị động Săn Giết để tiến hành 1 lần tấn công khóa mục tiêu, mỗi hiệp lớn tối đa kích hoạt 2 lần. Mỗi khi tiêu hao 7 điểm Lông Vũ Chiến Đấu, nhận 1 tầng Mối Đe Dọa Bên Ngoài. Khi có từ 1 tầng Mối Đe Dọa Bên Ngoài trở lên, tỉ lệ Chí mạng tăng 25%; đồng thời khi dùng đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Săn Giết, nhận 1 điểm Lông Vũ Chiến Đấu. Khi có từ 4 tầng Mối Đe Dọa Bên Ngoài trở lên và dùng đánh thường Ưng Kích Nhanh Mạnh, tiêu hao 2 điểm Lông Vũ Chiến Đấu, gây hiệu ứng kỹ năng của kỹ năng Quyết thắng Yến Tiệc Lông Vũ Bùng Nổ, nhận toàn bộ hiệu ứng tiêu hao Lông Vũ Chiến Đấu của kỹ năng đó, Yến Tiệc Lông Vũ Bùng Nổ do hiệu ứng này kích hoạt chỉ được tính là đánh thường, và sau kỹ năng sẽ không chuyển sang trạng thái Vuốt Nặng cùng hiệu ứng nhận Lông Vũ Chiến Đấu. Mỗi hiệp lớn tối đa kích hoạt 1 lần.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp kỹ năng</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng kỹ năng thêm</strong></span></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\">\n<p><strong>Tiếng Gọi Hoang DãLv.2</strong></p>\n</td>\n<td style=\"text-align: center\">\n<p>Khi bắt đầu chiến đấu, nhận <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai.<br>Khi có từ <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai trở lên, dùng đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Cướp Sát nhận thêm <span style=\"color: #ff9900\">1 điểm</span> Chiến Vũ.<br>Khi có từ <span style=\"color: #ff9900\">2 tầng</span> Mối Đe Dọa Ngoại Lai trở lên và kết thúc hiệp lớn, thời gian hồi chiêu của kỹ năng Quyết thắng Tiệc Lông Vũ Bùng Nổ giảm <span style=\"color: #ff9900\">1 hiệp</span>.<br>Nếu đánh thường Ưng Kích Mãnh Liệt hạ gục mục tiêu, nhận <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ.</p>\n</td>\n<td style=\"text-align: center\">\n<p>Bản thân không nhận Infection Index. Khi bắt đầu chiến đấu, nhận <span style=\"color: #ff9900\">7 điểm</span> Chiến Vũ. Khi kết thúc hiệp phe ta, tạo ô địa hình Sương Giá trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">12%</span>; Nếu mục tiêu tấn công không nằm trong vùng 3×<span style=\"color: #ff9900\">3 ô</span> quanh bản thân, mỗi cách mục tiêu <span style=\"color: #ff9900\">1 ô</span>, sát thương gây ra giảm <span style=\"color: #ff9900\">5%</span>, tối đa giảm <span style=\"color: #ff9900\">20%</span>, sát thương chí mạng giảm <span style=\"color: #ff9900\">3%</span>, tối đa giảm <span style=\"color: #ff9900\">12%</span>; Nếu mục tiêu có hiệu ứng loại khống chế, Cứng Lạnh, Tê liệt hoặc là đơn vị cỡ lớn, sát thương và sát thương chí mạng gây ra không bị giảm. Nếu đánh thường Ưng Kích Mãnh Liệt hạ gục mục tiêu, nhận <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ.<br>Ở trạng thái Vuốt Nặng, nếu kẻ địch sắp di chuyển, trước khi tấn công hoặc khi kết thúc hành động nằm trong vùng 3×<span style=\"color: #ff9900\">3 ô</span> quanh bản thân và chưa có Chấn Nhiếp, sẽ kích hoạt kỹ năng bị động Cướp Sát thực hiện <span style=\"color: #ff9900\">1 lần</span> tấn công khóa mục tiêu, mỗi hiệp lớn kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>.<br>Khi bắt đầu chiến đấu, nhận <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai. Mỗi khi tiêu hao <span style=\"color: #ff9900\">7 điểm</span> Chiến Vũ, nhận <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai. Khi có từ <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai trở lên, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">25%</span>; và khi dùng đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Cướp Sát, nhận <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ. Khi có từ <span style=\"color: #ff9900\">2 tầng</span> Mối Đe Dọa Ngoại Lai trở lên và kết thúc hiệp lớn, thời gian hồi chiêu của kỹ năng Quyết thắng Tiệc Lông Vũ Bùng Nổ giảm <span style=\"color: #ff9900\">1 hiệp</span>. Khi có từ <span style=\"color: #ff9900\">4 tầng</span> Mối Đe Dọa Ngoại Lai trở lên và dùng đánh thường Ưng Kích Mãnh Liệt, tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ, gây hiệu ứng kỹ năng của kỹ năng Quyết thắng Tiệc Lông Vũ Bùng Nổ, nhận mọi hiệu ứng của việc tiêu hao Chiến Vũ của kỹ năng đó; Tiệc Lông Vũ Bùng Nổ do hiệu ứng này kích hoạt chỉ được coi là đánh thường, và sau kỹ năng sẽ không chuyển sang trạng thái Vuốt Nặng cũng như không có hiệu ứng nhận Chiến Vũ. Mỗi hiệp lớn kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td><strong>Sách Lược Lui ĐịchLv.2</strong></td>\n<td>Thêm hiệu quả bị động: khi kết thúc hiệp lớn, nếu số lần tấn công khóa mục tiêu của bị động Tiếng Gọi Hoang Dã chưa đạt giới hạn, mỗi <span style=\"color: #ff9900\">1 lần</span> còn lại nhận <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ.<br>Hệ số sát thương của đánh thường Ưng Kích Mãnh Liệt tăng lên <span style=\"color: #ff9900\">120%</span>, sát thương gây ra tăng thành <span style=\"color: #ff9900\">25%</span>, sát thương chí mạng tăng thành <span style=\"color: #ff9900\">10%</span>.<br>Hệ số sát thương của đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Cướp Sát tăng lên <span style=\"color: #ff9900\">80%</span>.</td>\n<td>Chuyển đổi tư thế đối địch. Sau kỹ năng nhận Thêm chỉ lệnh. Kỹ năng này dùng tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Bị động: Khi bắt đầu hiệp lớn, chuyển sang trạng thái Ưng Kích. Khi kết thúc hiệp lớn, nếu số lần tấn công khóa mục tiêu của bị động Tiếng Gọi Hoang Dã chưa đạt giới hạn, tùy số lần còn lại nhận Chiến Vũ.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Treo Lơ Lửng Lao ĐâmLv.2</strong></td>\n<td>Sát thương gây ra tăng lên <span style=\"color: #ff9900\">120%</span>.<br>Phạm vi gây Vương Giả Trời Lạnh tăng lên <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh bản thân.<br>Hiệu quả Vương Giả Trời Lạnh tăng, với sát thương lần đầu lên Eagletta, mức giảm sát thương tăng lên <span style=\"color: #ff9900\">40%</span>.</td>\n<td>Hạ xuống ô địa hình đã chọn, gây sát thương Freeze lên kẻ địch gần nhất trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh đó và gây Dễ tổn thương II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Sau kỹ năng, gây Vương Giả Trời Lạnh và Khiêu khích lên toàn bộ đơn vị kẻ địch không phải thủ lĩnh trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Đồng thời nhận Thêm chỉ lệnh.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Tập Kích Tập Trung Lv.2</strong></td>\n<td style=\"text-align: center\">Khi tiêu hao <span style=\"color: #ff9900\">1 điểm</span> Chiến Vũ, sát thương gây ra tăng thành <span style=\"color: #ff9900\">30%</span>; Khi tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ, sát thương chí mạng tăng thành <span style=\"color: #ff9900\">45%</span>; Khi tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Chiến Vũ, hệ số thêm tăng thành <span style=\"color: #ff9900\">80%</span>, Tấn công tăng thành <span style=\"color: #ff9900\">20%</span>.</td>\n<td style=\"text-align: center\">Gây sát thương Freeze lên mục tiêu. Tiêu hao toàn bộ Chiến Vũ; khi tiêu hao <span style=\"color: #ff9900\">1 điểm</span> Chiến Vũ, sát thương gây ra tăng; Khi tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ, sát thương chí mạng tăng, sát thương ổn định gây ra tăng; Khi tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Chiến Vũ, hệ số sát thương tăng, Tấn công tăng. Nếu hạ gục mục tiêu, kỹ năng và hiệu ứng kích hoạt khi nó chết sẽ không có hiệu lực. Sau kỹ năng chuyển sang trạng thái Vuốt Nặng. Khi kết thúc hiệp lớn, nhận Chiến Vũ.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Tiếng Gọi Hoang DãLv.3</strong></td>\n<td>Số Chiến Vũ cần tiêu hao để nhận Mối Đe Dọa Ngoại Lai giảm xuống <span style=\"color: #ff9900\">3 điểm</span>.</td>\n<td>Bản thân không nhận Infection Index. Khi bắt đầu chiến đấu, nhận <span style=\"color: #ff9900\">7 điểm</span> Chiến Vũ. Khi kết thúc hiệp phe ta, tạo ô địa hình Sương Giá trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">12%</span>; Nếu mục tiêu tấn công không nằm trong vùng 3×<span style=\"color: #ff9900\">3 ô</span> quanh bản thân, mỗi cách mục tiêu <span style=\"color: #ff9900\">1 ô</span>, sát thương gây ra giảm <span style=\"color: #ff9900\">5%</span>, tối đa giảm <span style=\"color: #ff9900\">20%</span>, sát thương chí mạng giảm <span style=\"color: #ff9900\">3%</span>, tối đa giảm <span style=\"color: #ff9900\">12%</span>; Nếu mục tiêu có hiệu ứng loại khống chế, Cứng Lạnh, Tê liệt hoặc là đơn vị cỡ lớn, sát thương và sát thương chí mạng gây ra không bị giảm. Nếu đánh thường Ưng Kích Mãnh Liệt hạ gục mục tiêu, nhận <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ.<br>Ở trạng thái Vuốt Nặng, nếu kẻ địch sắp di chuyển, trước khi tấn công hoặc khi kết thúc hành động nằm trong vùng 3×<span style=\"color: #ff9900\">3 ô</span> quanh bản thân và chưa có Chấn Nhiếp, sẽ kích hoạt kỹ năng bị động Cướp Sát thực hiện <span style=\"color: #ff9900\">1 lần</span> tấn công khóa mục tiêu, mỗi hiệp lớn kích hoạt tối đa <span style=\"color: #ff9900\">2 lần</span>.<br>Khi bắt đầu chiến đấu, nhận <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai. Mỗi khi tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Chiến Vũ, nhận <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai. Khi có từ <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai trở lên, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">25%</span>; và khi dùng đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Cướp Sát, nhận <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ. Khi có từ <span style=\"color: #ff9900\">2 tầng</span> Mối Đe Dọa Ngoại Lai trở lên và kết thúc hiệp lớn, thời gian hồi chiêu của kỹ năng Quyết thắng Tiệc Lông Vũ Bùng Nổ giảm <span style=\"color: #ff9900\">1 hiệp</span>. Khi có từ <span style=\"color: #ff9900\">4 tầng</span> Mối Đe Dọa Ngoại Lai trở lên và dùng đánh thường Ưng Kích Mãnh Liệt, tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Chiến Vũ, gây hiệu ứng kỹ năng của kỹ năng Quyết thắng Tiệc Lông Vũ Bùng Nổ, nhận mọi hiệu ứng của việc tiêu hao Chiến Vũ của kỹ năng đó; Tiệc Lông Vũ Bùng Nổ do hiệu ứng này kích hoạt chỉ được coi là đánh thường, và sau kỹ năng sẽ không chuyển sang trạng thái Vuốt Nặng cũng như không có hiệu ứng nhận Chiến Vũ. Mỗi hiệp lớn kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Sách Lược Lui ĐịchLv.3</strong></td>\n<td>Thêm hiệu quả bị động: khi kỹ năng Quyết thắng Tiệc Lông Vũ Bùng Nổ tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Chiến Vũ, hệ số sát thương tăng thêm <span style=\"color: #ff9900\">30%</span>; hiệu ứng này có hiệu lực với hiệu ứng kỹ năng Tiệc Lông Vũ Bùng Nổ do đánh thường Ưng Kích Mãnh Liệt gây ra khi có từ <span style=\"color: #ff9900\">4 tầng</span> Mối Đe Dọa Ngoại Lai trở lên. Mỗi có <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai, sát thương bản thân gây ra tăng <span style=\"color: #ff9900\">10%</span>; Khi kẻ địch nhận sát thương từ đồng minh, nếu đứng trên ô địa hình loại Freeze, mỗi có <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai, sát thương nó phải nhận tăng <span style=\"color: #ff9900\">10%</span>.<br>Tấn công do trạng thái Ưng Kích tăng lên thành <span style=\"color: #ff9900\">20%</span>.<br>Hệ số sát thương của đánh thường Ưng Kích Mãnh Liệt tăng lên <span style=\"color: #ff9900\">150%</span>, sát thương gây ra tăng thành <span style=\"color: #ff9900\">40%</span>, sát thương chí mạng tăng thành <span style=\"color: #ff9900\">15%</span>.<br>Phòng thủ bị bỏ qua bởi đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Cướp Sát tăng lên <span style=\"color: #ff9900\">10%</span>. Khi tiêu hao Chiến Vũ trong trạng thái Vuốt Nặng, hệ số sát thương của đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Cướp Sát tăng thành <span style=\"color: #ff9900\">10%</span>.</td>\n<td>\n<p>Chuyển đổi tư thế đối địch. Sau kỹ năng nhận Thêm chỉ lệnh. Kỹ năng này dùng tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp.</p>\n<p>Bị động: Khi bắt đầu hiệp lớn, chuyển sang trạng thái Ưng Kích. Khi kết thúc hiệp lớn, nếu số lần tấn công khóa mục tiêu của bị động Tiếng Gọi Hoang Dã chưa đạt giới hạn, tùy số lần còn lại nhận Chiến Vũ. Tùy số tầng Mối Đe Dọa Ngoại Lai, sát thương bản thân gây ra tăng; Khi kẻ địch nhận sát thương từ đồng minh, nếu đứng trên ô địa hình loại Freeze, tùy số tầng Mối Đe Dọa Ngoại Lai, sát thương nó phải nhận tăng. Nếu kỹ năng Quyết thắng Tiệc Lông Vũ Bùng Nổ tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Chiến Vũ, hệ số sát thương tăng thêm; hiệu ứng này có hiệu lực với hiệu ứng kỹ năng Tiệc Lông Vũ Bùng Nổ do đánh thường Ưng Kích Mãnh Liệt gây ra khi có từ <span style=\"color: #ff9900\">4 tầng</span> Mối Đe Dọa Ngoại Lai trở lên.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">\n<p>Triệu Hồi Hoang DãLv.2</p>\n</td>\n<td style=\"text-align: center\">\n<p>Khi bắt đầu chiến đấu, nhận 1 tầng Mối Đe Dọa Bên Ngoài. Khi có từ 1 tầng Mối Đe Dọa Bên Ngoài trở lên, dùng đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Săn Giết nhận thêm 1 điểm Lông Vũ Chiến Đấu. Khi có từ 2 tầng Mối Đe Dọa Bên Ngoài trở lên và khi kết thúc hiệp lớn, thời gian hồi chiêu của kỹ năng Quyết thắng Yến Tiệc Lông Vũ Bùng Nổ giảm 1 hiệp. Nếu đánh thường Ưng Kích Nhanh Mạnh hạ gục mục tiêu, nhận 2 điểm Lông Vũ Chiến Đấu.</p>\n</td>\n<td style=\"text-align: center\">\n<p>Bản thân sẽ không nhận Infection Index. Khi bắt đầu chiến đấu, nhận 7 điểm Vũ chiến. Khi hiệp của phe ta kết thúc, tạo ô địa hình Sương Giá trong phạm vi bán kính 3 ô xung quanh bản thân, kéo dài 2 hiệp. Sát thương gây ra tăng 20%, Sát Thương Bạo Kích tăng 12%; nếu mục tiêu tấn công không nằm trong phạm vi 3×3 ô xung quanh bản thân, cứ cách mục tiêu 1 ô, sát thương gây ra giảm 5%, tối đa giảm 20%, Sát Thương Bạo Kích giảm 3%, tối đa giảm 12%; nếu mục tiêu có hiệu ứng khống chế, Cứng Đờ, Tê Liệt hoặc là đơn vị cỡ lớn, sát thương gây ra và Sát Thương Bạo Kích sẽ không giảm. Nếu Đánh Thường Chim Ưng Kích Tốc tiêu diệt mục tiêu, nhận 2 điểm Vũ chiến. Khi đang ở trạng thái Vuốt nặng, nếu đơn vị địch sắp di chuyển, trước khi tấn công hoặc khi kết thúc hành động mà nằm trong phạm vi 3×3 ô xung quanh bản thân và chưa có Sợ Hãi, kích hoạt kỹ năng bị động Săn Đoạt để thực hiện 1 lần Khoá Tấn Công, mỗi hiệp lớn kích hoạt tối đa 2 lần. Khi bắt đầu chiến đấu, nhận 1 tầng Mối đe dọa bên ngoài. Cứ tiêu hao 7 điểm Vũ chiến, nhận 1 tầng Mối Đe Dọa Bên Ngoài. Khi có từ 1 tầng Mối Đe Dọa Bên Ngoài trở lên, Tỷ lệ Bạo Kích tăng 25%; đồng thời khi dùng Đánh Thường Vuốt Nặng Xé Toạc và kỹ năng bị động Săn Đoạt, nhận 2 điểm Vũ chiến. Khi có từ 2 tầng Mối Đe Dọa Bên Ngoài trở lên và khi kết thúc hiệp lớn, thời gian hồi chiêu của kỹ năng tất sát Yến Tiệc Lông Vũ Bùng Nổ giảm 1 hiệp. Khi có từ 4 tầng Mối Đe Dọa Bên Ngoài trở lên và dùng Đánh Thường Chim Ưng Kích Tốc, tiêu hao 2 điểm Vũ chiến, gây hiệu ứng kỹ năng của kỹ năng tất sát Yến Tiệc Lông Vũ Bùng Nổ, nhận mọi hiệu ứng tiêu hao Vũ chiến của kỹ năng đó, Yến Tiệc Lông Vũ Bùng Nổ kích hoạt bằng hiệu ứng này chỉ được tính là Đánh Thường, và sau kỹ năng sẽ không chuyển sang trạng thái Vuốt nặng và hiệu ứng nhận Vũ chiến. Mỗi hiệp lớn kích hoạt tối đa 1 lần.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td>Chiến Lược Đẩy Lui Kẻ ĐịchLv.2</td>\n<td>Hiệu ứng bị động thêm mới, khi kết thúc hiệp lớn, nếu số lần tấn công khóa mục tiêu của kỹ năng bị động Triệu Hồi Hoang Dã chưa đạt giới hạn, mỗi 1 lần còn lại nhận 2 điểm Lông Vũ Chiến Đấu. Hệ số sát thương của đánh thường Ưng Kích Nhanh Mạnh tăng lên 120%, sát thương gây ra tăng tăng thêm lên 25%, sát thương Chí mạng tăng tăng thêm lên 10%. Hệ số sát thương của đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Săn Giết tăng lên 80%.</td>\n<td>Chuyển tư thế ứng địch. Sau kỹ năng nhận Chỉ lệnh thêm. Kỹ năng này mỗi hiệp tối đa dùng 1 lần. Bị động: Khi bắt đầu hiệp lớn, chuyển sang trạng thái Ưng Kích. Khi kết thúc hiệp lớn, nếu số lần tấn công khóa mục tiêu của kỹ năng bị động Triệu Hồi Hoang Dã chưa đạt giới hạn, dựa theo số lần còn lại, nhận Lông Vũ Chiến Đấu.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Lơ Lửng Đâm XuốngLv.2</td>\n<td>Sát thương gây ra tăng lên 120%. Phạm vi áp dụng Vương Giả Lẫm Không tăng lên trong bán kính 5 ô xung quanh bản thân. Vương Giả Lẫm Không hiệu ứng tăng cường, lần sát thương đầu tiên gây ra cho Eagletta, giảm sát thương tăng lên 40%.</td>\n<td>Đáp xuống ô địa hình đã chọn, gây sát thương Freeze lên mục tiêu kẻ địch gần nhất trong bán kính 4 ô xung quanh và áp dụng Dễ Bị Thương II, duy trì 2 hiệp. Sau kỹ năng, áp dụng Vương Giả Lẫm Không và khiêu khích lên toàn bộ đơn vị kẻ địch không phải Thủ lĩnh trong bán kính 5 ô xung quanh bản thân, duy trì 2 hiệp. Đồng thời nhận Chỉ lệnh thêm.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Tập Trung Đột Kích Lv.2</td>\n<td style=\"text-align: center\">Khi tiêu hao 1 điểm Lông Vũ Chiến Đấu, sát thương gây ra tăng tăng thêm lên 30%; khi tiêu hao 2 điểm Lông Vũ Chiến Đấu, sát thương Chí mạng tăng tăng thêm lên 45%; khi tiêu hao 3 điểm Lông Vũ Chiến Đấu, hệ số bổ sung tăng tăng thêm lên 80%, Tấn Công tăng tăng thêm lên 20%.</td>\n<td style=\"text-align: center\">Gây sát thương Freeze lên mục tiêu. Tiêu hao toàn bộ Lông Vũ Chiến Đấu, khi tiêu hao 1 điểm Lông Vũ Chiến Đấu, sát thương gây ra tăng; khi tiêu hao 2 điểm Lông Vũ Chiến Đấu, sát thương Chí mạng tăng, sát thương ổn định gây ra tăng; khi tiêu hao 3 điểm Lông Vũ Chiến Đấu, hệ số sát thương tăng, Tấn Công tăng. Nếu hạ gục mục tiêu thì kỹ năng và hiệu ứng kích hoạt khi nó chết sẽ không có hiệu lực. Sau kỹ năng chuyển sang trạng thái Vuốt Nặng. Khi kết thúc hiệp lớn, nhận Lông Vũ Chiến Đấu.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Triệu Hồi Hoang DãLv.3</td>\n<td>Số lượng Lông Vũ Chiến Đấu cần tiêu hao để nhận Mối Đe Dọa Bên Ngoài giảm xuống 3 điểm.</td>\n<td>Bản thân sẽ không nhận Infection Index. Khi bắt đầu chiến đấu, nhận 7 điểm Vũ chiến. Khi hiệp của phe ta kết thúc, tạo ô địa hình Sương Giá trong phạm vi bán kính 3 ô xung quanh bản thân, kéo dài 2 hiệp. Sát thương gây ra tăng 20%, Sát Thương Bạo Kích tăng 12%; nếu mục tiêu tấn công không nằm trong phạm vi 3×3 ô xung quanh bản thân, cứ cách mục tiêu 1 ô, sát thương gây ra giảm 5%, tối đa giảm 20%, Sát Thương Bạo Kích giảm 3%, tối đa giảm 12%; nếu mục tiêu có hiệu ứng khống chế, Cứng Đờ, Tê Liệt hoặc là đơn vị cỡ lớn, sát thương gây ra và Sát Thương Bạo Kích sẽ không giảm. Nếu Đánh Thường Chim Ưng Kích Tốc tiêu diệt mục tiêu, nhận 2 điểm Vũ chiến. Khi đang ở trạng thái Vuốt nặng, nếu đơn vị địch sắp di chuyển, trước khi tấn công hoặc khi kết thúc hành động mà nằm trong phạm vi 3×3 ô xung quanh bản thân và chưa có Sợ Hãi, kích hoạt kỹ năng bị động Săn Đoạt để thực hiện 1 lần Khoá Tấn Công, mỗi hiệp lớn kích hoạt tối đa 2 lần. Khi bắt đầu chiến đấu, nhận 1 tầng Mối đe dọa bên ngoài. Cứ tiêu hao 3 điểm Vũ chiến, nhận 1 tầng Mối Đe Dọa Bên Ngoài. Khi có từ 1 tầng Mối Đe Dọa Bên Ngoài trở lên, Tỷ lệ Bạo Kích tăng 25%; đồng thời khi dùng Đánh Thường Vuốt Nặng Xé Toạc và kỹ năng bị động Săn Đoạt, nhận 2 điểm Vũ chiến. Khi có từ 2 tầng Mối Đe Dọa Bên Ngoài trở lên và khi kết thúc hiệp lớn, thời gian hồi chiêu của kỹ năng tất sát Yến Tiệc Lông Vũ Bùng Nổ giảm 1 hiệp. Khi có từ 4 tầng Mối Đe Dọa Bên Ngoài trở lên và dùng Đánh Thường Chim Ưng Kích Tốc, tiêu hao 2 điểm Vũ chiến, gây hiệu ứng kỹ năng của kỹ năng tất sát Yến Tiệc Lông Vũ Bùng Nổ, nhận mọi hiệu ứng tiêu hao Vũ chiến của kỹ năng đó, Yến Tiệc Lông Vũ Bùng Nổ kích hoạt bằng hiệu ứng này chỉ được tính là Đánh Thường, và sau kỹ năng sẽ không chuyển sang trạng thái Vuốt nặng và hiệu ứng nhận Vũ chiến. Mỗi hiệp lớn kích hoạt tối đa 1 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Chiến Lược Đẩy Lui Kẻ ĐịchLv.3</td>\n<td>Hiệu ứng bị động thêm mới, khi kỹ năng Quyết thắng Yến Tiệc Lông Vũ Bùng Nổ tiêu hao 3 điểm Lông Vũ Chiến Đấu, hệ số sát thương tăng thêm 30%, hiệu ứng này có hiệu lực với hiệu ứng kỹ năng Yến Tiệc Lông Vũ Bùng Nổ gây ra khi dùng đánh thường Ưng Kích Nhanh Mạnh lúc có từ 4 tầng Mối Đe Dọa Bên Ngoài trở lên. Mỗi khi có 1 tầng Mối Đe Dọa Bên Ngoài, sát thương bản thân gây ra tăng 10%; khi đơn vị kẻ địch chịu sát thương do đơn vị đồng minh gây ra, nếu ở ô địa hình hệ Freeze, mỗi khi có 1 tầng Mối Đe Dọa Bên Ngoài, sát thương nó phải chịu tăng 10%. Tấn Công tăng bởi trạng thái Ưng Kích tăng lên 20%. Hệ số sát thương của đánh thường Ưng Kích Nhanh Mạnh tăng lên 150%, sát thương gây ra tăng tăng thêm lên 40%, sát thương Chí mạng tăng tăng thêm lên 15%. Phòng Thủ bị bỏ qua bởi đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Săn Giết tăng lên 10%. Trong trạng thái Vuốt Nặng tiêu hao Lông Vũ Chiến Đấu, hệ số sát thương của đánh thường Vuốt Nặng Xé Toạc và kỹ năng bị động Săn Giết tăng tăng thêm lên 10%.</td>\n<td>\n<p>Chuyển Tư Thế Đối Địch. Sau kỹ năng nhận Chỉ lệnh thêm. Kỹ năng này mỗi lượt dùng tối đa 1 lần.</p>\n<p>Bị động: Khi bắt đầu hiệp lớn, chuyển sang trạng thái Ưng Kích. Khi kết thúc hiệp lớn, nếu số lần tấn công khóa mục tiêu của kỹ năng bị động Triệu Hồi Hoang Dã chưa đạt giới hạn, dựa theo số lần còn lại nhận Lông Vũ Chiến Đấu. Dựa theo số tầng Mối Đe Dọa Bên Ngoài, sát thương bản thân gây ra tăng; khi đơn vị kẻ địch chịu sát thương do đơn vị đồng minh gây ra, nếu ở ô địa hình hệ Freeze, dựa theo số tầng Mối Đe Dọa Bên Ngoài, sát thương nó phải chịu tăng. Nếu kỹ năng Quyết thắng Yến Tiệc Lông Vũ Bùng Nổ tiêu hao 3 điểm Lông Vũ Chiến Đấu, hệ số sát thương tăng thêm, hiệu ứng này có hiệu lực với hiệu ứng kỹ năng Yến Tiệc Lông Vũ Bùng Nổ gây ra khi dùng đánh thường Ưng Kích Nhanh Mạnh lúc có từ 4 tầng Mối Đe Dọa Bên Ngoài trở lên.</p>\n</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786352919630.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Uy Hiếp Của Kẻ Săn Mồi</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng đánh thường Vuốt Nặng Xé Toạc hoặc kỹ năng bị động Cướp Sát lên đơn vị không phải thủ lĩnh, gây Chấn Nhiếp lên nó.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786352919630.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Khoá cứng · Sự uy hiếp của kẻ săn mồi</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng đánh thường Vuốt Nặng Xé Toạc hoặc kỹ năng bị động Săn Giết lên đơn vị không phải Thủ lĩnh, áp dụng Chấn Nhiếp lên nó.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
@@ -78,7 +78,7 @@
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786353105646.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Canh Giữ Trên Cao</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kết thúc hiệp phe ta, mỗi có <span style=\"color: #ff9900\">1 tầng</span> Mối Đe Dọa Ngoại Lai, bản thân hồi <span style=\"color: #ff9900\">1 điểm</span> Chỉ số ổn định.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786353105646.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Khoá chuyên dụng · Người canh gác trên không trung</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kết thúc hiệp phe ta, mỗi khi có 1 tầng Mối Đe Dọa Bên Ngoài, bản thân hồi 1 điểm Chỉ số ổn định.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
@@ -93,7 +93,7 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786353751934.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Tiến Sâu Vào Vùng Vô Nhân</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Đánh thường Ưng Kích Mãnh Liệt gây sát thương lên đơn vị cơ giới không phải thủ lĩnh tăng <span style=\"color: #ff9900\">30%</span>.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786353811390.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Common Key · Tu Dưỡng Của Diễn Viên</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1784539489447.png\" width=\"20\" height=\"20\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Nếu kỹ năng không tiêu hao Infection Index, sát thương gây ra tăng <span style=\"color: #ff9900\">10%</span>.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1786084746684.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786086788507.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1786086822102.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786086822107.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786086822132.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786086822096.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786086822118.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786086822126.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1786086822125.png\"></p>"
     },
     {
@@ -132,86 +132,86 @@
   "voices": [
     {
       "id": 1812,
-      "title": "Thường ngày-01",
-      "text": "Tuy đã không còn dưới ánh đèn sân khấu, nhưng tôi vẫn tự nhận mình là một diễn viên, chỉ là bây giờ sân khấu của tôi là cả thế giới.",
+      "title": "Nhật ký-01",
+      "text": "Dù đã không còn dưới ánh đèn sân khấu, nhưng tôi vẫn tự nhận mình là diễn viên, chỉ là bây giờ, sân khấu của tôi là cả thế giới.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354329988.wav"
     },
     {
       "id": 1813,
-      "title": "Thường ngày-02",
-      "text": "Người ta nói dưới ánh mặt trời không có gì mới, nhưng rốt cuộc có bao nhiêu người thật sự trải nghiệm những \"điều mới\" ấy? Nghe đồn và tự mình trải qua là cảm giác khác nhau.",
+      "title": "Nhật ký-02",
+      "text": "Từ kết quả điều tra của tôi, Paradeus chỉ là người đại diện của chúng trên thế giới này.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354490808.wav"
     },
     {
       "id": 1814,
-      "title": "Thường ngày-03",
-      "text": "Càng đi qua nhiều nơi, càng thấy mình nhỏ bé; nhưng có thể đi được nhiều nơi như vậy, lại thấy mình mạnh mẽ, thật là cảm giác mâu thuẫn……",
+      "title": "Nhật ký-03",
+      "text": "Người ta nói dưới mặt trời không có gì mới mẻ, nhưng rốt cuộc có bao nhiêu người thực sự trải nghiệm những \"điều mới mẻ\" này? Cảm giác nghe đồn và tự mình trải nghiệm là khác nhau.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354506522.wav"
     },
     {
       "id": 1815,
-      "title": "Thường ngày-04",
-      "text": "Gọi là diễn viên, chính là phải đem những chi tiết trong cuộc sống, qua một mức độ gia công nghệ thuật nhất định, diễn dịch hoàn hảo trước ống kính, đủ loại trải nghiệm và kinh nghiệm là thứ không thể thiếu.",
+      "title": "Nhật ký-04",
+      "text": "Cái gọi là diễn viên, chính là phải lấy chi tiết trong cuộc sống, qua một mức độ gia công nghệ thuật nhất định, diễn xuất hoàn hảo trước ống kính, đủ loại trải nghiệm và kinh nghiệm là không thể thiếu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354520352.wav"
     },
     {
       "id": 1816,
-      "title": "Thường ngày-05",
-      "text": "Thám hiểm là quá trình không ngừng mở rộng tầm nhìn và nhận thức, một ngày nào đó, tôi sẽ mang những điều quý giá này về trước khán giả, đặc biệt là trước mặt Chỉ huy.",
+      "title": "Nhật ký-05",
+      "text": "Thám hiểm chính là quá trình không ngừng mở rộng tầm nhìn và nhận thức, rồi sẽ có ngày, tôi mang những thứ quý giá này trở về trước mặt khán giả, đặc biệt là Chỉ huy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354535682.wav"
     },
     {
       "id": 1817,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Cảm giác không tệ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354550297.wav"
     },
     {
       "id": 1818,
-      "title": "Nâng cấp-02",
-      "text": "Nhận thức đang nâng cao.",
+      "title": "Thăng cấp-02",
+      "text": "Đang nâng cao nhận thức.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354583951.wav"
     },
     {
       "id": 1819,
-      "title": "Nâng cấp-03",
-      "text": "Còn có thể cho tôi thấy nhiều hơn không?",
+      "title": "Thăng cấp-03",
+      "text": "Còn có thể cho tôi thấy thêm không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354599276.wav"
     },
     {
       "id": 1820,
-      "title": "Nâng cấp-04",
-      "text": "Khả năng vô hạn.",
+      "title": "Thăng cấp-04",
+      "text": "Vô hạn khả năng.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354625936.wav"
     },
     {
       "id": 1821,
-      "title": "Nâng cấp-05",
-      "text": "Hãy nhìn tôi.",
+      "title": "Thăng cấp-05",
+      "text": "Hãy nhìn tôi này.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354643624.wav"
     },
     {
       "id": 1822,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium",
+      "title": "Tiêu đề",
+      "text": "GFL2: Exilium",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354672070.wav"
     },
     {
       "id": 1823,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, hôm nay chúng ta đi đâu?",
+      "text": "Chỉ huy, hôm nay chúng ta sẽ đi đâu?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786354689607.wav"
     },
     {
       "id": 1824,
       "title": "Tâm sự-01",
-      "text": "Phần lớn những gì chúng ta thấy là thứ người khác muốn chúng ta thấy……nên nhất định phải có khả năng phán đoán của riêng mình, đúng không? Chỉ huy?",
+      "text": "Những gì chúng ta thấy phần lớn là thứ người khác muốn chúng ta thấy…… vì vậy nhất định phải có năng lực phán đoán của riêng mình, đúng không? Chỉ huy?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786355072902.wav"
     },
     {
       "id": 1825,
       "title": "Tâm sự-02",
-      "text": "Anh đang xem mấy vở kịch ngắn tôi từng diễn sao……không, tôi không thấy ngại, tốt xấu thế nào, đó đều là trải nghiệm trước đây của tôi, là con đường tôi đã đi qua.",
+      "text": "Ngài đang xem bộ phim ngắn tôi đóng trước kia à… Không, tôi không thấy ngại đâu, dù hay hay dở thì đây cũng là những trải nghiệm từng có, là con đường tôi đã đi qua.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786355101456.wav"
     },
     {
@@ -223,37 +223,37 @@
     {
       "id": 1827,
       "title": "Tâm sự-04",
-      "text": "Nói ra thì, tôi cũng coi như là thợ săn tiền thưởng đó, cùng nghề với Chỉ huy rồi~ Thật tốt, cảm giác gần Chỉ huy thêm một chút, dù là về mặt thực tế hay tâm lý.",
+      "text": "Nhắc mới nhớ, tôi tính ra cũng coi như thợ săn tiền thưởng đó nha, đồng nghiệp với chỉ huy rồi ~ Thật tốt quá, có cảm giác đã kéo gần lại với chỉ huy một chút xíu rồi, bất kể là ở tầng lớp hiện thực hay là tầng lớp tâm lý.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786355145792.wav"
     },
     {
       "id": 1828,
       "title": "Tâm sự-05",
-      "text": "Chỉ huy hình như cũng đã đi nhiều nơi? Chúng ta trao đổi trải nghiệm của nhau đi, đây là sổ tay thám hiểm của tôi……khoan đã! Quyển、quyển này không được xem!",
+      "text": "Chỉ huy hình như cũng từng đi qua rất nhiều nơi? Chúng ta hãy đổi trải nghiệm của nhau đi, đây là sổ tay thám hiểm của tôi... Khoan đã! Cuốn này, cuốn này không được xem!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786355167604.wav"
     },
     {
       "id": 1829,
       "title": "Tâm sự-06",
-      "text": "Đây là……viên huỳnh thạch tôi nhặt được khi đi ngang một mỏ núi, đẹp chứ? Mà còn rất trong suốt, rất giống đôi mắt của Chỉ huy, nhìn thấy nó lần đầu tôi đã nghĩ đến anh.",
+      "text": "Đây là... dạ minh châu tôi nhặt được khi đi ngang qua một mỏ quặng, rất đẹp phải không? Hơn nữa lại cực kỳ trong suốt, rất giống đôi mắt của chỉ huy, ngay từ cái nhìn đầu tiên thấy nó là tôi đã nhớ ngay đến ngài.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786355191101.wav"
     },
     {
       "id": 1830,
       "title": "Tâm sự-07",
-      "text": "Tôi đã trải qua rất nhiều chuyện khi thám hiểm, nhưng có một điều chưa trải nghiệm, ngày thường không nghĩ đến, cũng không hiểu điều này có ý nghĩa gì, nhưng nhìn thấy Chỉ huy, tôi hơi muốn thử xem sao, đó chính là——yêu đương. Chỉ huy có muốn thử với tôi không?",
+      "text": "Tôi đã trải qua rất nhiều chuyện trong hành trình thám hiểm, nhưng có một việc vẫn chưa được trải nghiệm, bình thường sẽ không nghĩ đến, cũng không hiểu việc này có ý nghĩa gì, thế nhưng nhìn thấy chỉ huy, tôi có hơi muốn thử một chút xem sao, đó chính là — yêu đương. Chỉ huy có bằng lòng thử cùng tôi không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786355207729.wav"
     },
     {
       "id": 1831,
       "title": "Tâm sự-08",
-      "text": "Chính vì có sự tồn tại của Chỉ huy, tôi mới càng không sợ những gian nan hiểm trở gặp trên đường thám hiểm, vì tôi biết, anh đang đợi tôi trở về, anh là nơi chốn tôi có thể chạm tay tới.",
+      "text": "Chính vì có sự tồn tại của chỉ huy, tôi mới càng không sợ hãi những khó khăn trắc trở gặp phải trên con đường thám hiểm, bởi vì tôi biết rằng, ngài đang đợi tôi trở về, ngài là chốn dừng chân mà tôi có thể với tới.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786355224701.wav"
     },
     {
       "id": 1832,
       "title": "Vào đội",
-      "text": "Eagletta, từng là diễn viên, nay là nhà thám hiểm, Chỉ huy, lần này tôi muốn cùng anh đối mặt với thế giới chưa biết này.",
+      "text": "Eagletta, từng là diễn viên, giờ là nhà thám hiểm, Chỉ huy, lần này tôi muốn cùng ngài đối mặt với thế giới chưa biết này.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786355295528.wav"
     }
   ],
@@ -267,7 +267,7 @@
     {
       "id": 1217,
       "title": "Ngữ khí-02",
-      "text": "Tôi sẽ không khinh địch.",
+      "text": "Tôi sẽ không coi thường kẻ địch.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356027143.wav"
     },
     {
@@ -279,7 +279,7 @@
     {
       "id": 1219,
       "title": "Ngữ khí-04",
-      "text": "Là cảnh của tôi sao?",
+      "text": "Đến lượt tôi?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356059259.wav"
     },
     {
@@ -291,79 +291,79 @@
     {
       "id": 1221,
       "title": "Ngữ khí-06",
-      "text": "Tôi sẽ dò đường phía trước cho anh.",
+      "text": "Tôi sẽ mở đường phía trước cho ngài.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356094125.wav"
     },
     {
       "id": 1222,
       "title": "Ngữ khí-07",
-      "text": "Màn hay bắt đầu rồi.",
+      "text": "Vở kịch hay bắt đầu rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356109851.wav"
     },
     {
       "id": 1223,
       "title": "Ngữ khí-08",
-      "text": "Cái chết……cũng là một loại trải nghiệm……",
+      "text": "Cái chết…… cũng là một loại trải nghiệm……",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356135259.wav"
     },
     {
       "id": 1224,
       "title": "Ngữ khí-09",
-      "text": "Vẫn còn kịp……vẫn còn đường lui!",
+      "text": "Vẫn còn kịp... vẫn còn đường lui!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356171868.wav"
     },
     {
       "id": 1225,
       "title": "Ngữ khí-10",
-      "text": "……Phải nâng mức cảnh giác lên rồi.",
+      "text": "……Phải nâng cấp độ cảnh giác lên rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356193680.wav"
     },
     {
       "id": 1226,
       "title": "Kỹ năng-01",
-      "text": "Xin anh rời sân.",
+      "text": "Xin mời ngài rời sân.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356218273.wav"
     },
     {
       "id": 1227,
       "title": "Kỹ năng-02",
-      "text": "Diễn xuất của anh còn quá non.",
+      "text": "Diễn xuất của ngài vẫn còn quá non nớt.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356255356.wav"
     },
     {
       "id": 1228,
       "title": "Kỹ năng-03",
-      "text": "Tôi không muốn dây dưa lâu.",
+      "text": "Tôi không muốn dây dưa quá lâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356339222.wav"
     },
     {
       "id": 1229,
       "title": "Kỹ năng-04",
-      "text": "Mọi thứ vẫn trong tầm kiểm soát.",
+      "text": "Mọi thứ vẫn đang nằm trong tầm kiểm soát.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356359286.wav"
     },
     {
       "id": 1230,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Hãy kết thúc vài màn diễn vô nghĩa đi.",
+      "title": "Kỹ năng chí mạng",
+      "text": "Hãy chấm dứt một số màn trình diễn vô nghĩa đi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356373473.wav"
     },
     {
       "id": 1231,
-      "title": "Hạ gục",
-      "text": "Cái chết của anh không phải là vô nghĩa.",
+      "title": "Diệt",
+      "text": "Cái chết của ngài không phải là không có ý nghĩa.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356391461.wav"
     },
     {
       "id": 1232,
       "title": "Kết thúc trận-Thắng",
-      "text": "Hãy dùng một cái ôm để ăn mừng chiến thắng của chuyến phiêu lưu này nhé?",
+      "text": "Chúng ta hãy dùng cái ôm để ăn mừng chiến thắng của chuyến phiêu lưu này nhé?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356408457.wav"
     },
     {
       "id": 1233,
       "title": "Kết thúc trận-Thua",
-      "text": "Là chuẩn bị chưa đủ kỹ sao……không sao, lần sau chúng ta nhất định làm được.",
+      "text": "Là chuẩn bị chưa đủ kỹ càng sao... Không sao đâu, lần tới chúng ta nhất định sẽ làm được.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1786356461216.wav"
     }
   ]

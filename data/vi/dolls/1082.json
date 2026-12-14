@@ -12,11 +12,11 @@
   "rarity": "T-Doll SSR",
   "role": "Sentinel",
   "attr": "Burn",
-  "team": "Zucchero Café",
+  "team": "Quán Cà Phê Zucchero",
   "weapon": "G36 Compact",
   "model": "SSD-62D",
   "ammo_model": "AR",
-  "desc": "Tactical doll dịu dàng thân thiện, được đồng đội tin cậy vì tính tình nhân hậu thật thà. So với chiến đấu, cô dường như giỏi vai trò người em tri kỷ hơn, lắng nghe và giải tỏa muộn phiền cho mọi người. Nhiều năm một mình rèn luyện sau khi rời Griffin giúp cô phát huy trọn vẹn thế mạnh của bản thân, biến lời nói và con mắt tinh tường thành vũ khí độc nhất vô nhị. Để chi viện cho Chỉ Huy đang lâm nguy, cô bất chấp mọi giá, nhân danh chuyên gia đàm phán bước lên hành trình mờ mịt. Cecilia tin rằng, bản thân trở nên trưởng thành và kiên cường hơn nhất định có thể nắm lấy tia hy vọng tái ngộ giữa thế cục hỗn độn.",
+  "desc": "T-doll chiến thuật dịu dàng ân cần, được đồng đội tin tưởng sâu sắc nhờ tính tình nhân hậu, chân chất. So với chiến đấu, cô ấy có vẻ giỏi đảm nhận vai trò người em gái tâm sự, lắng nghe và giải tỏa những nỗi buồn phiền của mọi người. Nhiều năm tự mình tôi luyện sau khi rời khỏi Griffin đã giúp cô ấy phát huy triệt để sở trường của bản thân, biến lời nói và tuệ nhãn thành thứ vũ khí độc nhất vô nhị của mình. Để hỗ trợ Chỉ huy đang vướng vào vòng nguy hiểm, cô ấy bất chấp mọi giá, dấn thân vào hành trình mịt mờ phía trước với danh nghĩa là một chuyên gia đàm phán. Cecilia tin rằng, một bản thân đã trở nên trưởng thành và kiên định hơn chắc chắn sẽ nắm bắt được tia hy vọng đoàn tụ từ cục diện hỗn loạn này.",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1787889383949.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1787889389369.png"
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Đánh thường·Lời An Ủi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773628647201.png\"></p>\n</td>\n<td>\n<p>Lời An Ủi Lv.1</p>\n<p>Đánh thường / Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787909980517.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong bán kính 8 ô, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773628647201.png\"></p>\n</td>\n<td>\n<p>Lời An Ủi Lv.1</p>\n<p>Đánh thường / Chuẩn xác</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787909980517.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Phản Hồi Tích Cực",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1788224664666.png\"></p>\n</td>\n<td>\n<p>Đáp Lại Tích Cực Lv.1</p>\n<p>Chủ động / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787910033754.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Đánh thường Lời An Ủi đổi thành Lời An Ủi · Diện rộng, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, và gây Tâm Vực Kiên Cường lên T-Doll đồng minh, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn; lượng hấp thụ của Tâm Vực Kiên Cường là <span style=\"color: #ff9900\">50%</span> Tấn công của người gây, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu, không thể cộng dồn. Kỹ năng này mỗi hiệp lớn dùng tối đa <span style=\"color: #ff9900\">1 lần</span>.</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1788224664666.png\"></p>\n</td>\n<td>\n<p>Phản Hồi Tích Cực Lv.1</p>\n<p>Chủ động / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787910033754.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Đòn đánh thường Lời An Ủi đổi thành Lời An Ủi · Phạm Vi, kéo dài 1 hiệp lớn, nhận Chỉ lệnh thêm, đồng thời áp dụng Vùng Tim Kiên Cường cho T-Doll đồng minh, kéo dài 2 hiệp lớn, lượng hấp thụ của Vùng Tim Kiên Cường bằng 50% Tấn Công của người áp dụng, tối đa không vượt quá 100% máu tối đa của mục tiêu, không thể chồng. Kỹ năng này mỗi hiệp lớn dùng tối đa 1 lần.</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Chiến Thuật Giải Mẫn Cảm",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1788224731378.png\"></p>\n</td>\n<td>\n<p>Chiến Thuật Giải Mẫn Cảm Lv.1</p>\n<p>Chủ động / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787910033754.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Đánh thường Lời An Ủi đổi thành Lời An Ủi · Đơn mục tiêu, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, và gây Tâm Vực Kiên Cường lên T-Doll đồng minh, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn; lượng hấp thụ của Tâm Vực Kiên Cường là <span style=\"color: #ff9900\">50%</span> Tấn công của người gây, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu, không thể cộng dồn. Kỹ năng này hoặc kỹ năng chủ động Đáp Lại Tích Cực mỗi hiệp lớn dùng tối đa 1 lần.</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1788224731378.png\"></p>\n</td>\n<td>\n<p>Chiến Thuật Giảm Nhạy Cảm Lv.1</p>\n<p>Chủ động / Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787910033754.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Đánh thường Lời An Ủi đổi thành Lời An Ủi·Đơn Mục Tiêu, duy trì 1 hiệp lớn, nhận Chỉ lệnh thêm, đồng thời áp dụng Vùng Tim Kiên Cường lên T-Doll đồng minh, duy trì 2 hiệp lớn, lượng hấp thụ của Vùng Tim Kiên Cường bằng 50% Tấn Công của người áp dụng, tối đa không vượt quá 100% HP tối đa của mục tiêu, không thể cộng dồn. Kỹ năng này hoặc kỹ năng chủ động Phản Hồi Tích Cực mỗi hiệp lớn tối đa dùng 1 lần.</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng·Bắt Tay Giảng Hòa",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1788224769241.png\"></p>\n</td>\n<td>\n<p>Bắt Tay Giảng Hòa Lv.1</p>\n<p>Quyết thắng / Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787909980517.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Burn lên chúng, bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Mỗi khi thực hiện <span style=\"color: #ff9900\">1 lần</span> đánh thường hoặc chi viện hành động, hệ số sát thương của lần dùng kỹ năng này kế tiếp tăng <span style=\"color: #ff9900\">25%</span>.</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1788224769241.png\"></p>\n</td>\n<td>\n<p>Bắt Tay Hòa Giải Lv.1</p>\n<p>Giành chiến thắng / Chính xác</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787909980517.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>Chọn 1 mục tiêu kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Burn bằng 130% Tấn Công, bản thân nhận Chỉ lệnh thêm. Mỗi khi tiến hành 1 lần đánh thường hoặc chi viện hành động, hệ số sát thương của kỹ năng này lần sau tăng 25%.</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Nguyên Tắc An Toàn Trên Hết",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1787910524723.png\"></p>\n</td>\n<td>\n<p>Nguyên Tắc An Toàn Trên Hết Lv.1</p>\n<p>Bị động / Buff / Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787910033754.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>. Khi đánh thường hoặc chi viện hành động gây sát thương diện rộng, nhận <span style=\"color: #ff9900\">6 điểm</span> Scorch; Khi đánh thường hoặc chi viện hành động gây sát thương đơn mục tiêu, nhận <span style=\"color: #ff9900\">3 điểm</span> Scorch.<br>Khi bản thân nhận Tâm Vực Kiên Cường, chuyển thành Tâm Vực Vững Chắc cùng lượng, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn.<br>Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, nếu bản thân có Lời An Ủi · Diện rộng hoặc Lời An Ủi · Đơn mục tiêu, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index và thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động lên nó, gây hiệu ứng kỹ năng của Lời An Ủi hiện tại, mỗi hiệp lớn kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>; sau chi viện hành động, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Tận Tâm Dốc Sức duy trì <span style=\"color: #ff9900\">2 hiệp</span> và Tâm Vực Kiên Cường duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn, lượng hấp thụ của Tâm Vực Kiên Cường là <span style=\"color: #ff9900\">50%</span> Tấn công của người gây, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu, không thể cộng dồn; và gây Điều Hòa Tương Trợ lên các đơn vị đồng minh khác, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Mỗi khi thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, khi bắt đầu hiệp lớn kế tiếp, bản thân nhận <span style=\"color: #ff9900\">3 điểm</span> Infection Index.</p>\n<p>Khi Centaureissi có mặt, sát thương và hồi máu của cô ấy tăng <span style=\"color: #ff9900\">100%</span>, hệ số sát thương đánh thường và chi viện hành động của Cecilia tăng <span style=\"color: #ff9900\">30%</span>, và có thể nhận Canh Giữ do Centaureissi gây ra.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1787910524723.png\"></p>\n</td>\n<td>\n<p>Nguyên Tắc An Toàn Trên Hết Lv.1</p>\n<p>Bị động / Hiệu ứng có lợi / Hỗ trợ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1787910033754.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu nhận Thermal Conduction. Khi đánh thường hoặc chi viện hành động gây sát thương diện rộng, nhận 6 điểm Scorch; khi đánh thường hoặc chi viện hành động gây sát thương đơn mục tiêu, nhận 3 điểm Scorch. Khi bản thân nhận Tâm Vực Kiên Cường, chuyển thành Tâm Vực Vững Chắc cùng lượng, duy trì 2 hiệp lớn. Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, nếu bản thân có Lời An Ủi · Diện rộng hoặc Lời An Ủi · Đơn mục tiêu, tiêu hao 3 điểm Infection Index và thực hiện 1 lần chi viện hành động lên nó, gây hiệu ứng kỹ năng của Lời An Ủi hiện tại, mỗi hiệp lớn kích hoạt tối đa 3 lần; sau chi viện hành động, bản thân nhận 1 tầng Tận Tâm Dốc Sức duy trì 2 hiệp và Tâm Vực Kiên Cường duy trì 2 hiệp lớn, lượng hấp thụ của Tâm Vực Kiên Cường là 50% Tấn Công của người gây, tối đa không quá 100% HP tối đa của mục tiêu, không thể cộng dồn; và gây Điều Hòa Tương Trợ lên các đơn vị đồng minh khác, duy trì 2 hiệp. Mỗi khi thực hiện 1 lần chi viện hành động, khi bắt đầu hiệp lớn kế tiếp, bản thân nhận 3 điểm Infection Index.</p>\n<p>Khi Centaureissi có mặt, sát thương và hồi máu của cô ấy tăng 100%, hệ số sát thương đánh thường và chi viện hành động của Cecilia tăng 30%, và có thể nhận Canh Giữ do Centaureissi gây ra.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp kỹ năng</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng kỹ năng thêm</strong></span></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\">\n<p><strong>Đáp Lại Tích CựcLv.2</strong></p>\n</td>\n<td style=\"text-align: center\">\n<p>Hệ số sát thương của Lời An Ủi · Diện rộng tăng lên <span style=\"color: #ff9900\">100%</span>.<br>Hiệu quả Nóng Nảy tăng, sát thương phải nhận từ Cecilia tăng thành <span style=\"color: #ff9900\">60%</span>.</p>\n</td>\n<td style=\"text-align: center\">\n<p>Đánh thường Lời An Ủi đổi thành Lời An Ủi · Diện rộng, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn, nhận Thêm chỉ lệnh, và gây Tâm Vực Kiên Cường lên T-Doll đồng minh, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn; lượng hấp thụ của Tâm Vực Kiên Cường là <span style=\"color: #ff9900\">50%</span> Tấn công của người gây, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu, không thể cộng dồn. Kỹ năng này mỗi hiệp lớn dùng tối đa <span style=\"color: #ff9900\">1 lần</span>.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td><strong>Chiến Thuật Giải Mẫn CảmLv.2</strong></td>\n<td>Hệ số sát thương của Lời An Ủi · Đơn mục tiêu tăng lên <span style=\"color: #ff9900\">130%</span>, và tạo ô địa hình Incineration Tile trong <span style=\"color: #ff9900\">bán kính 2 ô</span> quanh đó, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Hiệu quả Tự Ám Thị tăng, sát thương Burn bản thân gây ra tăng thành <span style=\"color: #ff9900\">30%</span>, tỉ lệ chí mạng tăng thành <span style=\"color: #ff9900\">50%</span>, sát thương chí mạng tăng thành <span style=\"color: #ff9900\">50%</span>.</td>\n<td>Đánh thường Lời An Ủi đổi thành Lời An Ủi · Đơn mục tiêu, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn, nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, và gây Tâm Vực Kiên Cường lên T-Doll đồng minh, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn; lượng hấp thụ của Tâm Vực Kiên Cường là <span style=\"color: #ff9900\">50%</span> Tấn công của người gây, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu, không thể cộng dồn. Kỹ năng này mỗi hiệp lớn dùng tối đa <span style=\"color: #ff9900\">1 lần</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Bắt Tay Giảng HòaLv.2</strong></td>\n<td>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">160%</span>, hệ số sát thương tăng thành <span style=\"color: #ff9900\">50%</span>. Trước kỹ năng, gây Dễ vỡ II lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Thời gian hồi chiêu giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">160%</span> Tấn công sát thương Burn lên chúng, bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Mỗi khi thực hiện <span style=\"color: #ff9900\">1 lần</span> đánh thường hoặc chi viện hành động, hệ số sát thương của lần dùng kỹ năng này kế tiếp tăng <span style=\"color: #ff9900\">50%</span>. Trước kỹ năng, gây Dễ vỡ II lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Nguyên Tắc An Toàn Trên HếtLv.2</strong></td>\n<td style=\"text-align: center\">Sát thương do chi viện hành động gây ra tăng <span style=\"color: #ff9900\">40%</span> và sát thương ổn định tăng <span style=\"color: #ff9900\">2 điểm</span>.<br>Hiệu quả Điều Hòa Tương Trợ tăng, sát thương Burn ngoài hiệp gây ra tăng thành <span style=\"color: #ff9900\">30%</span>, sát thương ổn định bản thân phải nhận giảm <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>. Khi đánh thường hoặc chi viện hành động gây sát thương diện rộng, nhận <span style=\"color: #ff9900\">6 điểm</span> <span style=\"color: #00ccff\">Scorch</span>; Khi đánh thường hoặc chi viện hành động gây sát thương đơn mục tiêu, nhận <span style=\"color: #ff9900\">3 điểm</span> Scorch.<br>Khi bản thân nhận Tâm Vực Kiên Cường, chuyển thành Tâm Vực Vững Chắc cùng lượng, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn.<br>Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, nếu bản thân có Lời An Ủi · Diện rộng hoặc Lời An Ủi · Đơn mục tiêu, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index và thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động lên nó, gây hiệu ứng kỹ năng của Lời An Ủi hiện tại, mỗi hiệp lớn kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>; sau chi viện hành động, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Tận Tâm Dốc Sức duy trì <span style=\"color: #ff9900\">2 hiệp</span> và Tâm Vực Kiên Cường duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn, lượng hấp thụ của Tâm Vực Kiên Cường là <span style=\"color: #ff9900\">50%</span> Tấn công của người gây, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu, không thể cộng dồn; và gây Điều Hòa Tương Trợ lên các đơn vị đồng minh khác, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Sát thương do chi viện hành động gây ra tăng <span style=\"color: #ff9900\">40%</span> và sát thương ổn định tăng <span style=\"color: #ff9900\">2 điểm</span>. Mỗi khi thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, khi bắt đầu hiệp lớn kế tiếp, bản thân nhận <span style=\"color: #ff9900\">3 điểm</span> Infection Index. Khi Centaureissi có mặt, sát thương và hồi máu của cô ấy tăng <span style=\"color: #ff9900\">100%</span>, hệ số sát thương đánh thường và chi viện hành động của Cecilia tăng <span style=\"color: #ff9900\">30%</span>, và có thể nhận Canh Giữ do Centaureissi gây ra.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Bắt Tay Giảng HòaLv.3</strong></td>\n<td>Sau kỹ năng, nếu dùng đánh thường Lời An Ủi, sát thương gây ra tăng <span style=\"color: #ff9900\">100%</span>; nếu bản thân có Tâm Vực Vững Chắc, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">100%</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">50%</span>, có hiệu lực tối đa <span style=\"color: #ff9900\">2 lần</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">160%</span> Tấn công sát thương Burn lên chúng, bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Mỗi khi thực hiện <span style=\"color: #ff9900\">1 lần</span> đánh thường hoặc chi viện hành động, hệ số sát thương của lần dùng kỹ năng này kế tiếp tăng <span style=\"color: #ff9900\">50%</span>. Sau kỹ năng, nếu dùng đánh thường Lời An Ủi, sát thương gây ra tăng <span style=\"color: #ff9900\">100%</span>; nếu bản thân có Tâm Vực Vững Chắc, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">100%</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">50%</span>, có hiệu lực tối đa <span style=\"color: #ff9900\">2 lần</span>. Trước kỹ năng, gây Dễ vỡ II lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Nguyên Tắc An Toàn Trên HếtLv.3</strong></td>\n<td>Giới hạn cộng dồn của Tận Tâm Dốc Sức tăng lên <span style=\"color: #ff9900\">10 tầng</span>.<br>Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, Cecilia nhận <span style=\"color: #ff9900\">1 tầng</span> Tận Tâm Dốc Sức, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Nếu tỉ lệ chí mạng của bản thân lớn hơn <span style=\"color: #ff9900\">100%</span>, phần tỉ lệ chí mạng vượt thêm chuyển thành hệ số sát thương đánh thường tương đương.</td>\n<td>\n<p>Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>. Khi đánh thường hoặc chi viện hành động gây sát thương diện rộng, nhận <span style=\"color: #ff9900\">6 điểm</span> Scorch; Khi đánh thường hoặc chi viện hành động gây sát thương đơn mục tiêu, nhận <span style=\"color: #ff9900\">3 điểm</span> Scorch.<br>Khi bản thân nhận Tâm Vực Kiên Cường, chuyển thành Tâm Vực Vững Chắc cùng lượng, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn.<br>Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, Cecilia nhận <span style=\"color: #ff9900\">1 tầng</span> Tận Tâm Dốc Sức, duy trì <span style=\"color: #ff9900\">2 hiệp</span>; nếu bản thân có Lời An Ủi · Diện rộng hoặc Lời An Ủi · Đơn mục tiêu, tiêu hao <span style=\"color: #ff9900\">3 điểm</span> Infection Index và thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động lên nó, gây hiệu ứng kỹ năng của Lời An Ủi hiện tại, mỗi hiệp lớn kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>; sau chi viện hành động, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Tận Tâm Dốc Sức duy trì <span style=\"color: #ff9900\">2 hiệp</span> và Tâm Vực Kiên Cường duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn, lượng hấp thụ của Tâm Vực Kiên Cường là <span style=\"color: #ff9900\">50%</span> Tấn công của người gây, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu, không thể cộng dồn; và gây Điều Hòa Tương Trợ lên các đơn vị đồng minh khác, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Sát thương do chi viện hành động gây ra tăng <span style=\"color: #ff9900\">40%</span> và sát thương ổn định tăng <span style=\"color: #ff9900\">2 điểm</span>. Nếu tỉ lệ chí mạng của bản thân lớn hơn <span style=\"color: #ff9900\">100%</span>, phần tỉ lệ chí mạng vượt thêm chuyển thành hệ số sát thương đánh thường tương đương. Mỗi khi thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, khi bắt đầu hiệp lớn kế tiếp, bản thân nhận <span style=\"color: #ff9900\">3 điểm</span> Infection Index. Nếu tỉ lệ chí mạng của bản thân lớn hơn <span style=\"color: #ff9900\">100%</span>, phần tỉ lệ chí mạng vượt thêm chuyển thành hệ số sát thương đánh thường tương đương. Khi Centaureissi có mặt, sát thương và hồi máu của cô ấy tăng <span style=\"color: #ff9900\">100%</span>, hệ số sát thương đánh thường và chi viện hành động của Cecilia tăng <span style=\"color: #ff9900\">30%</span>, và có thể nhận Canh Giữ do Centaureissi gây ra.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">\n<p>Đáp Lại Tích CựcLv.2</p>\n</td>\n<td style=\"text-align: center\">\n<p>Hệ số sát thương của Lời An Ủi · Diện rộng tăng lên 100%. Hiệu quả Nóng Nảy tăng, sát thương phải nhận từ Cecilia tăng thành 60%.</p>\n</td>\n<td style=\"text-align: center\">\n<p>Đòn đánh thường Lời An Ủi đổi thành Lời An Ủi · Phạm Vi, kéo dài 1 hiệp lớn, nhận Chỉ lệnh thêm, đồng thời áp dụng Vùng Tim Kiên Cường cho T-Doll đồng minh, kéo dài 2 hiệp lớn, lượng hấp thụ của Vùng Tim Kiên Cường bằng 50% Tấn Công của người áp dụng, tối đa không vượt quá 100% máu tối đa của mục tiêu, không thể chồng. Kỹ năng này mỗi hiệp lớn dùng tối đa 1 lần.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td>Chiến Thuật Giải Mẫn CảmLv.2</td>\n<td>Hệ số sát thương của Lời An Ủi · Đơn mục tiêu tăng lên 130%, và tạo ô địa hình Incineration Tile trong bán kính 2 ô quanh đó, duy trì 2 hiệp. Hiệu quả Tự Ám Thị tăng, sát thương Burn bản thân gây ra tăng thành 30%, tỉ lệ chí mạng tăng thành 50%, sát thương chí mạng tăng thành 50%.</td>\n<td>Đánh thường Lời An Ủi đổi thành Lời An Ủi · Đơn mục tiêu, duy trì 1 hiệp lớn, nhận Chỉ lệnh thêm, và gây Tâm Vực Kiên Cường lên T-Doll đồng minh, duy trì 2 hiệp lớn, lượng hấp thụ của Tâm Vực Kiên Cường là 50% Tấn Công của người gây, tối đa không quá 100% HP tối đa của mục tiêu, không thể cộng dồn. Kỹ năng này mỗi hiệp lớn dùng tối đa 1 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Bắt Tay Giảng HòaLv.2</td>\n<td>Hệ số sát thương tăng lên 160%, hệ số sát thương tăng thành 50%. Trước kỹ năng, gây Dễ vỡ II lên mục tiêu, duy trì 2 hiệp. Thời gian hồi chiêu giảm 1 hiệp.</td>\n<td>Chọn 1 kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Burn bằng 160% Tấn Công lên chúng, bản thân nhận Chỉ lệnh thêm. Mỗi khi thực hiện 1 lần đánh thường hoặc chi viện hành động, hệ số sát thương của lần dùng kỹ năng này kế tiếp tăng 50%. Trước kỹ năng, gây Dễ vỡ II lên mục tiêu, duy trì 2 hiệp.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Nguyên Tắc An Toàn Trên HếtLv.2</td>\n<td style=\"text-align: center\">Sát thương do chi viện hành động gây ra tăng 40% và sát thương ổn định tăng 2 điểm. Hiệu quả Điều Hòa Tương Trợ tăng, sát thương Burn ngoài hiệp gây ra tăng thành 30%, sát thương ổn định bản thân phải nhận giảm 1 điểm.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu nhận Thermal Conduction. Khi Đánh Thường hoặc Hành Động Chi Viện gây sát thương diện rộng, nhận 6 điểm Scorch; khi Đánh Thường hoặc Hành Động Chi Viện gây Sát Thương Đơn Mục Tiêu, nhận 3 điểm Scorch. Khi bản thân nhận Tâm vực kiên định sẽ chuyển thành lượng Tâm Vực Kiên Cố tương đương, kéo dài 2 hiệp lớn. Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ đồng minh, nếu bản thân có Lời an ủi·Diện rộng hoặc Lời an ủi·Đơn mục tiêu, tiêu hao 3 điểm Infection Index và Hành Động Chi Viện 1 lần vào mục tiêu đó, gây hiệu ứng kỹ năng của Lời an ủi hiện tại, mỗi hiệp lớn kích hoạt tối đa 3 lần, sau Hành Động Chi Viện bản thân nhận 1 tầng Toàn tâm toàn ý kéo dài 2 hiệp và Tâm vực kiên định kéo dài 2 hiệp lớn, lượng hấp thụ của Tâm vực kiên định bằng 50% Tấn Công của người áp dụng, tối đa không vượt quá 100% máu tối đa của mục tiêu, không thể cộng dồn; đồng thời áp dụng Điều hòa cộng hưởng cho các đơn vị đồng minh khác, kéo dài 2 hiệp. Sát thương gây ra khi Hành Động Chi Viện tăng 40% và sát thương ổn định tăng 2 điểm. Cứ thực hiện 1 lần Hành Động Chi Viện, khi bắt đầu hiệp lớn tiếp theo, bản thân nhận 3 điểm Infection Index. Khi Centaureissi có mặt, sát thương và hồi máu cô ấy gây ra tăng 100%, hệ số sát thương Đánh Thường và Hành Động Chi Viện của Cecilia tăng 30%, đồng thời có thể nhận Canh Giữ do Centaureissi áp dụng.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Bắt Tay Giảng HòaLv.3</td>\n<td>Sau kỹ năng, nếu dùng đánh thường Lời An Ủi, sát thương gây ra tăng 100%; nếu bản thân có Tâm Vực Vững Chắc, tỉ lệ chí mạng tăng 100%, sát thương chí mạng tăng 50%, có hiệu lực tối đa 2 lần.</td>\n<td>Chọn 1 kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Burn bằng 160% Tấn Công lên chúng, bản thân nhận Chỉ lệnh thêm. Mỗi khi thực hiện 1 lần đánh thường hoặc chi viện hành động, hệ số sát thương của lần dùng kỹ năng này kế tiếp tăng 50%. Sau kỹ năng, nếu dùng đánh thường Lời An Ủi, sát thương gây ra tăng 100%; nếu bản thân có Tâm Vực Vững Chắc, tỉ lệ chí mạng tăng 100%, sát thương chí mạng tăng 50%, có hiệu lực tối đa 2 lần. Trước kỹ năng, gây Dễ vỡ II lên mục tiêu, duy trì 2 hiệp.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Nguyên Tắc An Toàn Trên HếtLv.3</td>\n<td>Giới hạn cộng dồn của Tận Tâm Dốc Sức tăng lên 10 tầng. Khi kẻ địch trong tầm bắn nhận sát thương đơn mục tiêu từ đồng minh, Cecilia nhận 1 tầng Tận Tâm Dốc Sức, duy trì 2 hiệp. Nếu tỉ lệ chí mạng của bản thân lớn hơn 100%, phần tỉ lệ chí mạng vượt thêm chuyển thành hệ số sát thương đánh thường tương đương.</td>\n<td>\n<p>Khi bắt đầu chiến đấu nhận Thermal Conduction. Khi Đánh Thường hoặc Hành Động Chi Viện gây sát thương diện rộng, nhận 6 điểm Scorch; khi Đánh Thường hoặc Hành Động Chi Viện gây Sát Thương Đơn Mục Tiêu, nhận 3 điểm Scorch. Khi bản thân nhận Tâm vực kiên định sẽ chuyển thành lượng Tâm Vực Kiên Cố tương đương, kéo dài 2 hiệp lớn. Khi đơn vị địch trong tầm bắn chịu Sát Thương Đơn Mục Tiêu từ đồng minh, Cecilia nhận 1 tầng Toàn tâm toàn ý, kéo dài 2 hiệp; nếu bản thân có Lời an ủi·Diện rộng hoặc Lời an ủi·Đơn mục tiêu, tiêu hao 3 điểm Infection Index và Hành Động Chi Viện 1 lần vào mục tiêu đó, gây hiệu ứng kỹ năng của Lời an ủi hiện tại, mỗi hiệp lớn kích hoạt tối đa 3 lần, sau Hành Động Chi Viện bản thân nhận 1 tầng Toàn tâm toàn ý kéo dài 2 hiệp và Tâm vực kiên định kéo dài 2 hiệp lớn, lượng hấp thụ của Tâm vực kiên định bằng 50% Tấn Công của người áp dụng, tối đa không vượt quá 100% máu tối đa của mục tiêu, không thể cộng dồn; đồng thời áp dụng Điều hòa cộng hưởng cho các đơn vị đồng minh khác, kéo dài 2 hiệp. Sát thương gây ra khi Hành Động Chi Viện tăng 40% và sát thương ổn định tăng 2 điểm. Nếu Tỷ lệ Bạo Kích của bản thân lớn hơn 100%, Tỷ lệ Bạo Kích thừa chuyển thành hệ số sát thương Đánh Thường tương đương. Cứ thực hiện 1 lần Hành Động Chi Viện, khi bắt đầu hiệp lớn tiếp theo, bản thân nhận 3 điểm Infection Index. Nếu Tỷ lệ Bạo Kích của bản thân lớn hơn 100%, Tỷ lệ Bạo Kích thừa chuyển thành hệ số sát thương Đánh Thường tương đương. Khi Centaureissi có mặt, sát thương và hồi máu cô ấy gây ra tăng 100%, hệ số sát thương Đánh Thường và Hành Động Chi Viện của Cecilia tăng 30%, đồng thời có thể nhận Canh Giữ do Centaureissi áp dụng.</p>\n</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -82,18 +82,18 @@
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787987906776.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Ngụy Trang Vô Hại</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi kết thúc hành động nhận Tâm Vực Kiên Cường, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn. Lượng hấp thụ của Tâm Vực Kiên Cường là <span style=\"color: #ff9900\">50%</span> Tấn công của người gây, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787987906776.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Khoá cố định · Ngụy trang vô hại</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi kết thúc hành động nhận Tâm Vực Kiên Cường, duy trì 2 hiệp lớn. Lượng hấp thụ của Tâm Vực Kiên Cường là 50% Tấn Công của người gây, tối đa không quá 100% HP tối đa của mục tiêu.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787988041437.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Nhìn Thấu Chí Mạng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi có Tâm Vực Vững Chắc, sát thương Burn ngoài hiệp bản thân gây ra tăng 15%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787988041437.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Khoá cố định · Sắc bén thấu triệt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi có Tâm Vực Vững Chắc, sát thương Burn ngoài hiệp bản thân gây ra tăng 15%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787988094314.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key · Tự Khích Lệ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi gây sát thương diện rộng, nhận Tăng Phạm Vi II, duy trì 2 hiệp; Trước khi gây sát thương đơn mục tiêu, nhận Tăng Chính Xác II, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787988133354.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Common Key · Không Chỉ Biết Thấu Hiểu</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1784539489447.png\" width=\"20\" height=\"20\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Khi có khiên, sát thương Burn gây ra tăng 10%.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1787908182899.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787908188785.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1787908220298.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787908220272.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787908234220.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787908220245.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787908220277.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787908220280.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1787908220275.png\"></p>"
     },
     {
@@ -132,122 +132,122 @@
   "voices": [
     {
       "id": 1833,
-      "title": "Thường ngày-01",
-      "text": "Có chuyện phiền lòng gì, cứ tìm em nói bất cứ lúc nào nhé.",
+      "title": "Nhật ký-01",
+      "text": "Có chuyện gì phiền lòng, cứ tìm tôi để tâm sự nhé.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162125637.wav"
     },
     {
       "id": 1834,
-      "title": "Thường ngày-02",
-      "text": "Em muốn hiểu thêm về Chỉ huy hiện tại……thử theo danh sách mục tiêu Kuro tặng em, phỏng vấn từng người một xem sao.",
+      "title": "Nhật ký-02",
+      "text": "Muốn tìm hiểu nhiều hơn về Chỉ huy hiện tại... hãy thử làm theo danh sách mục tiêu mà Kuro tặng tôi, phỏng vấn từng người một xem sao.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162143767.wav"
     },
     {
       "id": 1835,
-      "title": "Thường ngày-03",
-      "text": "Chỉ huy! Chị Reissi nói em trưởng thành rồi đó. Thật không? Anh cũng nghĩ vậy sao?",
+      "title": "Nhật ký-03",
+      "text": "Chỉ huy! Chị Leva bảo em trưởng thành lên rồi đấy. Thật không? Ngài cũng cảm thấy vậy sao?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162160917.wav"
     },
     {
       "id": 1836,
-      "title": "Thường ngày-04",
-      "text": "Người hòa giải, chuyên gia đàm phán, cố vấn tình cảm……đây đều là chức danh mọi người trao cho em đó. Hửm? Hơi nhiều? Vậy khen em đi.",
+      "title": "Nhật ký-04",
+      "text": "Người hòa giải, chuyên gia đàm phán, cố vấn tình cảm... đây đều là chức danh mọi người phong cho em đấy. Hửm? Hơi nhiều á? Vậy thì hãy khen em đi nào.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162651381.wav"
     },
     {
       "id": 1837,
-      "title": "Thường ngày-05",
-      "text": "Mối quan hệ giữa các T-Doll có thể gọi là \"quan hệ liên T-Doll\" không nhỉ? Gần đây, em đang học cách hòa giải quan hệ giữa các T-Doll……",
+      "title": "Nhật ký-05",
+      "text": "Mối quan hệ giữa các T-doll có thể gọi là \"quan hệ giao tiếp T-doll\" không nhỉ? Dạo này, đang học cách điều hòa quan hệ giao tiếp giữa các T-doll...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162666603.wav"
     },
     {
       "id": 1838,
-      "title": "Nâng cấp-01",
-      "text": "Em sẽ cố gắng hơn.",
+      "title": "Thăng cấp-01",
+      "text": "Em sẽ cố gắng hơn nữa.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162678837.wav"
     },
     {
       "id": 1839,
-      "title": "Nâng cấp-02",
-      "text": "Oa, cơ thể nhẹ quá.",
+      "title": "Thăng cấp-02",
+      "text": "Oa, cơ thể nhẹ nhàng quá.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162691544.wav"
     },
     {
       "id": 1840,
-      "title": "Nâng cấp-03",
-      "text": "Có thể bảo vệ anh tốt hơn rồi.",
+      "title": "Thăng cấp-03",
+      "text": "Có thể bảo vệ ngài tốt hơn rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162704719.wav"
     },
     {
       "id": 1841,
-      "title": "Nâng cấp-04",
-      "text": "Hãy dựa vào em nhiều hơn.",
+      "title": "Thăng cấp-04",
+      "text": "Hãy dựa dẫm vào tôi nhiều hơn đi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162717375.wav"
     },
     {
       "id": 1842,
-      "title": "Nâng cấp-05",
-      "text": "Anh có thích em như thế này không?",
+      "title": "Thăng cấp-05",
+      "text": "Ngài thích một tôi như thế này chứ?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162730512.wav"
     },
     {
       "id": 1843,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162749946.wav"
     },
     {
       "id": 1844,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, có việc gì cần đến em, xin cứ gọi em bất cứ lúc nào nhé.",
+      "text": "Chỉ huy, nếu có bất kỳ việc gì cần đến tôi, xin hãy cứ gọi tôi nhé.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162762445.wav"
     },
     {
       "id": 1845,
       "title": "Tâm sự-01",
-      "text": "Cuối cùng cũng trở về bên anh rồi, Chỉ huy.",
+      "text": "Cuối cùng cũng được ở bên cạnh ngài rồi, Chỉ huy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162777493.wav"
     },
     {
       "id": 1846,
       "title": "Tâm sự-02",
-      "text": "Dạo này anh vất vả quá, cần em xoa bóp cho anh không? Có thể giảm mệt mỏi đó.",
+      "text": "Dạo này ngài vất vả quá nhỉ, có cần tôi đấm bóp cho ngài không? Có thể giúp giảm mệt mỏi đấy ạ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162796878.wav"
     },
     {
       "id": 1847,
       "title": "Tâm sự-03",
-      "text": "Chỉ huy thích loại bánh ngọt nào? Donut, apple strudel, bánh Black Forest……em học hết rồi đó.",
+      "text": "Chỉ huy thích loại bánh ngọt nào ạ? Donut, bánh cuộn táo, bánh Black Forest... Tôi đều học làm hết rồi đấy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162810350.wav"
     },
     {
       "id": 1848,
       "title": "Tâm sự-04",
-      "text": "Để em chỉnh lại trang phục cho anh……ơ? Gay、gay rồi, cơ thể nóng quá.",
+      "text": "Xin hãy để tôi chỉnh đốn trang phục giúp ngài... Ấy? Hỏng, hỏng mất rồi, thân thể bỗng trở nên nóng quá.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162824281.wav"
     },
     {
       "id": 1849,
       "title": "Tâm sự-05",
-      "text": "Em có thể ôm anh không? Ôm chặt thế này, là có thể bảo vệ vật lý toàn diện cho anh đó, hì hì.",
+      "text": "Tôi có thể ôm ngài không? Ôm chặt như thế này, tôi có thể bảo vệ vật lý toàn diện cho ngài đấy, hì hì.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162835721.wav"
     },
     {
       "id": 1850,
       "title": "Tâm sự-06",
-      "text": "Chỉ huy, xin hãy chịu khó một chút, em cần xác nhận kỹ lưỡng anh hoàn toàn lành lặn. Là vệ sĩ riêng của anh, đây là trách nhiệm của em.",
+      "text": "Chỉ huy, xin hãy chịu đựng một lát, tôi cần xác nhận kỹ xem ngài có hoàn hảo không tổn hại gì không. Là vệ sĩ cận thân của ngài, đây là trách nhiệm của tôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162849313.wav"
     },
     {
       "id": 1851,
       "title": "Tâm sự-07",
-      "text": "Đợ、đợi một chút! Để em tắt mô-đun ghi âm ghi hình luôn bật đã. Cái đó……phần làm người ta xấu hổ không được ghi lại đâu mà!",
+      "text": "Đợi, đợi đã! Để tôi tắt mô-tô ghi âm ghi hình luôn bật này đi đã. Cái đó... Những phần làm người ta ngại ngùng thì không được ghi lại đâu nhé!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162876427.wav"
     },
     {
       "id": 1852,
       "title": "Tâm sự-08",
-      "text": "Phải làm sao mới có thể luôn ở bên Chỉ huy đây? Em không muốn xa Chỉ huy thêm lần nào nữa.",
+      "text": "Phải làm thế nào mới có thể mãi ở bên cạnh Chỉ huy đây? Em không muốn phải chia tay với Chỉ huy nữa đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162889964.wav"
     }
   ],
@@ -255,7 +255,7 @@
     {
       "id": 1234,
       "title": "Ngữ khí-01",
-      "text": "Em biết rồi.",
+      "text": "Em biết rồi mà.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162915846.wav"
     },
     {
@@ -267,13 +267,13 @@
     {
       "id": 1236,
       "title": "Ngữ khí-03",
-      "text": "Được rồi mà……",
+      "text": "Được rồi……",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162953060.wav"
     },
     {
       "id": 1237,
       "title": "Ngữ khí-04",
-      "text": "Em làm được.",
+      "text": "Em có thể mà.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162966318.wav"
     },
     {
@@ -285,79 +285,79 @@
     {
       "id": 1239,
       "title": "Ngữ khí-06",
-      "text": "Xin hãy tin em.",
+      "text": "Hãy tin ta.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788162990076.wav"
     },
     {
       "id": 1240,
       "title": "Ngữ khí-07",
-      "text": "Để em đi.",
+      "text": "Hãy để tôi đi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163002753.wav"
     },
     {
       "id": 1241,
       "title": "Ngữ khí-08",
-      "text": "Hức……không được……",
+      "text": "Hừ…… Không được……",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163015672.wav"
     },
     {
       "id": 1242,
       "title": "Ngữ khí-09",
-      "text": "Cố lên.",
+      "text": "Cố trụ lại.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163028839.wav"
     },
     {
       "id": 1243,
       "title": "Ngữ khí-10",
-      "text": "Á!",
+      "text": "Ái cha!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163040027.wav"
     },
     {
       "id": 1244,
       "title": "Kỹ năng-01",
-      "text": "Em hiểu mà.",
+      "text": "Tôi có thể hiểu được.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163079864.wav"
     },
     {
       "id": 1245,
       "title": "Kỹ năng-02",
-      "text": "Xin hãy bình tĩnh một chút.",
+      "text": "Xin hãy bình tĩnh lại.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163091108.wav"
     },
     {
       "id": 1246,
       "title": "Kỹ năng-03",
-      "text": "Điều anh phiền muộn là gì?",
+      "text": "Phiền muộn của ngài là gì?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163102215.wav"
     },
     {
       "id": 1247,
       "title": "Kỹ năng-04",
-      "text": "Nguôi giận đi mà.",
+      "text": "Bớt giận đi nào.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163116301.wav"
     },
     {
       "id": 1248,
-      "title": "Kỹ năng Quyết thắng",
+      "title": "Kỹ năng chí mạng",
       "text": "Mọi người đừng cãi nhau nữa!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163142176.wav"
     },
     {
       "id": 1249,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Vất vả rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163156954.wav"
     },
     {
       "id": 1250,
       "title": "Kết thúc trận-Thắng",
-      "text": "Lần này đã bảo vệ được mọi người rồi nhỉ.",
+      "text": "Lần này bảo vệ được mọi người rồi nhỉ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163170171.wav"
     },
     {
       "id": 1251,
       "title": "Kết thúc trận-Thua",
-      "text": "Không……không thể nào……làm lại lần nữa……",
+      "text": "Không... Không đâu... Làm lại lần nữa...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1788163182641.wav"
     }
   ]
