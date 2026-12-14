@@ -171,30 +171,33 @@ class TranslationSync {
     onProgress?.call(0, toFetch.length);
 
     Future<void> fetchOne(String rel) async {
-      List<int>? bytes;
       Object? err;
-      for (final b in bases) {
-        try {
-          final got = await _net.getBytes(
-            '$b$rel?t=$ts',
-            headers: const {'Cache-Control': 'no-cache'},
-            timeout: const Duration(seconds: 60),
-          );
-          // Kiểm tra JSON hợp lệ + đúng md5 trong manifest trước khi ghi.
-          jsonDecode(utf8.decode(got));
-          if (md5Hex(got) != remoteFiles[rel]) {
-            throw FormatException('md5 không khớp manifest: $rel');
+      // Sau mỗi lần sửa data, bot pack commit lại manifest/world.json;
+      // CDN lan không đều nên file có thể lệch md5 trong ít phút.
+      // Chờ rồi tải lại vài lần thay vì báo lỗi ngay.
+      for (final delay in const [0, 5, 15, 30]) {
+        if (delay > 0) await Future.delayed(Duration(seconds: delay));
+        final bust = DateTime.now().millisecondsSinceEpoch;
+        for (final b in bases) {
+          try {
+            final got = await _net.getBytes(
+              '$b$rel?t=$bust',
+              headers: const {'Cache-Control': 'no-cache'},
+              timeout: const Duration(seconds: 60),
+            );
+            // Kiểm tra JSON hợp lệ + đúng md5 trong manifest trước khi ghi.
+            jsonDecode(utf8.decode(got));
+            if (md5Hex(got) != remoteFiles[rel]) {
+              throw FormatException('md5 không khớp manifest: $rel');
+            }
+            await writeBytesAtomic(joinRel(localDir, rel), got);
+            return;
+          } catch (e) {
+            err = e;
           }
-          bytes = got;
-          break;
-        } catch (e) {
-          err = e;
         }
       }
-      if (bytes == null) {
-        throw NetException('Không tải được $rel từ GitHub ($err)');
-      }
-      await writeBytesAtomic(joinRel(localDir, rel), bytes);
+      throw NetException('Không tải được $rel từ GitHub ($err)');
     }
 
     // 12 luồng tải song song; một file lỗi là dừng lấy file mới, chờ
