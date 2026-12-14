@@ -51,6 +51,13 @@ int _patchAndroidManifest() {
       (m) => '${m[0]}\n    <uses-permission android:name="android.permission.INTERNET"/>',
     );
   }
+  // Cập nhật trong app: cho phép mở trình cài đặt APK đã tải về.
+  if (!s.contains('android.permission.REQUEST_INSTALL_PACKAGES')) {
+    s = s.replaceFirstMapped(
+      RegExp(r'<manifest[^>]*>'),
+      (m) => '${m[0]}\n    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>',
+    );
+  }
   s = s.replaceAll(RegExp(r'android:label="[^"]*"'), 'android:label="$appTitle"');
   if (!s.contains('usesCleartextTraffic')) {
     s = s.replaceFirst('<application', '<application\n        android:usesCleartextTraffic="true"');

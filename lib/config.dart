@@ -7,6 +7,10 @@ class AppConfig {
 
   static const String appName = 'GF2 Wiki';
 
+  /// Phiên bản app hiện tại — nhớ tăng cùng `version:` trong pubspec.yaml
+  /// mỗi lần phát hành, app dùng số này để biết có bản mới hay không.
+  static const String appVersion = '1.1.0';
+
   /// API gốc của wiki chính thức (tiếng Trung).
   static const String wikiApiBase = 'https://gf2-bbs-api.exiliumgf.com';
   static const String wikiSiteBase = 'https://gf2-bbs.exiliumgf.com';

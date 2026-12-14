@@ -3,8 +3,10 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../../config.dart';
 import '../../core/json_merge.dart';
 import '../../state/app_controller.dart';
+import '../../state/app_update.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../widgets/offline_packs.dart';
@@ -38,6 +40,7 @@ class SettingsPage extends StatelessWidget {
             _WikiSection(),
             _OfflineSection(),
             _FolderSection(),
+            _UpdateSection(),
             _AboutSection(),
           ],
         ),
@@ -312,6 +315,131 @@ class _FolderSection extends StatelessWidget {
                 onPressed: () => launchUrl(Uri.directory(app.dataRoot)),
               )
             : null,
+      ),
+    ]);
+  }
+}
+
+enum _UpdateState { idle, checking, latest, available, downloading, error }
+
+class _UpdateSection extends StatefulWidget {
+  const _UpdateSection();
+
+  @override
+  State<_UpdateSection> createState() => _UpdateSectionState();
+}
+
+class _UpdateSectionState extends State<_UpdateSection> {
+  _UpdateState _state = _UpdateState.idle;
+  String? _newVersion;
+  String? _error;
+  double? _progress;
+
+  bool get _busy => _state == _UpdateState.checking || _state == _UpdateState.downloading;
+
+  Future<void> _check() async {
+    if (_busy) return;
+    setState(() {
+      _state = _UpdateState.checking;
+      _error = null;
+    });
+    try {
+      final v = await AppUpdate.check();
+      if (!mounted) return;
+      setState(() {
+        _newVersion = v;
+        _state = v == null ? _UpdateState.latest : _UpdateState.available;
+      });
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _state = _UpdateState.error;
+        _error = '$e';
+      });
+    }
+  }
+
+  Future<void> _install() async {
+    if (_busy) return;
+    if (!Platform.isAndroid) {
+      await launchUrl(Uri.parse(AppUpdate.releaseUrl), mode: LaunchMode.externalApplication);
+      return;
+    }
+    setState(() {
+      _state = _UpdateState.downloading;
+      _progress = null;
+      _error = null;
+    });
+    try {
+      await AppUpdate.downloadAndInstall(onProgress: (p) {
+        if (mounted) setState(() => _progress = p);
+      });
+      if (!mounted) return;
+      // Trình cài đặt của hệ thống đã mở; giữ trạng thái có bản mới
+      // để người dùng bấm lại được nếu họ huỷ cài.
+      setState(() => _state = _UpdateState.available);
+    } catch (e) {
+      if (!mounted) return;
+      setState(() {
+        _state = _UpdateState.error;
+        _error = '$e';
+      });
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final s = AppScope.of(context).s;
+    final String? status = switch (_state) {
+      _UpdateState.latest => s.t('app_latest'),
+      _UpdateState.available => s.t('app_update_available', {'v': _newVersion}),
+      _UpdateState.downloading => s.t('downloading_update', {
+          'p': _progress == null ? '' : '${(_progress! * 100).round()}%',
+        }),
+      _UpdateState.error => _error,
+      _ => null,
+    };
+    return _Group(title: s.t('app_update'), children: [
+      ListTile(
+        leading: const Icon(Icons.system_update_outlined),
+        title: Text(s.t('app_version', {'v': AppConfig.appVersion})),
+        subtitle: status == null
+            ? null
+            : Text(
+                status,
+                style: TextStyle(
+                  color: _state == _UpdateState.error ? Colors.redAccent : AppColors.textDim,
+                ),
+              ),
+      ),
+      if (_state == _UpdateState.downloading)
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+          child: LinearProgressIndicator(value: _progress, minHeight: 6),
+        ),
+      Padding(
+        padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+        child: Align(
+          alignment: Alignment.centerLeft,
+          child: _state == _UpdateState.available
+              ? FilledButton.icon(
+                  onPressed: _install,
+                  icon: const Icon(Icons.download_rounded),
+                  label: Text(Platform.isAndroid
+                      ? s.t('download_install', {'v': _newVersion})
+                      : s.t('open_release_page')),
+                )
+              : FilledButton.tonalIcon(
+                  onPressed: _busy ? null : _check,
+                  icon: _busy
+                      ? const SizedBox(
+                          width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2))
+                      : const Icon(Icons.sync_rounded),
+                  label: Text(_state == _UpdateState.checking
+                      ? s.t('checking_update')
+                      : s.t('check_app_update')),
+                ),
+        ),
       ),
     ]);
   }
