@@ -169,10 +169,14 @@ class HtmlCleaner {
         case 'src':
           if (const {'img', 'iframe', 'video', 'source', 'audio', 'embed'}.contains(tag) &&
               v.isNotEmpty) {
-            el.attributes['src'] = absoluteUrl(v);
+            final u = absoluteUrl(v);
+            if (u.isNotEmpty) el.attributes['src'] = u;
           }
         case 'href':
-          if (tag == 'a' && v.isNotEmpty) el.attributes['href'] = absoluteUrl(v);
+          if (tag == 'a' && v.isNotEmpty) {
+            final u = absoluteUrl(v);
+            if (u.isNotEmpty) el.attributes['href'] = u;
+          }
         case 'colspan':
         case 'rowspan':
           if (v.isNotEmpty && v != '1') el.attributes[name] = v;
@@ -283,10 +287,20 @@ class HtmlCleaner {
       '#${c.map((x) => x.clamp(0, 255).toInt().toRadixString(16).padLeft(2, '0')).join()}';
 
   /// Chuẩn hoá URL: `//host/x` → `https://host/x`, `http://` → `https://`.
+  /// Scheme nguy hiểm (javascript:, data:, file:, intent:, vbscript:...,
+  /// kể cả viết hoa/chèn khoảng trắng) trả về rỗng để caller bỏ thuộc tính.
+  /// Chỉ cho qua http/https/mailto và đường dẫn tương đối.
   static String absoluteUrl(String url) {
     var u = url.trim().replaceAll('&amp;', '&');
+    // Bỏ mọi ký tự điều khiển/khoảng trắng khi xét scheme, vì trình duyệt
+    // cũng bỏ qua chúng ("java\tscript:" vẫn chạy được).
+    final probe = u.replaceAll(RegExp(r'[\x00-\x20]'), '').toLowerCase();
+    final scheme = RegExp(r'^([a-z][a-z0-9+.\-]*):').firstMatch(probe)?.group(1);
+    if (scheme != null && !const {'http', 'https', 'mailto'}.contains(scheme)) {
+      return '';
+    }
     if (u.startsWith('//')) u = 'https:$u';
-    if (u.startsWith('http://')) u = 'https://${u.substring(7)}';
+    if (probe.startsWith('http://')) u = 'https://${u.substring(u.indexOf('://') + 3)}';
     if (u.startsWith('/') && !u.startsWith('//')) u = 'https://gf2-bbs.exiliumgf.com$u';
     return u;
   }

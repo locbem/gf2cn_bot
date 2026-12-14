@@ -28,66 +28,85 @@ class _SetupPageState extends State<SetupPage> {
   String? _warning;
   _StepState _wikiState = _StepState.waiting;
   _StepState _viState = _StepState.waiting;
+  bool _running = false;
 
   @override
   void initState() {
     super.initState();
     if (widget.refresh) {
-      WidgetsBinding.instance.addPostFrameCallback((_) => _run());
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _run();
+      });
     }
   }
 
   Future<void> _run() async {
+    if (_running) return; // chống double-tap chạy 2 scrape cùng lúc
+    _running = true;
     final app = AppScope.read(context);
-    setState(() {
-      _phase = _Phase.wiki;
-      _error = null;
-      _warning = null;
-      _wikiState = _StepState.running;
-      _viState = _StepState.waiting;
-      _progress = null;
-    });
+    try {
+      setState(() {
+        _phase = _Phase.wiki;
+        _error = null;
+        _warning = null;
+        _wikiState = _StepState.running;
+        _viState = _StepState.waiting;
+        _progress = null;
+      });
 
-    ScrapeProgress? last;
-    await for (final p in ScrapeRunner.run(app.zhDir)) {
-      last = p;
-      if (mounted) setState(() => _progress = p);
-    }
-    if (!mounted) return;
-    final result = last;
-    if (result == null || result.stage != ScrapeStage.done) {
+      ScrapeProgress? last;
+      await for (final p in ScrapeRunner.run(app.zhDir)) {
+        last = p;
+        if (mounted) setState(() => _progress = p);
+      }
+      if (!mounted) return;
+      final result = last;
+      if (result == null || result.stage != ScrapeStage.done) {
+        setState(() {
+          _phase = _Phase.error;
+          _wikiState = _StepState.waiting;
+          _error = result?.message ?? 'Unknown error';
+        });
+        return;
+      }
+      setState(() {
+        _wikiState = _StepState.done;
+        _warning = result.message;
+        _phase = _Phase.translation;
+        _viState = _StepState.running;
+      });
+
+      try {
+        await app.syncTranslations(force: true);
+        if (mounted) setState(() => _viState = _StepState.done);
+      } catch (_) {
+        if (mounted) setState(() => _viState = _StepState.skipped);
+      }
+      await app.reloadData();
+      app.offline.invalidateCatalog();
+      if (!mounted) return;
+
+      if (widget.refresh) {
+        app.offline.resumeIfNeeded();
+        Navigator.of(context).pop(); // pop() bỏ qua PopScope
+        return;
+      }
+      await app.offline.catalog();
+      if (!mounted) return;
+      setState(() => _phase = _Phase.images);
+    } catch (e) {
+      // Mọi lỗi (scrape/reload/catalog) đều về màn hình lỗi có nút thử lại,
+      // không kẹt ở phase wiki/translation với nút Back bị khóa.
+      if (!mounted) return;
       setState(() {
         _phase = _Phase.error;
-        _wikiState = _StepState.waiting;
-        _error = result?.message ?? 'Unknown error';
+        _error = '$e';
+        if (_wikiState == _StepState.running) _wikiState = _StepState.waiting;
+        if (_viState == _StepState.running) _viState = _StepState.skipped;
       });
-      return;
+    } finally {
+      _running = false;
     }
-    setState(() {
-      _wikiState = _StepState.done;
-      _warning = result.message;
-      _phase = _Phase.translation;
-      _viState = _StepState.running;
-    });
-
-    try {
-      await app.syncTranslations(force: true);
-      _viState = _StepState.done;
-    } catch (_) {
-      _viState = _StepState.skipped;
-    }
-    await app.reloadData();
-    app.offline.invalidateCatalog();
-    if (!mounted) return;
-
-    if (widget.refresh) {
-      app.offline.resumeIfNeeded();
-      Navigator.of(context).pop(); // pop() bỏ qua PopScope
-      return;
-    }
-    await app.offline.catalog();
-    if (!mounted) return;
-    setState(() => _phase = _Phase.images);
   }
 
   @override
@@ -95,7 +114,8 @@ class _SetupPageState extends State<SetupPage> {
     final app = AppScope.of(context);
     final s = app.s;
     return PopScope(
-      canPop: _phase != _Phase.wiki && _phase != _Phase.translation,
+      // Chỉ khóa Back khi đang chạy; lỗi/intro/images đều thoát được.
+      canPop: !_running,
       child: Scaffold(
         body: SafeArea(
           child: Center(

@@ -99,9 +99,16 @@ class WikiScraper {
     void report(ScrapeStage s, int d, int t, [String? m]) =>
         onProgress?.call(ScrapeProgress(s, d, t, m));
 
+    // Chuẩn hoá đường dẫn: bỏ dấu / ở cuối để thư mục tạm là "anh em"
+    // với thư mục đích, không nằm lọt vào trong nó (data/zh/ → data/zh/.tmp).
+    final outPath = outDir.trim().replaceAll(RegExp(r'[/\\]+$'), '');
+    if (outPath.isEmpty || outPath == '.' || outPath == '..') {
+      throw ArgumentError('Thư mục đích không an toàn: "$outDir"');
+    }
+
     final api = WikiApi(_net);
     final failures = <String>[];
-    final tmpDir = '$outDir.tmp';
+    final tmpDir = '$outPath.tmp';
     final tmp = Directory(tmpDir);
     if (tmp.existsSync()) tmp.deleteSync(recursive: true);
     tmp.createSync(recursive: true);
@@ -109,13 +116,23 @@ class WikiScraper {
     try {
       // 1. Danh mục
       report(ScrapeStage.category, 0, 1);
-      final category = Normalizer.category(await api.category());
+      final rawCategory = await api.category();
+      final category = Normalizer.category(rawCategory);
+      // Normalizer có tab dự phòng nên phải xét cả dữ liệu thô: API trả
+      // rỗng thì huỷ, không bịa danh mục rồi ghi đè dữ liệu cũ.
+      if (jMapList(rawCategory['information']).isEmpty ||
+          jMapList(category['sections']).isEmpty) {
+        throw StateError('Wiki trả danh mục rỗng, giữ nguyên dữ liệu cũ');
+      }
       await writeJsonFile(p.join(tmpDir, DatasetFiles.category), category);
       report(ScrapeStage.category, 1, 1);
 
       // 2. Nhân vật
       report(ScrapeStage.dolls, 0, 1);
       final dollList = await api.handbook(1);
+      if (dollList.isEmpty) {
+        throw StateError('Wiki trả danh sách nhân vật rỗng, giữ nguyên dữ liệu cũ');
+      }
       final dolls = await pooledMap<Map<String, dynamic>, Map<String, dynamic>>(
         dollList,
         concurrency,
@@ -138,6 +155,9 @@ class WikiScraper {
       // 3. Vũ khí
       report(ScrapeStage.weapons, 0, 1);
       final weaponList = await api.handbook(2);
+      if (weaponList.isEmpty) {
+        throw StateError('Wiki trả danh sách vũ khí rỗng, giữ nguyên dữ liệu cũ');
+      }
       final weapons = await pooledMap<Map<String, dynamic>, Map<String, dynamic>>(
         weaponList,
         concurrency + 2,
@@ -191,6 +211,14 @@ class WikiScraper {
       );
       await writeJsonFile(p.join(tmpDir, DatasetFiles.world), {'items': worldIndex});
 
+      // Lỗi chi tiết quá nhiều (API trục trặc/đổi format) thì huỷ cả đợt,
+      // không thay dữ liệu tốt bằng dữ liệu rỗng ruột.
+      final detailTotal = dollList.length + weaponList.length + worldRefs.length;
+      if (detailTotal > 0 && failures.length > detailTotal * 0.2) {
+        throw StateError(
+            'Tải chi tiết lỗi ${failures.length}/$detailTotal mục, giữ nguyên dữ liệu cũ');
+      }
+
       // 5. Tư liệu khác (type = 2) – danh sách đã chứa đầy đủ nội dung
       final mediaCids = cidsOf('news');
       final media = <Map<String, dynamic>>[];
@@ -214,9 +242,24 @@ class WikiScraper {
           'media': media.length,
         },
       });
-      final out = Directory(outDir);
-      if (out.existsSync()) out.deleteSync(recursive: true);
-      tmp.renameSync(outDir);
+      // Đổi thư mục an toàn: dời bản cũ sang .bak trước, bản mới vào chỗ
+      // xong xuôi mới xoá .bak; lỗi giữa chừng thì khôi phục bản cũ.
+      final out = Directory(outPath);
+      final bak = Directory('$outPath.bak');
+      if (bak.existsSync()) bak.deleteSync(recursive: true);
+      final hadOld = out.existsSync();
+      if (hadOld) out.renameSync(bak.path);
+      try {
+        tmp.renameSync(outPath);
+      } catch (_) {
+        if (hadOld && !out.existsSync() && bak.existsSync()) {
+          bak.renameSync(outPath);
+        }
+        rethrow;
+      }
+      try {
+        if (bak.existsSync()) bak.deleteSync(recursive: true);
+      } catch (_) {} // sót .bak cũng không sao, lần sau dọn
       report(ScrapeStage.saving, 1, 1);
 
       return ScrapeSummary(

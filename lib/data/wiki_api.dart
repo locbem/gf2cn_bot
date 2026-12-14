@@ -26,17 +26,23 @@ class WikiApi {
     return jMapList(data['list']);
   }
 
-  Future<Map<String, dynamic>> heroDetail(int id) async =>
-      jMap((await net.postWiki('/wiki/hero_detail', {'id': id}))['info']);
+  /// Chi tiết phải có `info` thật; rỗng/thiếu là lỗi (để scraper đếm failure,
+  /// không ghi nhân vật/vũ khí "rỗng ruột" như thành công).
+  Future<Map<String, dynamic>> _detail(String path, int id, [Map<String, dynamic>? extra]) async {
+    final info = jMap((await net.postWiki(path, {'id': id, ...?extra}))['info']);
+    if (info.isEmpty) throw FormatException('Wiki trả chi tiết rỗng: $path id=$id');
+    return info;
+  }
 
-  Future<Map<String, dynamic>> weaponDetail(int id) async =>
-      jMap((await net.postWiki('/wiki/weapon_detail', {'id': id}))['info']);
+  Future<Map<String, dynamic>> heroDetail(int id) => _detail('/wiki/hero_detail', id);
+
+  Future<Map<String, dynamic>> weaponDetail(int id) => _detail('/wiki/weapon_detail', id);
 
   Future<List<Map<String, dynamic>>> information(int type, int cid) async {
     final data = await net.postWiki('/wiki/information', {'type': type, 'cid': cid});
     return jMapList(data['list']);
   }
 
-  Future<Map<String, dynamic>> infoDetail(int id, int type) async =>
-      jMap((await net.postWiki('/wiki/info_detail', {'id': id, 'type': type}))['info']);
+  Future<Map<String, dynamic>> infoDetail(int id, int type) =>
+      _detail('/wiki/info_detail', id, {'type': type});
 }

@@ -224,7 +224,10 @@ class GameDict {
     if (m == null) return null;
     final v = short(m.group(2)!);
     if (v == null) return null;
-    return '${m.group(1)}$v${m.group(3)}';
+    // Escape bản dịch trước khi chèn vào HTML: từ điển tải từ repo ngoài,
+    // giá trị chứa <, >, & không được biến thành thẻ/link thật.
+    final esc = v.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+    return '${m.group(1)}$esc${m.group(3)}';
   }
 
   /// Dịch một cụm ngắn (nhãn, tên mục, tiêu đề lồng tiếng...).
