@@ -122,7 +122,7 @@ jobs:
           name: gf2-wiki-windows
           path: build/installer/gf2-wiki-windows-setup.exe
 
-  # Gắn APK + bộ cài Windows vào release có sẵn (tag "Translate") để có link
+  # Gắn APK + bộ cài Windows vào release có sẵn (tag "Wiki") để có link
   # tải cố định. Chỉ thêm/thay đúng các file do workflow này tạo ra, không đụng
   # tới tiêu đề, mô tả hay các file khác đang có trong release.
   release:
@@ -144,8 +144,8 @@ jobs:
           cp dist/gf2-wiki-windows/gf2-wiki-windows-setup.exe out/
           ls -la out
 
-      - name: Tải file lên release "Translate"
+      - name: Tải file lên release "Wiki"
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: gh release upload Translate out/* --clobber
+        run: gh release upload Wiki out/* --clobber
