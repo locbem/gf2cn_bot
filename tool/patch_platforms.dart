@@ -2,7 +2,9 @@
 //   flutter create --platforms=android,windows --org com.locbem --project-name gf2_wiki .
 //   dart run tool/patch_platforms.dart
 //
-// - Android: quyền INTERNET, tên app, cho phép http, màn hình khởi động tối, icon.
+// - Android: quyền INTERNET, tên app, cho phép http, màn hình khởi động tối, icon,
+//   signing release từ biến môi trường (CI cấp keystore cố định qua GitHub Secrets;
+//   máy local không có biến môi trường thì giữ nguyên debug signing).
 // - Windows: tiêu đề cửa sổ, kích thước mặc định, icon.
 // Chạy nhiều lần không sao (idempotent).
 
@@ -17,6 +19,7 @@ void main() {
   changed += _patchLaunchBackground('android/app/src/main/res/drawable/launch_background.xml');
   changed += _patchLaunchBackground('android/app/src/main/res/drawable-v21/launch_background.xml');
   changed += _copyAndroidIcons();
+  changed += _patchAndroidSigning();
   changed += _patchWindows();
   changed += _syncDictAsset();
   stdout.writeln('patch_platforms: $changed thay đổi.');
@@ -105,6 +108,73 @@ int _copyAndroidIcons() {
   }
   if (n > 0) stdout.writeln('  ✓ Android icon ($n kích thước)');
   return n > 0 ? 1 : 0;
+}
+
+/// Ký bản release bằng keystore cố định do CI cấp qua biến môi trường:
+/// ANDROID_KEYSTORE_PATH (file PKCS12), ANDROID_KEYSTORE_PASSWORD,
+/// ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD. Không có biến môi trường
+/// (build local) thì không đổi gì, vẫn debug signing như mặc định.
+/// Chèn một khối `android {}` phụ ở cuối file gradle — Gradle tự gộp
+/// với khối gốc, không cần sửa/xóa dòng signingConfig debug của template.
+int _patchAndroidSigning() {
+  const marker = '// gf2-wiki: release signing (patch_platforms)';
+  final kts = File('android/app/build.gradle.kts');
+  final groovy = File('android/app/build.gradle');
+  final f = kts.existsSync() ? kts : groovy;
+  if (!f.existsSync()) return 0;
+  final s = f.readAsStringSync();
+  if (s.contains(marker)) return 0;
+  final block = f.path.endsWith('.kts')
+      ? '''
+$marker
+android {
+    signingConfigs {
+        create("release") {
+            val ksPath = System.getenv("ANDROID_KEYSTORE_PATH")
+            if (ksPath != null) {
+                storeFile = file(ksPath)
+                storePassword = System.getenv("ANDROID_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("ANDROID_KEY_ALIAS")
+                keyPassword = System.getenv("ANDROID_KEY_PASSWORD")
+                storeType = "PKCS12"
+            }
+        }
+    }
+    buildTypes {
+        getByName("release") {
+            if (System.getenv("ANDROID_KEYSTORE_PATH") != null) {
+                signingConfig = signingConfigs.getByName("release")
+            }
+        }
+    }
+}
+'''
+      : '''
+$marker
+android {
+    signingConfigs {
+        release {
+            if (System.getenv("ANDROID_KEYSTORE_PATH")) {
+                storeFile file(System.getenv("ANDROID_KEYSTORE_PATH"))
+                storePassword System.getenv("ANDROID_KEYSTORE_PASSWORD")
+                keyAlias System.getenv("ANDROID_KEY_ALIAS")
+                keyPassword System.getenv("ANDROID_KEY_PASSWORD")
+                storeType "PKCS12"
+            }
+        }
+    }
+    buildTypes {
+        release {
+            if (System.getenv("ANDROID_KEYSTORE_PATH")) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+}
+''';
+  f.writeAsStringSync('${s.trimRight()}\n\n$block');
+  stdout.writeln('  ✓ ${f.path} (release signing)');
+  return 1;
 }
 
 int _patchWindows() {
