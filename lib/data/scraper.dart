@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 import 'dart:math' as math;
 
@@ -45,6 +46,7 @@ class ScrapeSummary {
     required this.world,
     required this.media,
     required this.failures,
+    this.reused = 0,
   });
 
   final int dolls;
@@ -53,9 +55,13 @@ class ScrapeSummary {
   final int media;
   final List<String> failures;
 
+  /// Số mục chi tiết dùng lại từ dữ liệu cũ (nội dung danh sách không đổi,
+  /// không phải gọi API chi tiết).
+  final int reused;
+
   @override
   String toString() =>
-      'dolls=$dolls weapons=$weapons world=$world media=$media failures=${failures.length}';
+      'dolls=$dolls weapons=$weapons world=$world media=$media reused=$reused failures=${failures.length}';
 }
 
 /// Chạy [fn] cho từng phần tử với tối đa [concurrency] tác vụ song song.
@@ -83,7 +89,55 @@ Future<List<R>> pooledMap<T, R>(
   return [for (final r in results) r as R];
 }
 
-/// Tải toàn bộ wiki (tiếng Trung) và ghi ra [outDir] theo format chuẩn.
+/// Hash nội dung một phần tử danh sách wiki (JSON chuẩn hoá: sắp xếp khoá
+/// đệ quy) để biết mục đó có đổi so với lần tải trước không. Chỉ khi hash
+/// đổi mới gọi API chi tiết; không đổi thì dùng lại file chi tiết cũ.
+String listItemHash(Object? item) => md5Hex(utf8.encode(jsonEncode(_canonical(item))));
+
+Object? _canonical(Object? v) {
+  if (v is Map) {
+    final keys = [for (final k in v.keys) '$k']..sort();
+    return {for (final k in keys) k: _canonical(v[k])};
+  }
+  if (v is List) return [for (final e in v) _canonical(e)];
+  return v;
+}
+
+/// Đọc `listHashes` trong manifest của bộ dữ liệu cũ:
+/// {dolls: {id: hash}, weapons: {...}, world: {...}}. Thiếu/hỏng → rỗng
+/// (lần đầu chạy bản mới sẽ tải chi tiết toàn bộ một lần rồi ghi hash lại).
+Map<String, Map<String, String>> _oldListHashes(String outPath) {
+  try {
+    final f = File(p.join(outPath, DatasetFiles.manifest));
+    if (!f.existsSync()) return const {};
+    final m = jMap(jsonDecode(f.readAsStringSync()));
+    final raw = jMap(m['listHashes']);
+    return {
+      for (final e in raw.entries)
+        e.key: {
+          for (final h in jMap(e.value).entries) h.key: '${h.value}',
+        },
+    };
+  } catch (_) {
+    return const {};
+  }
+}
+
+/// Đọc file chi tiết cũ nếu còn dùng được (JSON object, id khớp).
+Map<String, dynamic>? _oldDetail(String path, int id) {
+  try {
+    final f = File(path);
+    if (!f.existsSync()) return null;
+    final m = jMap(jsonDecode(f.readAsStringSync()));
+    return jInt(m['id']) == id ? m : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+/// Tải wiki (tiếng Trung) và ghi ra [outDir] theo format chuẩn.
+/// Mục nào nội dung danh sách không đổi so với lần trước (so hash lưu
+/// trong manifest) thì dùng lại file chi tiết cũ, không gọi API chi tiết.
 ///
 /// Thuần Dart (không dùng Flutter) → chạy được trong isolate nền của app
 /// lẫn tool dòng lệnh `dart run tool/gf2data.dart scrape`.
@@ -108,6 +162,14 @@ class WikiScraper {
 
     final api = WikiApi(_net);
     final failures = <String>[];
+    final oldHashes = _oldListHashes(outPath);
+    final newHashes = <String, Map<String, String>>{
+      'dolls': {},
+      'weapons': {},
+      'world': {},
+    };
+    var reused = 0;
+    var fetched = 0;
     final tmpDir = '$outPath.tmp';
     final tmp = Directory(tmpDir);
     if (tmp.existsSync()) tmp.deleteSync(recursive: true);
@@ -138,6 +200,17 @@ class WikiScraper {
         concurrency,
         (item) async {
           final id = jInt(item['hero_id']);
+          final hash = listItemHash(item);
+          newHashes['dolls']!['$id'] = hash;
+          if (oldHashes['dolls']?['$id'] == hash) {
+            final old = _oldDetail(p.join(outPath, DatasetFiles.doll(id)), id);
+            if (old != null) {
+              reused++;
+              await writeJsonFile(p.join(tmpDir, DatasetFiles.doll(id)), old);
+              return Normalizer.dollIndexEntry(old);
+            }
+          }
+          fetched++;
           Map<String, dynamic>? det;
           try {
             det = await api.heroDetail(id);
@@ -158,11 +231,28 @@ class WikiScraper {
       if (weaponList.isEmpty) {
         throw StateError('Wiki trả danh sách vũ khí rỗng, giữ nguyên dữ liệu cũ');
       }
+      final oldWeapons = <int, Map<String, dynamic>>{};
+      try {
+        final f = File(p.join(outPath, DatasetFiles.weapons));
+        if (f.existsSync()) {
+          for (final w in jMapList(jMap(jsonDecode(f.readAsStringSync()))['items'])) {
+            oldWeapons[jInt(w['id'])] = w;
+          }
+        }
+      } catch (_) {}
       final weapons = await pooledMap<Map<String, dynamic>, Map<String, dynamic>>(
         weaponList,
         concurrency + 2,
         (item) async {
           final id = jInt(item['weapon_id']);
+          final hash = listItemHash(item);
+          newHashes['weapons']!['$id'] = hash;
+          final old = oldWeapons[id];
+          if (old != null && oldHashes['weapons']?['$id'] == hash) {
+            reused++;
+            return old;
+          }
+          fetched++;
           Map<String, dynamic>? det;
           try {
             det = await api.weaponDetail(id);
@@ -197,6 +287,17 @@ class WikiScraper {
         (ref) async {
           final (cid, item) = ref;
           final id = jInt(item['id']);
+          final hash = listItemHash(item);
+          newHashes['world']!['$id'] = hash;
+          if (oldHashes['world']?['$id'] == hash) {
+            final old = _oldDetail(p.join(outPath, DatasetFiles.worldItem(id)), id);
+            if (old != null && jInt(old['cid']) == cid) {
+              reused++;
+              await writeJsonFile(p.join(tmpDir, DatasetFiles.worldItem(id)), old);
+              return Normalizer.worldIndexEntry(old);
+            }
+          }
+          fetched++;
           Map<String, dynamic>? det;
           try {
             det = await api.infoDetail(id, 1);
@@ -213,7 +314,7 @@ class WikiScraper {
 
       // Lỗi chi tiết quá nhiều (API trục trặc/đổi format) thì huỷ cả đợt,
       // không thay dữ liệu tốt bằng dữ liệu rỗng ruột.
-      final detailTotal = dollList.length + weaponList.length + worldRefs.length;
+      final detailTotal = fetched;
       if (detailTotal > 0 && failures.length > detailTotal * 0.2) {
         throw StateError(
             'Tải chi tiết lỗi ${failures.length}/$detailTotal mục, giữ nguyên dữ liệu cũ');
@@ -235,6 +336,7 @@ class WikiScraper {
       report(ScrapeStage.saving, 0, 1);
       await writeManifest(tmpDir, lang: 'zh', extra: {
         'source': 'https://gf2-bbs.exiliumgf.com/wiki/category',
+        'listHashes': newHashes,
         'counts': {
           'dolls': dolls.length,
           'weapons': weapons.length,
@@ -268,6 +370,7 @@ class WikiScraper {
         world: worldIndex.length,
         media: media.length,
         failures: failures,
+        reused: reused,
       );
     } catch (e) {
       try {

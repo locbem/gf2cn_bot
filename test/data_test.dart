@@ -3,6 +3,7 @@ import 'package:gf2_wiki/core/html_clean.dart';
 import 'package:gf2_wiki/core/json_merge.dart';
 import 'package:gf2_wiki/data/game_dict.dart';
 import 'package:gf2_wiki/data/normalize.dart';
+import 'package:gf2_wiki/data/scraper.dart';
 import 'package:gf2_wiki/data/translation_sync.dart';
 
 void main() {
@@ -265,6 +266,19 @@ void main() {
       final f = (tab['filters'] as List)[0] as Map;
       expect(f['name'], 'Nghề nghiệp');
       expect(((f['options'] as List)[0] as Map)['name'], 'Support');
+    });
+  });
+
+  group('listItemHash', () {
+    test('không phụ thuộc thứ tự khoá, kể cả lồng nhau', () {
+      expect(
+        listItemHash({'a': 1, 'b': {'x': 1, 'y': 2}}),
+        listItemHash({'b': {'y': 2, 'x': 1}, 'a': 1}),
+      );
+    });
+    test('nội dung đổi thì hash đổi', () {
+      expect(listItemHash({'a': 1}), isNot(listItemHash({'a': 2})));
+      expect(listItemHash({'a': [1, 2]}), isNot(listItemHash({'a': [2, 1]})));
     });
   });
 
