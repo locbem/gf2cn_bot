@@ -131,7 +131,7 @@ class _SetupPageState extends State<SetupPage> {
                       style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
                     ),
                     const SizedBox(height: 20),
-                    if (_phase == _Phase.intro) ..._intro(app) else ..._progress(app),
+                    if (_phase == _Phase.intro) ..._intro(app) else ..._progressWidgets(app),
                   ],
                 ),
               ),
@@ -188,7 +188,7 @@ class _SetupPageState extends State<SetupPage> {
     };
   }
 
-  List<Widget> _progress(AppController app) {
+  List<Widget> _progressWidgets(AppController app) {
     final s = app.s;
 
     if (_phase == _Phase.error) {
