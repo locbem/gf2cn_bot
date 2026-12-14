@@ -18,7 +18,7 @@ class AppUpdate {
   static const String _pubspecUrl =
       'https://raw.githubusercontent.com/locbem/gf2cn_bot/main/pubspec.yaml';
   static const String apkUrl =
-      'https://github.com/locbem/gf2cn_bot/releases/download/Translate/gf2-wiki-arm64-v8a.apk';
+      'https://github.com/locbem/gf2cn_bot/releases/download/Translate/gf2-wiki.apk';
   static const String releaseUrl =
       'https://github.com/locbem/gf2cn_bot/releases/tag/Translate';
 

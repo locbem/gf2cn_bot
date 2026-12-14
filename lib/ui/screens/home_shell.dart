@@ -138,20 +138,8 @@ class _RailLogo extends StatelessWidget {
   const _RailLogo();
 
   @override
-  Widget build(BuildContext context) => Container(
-        width: 44,
-        height: 44,
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(12),
-          gradient: const LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: [AppColors.accent, Color(0xFF8C2F00)],
-          ),
-        ),
-        alignment: Alignment.center,
-        child: const Text('GF2', style: TextStyle(fontWeight: FontWeight.w900, color: Colors.white)),
-      );
+  Widget build(BuildContext context) =>
+      const Text('GF2', style: TextStyle(fontWeight: FontWeight.w800, color: AppColors.accent));
 }
 
 /// Thanh tiến độ mảnh khi đang tải ảnh nền.

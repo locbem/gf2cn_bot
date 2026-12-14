@@ -12,13 +12,6 @@ String formatBytes(int bytes) {
   return '${(bytes / 1024 / 1024 / 1024).toStringAsFixed(2)} GB';
 }
 
-IconData _iconOf(OfflinePack p) => switch (p) {
-      OfflinePack.basic => Icons.image_outlined,
-      OfflinePack.images => Icons.photo_library_outlined,
-      OfflinePack.gifs => Icons.gif_box_outlined,
-      OfflinePack.voices => Icons.record_voice_over_outlined,
-    };
-
 /// Chọn & tải các gói offline (ảnh cơ bản, ảnh chi tiết, ảnh động, lồng tiếng).
 /// Dùng ở màn hình thiết lập lần đầu ([setupMode]) và trong Cài đặt.
 class OfflinePackPanel extends StatefulWidget {
@@ -84,7 +77,6 @@ class _OfflinePackPanelState extends State<OfflinePackPanel> {
   }
 
   String _packTitle(OfflinePack p) => context.s.t('pack_${p.name}');
-  String _packDesc(OfflinePack p) => context.s.t('pack_${p.name}_desc');
 
   @override
   Widget build(BuildContext context) {
@@ -98,10 +90,6 @@ class _OfflinePackPanelState extends State<OfflinePackPanel> {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16, 8, 16, 6),
-              child: Text(s.t('offline_hint'), style: const TextStyle(color: AppColors.textDim, fontSize: 13, height: 1.45)),
-            ),
             for (final p in OfflinePack.values)
               CheckboxListTile(
                 value: sel.contains(p),
@@ -116,18 +104,15 @@ class _OfflinePackPanelState extends State<OfflinePackPanel> {
                           }
                           _sel = next;
                         }),
-                secondary: Icon(_iconOf(p), color: dl.running && dl.current == p ? AppColors.accent : AppColors.textDim),
                 title: Text(_packTitle(p), style: const TextStyle(fontWeight: FontWeight.w600)),
                 subtitle: Text(
                   [
-                    _packDesc(p),
                     s.t('pack_files', {'n': dl.packTotal[p] ?? '…', 'size': p.estimate}),
                     if (!widget.setupMode && (dl.packTotal[p] ?? 0) > 0)
                       s.t('pack_saved', {'d': dl.packDone[p] ?? 0, 't': dl.packTotal[p]}),
                   ].join('\n'),
                   style: const TextStyle(fontSize: 12.5, height: 1.4),
                 ),
-                isThreeLine: true,
                 controlAffinity: ListTileControlAffinity.trailing,
                 activeColor: AppColors.accent,
               ),

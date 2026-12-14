@@ -72,7 +72,7 @@ class EmptyState extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Icon(icon, size: 48, color: AppColors.textFaint),
+              Icon(icon, size: 32, color: AppColors.textFaint),
               const SizedBox(height: 12),
               Text(message, textAlign: TextAlign.center, style: const TextStyle(color: AppColors.textDim)),
               if (action != null) ...[const SizedBox(height: 16), action!],
@@ -289,17 +289,9 @@ class SectionLabel extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Padding(
         padding: padding,
-        child: Row(
-          children: [
-            Container(width: 3, height: 14, color: AppColors.accent),
-            const SizedBox(width: 8),
-            Expanded(
-              child: Text(
-                text,
-                style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.textDim),
-              ),
-            ),
-          ],
+        child: Text(
+          text,
+          style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.textDim),
         ),
       );
 }

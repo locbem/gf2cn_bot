@@ -60,13 +60,7 @@ class _Group extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           SectionLabel(title),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 12),
-            child: AppCard(
-              padding: const EdgeInsets.symmetric(vertical: 6),
-              child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children),
-            ),
-          ),
+          ...children,
         ],
       );
 }
@@ -199,7 +193,6 @@ class _TranslationSection extends StatelessWidget {
     final running = app.viStatus == SyncStatus.running;
     return _Group(title: s.t('translation'), children: [
       ListTile(
-        leading: const Icon(Icons.cloud_sync_outlined),
         title: Text(app.githubRepo),
         subtitle: Text('${app.githubBranch} · ${app.githubPath.isEmpty ? '/' : app.githubPath}'),
         trailing: IconButton(
@@ -209,7 +202,6 @@ class _TranslationSection extends StatelessWidget {
         ),
       ),
       ListTile(
-        leading: const Icon(Icons.translate_rounded),
         title: Text(version.isEmpty ? s.t('translation_none') : s.t('translation_version', {'v': formatTime(version)})),
         subtitle: app.viMessage == null
             ? null
@@ -263,7 +255,6 @@ class _WikiSection extends StatelessWidget {
     final counts = jMap(m['counts']);
     return _Group(title: s.t('wiki_data'), children: [
       ListTile(
-        leading: const Icon(Icons.dataset_outlined),
         title: Text(s.t('wiki_updated_at', {'t': formatTime(jStr(m['version']))})),
         subtitle: Text(s.t('wiki_counts', {
           'd': jInt(counts['dolls'], app.data.dolls.length),
@@ -306,7 +297,6 @@ class _FolderSection extends StatelessWidget {
     final s = app.s;
     return _Group(title: s.t('data_folder'), children: [
       ListTile(
-        leading: const Icon(Icons.folder_outlined),
         title: SelectableText(app.dataRoot, style: const TextStyle(fontSize: 13)),
         trailing: Platform.isWindows || Platform.isLinux || Platform.isMacOS
             ? IconButton(
@@ -401,7 +391,6 @@ class _UpdateSectionState extends State<_UpdateSection> {
     };
     return _Group(title: s.t('app_update'), children: [
       ListTile(
-        leading: const Icon(Icons.system_update_outlined),
         title: Text(s.t('app_version', {'v': AppConfig.appVersion})),
         subtitle: status == null
             ? null
@@ -452,9 +441,21 @@ class _AboutSection extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = AppScope.of(context).s;
     return _Group(title: s.t('about'), children: [
-      Padding(
-        padding: const EdgeInsets.all(16),
-        child: Text(s.t('about_text'), style: const TextStyle(color: AppColors.textDim, height: 1.6)),
+      ListTile(
+        title: const Text('GF2 Wiki'),
+        subtitle: Text(s.t('app_version', {'v': AppConfig.appVersion})),
+      ),
+      ListTile(
+        title: Text(s.t('about_source')),
+        subtitle: const Text('gf2-bbs.exiliumgf.com'),
+        onTap: () => launchUrl(Uri.parse('https://gf2-bbs.exiliumgf.com'),
+            mode: LaunchMode.externalApplication),
+      ),
+      ListTile(
+        title: const Text('GitHub'),
+        subtitle: const Text('locbem/gf2cn_bot'),
+        onTap: () => launchUrl(Uri.parse('https://github.com/locbem/gf2cn_bot'),
+            mode: LaunchMode.externalApplication),
       ),
     ]);
   }

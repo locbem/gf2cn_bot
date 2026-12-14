@@ -94,8 +94,8 @@ class UiStrings {
     // ---- thiết lập lần đầu
     'setup_title': ['Thiết lập lần đầu', '首次设置'],
     'setup_welcome': [
-      'Ứng dụng sẽ tải dữ liệu gốc từ wiki chính thức (khoảng 50 MB) và bản dịch tiếng Việt từ GitHub.',
-      '应用将从官方Wiki下载原始数据（约50MB），并从GitHub下载越南语翻译。'
+      'Tải dữ liệu wiki và bản dịch tiếng Việt.',
+      '下载Wiki数据和越南语翻译。'
     ],
     'setup_lang': ['Ngôn ngữ', '语言'],
     'setup_step_wiki': ['Tải dữ liệu gốc từ wiki', '从Wiki下载原始数据'],
@@ -112,29 +112,26 @@ class UiStrings {
     'vi_skipped': ['Chưa có bản dịch – tạm hiển thị tiếng Trung', '暂无翻译，将显示中文'],
     'img_skip': ['Để sau', '稍后'],
     'setup_failed': ['Tải dữ liệu thất bại', '下载失败'],
-    'need_internet': ['Lần chạy đầu tiên cần kết nối Internet.', '首次运行需要联网。'],
+    'need_internet': ['Cần Internet.', '需要联网。'],
     'partial_failures': ['{n} mục tải lỗi đã được bỏ qua', '{n}项下载失败，已跳过'],
 
     // ---- tải offline
     'offline_title': ['Tải để xem offline', '离线下载'],
-    'offline_hint': [
-      'Ảnh, ảnh động và lồng tiếng đã xem/nghe luôn được tự lưu lại. Có thể chọn thêm các gói dưới đây để tải trước toàn bộ:',
-      '浏览过的图片、动图和语音会自动保存。也可以选择以下内容预先全部下载：'
-    ],
+    'offline_hint': ['Ảnh và lồng tiếng đã xem được tự lưu.', '浏览过的图片和语音会自动保存。'],
     'pack_basic': ['Ảnh cơ bản', '基础图片'],
-    'pack_basic_desc': ['Ảnh đại diện nhân vật, vũ khí, ảnh bìa bài viết', '人形/武器头像、文章封面'],
+    'pack_basic_desc': ['Ảnh đại diện, ảnh bìa', '头像、封面'],
     'pack_images': ['Ảnh chi tiết', '详情图片'],
-    'pack_images_desc': ['Hình minh hoạ, kỹ năng, quà tặng, truyện, hình nền…', '立绘、技能、礼物、剧情、壁纸等'],
+    'pack_images_desc': ['Hình minh hoạ, kỹ năng, truyện…', '立绘、技能、剧情等'],
     'pack_gifs': ['Ảnh động (GIF)', '动图'],
-    'pack_gifs_desc': ['Ảnh động kỹ năng của nhân vật', '人形技能动图'],
+    'pack_gifs_desc': ['Ảnh động kỹ năng', '人形技能动图'],
     'pack_voices': ['Lồng tiếng', '语音'],
-    'pack_voices_desc': ['Toàn bộ thoại cá nhân & thoại chiến đấu', '全部个性语音与战斗语音'],
+    'pack_voices_desc': ['Thoại cá nhân & chiến đấu', '个性语音与战斗语音'],
     'pack_files': ['{n} file · {size}', '{n} 个文件 · {size}'],
     'pack_saved': ['Đã lưu {d}/{t}', '已保存 {d}/{t}'],
     'download_selected': ['Tải mục đã chọn', '下载所选'],
     'enter_app': ['Vào app', '进入应用'],
     'downloading_pack': ['Đang tải {pack}: {d}/{t}', '正在下载{pack}：{d}/{t}'],
-    'offline_done': ['Đã tải xong các mục đã chọn', '所选内容已下载完成'],
+    'offline_done': ['Đã tải xong', '已下载完成'],
     'offline_failed': ['{n} file tải lỗi, bấm tải lại để thử tiếp', '{n} 个文件下载失败，点击重新下载重试'],
     'offline_status': ['Đã lưu {n} file · {size}', '已缓存 {n} 个文件 · {size}'],
     'clear_offline': ['Xoá dữ liệu offline', '清除离线数据'],
@@ -150,7 +147,7 @@ class UiStrings {
     'language': ['Ngôn ngữ', '语言'],
     'lang_vi': ['Tiếng Việt', '越南语'],
     'lang_zh': ['Tiếng Trung', '中文'],
-    'translation': ['Bản dịch tiếng Việt (GitHub)', '越南语翻译（GitHub）'],
+    'translation': ['Bản dịch tiếng Việt', '越南语翻译'],
     'repo': ['Repo', '仓库'],
     'branch': ['Nhánh', '分支'],
     'folder': ['Thư mục', '目录'],
@@ -162,7 +159,7 @@ class UiStrings {
     'translation_latest': ['Bản dịch đã là mới nhất', '翻译已是最新'],
     'translation_error': ['Lỗi tải bản dịch: {e}', '翻译下载失败：{e}'],
     'syncing': ['Đang đồng bộ…', '同步中…'],
-    'wiki_data': ['Dữ liệu gốc (wiki)', '原始数据（Wiki）'],
+    'wiki_data': ['Dữ liệu wiki', 'Wiki数据'],
     'wiki_updated_at': ['Cập nhật lúc {t}', '更新于 {t}'],
     'wiki_counts': ['{d} nhân vật · {w} vũ khí · {s} bài · {m} tư liệu', '{d}人形 · {w}武器 · {s}篇设定 · {m}条资讯'],
     'refresh_wiki': ['Tải lại từ wiki', '从Wiki重新下载'],
@@ -174,7 +171,7 @@ class UiStrings {
     'data_folder': ['Thư mục dữ liệu', '数据目录'],
     'open_folder': ['Mở thư mục', '打开目录'],
     'app_update': ['Cập nhật app', '应用更新'],
-    'app_version': ['Phiên bản hiện tại: {v}', '当前版本：{v}'],
+    'app_version': ['Phiên bản {v}', '版本 {v}'],
     'check_app_update': ['Kiểm tra cập nhật app', '检查应用更新'],
     'checking_update': ['Đang kiểm tra…', '正在检查…'],
     'app_latest': ['App đã là bản mới nhất', '已是最新版本'],
@@ -183,10 +180,8 @@ class UiStrings {
     'downloading_update': ['Đang tải bản cập nhật… {p}', '正在下载更新… {p}'],
     'open_release_page': ['Mở trang tải bản mới', '打开下载页面'],
     'about': ['Giới thiệu', '关于'],
-    'about_text': [
-      'Dữ liệu lấy từ wiki chính thức 《少女前线2：追放》 (gf2-bbs.exiliumgf.com). Ứng dụng phi lợi nhuận do người hâm mộ thực hiện.',
-      '数据来源：《少女前线2：追放》官方Wiki（gf2-bbs.exiliumgf.com）。本应用为粉丝制作的非盈利项目。'
-    ],
+    'about_text': ['Dữ liệu từ wiki chính thức.', '数据来自官方Wiki。'],
+    'about_source': ['Nguồn dữ liệu', '数据来源'],
     'repo_hint': ['vd: locbem/gf2cn_bot', '例：locbem/gf2cn_bot'],
     'translation_updated_snack': ['Đã cập nhật bản dịch mới', '已更新翻译'],
   };
