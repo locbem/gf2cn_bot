@@ -105,7 +105,7 @@ Object? _canonical(Object? v) {
 
 /// Đọc `listHashes` trong manifest của bộ dữ liệu cũ:
 /// {dolls: {id: hash}, weapons: {...}, world: {...}}. Thiếu/hỏng → rỗng
-/// (lần đầu chạy bản mới sẽ tải chi tiết toàn bộ một lần rồi ghi hash lại).
+/// (bản app cũ chưa có hash thì dùng lại file chi tiết đang có làm mốc).
 Map<String, Map<String, String>> _oldListHashes(String outPath) {
   try {
     final f = File(p.join(outPath, DatasetFiles.manifest));
@@ -163,6 +163,9 @@ class WikiScraper {
     final api = WikiApi(_net);
     final failures = <String>[];
     final oldHashes = _oldListHashes(outPath);
+    // Dữ liệu cũ từ bản app trước chưa có hash: tin file chi tiết đang có,
+    // lấy hash danh sách hiện tại làm mốc, khỏi tải lại toàn bộ một lần.
+    final migrate = oldHashes.isEmpty;
     final newHashes = <String, Map<String, String>>{
       'dolls': {},
       'weapons': {},
@@ -202,7 +205,7 @@ class WikiScraper {
           final id = jInt(item['hero_id']);
           final hash = listItemHash(item);
           newHashes['dolls']!['$id'] = hash;
-          if (oldHashes['dolls']?['$id'] == hash) {
+          if (migrate || oldHashes['dolls']?['$id'] == hash) {
             final old = _oldDetail(p.join(outPath, DatasetFiles.doll(id)), id);
             if (old != null) {
               reused++;
@@ -248,7 +251,7 @@ class WikiScraper {
           final hash = listItemHash(item);
           newHashes['weapons']!['$id'] = hash;
           final old = oldWeapons[id];
-          if (old != null && oldHashes['weapons']?['$id'] == hash) {
+          if (old != null && (migrate || oldHashes['weapons']?['$id'] == hash)) {
             reused++;
             return old;
           }
@@ -289,7 +292,7 @@ class WikiScraper {
           final id = jInt(item['id']);
           final hash = listItemHash(item);
           newHashes['world']!['$id'] = hash;
-          if (oldHashes['world']?['$id'] == hash) {
+          if (migrate || oldHashes['world']?['$id'] == hash) {
             final old = _oldDetail(p.join(outPath, DatasetFiles.worldItem(id)), id);
             if (old != null && jInt(old['cid']) == cid) {
               reused++;
