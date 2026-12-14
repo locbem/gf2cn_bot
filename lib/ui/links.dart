@@ -14,7 +14,11 @@ void openLink(BuildContext context, String url) {
   if (uri == null) return;
   final app = AppScope.read(context);
   final id = int.tryParse(uri.queryParameters['id'] ?? '');
-  if (id != null && uri.host.contains('exiliumgf.com')) {
+  // Chỉ route nội bộ cho http/https trên đúng host wiki hoặc subdomain của nó
+  // (không dùng contains: exiliumgf.com.evil.com cũng lọt).
+  final host = uri.host.toLowerCase();
+  final isWikiHost = host == 'exiliumgf.com' || host.endsWith('.exiliumgf.com');
+  if (id != null && isWikiHost && (uri.scheme == 'http' || uri.scheme == 'https')) {
     final path = uri.path.toLowerCase();
     if (path.endsWith('/doll') && app.data.dollById(id) != null) {
       DollDetailPage.open(context, id);
@@ -39,6 +43,14 @@ void openLink(BuildContext context, String url) {
 Future<void> openExternal(BuildContext context, String url) async {
   final uri = Uri.tryParse(url);
   if (uri == null) return;
+  // Link lấy từ HTML wiki/bản dịch (nguồn ngoài): chỉ mở http/https/mailto,
+  // chặn intent://, file://, tel:, sms: và deep-link app khác.
+  if (uri.scheme != 'http' && uri.scheme != 'https' && uri.scheme != 'mailto') {
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text('Link không được hỗ trợ: $url')),
+    );
+    return;
+  }
   try {
     final ok = await launchUrl(uri, mode: LaunchMode.externalApplication);
     if (!ok && context.mounted) {
