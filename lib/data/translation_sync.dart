@@ -15,7 +15,18 @@ class GithubSource {
   final String branch;
   final String path; // thư mục trong repo, vd: data/vi
 
-  bool get isValid => RegExp(r'^[\w.\-]+/[\w.\-]+$').hasMatch(repo);
+  bool get isValid {
+    if (!RegExp(r'^[\w.\-]+/[\w.\-]+$').hasMatch(repo)) return false;
+    if (repo.split('/').any((s) => s == '.' || s == '..')) return false;
+    // branch/path chèn thẳng vào URL nên chặn ký tự leo thư mục/cắt URL.
+    bool bad(String s) =>
+        s.contains('..') ||
+        s.contains('?') ||
+        s.contains('#') ||
+        s.contains(r'\') ||
+        s.contains(RegExp(r'\s'));
+    return branch.trim().isNotEmpty && !bad(branch) && !bad(path);
+  }
 
   String get _cleanPath {
     final s = path.trim().replaceAll(r'\', '/').replaceAll(RegExp(r'^/+|/+$'), '');
@@ -32,6 +43,7 @@ class GithubSource {
   static String normalizeRepo(String input) {
     var s = input.trim();
     s = s.replaceFirst(RegExp(r'^https?://(www\.)?github\.com/', caseSensitive: false), '');
+    s = s.replaceAll(RegExp(r'/+$'), '');
     s = s.replaceFirst(RegExp(r'\.git$'), '');
     s = s.replaceAll(RegExp(r'/+$'), '');
     final parts = s.split('/');
@@ -65,55 +77,96 @@ class TranslationSync {
       throw NetException('Repo GitHub không hợp lệ: "${source.repo}"');
     }
     final ts = DateTime.now().millisecondsSinceEpoch;
+    final localManifest = jMap(await readJsonFile(p.join(localDir, DatasetFiles.manifest)));
+    final localFiles = jMap(localManifest['files']);
+    final localVersion = jStr(localManifest['version']);
+
     Map<String, dynamic>? remote;
+    Map<String, String> remoteFiles = {};
+    String version = '';
     String? base;
     Object? lastError;
     for (final b in source.baseUrls) {
       try {
         final m = await _net.getJson('${b}manifest.json?t=$ts');
-        if (m is Map) {
-          remote = Map<String, dynamic>.from(m);
-          base = b;
-          break;
+        if (m is! Map) throw const FormatException('manifest không phải object JSON');
+        final r = Map<String, dynamic>.from(m);
+        // Kiểm tra manifest TRƯỚC khi đụng vào file local: manifest rỗng/sai
+        // repo/sai nhánh không được phép xoá sạch bản dịch đang có.
+        final files = <String, String>{
+          for (final e in jMap(r['files']).entries)
+            if (isSafeRelativePath(e.key)) e.key: jStr(e.value),
+        };
+        final v = jStr(r['version']);
+        if (jInt(r['schema']) != 1 ||
+            jStr(r['lang']) != 'vi' ||
+            v.isEmpty ||
+            files.isEmpty ||
+            files.values.any((h) => !RegExp(r'^[a-f0-9]{32}$').hasMatch(h))) {
+          throw const FormatException('manifest không hợp lệ (schema/lang/version/files)');
         }
+        // Version là mốc thời gian ISO nên so chuỗi được; bản cũ hơn bản
+        // local (vd CDN còn cache cũ) thì bỏ, tránh downgrade + xoá file mới.
+        if (localVersion.isNotEmpty && v.compareTo(localVersion) < 0) {
+          throw FormatException('manifest cũ hơn bản local ($v < $localVersion)');
+        }
+        remote = r;
+        remoteFiles = files;
+        version = v;
+        base = b;
+        break;
       } catch (e) {
         lastError = e;
       }
     }
     if (remote == null || base == null) {
-      throw NetException('Không tải được manifest.json từ GitHub ($lastError)');
+      throw NetException('Không tải được manifest.json hợp lệ từ GitHub ($lastError)');
     }
-
-    final remoteFiles = <String, String>{
-      for (final e in jMap(remote['files']).entries)
-        if (isSafeRelativePath(e.key)) e.key: jStr(e.value),
-    };
-    final version = jStr(remote['version']);
-
-    final localManifest = jMap(await readJsonFile(p.join(localDir, DatasetFiles.manifest)));
-    final localFiles = jMap(localManifest['files']);
 
     final toFetch = <String>[];
     for (final e in remoteFiles.entries) {
-      final exists = File(joinRel(localDir, e.key)).existsSync();
-      if (!exists || jStr(localFiles[e.key]) != e.value) toFetch.add(e.key);
+      final f = File(joinRel(localDir, e.key));
+      if (!f.existsSync() || jStr(localFiles[e.key]) != e.value) {
+        toFetch.add(e.key);
+      } else if (md5Hex(await f.readAsBytes()) != e.value) {
+        // Manifest khớp nhưng file thật hỏng/cụt → tải lại.
+        toFetch.add(e.key);
+      }
     }
 
-    if (toFetch.isEmpty && jStr(localManifest['version']) == version) {
+    if (toFetch.isEmpty && localVersion == version) {
       return SyncResult(updated: false, version: version);
     }
 
     await Directory(localDir).create(recursive: true);
+    // Ưu tiên nguồn đã lấy được manifest, lỗi thì thử nguồn còn lại.
+    final bases = [base, ...source.baseUrls.where((b) => b != base)];
     var done = 0;
     onProgress?.call(0, toFetch.length);
     for (final rel in toFetch) {
-      final bytes = await _net.getBytes(
-        '$base$rel?t=$ts',
-        headers: const {'Cache-Control': 'no-cache'},
-        timeout: const Duration(seconds: 60),
-      );
-      // Kiểm tra JSON hợp lệ trước khi ghi.
-      jsonDecode(utf8.decode(bytes));
+      List<int>? bytes;
+      Object? err;
+      for (final b in bases) {
+        try {
+          final got = await _net.getBytes(
+            '$b$rel?t=$ts',
+            headers: const {'Cache-Control': 'no-cache'},
+            timeout: const Duration(seconds: 60),
+          );
+          // Kiểm tra JSON hợp lệ + đúng md5 trong manifest trước khi ghi.
+          jsonDecode(utf8.decode(got));
+          if (md5Hex(got) != remoteFiles[rel]) {
+            throw FormatException('md5 không khớp manifest: $rel');
+          }
+          bytes = got;
+          break;
+        } catch (e) {
+          err = e;
+        }
+      }
+      if (bytes == null) {
+        throw NetException('Không tải được $rel từ GitHub ($err)');
+      }
       await writeBytesAtomic(joinRel(localDir, rel), bytes);
       done++;
       onProgress?.call(done, toFetch.length);
