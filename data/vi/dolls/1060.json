@@ -16,7 +16,7 @@
   "weapon": "Graythorn",
   "model": "DUAL DSI-9",
   "ammo_model": "Blade",
-  "desc": "Dịu dàng bao dung như làn gió xuân thoảng qua; sắc bén kiêu ngạo như thép lạnh — cái trước mang tên Phaetusa, cái sau mang tên Kẻ Dọn Dẹp. T-Doll hai tâm một thể này, một nửa đến từ sự gìn giữ những gì tốt đẹp nhất của nền văn minh nhân loại, nửa còn lại là tàn tích chiến tranh do Sangvis Ferri chế tạo.\nHọ gặp nhau trong khói lửa, cứu lấy nhau, và quyết định cùng nhau mở ra con đường riêng của mình trong thời đại đầy biến động này.",
+  "desc": "Dịu dàng và khoan dung như làn gió xuân, sắc lạnh và xa cách như thép nguội — người thứ nhất mang tên Phaetusa, còn người thứ hai là Sweeper. Hai linh hồn cùng trú ngụ chung một thân xác này, một là vị hộ vệ ưu tú nhất của nhân loại, kẻ còn lại là xác chiến binh từ Nhà máy Sản xuất Thiết Huyết. Họ gặp nhau giữa biển lửa chiến tranh, cứu rỗi lấy nhau, rồi quyết định nắm tay nhau, cùng vạch ra con đường riêng giữa thời đại đầy biến động này.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/翡图萨pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/翡图萨移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 3,
       "name": "Tù Nhân Khu Vườn Đêm Vĩnh Cửu",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/翡图萨pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Phaetusapc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/绯图萨移动.png"
     }
   ],
@@ -43,26 +43,30 @@
   "skills": [
     {
       "name": "Thường·Chém Liên Hoàn Đôi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Attack_Blade.png\"></p>\n</td>\n<td>\n<p>Song Trọng Liên Trảm Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052491597.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 1 ô</span> xung quanh, gây sát thương Physical cận chiến bằng <span style=\"color: #ff9900\">80%</span> Tấn công lên chúng.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791859923908.png\"></p>\n</td>\n<td>\n<p>Liên Trảm Kép Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052491597.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 1 ô xung quanh, gây cho nó 80% sát thương cận chiến Physical thuộc tính Tấn công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Song Hàng Sát Cánh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Phaetusa_Active_1.png\"></p>\n</td>\n<td>\n<p>Song Dực Cùng Giáng Lv.1</p>\n<p>Chủ động/Diện rộng/Di chuyển</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052511656.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong phạm vi chữ thập <span style=\"color: #ff9900\">8 ô</span> xung quanh, lao xuống ô đó, gây sát thương Corrosion cận chiến diện rộng bằng <span style=\"color: #ff9900\">90%</span> Tấn công lên mọi kẻ địch trong chiều rộng <span style=\"color: #ff9900\">1 ô</span> trên đường đi.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791858847628.png\"></p>\n</td>\n<td>\n<p>Cánh Đôi Cùng Giáng Lv.1</p>\n<p>Chủ động/diện rộng/Dịch Chuyển</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052511656.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình <span style=\"color:#f26c1c\">trong phạm vi chữ thập 8 ô xung quanh</span>, hạ xuống ô địa hình đó, gây cho tất cả mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 1 ô độ rộng</span> trên đường sát thương <span style=\"color:#8679e8\">Corrosion</span> bằng <span style=\"color:#f26c1c\">90%</span> Tấn Công cận chiến Diện Rộng.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Bẫy Ghi Đè",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Phaetusa_Active_2.png\"></p>\n</td>\n<td>\n<p>Bẫy Sao Chép Lv.1</p>\n<p>Chủ động / Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1766052530497.png\"></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận <span style=\"color: #ff9900\">1 tầng</span> Cộng Hưởng Lưỡi Dao, đồng thời gây Vết Cắt Xé lên kẻ địch trong toàn sân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 6</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791858862803.png\"></p>\n</td>\n<td>\n<p>Bẫy Ghi Đè Lv.1</p>\n<p>Chủ động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1766052530497.png\"></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận 1 tầng Cộng Hưởng Lưỡi Đao, đồng thời gây Vết Thương Xé Rách lên mục tiêu kẻ địch trên toàn bản đồ, duy trì 2 hiệp. Sau khi dùng kỹ năng, nhận Chỉ lệnh thêm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 6</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết Thắng·Thiên Đường Song Sinh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Phaetusa_Active_3.png\"></p>\n</td>\n<td>\n<p>Thiên Đường Song Sinh Lv.1</p>\n<p>Quyết thắng / Cận chiến / Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052540823.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây sát thương Corrosion cận chiến diện rộng bằng <span style=\"color: #ff9900\">90%</span> Tấn công lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh bản thân. Tiêu hao toàn bộ Cộng Hưởng Lưỡi Dao, cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> tiêu hao, hệ số sát thương tăng <span style=\"color: #ff9900\">10%</span>, và nhân thêm 1 lần trên cơ sở đó.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791858877665.png\"></p>\n</td>\n<td>\n<p>Thiên Đường Song Sinh Lv.1</p>\n<p>Quyết thắng/Cận Chiến/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052540823.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây sát thương Corrosion cận chiến diện rộng bằng 90% Tấn Công lên mọi mục tiêu kẻ địch trong bán kính 5 ô xung quanh. Tiêu hao mọi Cộng Hưởng Lưỡi Đao, mỗi 1 tầng tiêu hao, hệ số sát thương tăng 10%, đồng thời trên cơ sở đó tăng gấp 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Đồng Hành",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Phaetusa_Passive_4.png\"></p>\n</td>\n<td>\n<p>Đồng Hành Lv.1</p>\n<p>Bị động / Chủ động / Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052550698.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Cứ mỗi <span style=\"color: #ff9900\">1 lần</span> gây sát thương cận chiến, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span> mỗi hiệp.<br>Khi kẻ địch trong tầm bắn chịu đòn tấn công diện rộng của đồng minh, thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động lên mục tiêu bị tấn công, gây <span style=\"color: #ff9900\">1 điểm</span> sát thương ổn định và sát thương Corrosion cận chiến diện rộng bằng <span style=\"color: #ff9900\">90%</span> Tấn công. Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>.<br>Sau kỹ năng chủ động Bẫy Sao Chép có thể chủ động dùng Đồng Hành, sau khi tung Đồng Hành nhận Quy Hình và <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, dùng tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi trận.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791858895962.png\"></p>\n</td>\n<td>\n<p>Đồng Hành Lv.1</p>\n<p>Bị động/Chủ động/Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052550698.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Mỗi 1 lần gây sát thương cận chiến, nhận 1 điểm Infection Index, mỗi hiệp tối đa kích hoạt 3 lần. Khi đơn vị kẻ địch trong tầm bắn nhận đòn tấn công diện rộng của đơn vị đồng minh, tiến hành 1 lần chi viện hành động lên mục tiêu bị tấn công, gây 1 điểm sát thương ổn định và sát thương Corrosion cận chiến diện rộng bằng 90% Tấn Công. Mỗi hiệp tối đa kích hoạt 3 lần. Sau kỹ năng chủ động Bẫy Ghi Đè có thể chủ động dùng Đồng Hành, sau khi tung Đồng Hành nhận Hồi Hình và Chỉ lệnh thêm, mỗi trận chiến tối đa dùng 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Trảm Vực · Phản Ứng Chớp Nhoáng",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1791858956469.png\"></p>\n</td>\n<td>\n<p>Phản Ứng Chớp Nhoáng Lv.1</p>\n<p>Bị động / Vùng trảm / Debuff / ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi đơn vị đồng minh (không bao gồm bản thân) kích hoạt Vết Thương Xé Rách, Phaetusa nhận 1 điểm Chỉ Số Thấu Suốt. Mỗi đơn vị mỗi hiệp tối đa kích hoạt 2 lần. Khi chi viện hành động, nếu Chỉ Số Thấu Suốt lớn hơn hoặc bằng 2 điểm, tiêu hao 2 điểm Chỉ Số Thấu Suốt, gây 1 lần sát thương Corrosion với hệ số Trảm Vực nhất định lên mục tiêu, gây 1 tầng Đứt Chân, duy trì 2 hiệp, đồng thời tạo ô Độc Chướng trong bán kính 2 ô quanh nó, duy trì 2 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Bẫy Sao Chép Lv.2</strong></td>\n<td>Mỗi <span style=\"color: #ff9900\">2 lần</span> dùng kỹ năng này, nhận thêm <span style=\"color: #ff9900\">1 tầng</span> Cộng Hưởng Lưỡi Dao, sát thương chí mạng tăng vĩnh viễn <span style=\"color: #ff9900\">15%</span>.</td>\n<td>Nhận <span style=\"color: #ff9900\">1 tầng</span> Cộng Hưởng Lưỡi Dao, đồng thời gây Vết Cắt Xé lên kẻ địch trong toàn sân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Mỗi <span style=\"color: #ff9900\">2 lần</span> dùng kỹ năng này, nhận thêm 1 tầng Cộng Hưởng Lưỡi Dao, sát thương chí mạng tăng vĩnh viễn <span style=\"color: #ff9900\">15%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Song Dực Cùng Giáng Lv.2</strong></td>\n<td>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>. Chiều rộng tăng <span style=\"color: #ff9900\">2 ô</span>.</td>\n<td>Chọn 1 ô địa hình trong phạm vi chữ thập <span style=\"color: #ff9900\">8 ô</span> xung quanh, lao xuống ô đó, gây sát thương Corrosion cận chiến diện rộng bằng <span style=\"color: #ff9900\">120%</span> Tấn công lên mọi kẻ địch trong chiều rộng <span style=\"color: #ff9900\">3 ô</span> trên đường đi.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Đồng Hành Lv.2</strong></td>\n<td>Số lần dùng Đồng Hành mỗi trận tăng 1 lần. Sau khi nhận Quy Hình, Tấn công tăng <span style=\"color: #ff9900\">50%</span>, duy trì <span style=\"color: #ff9900\">1 hiệp lớn</span>.</td>\n<td>Cứ mỗi <span style=\"color: #ff9900\">1 lần</span> gây sát thương cận chiến, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span> mỗi hiệp. Khi kẻ địch trong tầm bắn chịu đòn tấn công diện rộng của đồng minh, thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động lên mục tiêu bị tấn công, gây <span style=\"color: #ff9900\">1 điểm</span> sát thương ổn định và sát thương Corrosion cận chiến diện rộng bằng <span style=\"color: #ff9900\">90%</span> Tấn công. Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>. Sau kỹ năng chủ động Bẫy Sao Chép có thể chủ động dùng Đồng Hành, dùng tối đa <span style=\"color: #ff9900\">2 lần</span> mỗi trận và tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp lớn. Sau khi tung Đồng Hành nhận Quy Hình và <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, đồng thời Tấn công của bản thân tăng <span style=\"color: #ff9900\">50%</span>, duy trì <span style=\"color: #ff9900\">1 hiệp lớn</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Thiên Đường Song Sinh Lv.2</strong></td>\n<td>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>, hệ số sát thương tiêu hao Cộng Hưởng Lưỡi Dao tăng thêm lên <span style=\"color: #ff9900\">20%</span>.</td>\n<td>Gây sát thương Corrosion cận chiến diện rộng bằng <span style=\"color: #ff9900\">120%</span> Tấn công lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh bản thân. Tiêu hao toàn bộ Cộng Hưởng Lưỡi Dao, cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> tiêu hao, hệ số sát thương tăng <span style=\"color: #ff9900\">20%</span>, và nhân thêm <span style=\"color: #ff9900\">1</span> lần trên cơ sở đó.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Đồng Hành Lv.3</strong></td>\n<td>Hệ số sát thương của chi viện hành động tăng lên <span style=\"color: #ff9900\">120%</span>. Cứ mỗi <span style=\"color: #ff9900\">1 lần</span> chi viện hành động trong hiệp hiện tại, Điểm hành động tăng <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td>Cứ mỗi <span style=\"color: #ff9900\">1 lần</span> gây sát thương cận chiến, nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span> mỗi hiệp. Khi kẻ địch trong tầm bắn chịu đòn tấn công diện rộng của đồng minh, thực hiện <span style=\"color: #ff9900\">1 lần</span> chi viện hành động lên mục tiêu bị tấn công, gây <span style=\"color: #ff9900\">1 điểm</span> sát thương ổn định và sát thương Corrosion cận chiến diện rộng bằng <span style=\"color: #ff9900\">120%</span> Tấn công. Mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>. Cứ mỗi <span style=\"color: #ff9900\">1 lần</span> chi viện hành động, Điểm hành động tăng <span style=\"color: #ff9900\">1 ô</span>, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Sau kỹ năng chủ động Bẫy Sao Chép có thể chủ động dùng Đồng Hành, dùng tối đa <span style=\"color: #ff9900\">2 lần</span> mỗi trận và tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp lớn. Sau khi tung Đồng Hành nhận Quy Hình và <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, đồng thời Tấn công của bản thân tăng <span style=\"color: #ff9900\">50%</span>, duy trì <span style=\"color: #ff9900\">1 hiệp lớn</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Bẫy Sao Chép Lv.3</strong></td>\n<td>Sau kỹ năng nhận Tôi Huyết.</td>\n<td>Nhận <span style=\"color: #ff9900\">1 tầng</span> Cộng Hưởng Lưỡi Dao, đồng thời gây Vết Cắt Xé lên kẻ địch trong toàn sân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span> và Tôi Huyết. Mỗi 2 lần dùng kỹ năng này, nhận thêm <span style=\"color: #ff9900\">1 tầng</span> Cộng Hưởng Lưỡi Dao, sát thương chí mạng tăng vĩnh viễn <span style=\"color: #ff9900\">15%</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn 1</td>\n<td style=\"text-align: center\">Bẫy Ghi Đè Lv.2</td>\n<td>Mỗi 2 lần dùng kỹ năng này, nhận thêm 1 tầng Cộng Hưởng Lưỡi Đao, sát thương chí mạng tăng vĩnh viễn 15%.</td>\n<td>Nhận 1 tầng Cộng Hưởng Lưỡi Đao, đồng thời gây Vết Thương Xé Rách lên mục tiêu kẻ địch trên toàn bản đồ, duy trì 2 hiệp. Sau khi dùng kỹ năng, nhận Chỉ lệnh thêm. Mỗi 2 lần dùng kỹ năng này, nhận thêm 1 tầng Cộng Hưởng Lưỡi Đao, sát thương chí mạng tăng vĩnh viễn 15%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân đoạn 2</td>\n<td style=\"text-align: center\">Cánh Đôi Cùng Giáng Lv.2</td>\n<td>Hệ số sát thương tăng lên 120%. Chiều rộng tăng 2 ô.</td>\n<td>Chọn 1 ô địa hình <span style=\"color:#f26c1c\">trong phạm vi chữ thập 8 ô xung quanh</span>, hạ xuống ô địa hình đó, gây <span style=\"color:#8679e8\">Sát Thương Corrosion</span> cận chiến Diện Rộng bằng <span style=\"color:#f26c1c\">120%</span> Tấn Công cho tất cả mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi rộng 3 ô</span> trên đường đi.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn 3</td>\n<td style=\"text-align: center\">Đồng Hành Lv.2</td>\n<td>Số lần có thể dùng Đồng Hành trong mỗi trận chiến tăng 1 lần. Sau khi nhận Hồi Hình, Tấn Công tăng 50%, duy trì 1 hiệp lớn.</td>\n<td>Mỗi 1 lần gây sát thương cận chiến, nhận 1 điểm Infection Index, mỗi hiệp tối đa kích hoạt 3 lần. Khi đơn vị kẻ địch trong tầm bắn nhận đòn tấn công diện rộng của đơn vị đồng minh, tiến hành 1 lần chi viện hành động lên mục tiêu bị tấn công, gây 1 điểm sát thương ổn định và sát thương Corrosion cận chiến diện rộng bằng 90% Tấn Công. Mỗi hiệp tối đa kích hoạt 3 lần. Sau kỹ năng chủ động Bẫy Ghi Đè có thể chủ động dùng Đồng Hành, mỗi trận chiến tối đa dùng 2 lần và mỗi hiệp lớn tối đa dùng 1 lần. Sau khi tung Đồng Hành nhận Hồi Hình và Chỉ lệnh thêm, đồng thời Tấn Công của bản thân tăng 50%, duy trì 1 hiệp lớn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân đoạn 4</td>\n<td style=\"text-align: center\">Thiên Đường Song Sinh Lv.2</td>\n<td>Hệ số sát thương tăng lên 120%, lượng tăng hệ số sát thương khi tiêu hao Cộng Hưởng Lưỡi Đao tăng lên 20%.</td>\n<td>Gây sát thương Corrosion cận chiến diện rộng bằng 120% Tấn Công lên mọi mục tiêu kẻ địch trong bán kính 5 ô xung quanh. Tiêu hao mọi Cộng Hưởng Lưỡi Đao, mỗi 1 tầng tiêu hao, hệ số sát thương tăng 20%, đồng thời trên cơ sở đó tăng gấp 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân đoạn 5</td>\n<td style=\"text-align: center\">Đồng Hành Lv.3</td>\n<td>Hệ số sát thương của chi viện hành động tăng lên 120%. Trong hiệp hiện tại, mỗi 1 lần tiến hành chi viện hành động, Điểm hành động tăng 1 điểm.</td>\n<td>Mỗi 1 lần gây sát thương cận chiến, nhận 1 điểm Infection Index, mỗi hiệp tối đa kích hoạt 3 lần. Khi đơn vị kẻ địch trong tầm bắn nhận đòn tấn công diện rộng của đơn vị đồng minh, tiến hành 1 lần chi viện hành động lên mục tiêu bị tấn công, gây 1 điểm sát thương ổn định và sát thương Corrosion cận chiến diện rộng bằng 120% Tấn Công. Mỗi hiệp tối đa kích hoạt 3 lần. Mỗi 1 lần tiến hành chi viện hành động, Điểm hành động tăng 1 ô, duy trì 1 hiệp. Sau kỹ năng chủ động Bẫy Ghi Đè có thể chủ động dùng Đồng Hành, mỗi trận chiến tối đa dùng 2 lần và mỗi hiệp lớn tối đa dùng 1 lần. Sau khi tung Đồng Hành nhận Hồi Hình và Chỉ lệnh thêm, đồng thời Tấn Công của bản thân tăng 50%, duy trì 1 hiệp lớn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn 6</td>\n<td style=\"text-align: center\">Bẫy Ghi Đè Lv.3</td>\n<td>Sau khi dùng kỹ năng, nhận Tôi Máu.</td>\n<td>Nhận 1 tầng Cộng Hưởng Lưỡi Đao, đồng thời gây Vết Thương Xé Rách lên mục tiêu kẻ địch trên toàn bản đồ, duy trì 2 hiệp. Sau khi dùng kỹ năng, nhận Chỉ lệnh thêm và Tôi Máu. Mỗi 2 lần dùng kỹ năng này, nhận thêm 1 tầng Cộng Hưởng Lưỡi Đao, sát thương chí mạng tăng vĩnh viễn 15%.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -93,12 +97,12 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://gf2.mcc.wiki/image/key/Skill_Chrtalent_Phaetusa06.png\"></td>\n<td>\n<h2>Fixed Key·Song Ảnh Tùy Hành</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Bẫy Sao Chép, nhận 6 ô Thêm di chuyển.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 91px\" src=\"https://gf2.mcc.wiki/image/key/Skill_Chrtalent_PhaetusaSSR.png\"></td>\n<td>\n<h2>Common Key·Từ Không Hóa Có</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong> <img src=\"https://gf2.mcc.wiki/image/misc/Icon_Crit.png\" width=\"20\" height=\"20\">Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sau khi Infection Index của hiệp lớn hiện tại bằng 0, sát thương gây ra tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\">\n<table>\n<tbody>\n<tr>\n<td><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://wdcdn.qpic.cn/MTY4ODg1MTEyMTAwODUwNg_832801_GFapdgtP8PDyFhq0_1782726851?w=256&amp;h=256\"></td>\n</tr>\n</tbody>\n</table>\n</td>\n<td>\n<h2>Expansion Key·Khúc Cộng Hưởng Song Hồn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi giữ Cộng Hưởng Lưỡi Dao, sát thương bản thân gây ra tăng 30%, đồng thời sau khi tấn công chủ động, gây 1 lần sát thương Corrosion cận chiến bằng 100% Tấn công lên kẻ địch gần nhất trong bán kính 8 ô quanh bản thân.<br>Sau khi bản thân gây sát thương ngoài hiệp, gây 3 tầng Nỗi Sợ Mũi Nhọn lên mục tiêu, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\">\n<table>\n<tbody>\n<tr>\n<td><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://wdcdn.qpic.cn/MTY4ODg1MTEyMTAwODUwNg_832801_GFapdgtP8PDyFhq0_1782726851?w=256&amp;h=256\"></td>\n</tr>\n</tbody>\n</table>\n</td>\n<td>\n<h2>Expansion Key · Khúc Tấu Song Hồn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi sở hữu Cộng Hưởng Lưỡi Đao, sát thương bản thân gây ra tăng 30%, đồng thời sau khi tấn công chủ động gây 1 lần sát thương Corrosion cận chiến bằng 100% Tấn Công lên mục tiêu kẻ địch gần nhất trong bán kính 8 ô xung quanh. Sau khi bản thân gây sát thương ngoài hiệp, gây 3 tầng Nỗi Sợ Mũi Nhọn lên mục tiêu, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*1 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi gây sát thương cận chiến, sát thương gây ra tăng 8%&nbsp;</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*2 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*3 Sentinel*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Corrosion gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*4 Sentinel*11&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Vanguard*4 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Vanguard*6 Sentinel*18&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi tấn công trúng từ 2 đơn vị kẻ địch trở lên, sát thương gây ra tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
@@ -125,7 +129,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778235917542.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778235917374.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778235955422.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778235955405.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778235955424.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778236405570.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778236405821.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778236405822.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778236405820.png\"></p>"
     },
     {
@@ -136,98 +140,98 @@
   "voices": [
     {
       "id": 325,
-      "title": "Thường ngày-01",
-      "text": "Chỉ huy, đoán xem tôi thích thứ gì nhất nào? Hừm hừm…… Đáp án là—— con người đó~",
+      "title": "Nhật ký-01",
+      "text": "Đoán xem tôi thích gì nhất? Là——con người đó~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Daily_001.wav"
     },
     {
       "id": 326,
-      "title": "Thường ngày-02",
-      "text": "Thật ra, trong thân thể có thêm một tâm trí khác cũng khá vui đấy, đi đâu cũng không chán…… Hửm? Anh/chị nói anh/chị cũng từng gặp tình huống tương tự?",
+      "title": "Nhật ký-02",
+      "text": "Thật ra, trong cơ thể có một tâm trí khác cũng vui, đi đâu cũng không thấy buồn... ừm? Ngài nói ngài cũng từng gặp tình huống tương tự sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Daily_002.wav"
     },
     {
       "id": 327,
-      "title": "Thường ngày-03",
+      "title": "Nhật ký-03",
       "text": "Thật nhớ thời còn là AI nhỏ cấp thấp, mỗi ngày chỉ cần kiểm tra danh mục, nộp tài liệu, lưu trữ là xong, đâu như giờ phải làm nhiều việc thế này…… Nhưng mà, tôi rất vui lòng phục vụ Chỉ huy đấy~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Daily_003.wav"
     },
     {
       "id": 328,
-      "title": "Thường ngày-04",
+      "title": "Nhật ký-04",
       "text": "Con người tránh xa tôi ra! Không…… Anh/chị làm vẻ mặt gì thế? Chẳng phải đã quen từ lâu rồi sao? Thôi thôi, anh/chị cũng không cần đứng xa quá đâu……",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Daily_004.wav"
     },
     {
       "id": 329,
-      "title": "Thường ngày-05",
-      "text": "Có lẽ anh/chị khác với những con người chúng tôi từng gặp…… nhưng tôi vẫn sẽ không lơi cảnh giác, tôi sẽ nhìn anh/chị thật kỹ.",
+      "title": "Nhật ký-05",
+      "text": "Có lẽ ngươi không giống với những con người mà chúng ta từng gặp... nhưng ta không lơ là cảnh giác, ta sẽ dõi theo ngươi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Daily_005.wav"
     },
     {
       "id": 330,
-      "title": "Nâng cấp-01",
-      "text": "Cảm giác thật khác~",
+      "title": "Thăng cấp-01",
+      "text": "Một cảm giác thật khác biệt~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Up_001.wav"
     },
     {
       "id": 331,
-      "title": "Nâng cấp-02",
-      "text": "Cũng tạm.",
+      "title": "Thăng cấp-02",
+      "text": "Cũng tạm được.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Up_002.wav"
     },
     {
       "id": 332,
-      "title": "Nâng cấp-03",
-      "text": "Nâng cấp hoàn tất~",
+      "title": "Thăng cấp-03",
+      "text": "Nâng cấp hoàn thành~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Up_003.wav"
     },
     {
       "id": 333,
-      "title": "Nâng cấp-04",
-      "text": "Rồi sao?",
+      "title": "Thăng cấp-04",
+      "text": "Vậy thì sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Up_004.wav"
     },
     {
       "id": 334,
-      "title": "Nâng cấp-05",
+      "title": "Thăng cấp-05",
       "text": "Tôi sẽ bảo vệ ngài nhé.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Up_005.wav"
     },
     {
       "id": 335,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium",
+      "title": "Tiêu đề",
+      "text": "GFL2: Exilium",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Title_001.wav"
     },
     {
       "id": 336,
       "title": "Đăng nhập",
-      "text": "Hôm nay lại gặp được Chỉ huy, vui quá~",
+      "text": "Hôm nay cũng được gặp Chỉ Huy, vui quá~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Login_001.wav"
     },
     {
       "id": 337,
       "title": "Tâm sự-01",
-      "text": "Năng lực, phẩm hạnh, ngoại hình, tố chất…… Chỉ huy thật sự hoàn toàn phù hợp với kỳ vọng của tôi.",
+      "text": "Năng lực, phẩm chất, ngoại hình, tố chất... Chỉ Huy đúng là rất hợp kỳ vọng của tôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Friendliness_001.wav"
     },
     {
       "id": 338,
       "title": "Tâm sự-02",
-      "text": "Thật ra, Tiểu Hắc chẳng ghét Chỉ huy chút nào đâu~ À, Tiểu Hắc không cho nói đâu, Chỉ huy nhất định phải giữ bí mật giúp tôi nhé!",
+      "text": "Thật ra, Nyxie không ghét Chỉ Huy~ Á, Nyxie không cho nói, Chỉ Huy phải giữ bí mật giúp ta đấy!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Friendliness_002.wav"
     },
     {
       "id": 339,
       "title": "Tâm sự-03",
-      "text": "Ngay cả dưới bức xạ Sụp Đổ, loài người vẫn nỗ lực sinh tồn hết mình, khai mở không gian sống, để lại dấu vết tồn tại của mình, sức sống rực rỡ ấy chính là điều tôi khao khát.",
+      "text": "Cho dù là dưới Bức Xạ Sụp Đổ, nhân loại vẫn nỗ lực sinh tồn, khai phá không gian sống, để lại dấu vết tồn tại của chính mình, sức sống mãnh liệt này là điều ta hướng đến.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Friendliness_003.wav"
     },
     {
       "id": 340,
       "title": "Tâm sự-04",
-      "text": "Nghĩ đến việc sắp được Chỉ huy dẫn dắt, tự dưng thấy hưng phấn lạ…… Cảm giác này lâu lắm rồi, để tôi cảm nhận thêm trí tuệ và sự kiên cường được xem là gợi cảm của con người……",
+      "text": "Nghĩ đến việc được Chỉ Huy dẫn dắt, tôi thấy hào hứng ghê... đã lâu rồi không có cảm giác này, hãy để tôi cảm nhận lại lần nữa trí tuệ và sự kiên cường được coi là sự hấp dẫn của nhân loại...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Friendliness_004.wav"
     },
     {
@@ -245,19 +249,19 @@
     {
       "id": 343,
       "title": "Tâm sự-07",
-      "text": "Lý tưởng mà Chỉ huy vẽ ra cũng là điều tôi hằng mong ước…… Tôi tin ngài nhất định sẽ biến nó thành hiện thực, và tôi cũng sẽ dốc hết sức. Vì vậy, đến ngày tương lai đã hứa ấy, Chỉ huy có thể dành cho tôi một vị trí quan trọng bên cạnh ngài không?",
+      "text": "Lý tưởng của Chỉ Huy cũng là mơ ước của tôi... tin rằng ngài nhất định sẽ biến nó thành hiện thực, tôi cũng sẽ dốc hết sức. Trong khi chờ đến tương lai đó, Chỉ Huy có thể dành cho tôi một vị trí quan trọng bên cạnh ngài không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Friendliness_007.wav"
     },
     {
       "id": 344,
       "title": "Tâm sự-08",
-      "text": "Dạo này tôi thường chợt hiện lại những mảnh ký ức cũ…… Đúng vậy, là thời ở Sangvis Ferri, vậy mà lại khiến tôi nảy sinh ảo giác \"bây giờ tốt hơn\"…… Không, có lẽ tôi nên thành thật hơn, đây không phải ảo giác, ở bên cạnh anh/chị khiến tôi có một sự bình yên chưa từng có, tôi muốn cứ thế mãi…… Được chứ?",
+      "text": "Gần đây thường hay lóe lên những ký ức trước kia... là lúc còn ở Thiết Huyết, khiến ta nảy sinh ảo giác “bây giờ tốt hơn”... không, đây không phải ảo giác, ở bên cạnh ngươi khiến ta có một sự bình yên, ta muốn cứ mãi như thế này... có được không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Friendliness_008.wav"
     },
     {
       "id": 346,
       "title": "Vào đội",
-      "text": "……Cuối cùng cũng được gặp ngài, Chỉ huy, ngài giống hệt như tôi tưởng tượng.",
+      "text": "...Cuối cùng cũng gặp được Chỉ Huy, ngài y hệt như trong tưởng tượng của tôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -265,37 +269,37 @@
     {
       "id": 196,
       "title": "Ngữ khí-01",
-      "text": "Lâu rồi không gặp~",
+      "text": "Đã lâu không gặp~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Tone_Positive_001.wav"
     },
     {
       "id": 197,
       "title": "Ngữ khí-02",
-      "text": "Đã khởi động chế độ tác chiến.",
+      "text": "Đã khởi động chế độ chiến đấu.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Tone_Positive_002.wav"
     },
     {
       "id": 198,
       "title": "Ngữ khí-03",
-      "text": "Giết.",
+      "text": "Tiêu diệt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Tone_Positive_003.wav"
     },
     {
       "id": 199,
       "title": "Ngữ khí-04",
-      "text": "Tôi à?",
+      "text": "Tôi á?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Tone_Positive_004.wav"
     },
     {
       "id": 200,
       "title": "Ngữ khí-05",
-      "text": "Đang phản hồi chỉ lệnh!",
+      "text": "Đang phản hồi lệnh!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Tone_Positive_005.wav"
     },
     {
       "id": 201,
       "title": "Ngữ khí-06",
-      "text": "Được rồi được rồi~",
+      "text": "Được được~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Tone_Positive_006.wav"
     },
     {
@@ -307,13 +311,13 @@
     {
       "id": 203,
       "title": "Ngữ khí-08",
-      "text": "Chỉ có thể…… đi cùng ngài đến đây thôi sao……",
+      "text": "Chỉ có thể... đi cùng ngài đến đây thôi sao...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Tone_Negative_001.wav"
     },
     {
       "id": 204,
       "title": "Ngữ khí-09",
-      "text": "Suýt nữa thì…… may quá……",
+      "text": "Nguy hiểm quá nguy hiểm quá...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Series_Tone_Negative_002.wav"
     },
     {
@@ -325,7 +329,7 @@
     {
       "id": 206,
       "title": "Kỹ năng-01",
-      "text": "Xem chiêu!",
+      "text": "Đỡ chiêu!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Skill_001.wav"
     },
     {
@@ -337,37 +341,37 @@
     {
       "id": 208,
       "title": "Kỹ năng-03",
-      "text": "Cầm cự được bao lâu đây?",
+      "text": "Có thể kiên trì được bao lâu?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Hit_001.wav"
     },
     {
       "id": 213,
       "title": "Kỹ năng-04",
-      "text": "Thứ gì mà dám đụng vào tôi?",
+      "text": "Thứ đồ gì mà cũng dám chạm vào ta?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Passive_SSR_001.wav"
     },
     {
       "id": 212,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Chọc vào tôi, ngươi coi như chọc vào Kẻ Dọn Rác rồi!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Chọc giận ta, ngươi coi như chọc nhầm Người Quét Đường rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 209,
-      "title": "Hạ gục",
-      "text": "Đi thong thả, không tiễn.",
+      "title": "Diệt",
+      "text": "Đi thong thả không tiễn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Kill_001.wav"
     },
     {
       "id": 210,
       "title": "Kết thúc trận-Thắng",
-      "text": "Chiến thắng là điều tất yếu mà!",
+      "text": "Chiến thắng là chuyện tất nhiên!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Win_001.wav"
     },
     {
       "id": 211,
       "title": "Kết thúc trận-Thua",
-      "text": "Rút kinh nghiệm, lần sau cơ hội thắng của chúng ta sẽ lớn hơn!",
+      "text": "Tổng kết bài học, lần sau cơ hội thắng của chúng ta sẽ lớn hơn!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/PhaetusaCV/VO_Phaetusa_Single_Lose_001.wav"
     }
   ]

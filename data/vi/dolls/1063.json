@@ -10,13 +10,13 @@
   "team_id": 4,
   "rarity_level": 5,
   "rarity": "T-Doll SSR",
-  "role": "Bulwark",
+  "role": "Hộ Vệ",
   "attr": "Corrosion",
   "team": "H.I.D.E.404 Team 2",
   "weapon": "HG Nòng Mark II",
   "model": "SSD-62D",
-  "ammo_model": "HG",
-  "desc": "Khi nói chuyện thường quen lấy bản thân làm trung tâm, tỏ ra hơi nghiêm khắc với đồng đội. Thực ra rất coi trọng đồng đội, nỗ lực giúp đỡ từng người. Đặc biệt tự tin vào khả năng phán đoán của mình, thích đánh giá đúng sai của sự việc và sẽ hành động để bảo vệ chính nghĩa trong lòng. Nội tâm rất dịu dàng, nhưng không giỏi bày tỏ sự quan tâm với người khác. Bản thân cô cũng phiền não vì điều này, cần được đồng đội bao dung và thấu hiểu. Khi vẻ cố tỏ ra mạnh mẽ bị người khác vạch trần, cô sẽ bộc lộ một mặt đáng yêu bất ngờ.",
+  "ammo_model": "Súng Lục",
+  "desc": "Thường ngày khá ích kỷ và nghiêm khắc với đồng đội, nhưng thực chất rất coi trọng và luôn dốc lòng giúp đỡ mọi người. Cô tự tin vào phán đoán của mình, thích phân định đúng sai để bảo vệ công lý. Dù ấm áp nhưng vụng về trong cách quan tâm, khiến cô khá phiền muộn và cần sự bao dung từ đồng đội. Khi vỏ bọc mạnh mẽ bị bóc trần, cô sẽ lộ ra khía cạnh đáng yêu đến bất ngờ.",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1778834056784.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1778834064695.png"
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Thường·Ám Sát Lặng Tiếng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773705679457.png\"><br></p>\n</td>\n<td>\n<p> Vi Thanh Tiêu Diệt Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778836955881.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773705679457.png\"><br></p>\n</td>\n<td>\n<p>Thủ Tiêu Lặng LẽLv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778836955881.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Điều Tra Liên Hợp",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1778835325819.png\"><br></p>\n</td>\n<td>\n<p>Điều Tra Liên Hợp Lv.1</p>\n<p>Chủ động / Đơn mục tiêu / Buff / Phòng hộ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778836974310.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây sát thương Corrosion bằng <span style=\"color: #ff9900\">100%</span> Tấn công lên chúng, đồng thời nhận Chấp Niệm Suy Lý, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Sau kỹ năng nhận <span style=\"color: #ff9900\">2 tầng</span> yểm hộ và <span style=\"color: #ff9900\">4 điểm</span> Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 5 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1778835325819.png\"><br></p>\n</td>\n<td>\n<p>Điều Tra Liên HợpLv.1</p>\n<p>Chủ động / Đơn Mục Tiêu / Buff / Phòng Hộ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778836974310.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 6 ô xung quanh, gây sát thương Corrosion bằng 100% Tấn Công lên nó, đồng thời nhận Chấp Niệm Suy Luận, duy trì 3 hiệp. Sau khi dùng kỹ năng, nhận 2 tầng Che Chắn và 4 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Chế Tài Tâm Chứng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1778835384097.png\"><br></p>\n</td>\n<td>\n<p>Chế Tài Tâm Chứng Lv.1</p>\n<p>Chủ động / Diện rộng / Ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778837027962.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh để phóng, gây sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">100%</span> Tấn công lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh đó, đồng thời gây ô địa hình Độc Chướng, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cứ mỗi <span style=\"color: #ff9900\">1%</span> HP tối đa của bản thân cao hơn HP ban đầu, hệ số sát thương tăng <span style=\"color: #ff9900\">1%</span>, tối đa tăng <span style=\"color: #ff9900\">60%</span>. Cứ mỗi <span style=\"color: #ff9900\">1</span> kẻ địch bị trúng, sát thương tích lũy của Miễn Trừ Thám Tử giảm <span style=\"color: #ff9900\">10%</span>, nếu mục tiêu là đơn vị thủ lĩnh thì giảm <span style=\"color: #ff9900\">30%</span>, tối đa giảm <span style=\"color: #ff9900\">50%</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 5 Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1778835384097.png\"><br></p>\n</td>\n<td>\n<p>Trừng Phạt Tâm ChứngLv.1</p>\n<p>Chủ động / Diện Rộng / Ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778837027962.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong bán kính 6 ô xung quanh để phóng chiếu, gây sát thương Corrosion diện rộng bằng 100% Tấn Công lên mọi mục tiêu kẻ địch trong bán kính 5 ô xung quanh, đồng thời gây ô Độc Chướng, duy trì 2 hiệp. Mỗi 1% HP tối đa của bản thân cao hơn HP ban đầu, hệ số sát thương tăng 1%, tối đa tăng 60%. Mỗi khi trúng 1 mục tiêu kẻ địch, giá trị sát thương tích lũy của Miễn Trừ Thám Tử giảm 10%, nếu mục tiêu là đơn vị Thủ lĩnh, giảm 30%, tối đa giảm 50%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5  Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết Thắng·Khoảnh Khắc Kết Tội",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1778835667881.png\"><br></p>\n</td>\n<td>\n<p>Khoảnh Khắc Kết Tội Lv.1</p>\n<p>Quyết thắng / Debuff / Di chuyển / Hồi máu / Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778837043997.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">100%</span> Tấn công lên mọi kẻ địch trong <span style=\"color: #ff9900\">3</span>×9 ô phía trước, kéo <span style=\"color: #ff9900\">3 ô</span> về phía bản thân, đồng thời gây Phản Phệ Tội Ác duy trì <span style=\"color: #ff9900\">1 hiệp</span> và Nghi Phạm duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Bản thân hồi HP bằng <span style=\"color: #ff9900\">20%</span> giá trị sát thương tích lũy và nhận Viện hộ V<span style=\"color: #00ccff\">3</span>, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn. Sau kỹ năng có thể dùng đánh thường Vi Thanh Tiêu Diệt, kỹ năng chủ động Điều Tra Liên Hợp hoặc kỹ năng chủ động Chế Tài Tâm Chứng.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 5 Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1778835667881.png\"><br></p>\n</td>\n<td>\n<p>Thời Khắc Định TộiLv.1</p>\n<p>Quyết Thắng / Debuff/ Di Chuyển / Trị Liệu/ Diện Rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778837043997.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây sát thương Corrosion diện rộng bằng 100% Tấn Công lên mọi mục tiêu kẻ địch trong phạm vi 3×9 ô phía trước, đồng thời kéo về phía bản thân 3 ô, gây Phản Phệ Tội Ác duy trì 1 hiệp và Nghi Phạm duy trì 2 hiệp. Bản thân hồi HP bằng 20% giá trị sát thương tích lũy, đồng thời nhận Chi Viện V3, duy trì 1 hiệp lớn. Sau khi dùng kỹ năng, có thể dùng Đánh thường Thủ Tiêu Lặng Lẽ, kỹ năng chủ động Điều Tra Liên Hợp hoặc kỹ năng chủ động Trừng Phạt Tâm Chứng.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5  Hồi chiêu (hiệp): 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Người Nắm Quyền Kiểm Soát Vụ Án",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1778835710162.png\"><br></p>\n</td>\n<td>\n<p>Kẻ Nắm Quyền Vụ Án Lv.1</p>\n<p>Bị động / Khống chế / Debuff / Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778837059826.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân không được vật cản bảo vệ, tỉ lệ chí mạng của bản thân giảm <span style=\"color: #ff9900\">100%</span>, HP tối đa tăng <span style=\"color: #ff9900\">50%</span>, sát thương nhận vào giảm <span style=\"color: #ff9900\">20%</span>.<br>Khi bắt đầu chiến đấu nhận Miễn Trừ Thám Tử. Khi bản thân kết thúc hành động, gây <span style=\"color: #ff9900\">1</span> lần sát thương Corrosion diện rộng bằng 30% giá trị sát thương tích lũy của Miễn Trừ Thám Tử lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, đồng thời gây Nghi Phạm, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Khi kết thúc hành động, gây Khiêu khích lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1778835710162.png\"><br></p>\n</td>\n<td>\n<p>Người Nắm Vụ ÁnLv.1</p>\n<p>Bị Động / Khống Chế / Debuff / Diện Rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778837059826.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân không được vật cản bảo vệ, tỉ lệ chí mạng của bản thân giảm 100%, HP tối đa tăng 50%, sát thương nhận giảm 20%. Khi bắt đầu chiến đấu nhận Miễn Trừ Thám Tử. Khi bản thân kết thúc hành động, gây 1 lần sát thương Corrosion diện rộng bằng 30% giá trị sát thương tích lũy của Miễn Trừ Thám Tử lên mọi mục tiêu kẻ địch trong bán kính 6 ô xung quanh, đồng thời gây Nghi Phạm, duy trì 2 hiệp. Khi kết thúc hành động, gây Khiêu khích lên mọi mục tiêu kẻ địch trong bán kính 6 ô quanh bản thân, duy trì 1 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Cấp kỹ năng</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng Phân đoạn</strong></span></td>\n<td style=\"text-align: center\"><span style=\"color: #ff6600\"><strong>Hiệu ứng kỹ năng thêm</strong></span></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Điều Tra Liên Hợp Lv.2</strong></td>\n<td style=\"text-align: center\">Hiệu quả hồi máu trong Chấp Niệm Suy Lý tăng thêm lên <span style=\"color: #ff9900\">30%</span>, sát thương nhận vào giảm thêm lên <span style=\"color: #ff9900\">30%</span>, đồng thời thêm hiệu ứng: sát thương Corrosion gây ra tăng <span style=\"color: #ff9900\">30%</span>.<br>Sau kỹ năng, hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công cho đồng minh (trừ bản thân) có HP thấp nhất trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh bản thân và gây <span style=\"color: #ff9900\">2 tầng</span> yểm hộ.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây sát thương Corrosion bằng <span style=\"color: #ff9900\">100%</span> Tấn công lên chúng, đồng thời nhận Chấp Niệm Suy Lý, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Sau kỹ năng, hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công cho đồng minh (trừ bản thân) có HP thấp nhất trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh bản thân và gây <span style=\"color: #ff9900\">2 tầng</span> yểm hộ; Bản thân nhận <span style=\"color: #ff9900\">2 tầng</span> yểm hộ và <span style=\"color: #ff9900\">4 điểm</span> Infection Index.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td><strong>Kẻ Nắm Quyền Vụ Án Lv.2</strong></td>\n<td>Khi T-Doll đồng minh khác kết thúc hành động, Welrod cũng có thể kích hoạt <span style=\"color: #ff9900\">1 lần</span> sát thương Corrosion diện rộng dựa trên giá trị sát thương tích lũy của Miễn Trừ Thám Tử.<br>Tăng hiệu quả Miễn Trừ Thám Tử: giới hạn trên giá trị hấp thụ tăng thành tổng của <span style=\"color: #ff9900\">250%</span> HP tối đa và <span style=\"color: #ff9900\">150%</span> Tấn công của bản thân khi bắt đầu chiến đấu (không vượt quá <span style=\"color: #ff9900\">800%</span> HP ban đầu của bản thân).</td>\n<td>Bản thân không được vật cản bảo vệ, tỉ lệ chí mạng của bản thân giảm <span style=\"color: #ff9900\">100%</span>, HP tối đa tăng <span style=\"color: #ff9900\">50%</span>, sát thương nhận vào giảm <span style=\"color: #ff9900\">20%</span>.<br>Khi bắt đầu chiến đấu nhận Miễn Trừ Thám Tử. Khi T-Doll đồng minh kết thúc hành động, Welrod gây 1 lần sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">30%</span> giá trị sát thương tích lũy của Miễn Trừ Thám Tử lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, đồng thời gây Nghi Phạm, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Khi kết thúc hành động, gây Khiêu khích lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Khoảnh Khắc Kết Tội v.2</strong></td>\n<td>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>.<br>Tăng hiệu quả Phản Phệ Tội Ác: sát thương nhận vào tăng lên tổng của <span style=\"color: #ff9900\">50%</span> giá trị sát thương tích lũy và <span style=\"color: #ff9900\">30%</span> HP tối đa của Welrod.<br>Thời gian hồi chiêu của Viện hộ V<span style=\"color: #00ccff\">3</span> giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">120%</span> Tấn công lên mọi kẻ địch trong <span style=\"color: #ff9900\">3</span>×9 ô phía trước, kéo <span style=\"color: #ff9900\">3 ô</span> về phía bản thân, đồng thời gây Phản Phệ Tội Ác duy trì <span style=\"color: #ff9900\">1 hiệp</span> và Nghi Phạm duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Bản thân hồi HP bằng <span style=\"color: #ff9900\">20%</span> giá trị sát thương tích lũy và nhận Viện hộ V<span style=\"color: #00ccff\">3</span>, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn. Sau kỹ năng có thể dùng đánh thường Vi Thanh Tiêu Diệt, kỹ năng chủ động Điều Tra Liên Hợp hoặc kỹ năng chủ động Chế Tài Tâm Chứng.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Chế Tài Tâm Chứng Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>.<br>Cứ mỗi <span style=\"color: #ff9900\">1%</span> HP tối đa của bản thân cao hơn HP ban đầu, hệ số sát thương tăng <span style=\"color: #ff9900\">1.5%</span>, tối đa tăng <span style=\"color: #ff9900\">150%</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh để phóng, gây sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">120%</span> Tấn công lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh đó, đồng thời gây ô địa hình Độc Chướng, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cứ mỗi <span style=\"color: #ff9900\">1%</span> HP tối đa của bản thân cao hơn HP ban đầu, hệ số sát thương tăng <span style=\"color: #ff9900\">1.5%</span>, tối đa tăng <span style=\"color: #ff9900\">150%</span>. Cứ mỗi <span style=\"color: #ff9900\">1</span> kẻ địch bị trúng, sát thương tích lũy của Miễn Trừ Thám Tử giảm <span style=\"color: #ff9900\">10%</span>, nếu mục tiêu là đơn vị thủ lĩnh thì giảm <span style=\"color: #ff9900\">30%</span>, tối đa giảm <span style=\"color: #ff9900\">50%</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Khoảnh Khắc Kết Tội Lv.3</strong></td>\n<td>Cứ mỗi <span style=\"color: #ff9900\">1 lần</span> nhận sát thương, sát thương gây ra tăng <span style=\"color: #ff9900\">40%</span>, tối đa tăng <span style=\"color: #ff9900\">80%</span>.<br>Cứ mỗi <span style=\"color: #ff9900\">1</span> kẻ địch bị trúng, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>, tối đa tăng <span style=\"color: #ff9900\">100%</span>.<br>Tăng hiệu quả Nghi Phạm: sát thương cố định nhận khi kết thúc hiệp tăng lên <span style=\"color: #ff9900\">16%</span> HP tối đa của nó, nếu mục tiêu là đơn vị thủ lĩnh thì sát thương đó tăng lên <span style=\"color: #ff9900\">360%</span> Tấn công của Welrod.<br>Thời gian hồi chiêu giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">120%</span> Tấn công lên mọi kẻ địch trong <span style=\"color: #ff9900\">3</span>×9 ô phía trước, kéo <span style=\"color: #ff9900\">3 ô</span> về phía bản thân, đồng thời gây Phản Phệ Tội Ác duy trì <span style=\"color: #ff9900\">1 hiệp</span> và Nghi Phạm duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cứ mỗi <span style=\"color: #ff9900\">1 lần</span> nhận sát thương, sát thương gây ra tăng <span style=\"color: #ff9900\">40%</span>, tối đa tăng <span style=\"color: #ff9900\">80%</span>. Cứ mỗi <span style=\"color: #ff9900\">1</span> kẻ địch bị trúng, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>, tối đa tăng <span style=\"color: #ff9900\">100%</span>. Bản thân hồi HP bằng <span style=\"color: #ff9900\">20%</span> giá trị sát thương tích lũy và nhận Viện hộ V<span style=\"color: #00ccff\">3</span>, duy trì <span style=\"color: #ff9900\">1</span> hiệp lớn. Sau kỹ năng có thể dùng đánh thường Vi Thanh Tiêu Diệt, kỹ năng chủ động Điều Tra Liên Hợp hoặc kỹ năng chủ động Chế Tài Tâm Chứng.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Kẻ Nắm Quyền Vụ Án Lv.3</strong></td>\n<td>Khi bắt đầu chiến đấu, HP tối đa tăng thêm lên <span style=\"color: #ff9900\">150%</span>.<br>Cứ mỗi <span style=\"color: #ff9900\">1 lần</span> nhận sát thương (bao gồm sát thương do Miễn Trừ Thám Tử gây ra), Tấn công của bản thân tăng <span style=\"color: #ff9900\">1%</span>, tối đa tăng <span style=\"color: #ff9900\">50%</span>.</td>\n<td>Bản thân không được vật cản bảo vệ, tỉ lệ chí mạng của bản thân giảm <span style=\"color: #ff9900\">100%</span>, HP tối đa tăng <span style=\"color: #ff9900\">150%</span>, sát thương nhận vào giảm <span style=\"color: #ff9900\">20%</span>.<br>Khi bắt đầu chiến đấu nhận Miễn Trừ Thám Tử. Khi T-Doll đồng minh kết thúc hành động, Welrod gây <span style=\"color: #ff9900\">1 lần</span> sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">100</span> giá trị sát thương tích lũy của Miễn Trừ Thám Tử lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, đồng thời gây Nghi Phạm, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.<br>Cứ mỗi <span style=\"color: #ff9900\">1 lần</span> nhận sát thương (bao gồm sát thương do Miễn Trừ Thám Tử gây ra), Tấn công của bản thân tăng <span style=\"color: #ff9900\">1%</span>, tối đa tăng <span style=\"color: #ff9900\">50%</span>.<br>Khi kết thúc hành động, gây Khiêu khích lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Điều Tra Liên HợpLv.2</td>\n<td style=\"text-align: center\">Hiệu ứng hồi máu trong Chấp Niệm Suy Luận tăng thêm lên 30%, lượng giảm sát thương nhận tăng lên 30%, đồng thời hiệu ứng có thêm: sát thương Corrosion gây ra tăng 30%. Sau khi dùng kỹ năng, hồi HP bằng 100% Tấn Công cho đơn vị đồng minh có HP thấp nhất trong bán kính 5 ô quanh bản thân (không bao gồm bản thân), đồng thời gây 2 tầng Che Chắn.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong bán kính 6 ô xung quanh, gây sát thương Corrosion bằng 100% Tấn Công lên nó, đồng thời nhận Chấp Niệm Suy Luận, duy trì 3 hiệp. Sau khi dùng kỹ năng, hồi HP bằng 100% Tấn Công cho đơn vị đồng minh có HP thấp nhất trong bán kính 5 ô quanh bản thân (không bao gồm bản thân), đồng thời gây 2 tầng Che Chắn; bản thân nhận 2 tầng Che Chắn và 4 điểm Infection Index.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td>Người Nắm Vụ ÁnLv.2</td>\n<td>Khi T-Doll đồng minh khác kết thúc hành động, Welrod cũng có thể kích hoạt 1 lần sát thương Corrosion diện rộng dựa trên giá trị sát thương tích lũy của Miễn Trừ Thám Tử. Hiệu ứng Miễn Trừ Thám Tử được nâng cao: giới hạn giá trị hấp thụ tăng thành tổng của 250% HP tối đa và 150% Tấn Công của bản thân khi bắt đầu chiến đấu (không vượt quá 800% HP ban đầu của bản thân).</td>\n<td>Bản thân không được vật cản bảo vệ, tỉ lệ chí mạng của bản thân giảm 100%, HP tối đa tăng 50%, sát thương nhận giảm 20%. Khi bắt đầu chiến đấu nhận Miễn Trừ Thám Tử. Khi T-Doll đồng minh kết thúc hành động, Welrod gây 1 lần sát thương Corrosion diện rộng bằng 30% giá trị sát thương tích lũy của Miễn Trừ Thám Tử lên mọi mục tiêu kẻ địch trong bán kính 6 ô xung quanh, đồng thời gây Nghi Phạm, duy trì 2 hiệp. Khi kết thúc hành động, gây Khiêu khích lên mọi mục tiêu kẻ địch trong bán kính 6 ô quanh bản thân, duy trì 1 hiệp.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Thời Khắc Định Tộiv.2</td>\n<td>Hệ số sát thương tăng lên 120%. Hiệu ứng Phản Phệ Tội Ác được nâng cao: sát thương nhận tăng lên tổng của 50% giá trị sát thương tích lũy và 30% HP tối đa của Welrod. Thời gian hồi chiêu của Chi Viện V3 giảm 1 hiệp.</td>\n<td>Chọn 1 hướng xung quanh, gây sát thương Corrosion diện rộng bằng 120% Tấn Công lên mọi mục tiêu kẻ địch trong phạm vi 3×9 ô phía trước, đồng thời kéo về phía bản thân 3 ô, gây Phản Phệ Tội Ác duy trì 1 hiệp và Nghi Phạm duy trì 2 hiệp. Bản thân hồi HP bằng 20% giá trị sát thương tích lũy, đồng thời nhận Chi Viện V3, duy trì 1 hiệp lớn. Sau khi dùng kỹ năng, có thể dùng Đánh thường Thủ Tiêu Lặng Lẽ, kỹ năng chủ động Điều Tra Liên Hợp hoặc kỹ năng chủ động Trừng Phạt Tâm Chứng.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Chế Tài Tâm Chứng Lv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên 120%. Cứ mỗi 1% HP tối đa của bản thân cao hơn HP ban đầu, hệ số sát thương tăng 1.5%, tối đa tăng 150%.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong bán kính 6 ô xung quanh để phóng, gây sát thương Corrosion diện rộng bằng 120% Tấn Công lên mọi kẻ địch trong bán kính 5 ô quanh đó, đồng thời gây ô địa hình Độc Chướng, duy trì 2 hiệp. Cứ mỗi 1% HP tối đa của bản thân cao hơn HP ban đầu, hệ số sát thương tăng 1.5%, tối đa tăng 150%. Cứ mỗi 1 kẻ địch bị trúng, giá trị sát thương tích lũy của Miễn Trừ Thám Tử giảm 10%, nếu mục tiêu là đơn vị thủ lĩnh thì giảm 30%, tối đa giảm 50%.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Khoảnh Khắc Kết Tội Lv.3</td>\n<td>Mỗi lần nhận sát thương, sát thương gây ra tăng 40%, tối đa tăng 80%. Cứ mỗi 1 kẻ địch bị trúng, sát thương gây ra tăng 20%, tối đa tăng 100%. Hiệu ứng Nghi Phạm được tăng cường: sát thương cố định phải nhận khi kết thúc hiệp tăng lên 16% HP tối đa của mục tiêu, nếu mục tiêu là đơn vị thủ lĩnh thì sát thương đó tăng lên 360% Tấn Công của Welrod. Hồi chiêu giảm 1 hiệp.</td>\n<td>Chọn 1 hướng xung quanh, gây sát thương Corrosion diện rộng bằng 120% Tấn Công lên mọi kẻ địch trong 3×9 ô phía trước, kéo 3 ô về phía bản thân, đồng thời gây Phản Phệ Tội Ác duy trì 1 hiệp và Nghi Phạm duy trì 2 hiệp. Mỗi lần nhận sát thương, sát thương gây ra tăng 40%, tối đa tăng 80%. Cứ mỗi 1 kẻ địch bị trúng, sát thương gây ra tăng 20%, tối đa tăng 100%. Bản thân hồi HP bằng 20% giá trị sát thương tích lũy và nhận Viện hộ V3, duy trì 1 hiệp lớn. Sau kỹ năng có thể dùng đánh thường Vi Thanh Tiêu Diệt, kỹ năng chủ động Điều Tra Liên Hợp hoặc kỹ năng chủ động Chế Tài Tâm Chứng.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Kẻ Nắm Quyền Vụ Án Lv.3</td>\n<td>Khi bắt đầu chiến đấu, mức tăng HP tối đa tăng lên 150%. Mỗi lần nhận sát thương (bao gồm sát thương do Miễn Trừ Thám Tử gây ra), Tấn Công của bản thân tăng 1%, tối đa tăng 50%.</td>\n<td>Bản thân không được vật cản bảo vệ, tỉ lệ Chí mạng của bản thân giảm 100%, HP tối đa tăng 150%, sát thương nhận vào giảm 20%. Khi bắt đầu chiến đấu nhận Miễn Trừ Thám Tử. Khi T-Doll đồng minh kết thúc hành động, Welrod gây 1 lần sát thương Corrosion diện rộng bằng 100% giá trị sát thương tích lũy của Miễn Trừ Thám Tử lên mọi kẻ địch trong bán kính 6 ô xung quanh, đồng thời gây Nghi Phạm, duy trì 2 hiệp. Mỗi lần nhận sát thương (bao gồm sát thương do Miễn Trừ Thám Tử gây ra), Tấn Công của bản thân tăng 1%, tối đa tăng 50%. Khi kết thúc hành động, gây Khiêu khích lên mọi kẻ địch trong bán kính 6 ô quanh bản thân, duy trì 1 hiệp.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -78,7 +78,7 @@
     },
     {
       "name": "Fixed Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778836165906.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Logic Chính Thống</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Tỉ lệ sát thương cuối cùng mà Miễn Trừ Thám Tử hấp thụ tăng lên <span style=\"color: #ff9900\">90%</span>.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778836165906.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key-Lập Luận Logic</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Tỉ lệ sát thương cuối cùng mà Miễn Trừ Thám Tử hấp thụ tăng lên 90%.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key",
@@ -86,14 +86,14 @@
     },
     {
       "name": "Fixed Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778836244104.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Vụ Án Cuối Cùng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Miễn nhiễm hiệu ứng choáng, né tránh. Hiệu quả hồi máu tăng <span style=\"color: #ff9900\">30%</span>.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778836244104.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key-Vụ Án Cuối</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Miễn nhiễm hiệu ứng choáng, né tránh. Hiệu quả hồi máu tăng 30%.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778836287413.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Thám Tử Hai Người Một Thể</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Hiệu ứng gây sát thương cố định lên bản thân khi kết thúc hành động của Miễn Trừ Thám Tử đổi thành <span style=\"color: #ff9900\">2 lần</span>, sát thương cố định nhận vào giảm <span style=\"color: #ff9900\">15%</span>,</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778836287413.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key-Trinh Thám Đồng Hành</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Hiệu ứng gây sát thương cố định lên bản thân khi kết thúc hành động của Miễn Trừ Thám Tử đổi thành 2 lần, sát thương cố định phải nhận giảm 15%,</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778836348006.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Common Key·Chuẩn Tắc Van Dine</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1778837244425.png\" width=\"20\" height=\"20\"></sub>HP +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>Khi tấn công, nếu% HP của bản thân ≥ mục tiêu, sát thương dị vị gây ra tăng <span style=\"color: #ff9900\">10%</span>.</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778832304715.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778832304876.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778832342167.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778832342246.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778832342206.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778832342184.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778832342204.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778832342177.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778832342186.png\"></p>"
     },
     {
@@ -136,128 +136,128 @@
   "voices": [
     {
       "id": 1729,
-      "title": "Thường ngày-01",
-      "text": "Muốn điều tra gì sao? Tôi hẳn có thể đưa ra câu trả lời khiến anh/chị hài lòng.",
+      "title": "Nhật ký-01",
+      "text": "Muốn điều tra gì không? Ta chắc là có thể đưa ra câu trả lời khiến ngươi hài lòng.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090666217.wav"
     },
     {
       "id": 1730,
-      "title": "Thường ngày-02",
-      "text": "Về kế hoạch nhiệm vụ của Vector, tôi có vài đề xuất sau…… Hả? Đây là phương án của Klukai? Vậy…… không có gì.",
+      "title": "Nhật ký-02",
+      "text": "Về kế hoạch nhiệm vụ của Vector, ta có vài góp ý thế này... Hả? Đây là phương án của Klukai sao? Thế thì... không sao nữa rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090703256.wav"
     },
     {
       "id": 1731,
-      "title": "Thường ngày-03",
-      "text": "Theo tôi thấy, khi quy tắc không thể trừng phạt những kẻ ác thực sự, thì phải có người đứng ra bảo vệ công lý.",
+      "title": "Nhật ký-03",
+      "text": "Theo ta, khi quy tắc không thể xử phạt kẻ gian ác thực sự, luôn phải có ai đó đứng ra bảo vệ công lý.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090727657.wav"
     },
     {
       "id": 1732,
-      "title": "Thường ngày-04",
-      "text": "Báo cáo trạng thái Elmo hôm nay: Mọi thứ bình thường, yên ả không gợn sóng. Tuy với tôi hơi thiếu thử thách, nhưng sự yên tĩnh này…… thật ra cũng không tệ.",
+      "title": "Nhật ký-04",
+      "text": "Báo cáo tình trạng Elmo: Mọi thứ bình thường. Tuy hơi thiếu thách thức, nhưng sự yên bình này... thực ra cũng không tệ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090771895.wav"
     },
     {
       "id": 1733,
-      "title": "Thường ngày-05",
-      "text": "Tình cảnh của Đội 2 đang tốt lên, nhưng mọi người vẫn như cũ, phải có người ở bên canh chừng mới được. Dù sao, đợi đến khi gặp rắc rối thật rồi mới hành động thì không kịp nữa.",
+      "title": "Nhật ký-05",
+      "text": "Đội 2 đang tiến bộ, nhưng họ vẫn cần người kế bên giám sát. Đợi xảy ra sự cố rồi mới tính thì đã muộn.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090786798.wav"
     },
     {
       "id": 1734,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "Mới chỉ bắt đầu thôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090815009.wav"
     },
     {
       "id": 1735,
-      "title": "Nâng cấp-02",
-      "text": "Cần thêm manh mối.",
+      "title": "Thăng cấp-02",
+      "text": "Cần thêm nhiều manh mối.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090843246.wav"
     },
     {
       "id": 1736,
-      "title": "Nâng cấp-03",
-      "text": "Câu đố tiếp theo.",
+      "title": "Thăng cấp-03",
+      "text": "Câu đố tiếp theo nào.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090860331.wav"
     },
     {
       "id": 1737,
-      "title": "Nâng cấp-04",
-      "text": "Logic khớp rồi.",
+      "title": "Thăng cấp-04",
+      "text": "Logic đã khớp rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090873273.wav"
     },
     {
       "id": 1738,
-      "title": "Nâng cấp-05",
-      "text": "Tôi hiện đang ở trạng thái tốt nhất.",
+      "title": "Thăng cấp-05",
+      "text": "Hiện tại ta đang ở trạng thái tốt nhất.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090895652.wav"
     },
     {
       "id": 1739,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090917913.wav"
     },
     {
       "id": 1740,
       "title": "Đăng nhập",
-      "text": "Tôi không thích chờ đợi vô nghĩa, việc cần làm hôm nay đã lên kế hoạch xong chưa?",
+      "text": "Ta không thích sự chờ đợi vô ích, việc hôm nay cần làm đã lên kế hoạch rồi chứ?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779090949707.wav"
     },
     {
       "id": 1741,
       "title": "Tâm sự-01",
-      "text": "Chỉ huy, có việc gì sao? Là người giỏi suy nghĩ nhất trong Đội Hai 404, tôi đang bận giúp mọi người hoàn thiện phương án hành động.",
+      "text": "Chỉ Huy, có việc gì sao? Là người giỏi suy nghĩ nhất trong đội hai 404, ta đang bận giúp mọi người hoàn thiện phương án hành động đây.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091037358.wav"
     },
     {
       "id": 1742,
       "title": "Tâm sự-02",
-      "text": "Ừm, bị anh/chị phát hiện tôi đổi gọng kính rồi, tôi lắp thêm chức năng truy dấu lên đó…… Đây là vì thực dụng, không phải bắt chước phim ảnh.",
+      "text": "Ừ, ngài nhận ra tôi đổi gọng kính rồi à, tôi có lắp thêm định vị... để tiện dụng thôi, không phải học theo phim đâu nhé.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091077506.wav"
     },
     {
       "id": 1743,
       "title": "Tâm sự-03",
-      "text": "Mệt rồi à? Lúc này, người thông minh nên dùng hàng rào quây tư tưởng lại, để tránh kẻ lang thang tự ý xông vào…… Ý tôi là, anh/chị cần yên tĩnh một mình.",
+      "text": "Mệt rồi à? Người khôn ngoan sẽ biết khoá chặt tâm trí để tránh bị kẻ lang thang đột nhập... Ý tôi là, ngài cần yên tĩnh một mình đấy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091096704.wav"
     },
     {
       "id": 1744,
       "title": "Tâm sự-04",
-      "text": "Đ, đợi đã! Đứng song song thế này chẳng phải càng làm nổi bật chênh lệch chiều cao giữa tôi và Chỉ huy sao…… Nhưng anh/chị cũng không cần rời đi, tôi không ghét khoảng cách này.",
+      "text": "Đợi, đợi đã! Đứng cạnh thế này lộ hết chênh lệch chiều cao rồi... nhưng ngài đừng lùi lại, tôi không ghét khoảng cách này đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091117911.wav"
     },
     {
       "id": 1745,
       "title": "Tâm sự-05",
-      "text": "Tự cho mình là đúng là sai lầm mà mọi người thông minh đều mắc phải…… Nhưng may mà có anh/chị, giúp tôi tìm ra hướng đi đúng nhanh hơn.",
+      "text": "Cứ tự cho là đúng chính là sai lầm kẻ thông minh hay mắc phải... nhưng may có ngài ở đây giúp tôi tìm lại hướng đi đúng.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091148297.wav"
     },
     {
       "id": 1746,
       "title": "Tâm sự-06",
-      "text": "Bộ phim này xem không nổi, phim truyền hình trước Đại chiến thứ ba hay hơn nó nhiều…… Anh/chị thích? Ừm, vì thái độ nghiêm cẩn với nghệ thuật điện ảnh, tôi miễn cưỡng xem xét lại vậy.",
+      "text": "Phim này dở tệ, thua xa điện ảnh trước Thế chiến III... này, cô thích thật đấy à? Thôi được rồi, tôn trọng nghệ thuật, ta miễn cưỡng đánh giá lại vậy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091163801.wav"
     },
     {
       "id": 1747,
       "title": "Tâm sự-07",
-      "text": "Nhiều năm trước, có một người thà từ bỏ danh dự và tiền đồ cũng muốn tìm kiếm sự thật, đòi công lý cho nạn nhân. Nhờ chịu ảnh hưởng của người đó mới có Welrod ngày hôm nay…… Chỉ huy, anh/chị biết người tôi nói là ai chứ?",
+      "text": "Rất nhiều năm trước, có người từ bỏ cả tương lai rực rỡ chỉ để truy tìm công lý cho nạn nhân. Chính người đó đã tạo nên Welrod hôm nay... ngài biết tôi đang nói đến ai mà, đúng không Chỉ Huy?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091191484.wav"
     },
     {
       "id": 1748,
       "title": "Tâm sự-08",
-      "text": "Trong các nhiệm vụ sau này, tôi cần một người đồng hành hoàn hảo. Và người đồng hành định mệnh của tôi…… chính là anh/chị, Chỉ huy.",
+      "text": "Trong các nhiệm vụ sau này, tôi cần một cộng sự không thể chê vào đâu được. Và cộng sự định mệnh của tôi... chính là ngài, Chỉ Huy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091210963.wav"
     },
     {
       "id": 1749,
       "title": "Vào đội",
-      "text": "Chỉ huy, anh/chị yên tâm rồi. Thám tử xuất sắc nhất sẽ trở thành T-Doll chiến thuật riêng của anh/chị.",
+      "text": "Chỉ Huy, ngài có thể yên tâm rồi. Trinh thám xuất sắc nhất, nay sẽ trở thành T-Doll độc quyền của riêng ngài.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091233608.wav"
     }
   ],
@@ -265,13 +265,13 @@
     {
       "id": 1144,
       "title": "Ngữ khí-01",
-      "text": "Trí tuệ mãi là vũ khí đáng tin cậy nhất.",
+      "text": "Trí tuệ luôn là vũ khí đáng tin cậy nhất.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091437856.wav"
     },
     {
       "id": 1145,
       "title": "Ngữ khí-02",
-      "text": "Chế tài công lý.",
+      "text": "Trừng phạt công lý.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091492331.wav"
     },
     {
@@ -283,7 +283,7 @@
     {
       "id": 1147,
       "title": "Ngữ khí-04",
-      "text": "Để xử lý lũ chuột nào.",
+      "text": "Đến lúc xử lý lũ chuột rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091592414.wav"
     },
     {
@@ -295,19 +295,19 @@
     {
       "id": 1149,
       "title": "Ngữ khí-06",
-      "text": "Tôi đang quan sát.",
+      "text": "Ta đang quan sát.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091643578.wav"
     },
     {
       "id": 1150,
       "title": "Ngữ khí-07",
-      "text": "Đừng vội.",
+      "text": "Đừng gấp.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091658483.wav"
     },
     {
       "id": 1151,
       "title": "Ngữ khí-08",
-      "text": "Sự thật…… ở ngay phía trước.",
+      "text": "Sự thật... ngay phía trước thôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091702550.wav"
     },
     {
@@ -319,19 +319,19 @@
     {
       "id": 1153,
       "title": "Ngữ khí-10",
-      "text": "Hự!",
+      "text": "Ư!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091739368.wav"
     },
     {
       "id": 1154,
       "title": "Kỹ năng-01",
-      "text": "IQ đáng lo.",
+      "text": "Trí tuệ đáng ngại.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091762812.wav"
     },
     {
       "id": 1155,
       "title": "Kỹ năng-02",
-      "text": "Bình tĩnh và thuần khiết.",
+      "text": "Lạnh lùng mà thuần khiết.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091788549.wav"
     },
     {
@@ -343,31 +343,31 @@
     {
       "id": 1157,
       "title": "Kỹ năng-04",
-      "text": "Đừng hòng chạy.",
+      "text": "Đừng hòng chạy thoát.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091830225.wav"
     },
     {
       "id": 1158,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Công lý của tôi sẽ được thực thi.",
+      "title": "Kỹ năng chí mạng",
+      "text": "Công lý của ta sẽ được thực thi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091861709.wav"
     },
     {
       "id": 1159,
-      "title": "Hạ gục",
-      "text": "Tội ác tan biến.",
+      "title": "Diệt",
+      "text": "Tội ác tiêu tan.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091874587.wav"
     },
     {
       "id": 1160,
       "title": "Kết thúc trận-Thắng",
-      "text": "Đã đến lúc đan sự thật của vụ việc thành một bản báo cáo điều tra đẹp đẽ.",
+      "text": "Đã đến lúc xâu chuỗi sự thật thành một bản báo cáo điều tra đẹp đẽ rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091905534.wav"
     },
     {
       "id": 1161,
       "title": "Kết thúc trận-Thua",
-      "text": "Nhiệm vụ thất bại…… Tôi xin lỗi, vậy mà tự phụ cho rằng có thể giải quyết mọi thứ.",
+      "text": "Nhiệm vụ thất bại… ta xin lỗi, do ta quá tự mãn khi nghĩ mình có thể gánh vác tất cả.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1779091922971.wav"
     }
   ]

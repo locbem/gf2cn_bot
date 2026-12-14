@@ -16,7 +16,7 @@
   "weapon": "Triệt Đoạn 200",
   "model": "SSD-62D",
   "ammo_model": "RF",
-  "desc": "T-Doll chiến thuật kín đáo, thận trọng lời nói và hành động, tính cách nội liễm, không giỏi biểu đạt, dễ ngại ngùng. Dù chưa chắc liên quan đến chức năng hiện tại, cô vẫn giữ nhiệt huyết không ngừng nghỉ để khám phá những lĩnh vực chưa biết và học hỏi đủ loại kỹ năng. Nhiệt huyết ấy bị cô gái hướng nội chôn sâu dưới vẻ ngoài bình lặng, như viên ngọc phủ bụi, chỉ có vị Chỉ huy tinh tường mới phát hiện ra ánh sáng độc đáo của cô.\n“...Chỉ biết sơ sơ thôi mà, đừng khen tôi nữa... Tôi chỉ là một T-Doll chiến thuật bình thường thôi.”",
+  "desc": "T-Doll cẩn trọng trong lời nói và hành động, trầm tính, không giỏi biểu đạt và dễ đỏ mặt. Dù không nhất thiết phải liên quan đến chức trách hiện tại, cô vẫn giữ vững bầu nhiệt huyết không ngừng thăm dò những lĩnh vực chưa biết và tìm tòi đủ loại kỹ nghệ. Niềm đam mê này bị một người hướng nội như cô chôn giấu sâu dưới vẻ ngoài bình lặng, như viên ngọc phủ bụi, chỉ có Chỉ Huy có mắt nhìn mới phát hiện ra ánh hào quang độc đáo của cô.\n“...Chỉ là hiểu biết sơ sơ thôi, đừng khen tôi mà... Tôi chỉ là một T-Doll bình thường không có gì nổi trội thôi.”",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1766047502762.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1766047510403.png"
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Đánh thường · Phát Huy Bình Thường",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544761598.png\"></p>\n</td>\n<td>\n<p>Phát Huy Bình Thường Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766455258679.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trên toàn chiến trường, gây <span style=\"color: #ff9900\">80%</span> sát thương Physical theo ATK.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544761598.png\"></p>\n</td>\n<td>\n<p>Phát Huy Bình Thường Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766455258679.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi cả trận</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Bức Tường Bản Ngã",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1766303950579.png\"></p>\n</td>\n<td>\n<p>Gọi Đồng Đội Lv.1</p>\n<p>Chủ động/Ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764405639226.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân nhận Đài Hoa E Thẹn. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Khi chịu sát thương chí tử nếu có Đài Hoa E Thẹn, bản thân không chết và tạo ô Khói trong <span style=\"color: #ff6600\">bán kính 1 ô</span> quanh bản thân, duy trì <span style=\"color: #ff6600\">1 hiệp</span>, mỗi trận kích hoạt tối đa <span style=\"color: #ff6600\">1 lần</span>; Khi đứng trong ô Khói, Cheyanne sẽ không chết.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Hồi chiêu (hiệp): 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1766303950579.png\"></p>\n</td>\n<td>\n<p>Gọi Đồng Đội Lv.1</p>\n<p>Chủ động/ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764405639226.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân nhận Đài Hoa E Thẹn. Sau kỹ năng nhận Chỉ lệnh thêm. Khi chịu sát thương chí tử, nếu đang có Đài Hoa E Thẹn, bản thân không chết và tạo ô địa hình Khói trong bán kính 1 ô quanh bản thân, duy trì 1 hiệp, mỗi trận chiến kích hoạt tối đa 1 lần; khi đứng trên ô địa hình Khói, Cheyanne không chết.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Số hiệp hồi chiêu: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Truy Tìm Toàn Tâm",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://community-cdn.exiliumgf.com/prod/1766304061896.png\"></p>\n</td>\n<td>\n<p>Dốc Toàn Thần Truy Tìm Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1766455321077.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trên toàn chiến trường, gây Hồng Tâm và <span style=\"color: #ff9900\">80%</span> sát thương Physical theo ATK.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://community-cdn.exiliumgf.com/prod/1766304061896.png\"></p>\n</td>\n<td>\n<p>Truy Tìm Toàn Tâm Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1766455321077.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch trong phạm vi toàn sân, áp dụng Hồng Tâm lên nó và gây sát thương Physical bằng 80% Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Xuyên Mây Đuổi Nhật",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://community-cdn.exiliumgf.com/prod/1766304150138.png\"></p>\n</td>\n<td>\n<p>Xuyên Mây Đuổi Nhật Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766455406352.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trên toàn chiến trường, đặt lại Chỉ số Phá Tích của chúng và gây <span style=\"color: #ff9900\">200%</span> sát thương Physical theo ATK. Nếu mục tiêu có Hồng Tâm, sát thương chí mạng tăng <span style=\"color: #ff9900\">30%</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 5 Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://community-cdn.exiliumgf.com/prod/1766304150138.png\"></p>\n</td>\n<td>\n<p>Xuyên Mây Đuổi Nhật Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766455406352.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong phạm vi toàn sân, đặt lại Chỉ Số Phá Tích của nó và gây sát thương Physical bằng 200% Tấn Công. Nếu mục tiêu có Hồng Tâm, sát thương chí mạng tăng 30%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5  Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Tư Duy Cẩn Mật",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1766304219714.png\"></p>\n</td>\n<td>\n<p>Suy Nghĩ Kín Kẽ Lv.1</p>\n<p>Bị động/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764405639226.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi kẻ địch trên toàn chiến trường kết thúc hành động, tung Mưu Định Hậu Động lên chúng. Nếu trong hiệp này đã gây sát thương lên kẻ địch có Chỉ số Phá Tích từ <span style=\"color: #ff9900\">50%</span> trở lên, hệ số sát thương tăng lên <span style=\"color: #ff9900\">180%</span>.<br>Gây <span style=\"color: #ff9900\">100%</span> Chỉ số Phá Tích lên mọi kẻ địch.<br>Sát thương gây lên đơn vị bay tăng <span style=\"color: #ff9900\">20%</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1766304219714.png\"></p>\n</td>\n<td>\n<p>Tư Duy Cẩn Mật Lv.1</p>\n<p>Bị động/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764405639226.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi đơn vị kẻ địch trong phạm vi toàn sân kết thúc hành động, tung Mưu Định Hậu Động lên chúng. Nếu trong hiệp này đã gây sát thương lên đơn vị kẻ địch có Chỉ Số Phá Tích từ 50% trở lên, hệ số sát thương tăng lên 180%. Gây 100% Chỉ Số Phá Tích lên toàn bộ đơn vị kẻ địch. Sát thương gây lên đơn vị bay tăng 20%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Suy Nghĩ Kín Kẽ Lv.2</strong></td>\n<td style=\"text-align: center\">Khi gây sát thương, mỗi <span style=\"color: #ff9900\">10%</span> Chỉ số Phá Tích mục tiêu có, sát thương chí mạng tăng <span style=\"color: #ff9900\">5%</span>.<br>Tăng hiệu quả Chỉ số Phá Tích, hiệu ứng bỏ qua Chỉ số ổn định của mục tiêu lần lượt tăng lên <span style=\"color: #ff9900\">10 điểm</span> và <span style=\"color: #ff9900\">5 điểm</span>.</td>\n<td style=\"text-align: center\">Khi kẻ địch trên toàn chiến trường kết thúc hành động, tung Mưu Định Hậu Động lên chúng. Nếu trong hiệp này đã gây sát thương lên kẻ địch có Chỉ số Phá Tích từ <span style=\"color: #ff9900\">50%</span> trở lên, hệ số sát thương tăng lên <span style=\"color: #ff9900\">180%</span>.<br>Gây <span style=\"color: #ff9900\">100%</span> Chỉ số Phá Tích lên mọi kẻ địch. Khi gây sát thương, mỗi <span style=\"color: #ff9900\">10%</span> Chỉ số Phá Tích mục tiêu có, sát thương chí mạng tăng <span style=\"color: #ff9900\">5%</span>.<br>Sát thương gây lên đơn vị bay tăng <span style=\"color: #ff9900\">20%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Xuyên Mây Đuổi Nhật Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên <span style=\"color: #ff9900\">280%</span>. Nếu mục tiêu có Hồng Tâm, bỏ qua <span style=\"color: #ff9900\">50%</span> phòng thủ của nó.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trên toàn chiến trường, đặt lại Chỉ số Phá Tích của chúng, gây <span style=\"color: #ff9900\">280%</span> sát thương Physical theo ATK. Nếu mục tiêu có Hồng Tâm, sát thương chí mạng tăng <span style=\"color: #ff9900\">30%</span> và bỏ qua <span style=\"color: #ff9900\">50%</span> phòng thủ của nó.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Dốc Toàn Thần Truy Tìm Lv.2</strong></td>\n<td style=\"text-align: center\">Tăng hiệu quả Hồng Tâm: mức giảm phòng thủ tăng lên <span style=\"color: #ff9900\">100%</span>; Khi chịu đòn tấn công từ Cheyanne, không còn tiêu hao Chỉ số Phá Tích.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trên toàn chiến trường, gây Hồng Tâm và <span style=\"color: #ff9900\">80%</span> sát thương Physical theo ATK.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Bức Tường Bản Ngã Lv.2</strong></td>\n<td style=\"text-align: center\">Cứ mỗi <span style=\"color: #ff9900\">1 hiệp</span> Đài Hoa E Thẹn duy trì, khi kết thúc hiệp lớn nhận <span style=\"color: #ff9900\">1 tầng</span> An Toàn Cảm.<br>Thời gian duy trì ô Khói tăng lên <span style=\"color: #ff9900\">2 hiệp</span>, phạm vi tăng <span style=\"color: #ff9900\">1 ô</span>.<br>Thời gian hồi chiêu giảm <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Bản thân nhận Đài Hoa E Thẹn. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Khi chịu sát thương chí tử nếu có Đài Hoa E Thẹn, bản thân không chết và tạo ô Khói trong <span style=\"color: #ff9900\">bán kính 2 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, mỗi trận kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>; Khi đứng trong ô Khói, Cheyanne sẽ không chết.<br>Cứ mỗi <span style=\"color: #ff9900\">1 hiệp</span> Đài Hoa E Thẹn duy trì, khi kết thúc hiệp lớn nhận <span style=\"color: #ff9900\">1 tầng</span> An Toàn Cảm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Xuyên Mây Đuổi Nhật Lv.3</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên <span style=\"color: #ff9900\">330%</span>. Khi gây sát thương, nếu số kẻ địch có Chỉ số Phá Tích dưới <span style=\"color: #ff9900\">50%</span> trên chiến trường từ <span style=\"color: #ff9900\">3</span> trở xuống, hệ số sát thương tăng lên <span style=\"color: #ff9900\">380%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trên toàn chiến trường, đặt lại Chỉ số Phá Tích của chúng và gây <span style=\"color: #ff9900\">330%</span> sát thương Physical theo ATK; Nếu số kẻ địch có Chỉ số Phá Tích dưới <span style=\"color: #ff9900\">50%</span> trên chiến trường từ <span style=\"color: #ff9900\">3</span> trở xuống, hệ số sát thương tăng lên <span style=\"color: #ff9900\">380%</span>. Nếu mục tiêu có Hồng Tâm, sát thương chí mạng tăng <span style=\"color: #ff9900\">30%</span> và bỏ qua <span style=\"color: #ff9900\">50%</span> phòng thủ của nó.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Suy Nghĩ Kín Kẽ Lv.3</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương của Mưu Định Hậu Động tăng lên <span style=\"color: #ff9900\">160%</span>, nếu trong hiệp này đã gây sát thương lên kẻ địch có Chỉ số Phá Tích từ <span style=\"color: #ff9900\">50%</span> trở lên, hệ số sát thương tăng lên <span style=\"color: #ff9900\">220%</span>.<br>Khi Mưu Định Hậu Động gây sát thương, nhận <span style=\"color: #ff9900\">1 tầng</span> Tích Thế Khởi Động, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.</td>\n<td style=\"text-align: center\">\n<p>Khi kẻ địch trên toàn chiến trường kết thúc hành động, tung Mưu Định Hậu Động lên chúng. Nếu trong hiệp này đã gây sát thương lên kẻ địch có Chỉ số Phá Tích từ <span style=\"color: #ff9900\">50%</span> trở lên, hệ số sát thương tăng lên <span style=\"color: #ff9900\">220%</span>.<br>Gây <span style=\"color: #ff9900\">100%</span> Chỉ số Phá Tích lên mọi kẻ địch. Khi gây sát thương, mỗi <span style=\"color: #ff9900\">10%</span> Chỉ số Phá Tích mục tiêu có, sát thương chí mạng tăng <span style=\"color: #ff9900\">5%</span>.</p>\n<p>Khi Mưu Định Hậu Động gây sát thương, nhận <span style=\"color: #ff9900\">1 tầng</span> Tích Thế Khởi Động, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span>.<br>Sát thương gây lên đơn vị bay tăng <span style=\"color: #ff9900\">20%</span>.</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Tư Duy Cẩn Mật Lv.2</td>\n<td style=\"text-align: center\">Khi gây sát thương, cứ mỗi 10% Chỉ Số Phá Tích mục tiêu đang có, sát thương chí mạng tăng 5%. Hiệu quả Chỉ Số Phá Tích được nâng cấp, hiệu quả bỏ qua Chỉ số ổn định của mục tiêu lần lượt tăng lên 10 điểm và 5 điểm.</td>\n<td style=\"text-align: center\">Khi đơn vị kẻ địch trong phạm vi toàn sân kết thúc hành động, tung Mưu Định Hậu Động lên chúng. Nếu trong hiệp này đã gây sát thương lên đơn vị kẻ địch có Chỉ Số Phá Tích từ 50% trở lên, hệ số sát thương tăng lên 180%. Gây 100% Chỉ Số Phá Tích lên toàn bộ đơn vị kẻ địch. Khi gây sát thương, cứ mỗi 10% Chỉ Số Phá Tích mục tiêu đang có, sát thương chí mạng tăng 5%. Sát thương gây lên đơn vị bay tăng 20%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Xuyên Mây Đuổi Nhật Lv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên 280%. Nếu mục tiêu có Hồng Tâm, bỏ qua 50% Phòng Thủ của nó.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong phạm vi toàn sân, đặt lại Chỉ Số Phá Tích của nó và gây sát thương Physical bằng 280% Tấn Công. Nếu mục tiêu có Hồng Tâm, sát thương chí mạng tăng 30% và bỏ qua 50% Phòng Thủ của nó.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Truy Tìm Toàn Tâm Lv.2</td>\n<td style=\"text-align: center\">Hiệu quả Hồng Tâm được nâng cấp: Phòng Thủ giảm tăng lên 100%; khi chịu tấn công từ Cheyanne, không còn tiêu hao Chỉ Số Phá Tích.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong phạm vi toàn sân, áp dụng Hồng Tâm lên nó và gây sát thương Physical bằng 80% Tấn Công.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Bức Tường Bản Ngã Lv.2</td>\n<td style=\"text-align: center\">Cứ mỗi 1 hiệp Đài Hoa E Thẹn duy trì, khi kết thúc hiệp lớn nhận 1 tầng Cảm Giác An Toàn. Thời gian duy trì của ô địa hình Khói tăng lên 2 hiệp, phạm vi tăng 1 ô. Thời gian hồi chiêu giảm 2 hiệp.</td>\n<td style=\"text-align: center\">Bản thân nhận Đài Hoa E Thẹn. Sau kỹ năng nhận Chỉ lệnh thêm. Khi chịu sát thương chí tử, nếu đang có Đài Hoa E Thẹn, bản thân không chết và tạo ô địa hình Khói trong bán kính 2 ô quanh bản thân, duy trì 2 hiệp, mỗi trận chiến kích hoạt tối đa 1 lần; khi đứng trên ô địa hình Khói, Cheyanne không chết. Cứ mỗi 1 hiệp Đài Hoa E Thẹn duy trì, khi kết thúc hiệp lớn nhận 1 tầng Cảm Giác An Toàn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Xuyên Mây Đuổi Nhật Lv.3</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên 330%. Khi gây sát thương, nếu số đơn vị kẻ địch trên sân có Chỉ Số Phá Tích dưới 50% từ 3 trở xuống, hệ số sát thương tăng lên 380%.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong phạm vi toàn sân, đặt lại Chỉ Số Phá Tích của nó và gây sát thương Physical bằng 330% Tấn Công; nếu số đơn vị kẻ địch trên sân có Chỉ Số Phá Tích dưới 50% từ 3 trở xuống, hệ số sát thương tăng lên 380%. Nếu mục tiêu có Hồng Tâm, sát thương chí mạng tăng 30% và bỏ qua 50% Phòng Thủ của nó.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Tư Duy Cẩn Mật Lv.3</td>\n<td style=\"text-align: center\">Hệ số sát thương của Mưu Định Hậu Động tăng lên 160%, nếu trong hiệp này gây sát thương lên đơn vị kẻ địch có Chỉ Số Phá Tích từ 50% trở lên, hệ số sát thương tăng lên 220%. Khi Mưu Định Hậu Động gây sát thương, nhận 1 tầng Dồn Sức Làm Nóng, mỗi hiệp kích hoạt tối đa 1 lần.</td>\n<td style=\"text-align: center\">\n<p>Khi đơn vị kẻ địch trong phạm vi toàn sân kết thúc hành động, tung Mưu Định Hậu Động lên chúng. Nếu trong hiệp này đã gây sát thương lên đơn vị kẻ địch có Chỉ Số Phá Tích từ 50% trở lên, hệ số sát thương tăng lên 220%. Gây 100% Chỉ Số Phá Tích lên toàn bộ đơn vị kẻ địch. Khi gây sát thương, cứ mỗi 10% Chỉ Số Phá Tích mục tiêu đang có, sát thương chí mạng tăng 5%.</p>\n<p>Khi Mưu Định Hậu Động gây sát thương, nhận 1 tầng Dồn Sức Làm Nóng, mỗi hiệp kích hoạt tối đa 1 lần. Sát thương gây lên đơn vị bay tăng 20%.</p>\n</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1766302501209.png\"></td>\n<td>\n<h2>Fixed Key·Đừng Lại Gần Em Sẽ Ngại</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi gây sát thương đơn mục tiêu, đẩy lùi mục tiêu 2 ô và gây Giảm di chuyển II, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1766302501209.png\"></td>\n<td>\n<h2>Fixed Key-Đừng Lại Đây Sẽ Ngại Lắm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi gây Sát Thương Đơn Mục Tiêu, đẩy lùi mục tiêu 2 ô, đồng thời gây Giảm Di Chuyển II, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
@@ -93,7 +93,7 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1766302761179.png\"></td>\n<td>\n<h2>Fixed Key·Dốc Toàn Thần</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Mỗi hiệp lớn, chỉ khi mục tiêu có Hồng Tâm kết thúc hành động, tung 1 lần Mưu Định Hậu Động lên nó, hệ số sát thương và sát thương ổn định của nó được tăng thêm nhiều lần so với ban đầu, bội số bằng tổng số lần tung Mưu Định Hậu Động trong hiệp này. Hồi 2 điểm Infection Index cho bản thân. Mỗi hiệp kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1766302816108.png\"></td>\n<td>\n<h2>Common Key·Yêu Là Trùng Phùng Sau Biệt Ly</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764405202464.png\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sát thương gây lên mục tiêu có HP hiện tại lớn hơn bản thân tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
@@ -121,7 +121,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778146066264.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778146076352.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778146477037.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778146477036.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778146497054.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778146508559.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778146508550.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778146508541.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778146508556.png\"></p>"
     },
     {
@@ -136,128 +136,128 @@
   "voices": [
     {
       "id": 1570,
-      "title": "Thường ngày-01",
-      "text": "Mạch điện phòng nghỉ của tôi hình như bị hỏng, nhưng không sao, tôi không sợ bóng tối. Có lúc, bóng tối lại khiến tôi yên tâm.",
+      "title": "Nhật ký-01",
+      "text": "Mạch điện ở phòng chờ của tôi hình như bị lỗi, nhưng không sao, tôi không sợ tối. Có đôi khi, bóng tối ngược lại khiến tôi an tâm hơn.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452144276.wav"
     },
     {
       "id": 1571,
-      "title": "Thường ngày-02",
-      "text": "Độ chính xác khi bắn không tiến bộ, may là cũng không giảm. Để theo kịp bước chân Chỉ huy, có nên tăng gấp đôi huấn luyện không?",
+      "title": "Nhật ký-02",
+      "text": "Độ chuẩn xác khi bắn không tăng, cũng không giảm. Để theo kịp bước chân của Chỉ Huy, có tăng huấn luyện gấp đôi không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452165021.wav"
     },
     {
       "id": 1572,
-      "title": "Thường ngày-03",
-      "text": "Trường bắn của Cục Quản lý Lực lượng Phi quân sự có môi trường rất tốt, nghe được tiếng chim lam thước, chim khách, hoàng ly. Hửm? Sao tôi phân biệt được á? Trước đây từng học một ít kiến thức về loài chim thôi.",
+      "title": "Nhật ký-03",
+      "text": "Môi trường ở sân tập bắn súng của Cục Quản Lý Lực Lượng Phi Quân Sự rất tốt, nghe được tiếng chim khách, ác là và chim vàng anh hót. Sao ta phân biệt được à? Trước đây ta từng học kiến thức liên quan đến các loài chim.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452181849.wav"
     },
     {
       "id": 1573,
-      "title": "Thường ngày-04",
-      "text": "Chỉ huy, ngài phát hiện chưa? Tôi đã tỉa lại cây xanh trên Elmo. Gần đây…… học về nghệ thuật cắm hoa tạo cảnh, khá thú vị.",
+      "title": "Nhật ký-04",
+      "text": "Chỉ Huy, ngài có để ý không? Tôi đã cắt tỉa cây xanh trên Elmo. Gần đây... tôi có học về nghệ thuật tạo cảnh hoa cỏ, cũng thú vị.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452199864.wav"
     },
     {
       "id": 1574,
-      "title": "Thường ngày-05",
-      "text": "Lúc luyện bass trong phòng nghỉ, tôi nhận được lời mời biểu diễn của Triêu Huy. Có điều, tôi không thích sân khấu phải đối diện ánh đèn chói, vẫn nên từ chối thôi.",
+      "title": "Nhật ký-05",
+      "text": "Lúc đang luyện Bass ở Ký Túc Xá, nhận được lời mời biểu diễn của Zhaohui. Ta không thích sân khấu đối mặt trực diện với ánh đèn mạnh, nên từ chối khéo.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452216278.wav"
     },
     {
       "id": 1577,
-      "title": "Nâng cấp-01",
-      "text": "Hy vọng có ích.",
+      "title": "Thăng cấp-01",
+      "text": "Hy vọng là có ích.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452358478.wav"
     },
     {
       "id": 1578,
-      "title": "Nâng cấp-02",
-      "text": "Lại học được kiến thức mới.",
+      "title": "Thăng cấp-02",
+      "text": "Lại học thêm được kiến thức mới.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452373453.wav"
     },
     {
       "id": 1579,
-      "title": "Nâng cấp-03",
-      "text": "Như vậy là giúp được rồi nhỉ.",
+      "title": "Thăng cấp-03",
+      "text": "Như vậy là có thể giúp ích được rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452388807.wav"
     },
     {
       "id": 1580,
-      "title": "Nâng cấp-04",
-      "text": "Học tập, trưởng thành, trở nên hữu dụng.",
+      "title": "Thăng cấp-04",
+      "text": "Học hỏi, trưởng thành, trở nên có ích.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452404661.wav"
     },
     {
       "id": 1581,
-      "title": "Nâng cấp-05",
-      "text": "Ngay cả tôi cũng làm được.",
+      "title": "Thăng cấp-05",
+      "text": "Dù là ta cũng có thể làm được.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452454309.wav"
     },
     {
       "id": 1575,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452259486.wav"
     },
     {
       "id": 1576,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, xin nhìn vào ống kính —— xong rồi, không có gì, chỉ là ghi chép thường ngày thôi.",
+      "text": "Chỉ Huy, nhìn vào ống kính——xong rồi, không có gì đâu, chỉ là ghi lại sinh hoạt đời thường.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452279732.wav"
     },
     {
       "id": 1582,
       "title": "Tâm sự-01",
-      "text": "Cần bảo dưỡng vũ khí thì cứ giao cho tôi.",
+      "text": "Nếu cần bảo dưỡng vũ khí, cứ giao cho tôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452494118.wav"
     },
     {
       "id": 1583,
       "title": "Tâm sự-02",
-      "text": "Gần đây học gì á? Ngài thật sự hứng thú sao? Tôi sẽ nói rất lâu đó…… Nếu được, đợi tôi lấy hai ly nước, chúng ta ngồi xuống nói chuyện từ từ nhé.",
+      "text": "Gần đây đang học gì? Ngài hứng thú à? Tôi sẽ kể lâu đấy... đợi tôi lấy hai ly đồ uống, chúng ta ngồi xuống từ từ trò chuyện.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452524412.wav"
     },
     {
       "id": 1584,
       "title": "Tâm sự-03",
-      "text": "Chỉ huy, khăn quàng, áo len hay ví tiền, ngài thích gì? Lấy hết cũng được. Những thứ này, tôi đều biết làm.",
+      "text": "Chỉ Huy, khăn quàng cổ, áo len hay ví tiền, ngài thích cái nào? Lấy hết cũng được. Những thứ này, tôi đều biết làm.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452541086.wav"
     },
     {
       "id": 1585,
       "title": "Tâm sự-04",
-      "text": "Tôi có một thỉnh cầu…… xin ngài đừng dễ dàng khen tôi, cũng không cần thưởng nữa, cơ thể…… sẽ quá nhiệt……",
+      "text": "Tôi có một thỉnh cầu... xin đừng dễ dàng khen ngợi tôi, phần thưởng cũng không cần, cơ thể... sẽ bị quá nhiệt...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452569885.wav"
     },
     {
       "id": 1586,
       "title": "Tâm sự-05",
-      "text": "Xin hãy dạy tôi vài thứ chỉ ngài biết! Kiến thức, kỹ năng, hay gì cũng được. Tôi muốn hiểu ngài nhiều hơn.",
+      "text": "Hãy dạy tôi những thứ chỉ ngài mới biết! Kiến thức, kỹ năng, hay cái gì cũng được. Tôi muốn thấu hiểu ngài nhiều hơn.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452593243.wav"
     },
     {
       "id": 1587,
       "title": "Tâm sự-06",
-      "text": "Chỉ huy, xin nắm chặt tay tôi, tôi cần cảm nhận kỹ…… Ừm, tốt rồi, thế là đủ. Tôi muốn dựa theo dáng bàn tay ngài làm một loạt báng súng, ngài dùng sẽ thoải mái hơn.",
+      "text": "Chỉ Huy, hãy nắm chặt tay tôi, tôi cần cảm nhận thật kỹ... ừm, tốt lắm. Tôi muốn dựa theo dáng tay của ngài để làm một lô tay cầm cho Súng Ống, ngài dùng sẽ thấy thoải mái hơn.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452611653.wav"
     },
     {
       "id": 1588,
       "title": "Tâm sự-07",
-      "text": "Chỉ huy, giữ nguyên tư thế này đừng động nhé. Xong rồi, tôi sẽ trân trọng cất giữ bức ảnh này. Dáng vẻ ngài nhắm mắt không chút phòng bị, bình thường hiếm thấy lắm.",
+      "text": "Chỉ Huy, giữ nguyên tư thế này đừng động đậy nhé. Xong rồi, tôi sẽ trân trọng tấm ảnh này. Dáng vẻ nhắm mắt không phòng bị của ngài, bình thường hiếm thấy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452628935.wav"
     },
     {
       "id": 1589,
       "title": "Tâm sự-08",
-      "text": "……Gần đây, tôi trở nên hơi lạ. Rõ ràng lời khen của ngài làm cơ thể tôi quá nhiệt, vậy mà tôi lại tham lam muốn đòi thêm lời khen và sự chú ý của ngài…… Chỉ huy, tôi, tôi như vậy có sao không?",
+      "text": "...Gần đây, tôi hơi kỳ lạ. Rõ ràng là lời khen của ngài khiến cơ thể của tôi quá nhiệt, vậy mà tôi lại tham lam muốn ngài khen ngợi và chú ý nhiều hơn... Chỉ Huy, tôi...như thế này liệu có ổn không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452652263.wav"
     },
     {
       "id": 1590,
       "title": "Vào đội",
-      "text": "Chỉ huy, ngài còn nhớ tôi không? Tôi vẫn luôn đuổi theo bóng dáng ngài, giờ cuối cùng cũng tìm thấy ngài rồi. Cheyanne, xin báo danh lần nữa.",
+      "text": "Chỉ Huy còn nhớ tôi không? Tôi luôn đuổi theo bóng hình của ngài, nay cuối cùng cũng tìm thấy ngài rồi. Cheyanne tôi, lại đến báo danh với ngài đây.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1767945194883.wav"
     }
   ],
@@ -265,19 +265,19 @@
     {
       "id": 999,
       "title": "Ngữ khí-01",
-      "text": "Đến lượt tôi? Đến ngay.",
+      "text": "Đến lượt ta rồi? Đến ngay.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452707839.wav"
     },
     {
       "id": 1000,
       "title": "Ngữ khí-02",
-      "text": "Thực chiến sau bao lâu, tôi rất mong chờ.",
+      "text": "Lâu rồi mới được đánh, ta rất mong chờ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452746003.wav"
     },
     {
       "id": 1001,
       "title": "Ngữ khí-03",
-      "text": "Trúng.",
+      "text": "Trúng mục tiêu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452764859.wav"
     },
     {
@@ -289,25 +289,25 @@
     {
       "id": 1003,
       "title": "Ngữ khí-05",
-      "text": "Cảm ơn sự tin tưởng của ngài.",
+      "text": "Cảm ơn ngài tin tưởng.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452868205.wav"
     },
     {
       "id": 1004,
       "title": "Ngữ khí-06",
-      "text": "Tôi làm được.",
+      "text": "Tôi có thể.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452890124.wav"
     },
     {
       "id": 1005,
       "title": "Ngữ khí-07",
-      "text": "Đã hiểu.",
+      "text": "Rõ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452910394.wav"
     },
     {
       "id": 1006,
       "title": "Ngữ khí-08",
-      "text": "……Xin lỗi……",
+      "text": "...Xin lỗi...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766452928844.wav"
     },
     {
@@ -337,24 +337,24 @@
     {
       "id": 1011,
       "title": "Kỹ năng-03",
-      "text": "Khởi động xong.",
+      "text": "Khởi động hoàn thành.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766453189354.wav"
     },
     {
       "id": 1012,
       "title": "Kỹ năng-04",
-      "text": "Đến lúc nghiêm túc rồi.",
+      "text": "Đến lúc làm nghiêm túc rồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766453206985.wav"
     },
     {
       "id": 1013,
-      "title": "Kỹ năng Quyết thắng",
+      "title": "Kỹ năng chí mạng",
       "text": "Chỉ là một đòn bình thường.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766453451617.wav"
     },
     {
       "id": 1014,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Nằm trong dự liệu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766453476450.wav"
     },
@@ -367,7 +367,7 @@
     {
       "id": 1016,
       "title": "Kết thúc trận-Thua",
-      "text": "Xin cho tôi thêm một cơ hội.",
+      "text": "Xin hãy cho ta thêm một cơ hội.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1766453525004.wav"
     }
   ]

@@ -10,13 +10,13 @@
   "team_id": 5,
   "rarity_level": 5,
   "rarity": "T-Doll SSR",
-  "role": "Bulwark",
+  "role": "Hộ Vệ",
   "attr": "Freeze",
   "team": "Elmo - Combined Echelon",
   "weapon": "SG-12",
   "model": "SSD-62D",
   "ammo_model": "SG",
-  "desc": "Vẻ ngoài dịu dàng, rất giỏi lợi dụng quy tắc và tìm kẽ hở để đạt mục đích của mình. Có khả năng thấu hiểu vượt trội, luôn nhìn xuyên hành vi bề ngoài của con người để thấy bản chất bên trong. Khi ở cạnh người xung quanh, thỉnh thoảng cô dùng trò đùa tinh nghịch để kéo gần khoảng cách, giúp người không nhận ra lòng mình bừng tỉnh và vượt qua điểm yếu của bản thân. Và vào lúc cần thiết, cô cũng cam lòng hy sinh bản thân để bảo vệ người quan trọng.",
+  "desc": "Sở hữu vẻ ngoài tốt bụng và dịu dàng, cô cũng là chuyên gia trong việc luồn lách quy tắc và lợi dụng lỗ hổng để đạt được điều mình muốn. Với khả năng quan sát sắc sảo, cô dễ dàng nhìn xuyên qua lớp vỏ bọc của con người và đọc được trái tim họ. Cô thường dùng những trò đùa để rút ngắn khoảng cách với những người xung quanh, dẫn dắt họ tự nhận thức về bản thân và giúp họ vượt qua điểm yếu của mình. Khi cần thiết, cô sẵn lòng hy sinh bản thân để bảo vệ những người trân quý.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/海伦pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/海伦移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 11,
       "name": "Điệu Valse Đêm Sao",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/海伦pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Helenpc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/海伦移动.png"
     },
     {
@@ -49,26 +49,26 @@
   "skills": [
     {
       "name": "Đánh thường·Người Bảo Hộ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545526470.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Người Bảo Hộ Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764258044920.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Freeze.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545526470.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Người Bảo Vệ Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764258044920.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây sát thương <span style=\"color:#42cce0\">Freeze</span> bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Hiệu Lệnh Che Chở",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545546981.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Hiệu Lệnh Che Chở Lv.1</p>\n<p>Chủ động/Buff/Chia sẻ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764258341585.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây Che Chở chia sẻ sát thương lên họ và gỡ hiệu ứng khiêu khích, né tránh; Che Chở tồn tại tối đa 1. Sau kỹ năng bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545546981.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Hiệu Lệnh Che Chở Lv.1</p>\n<p>Chủ động/Buff/Chia sẻ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764258341585.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 đồng minh trong bán kính 6 ô xung quanh, gây Che Chở chia sẻ sát thương lên họ và gỡ hiệu ứng Khiêu khích, né tránh, Che Chở tồn tại tối đa 1. Sau kỹ năng bản thân nhận Chỉ lệnh thêm.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Xung Phong Yểm Hộ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545559728.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Xung Phong Yểm Hộ Lv.1</p>\n<p>Chủ động/Buff/Ô địa hình/Phòng hộ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764258721904.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong phạm vi chữ thập <span style=\"color: #ff9900\">4</span> đến 8 ô xung quanh, hạ xuống ô đó, xua tan <span style=\"color: #ff9900\">1</span> debuff và gây Khiên Băng duy trì <span style=\"color: #ff9900\">2 hiệp</span> lên mọi đồng minh trong bề rộng <span style=\"color: #ff9900\">5 ô</span> trên đường đi; Khiên Băng hấp thụ bằng <span style=\"color: #ff9900\">100%</span> Tấn công ban đầu của Helen, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu; tạo ô địa hình Sương Giá trong phạm vi đường đi, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cứ mỗi đồng minh (trừ bản thân) trên đường đi, hiệu suất tạo khiên của kỹ năng này tăng <span style=\"color: #ff9900\">30%</span> và hồi <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho bản thân. Sau kỹ năng nhận <span style=\"color: #ff9900\">6 ô</span> di chuyển thêm và có thể dùng đánh thường.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 4&nbsp; &nbsp;</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545559728.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Xung Phong Yểm Hộ Lv.1</p>\n<p>Chủ động / Buff / Ô địa hình / Phòng hộ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764258721904.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong phạm vi chữ thập 4 đến 8 ô xung quanh, hạ xuống ô địa hình đó, xua tan 1 debuff và gây Khiên Băng duy trì 2 hiệp lên mọi đồng minh trong bề rộng 5 ô trên đường đi, lượng hấp thụ của Khiên Băng bằng 100% Tấn Công ban đầu của Helen, tối đa không quá 100% HP tối đa của mục tiêu; tạo ô địa hình Sương Giá trong phạm vi đường đi, duy trì 2 hiệp. Cứ mỗi 1 đồng minh trên đường đi (không bao gồm bản thân), hiệu suất gây khiên của kỹ năng này tăng 30% và hồi 2 điểm Chỉ số ổn định cho bản thân. Sau kỹ năng nhận 6 ô Thêm di chuyển và có thể dùng đánh thường.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng·Canh Giữ Cờ Hiệu",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545578575.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Canh Giữ Cờ Hiệu Lv.1</p>\n<p>Quyết thắng/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764258945278.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây Tăng tấn công III và Tăng phòng thủ III duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Đồng thời giảm <span style=\"color: #ff9900\">1 hiệp</span> hồi chiêu kỹ năng Quyết thắng của mọi nhân vật hệ Freeze trên sân (trừ bản thân). Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545578575.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Canh Giữ Cờ Hiệu Lv.1</p>\n<p>Quyết thắng/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764258945278.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 đồng minh trong bán kính 6 ô xung quanh, gây Tăng tấn công III và Tăng phòng thủ III lên họ, duy trì 2 hiệp. Đồng thời giảm 1 hiệp hồi chiêu kỹ năng Quyết thắng của mọi T-Doll hệ Freeze trên sân (không bao gồm bản thân). Sau kỹ năng nhận Chỉ lệnh thêm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Chiến Cơ Vô Úy",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545594735.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Chiến Cơ Vô Úy Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764259128273.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân miễn nhiễm giảm hiệu quả hồi máu, không thể được hồi máu và hiệu ứng chuyển hồi máu thành sát thương. Khi bắt đầu chiến đấu, Phòng thủ và HP tối đa tăng <span style=\"color: #ff9900\">30%</span>. Khi bắt đầu hiệp, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, hồi <span style=\"color: #ff9900\">25%</span> HP tối đa và xua tan mọi debuff. Mỗi lần bản thân nhận sát thương, nhận <span style=\"color: #ff9900\">1</span> tầng Tích Phong; khi có Tích Phong, hệ số sát thương của đánh thường tăng lên <span style=\"color: #ff9900\">180%</span>. Trước khi đánh thường, tăng Tấn công của bản thân bằng <span style=\"color: #ff9900\">15%</span> Phòng thủ của bản thân.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545594735.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Chiến Cơ Vô Úy Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764259128273.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân miễn nhiễm hiệu ứng giảm hiệu quả hồi máu phải nhận, không thể được hồi máu và hồi máu chuyển thành sát thương. Khi bắt đầu chiến đấu, Phòng Thủ và HP tối đa tăng 30%. Khi bắt đầu hiệp, bản thân nhận 2 điểm Infection Index, hồi HP bằng 25% HP tối đa và xua tan mọi debuff. Cứ mỗi 1 lần bản thân nhận sát thương, nhận 1 tầng Tích Phong, khi có Tích Phong hệ số sát thương của đánh thường tăng lên 180%. Trước khi đánh thường, tăng Tấn Công của bản thân, lượng tăng bằng 15% Phòng Thủ của bản thân.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Xung Phong Yểm Hộ Lv.2</strong></td>\n<td>Bề rộng tăng <span style=\"color: #ff9900\">2 ô</span>, xua tan thêm <span style=\"color: #ff9900\">2</span> debuff và gây Tăng sát thương chí mạng II duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong phạm vi chữ thập <span style=\"color: #ff9900\">4</span> đến 8 ô xung quanh, hạ xuống ô đó, xua tan <span style=\"color: #ff9900\">3</span> debuff và gây Tăng sát thương chí mạng II cùng Khiên Băng duy trì <span style=\"color: #ff9900\">2 hiệp</span> lên mọi kẻ địch trong bề rộng <span style=\"color: #ff9900\">7 ô</span> trên đường đi; Khiên Băng hấp thụ bằng <span style=\"color: #ff9900\">100%</span> Tấn công ban đầu của Helen, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu; tạo ô địa hình Sương Giá trong phạm vi đường đi, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cứ mỗi đồng minh (trừ bản thân) trên đường đi, hiệu suất tạo khiên của kỹ năng này tăng <span style=\"color: #ff9900\">30%</span> và hồi <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho bản thân. Sau kỹ năng nhận thêm ô di chuyển và có thể dùng đánh thường.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Chiến Cơ Vô Úy Lv.2</strong></td>\n<td>Giới hạn Chỉ số ổn định tăng lên <span style=\"color: #ff9900\">16 điểm</span>, sát thương phải nhận giảm <span style=\"color: #ff9900\">50%</span>. Mỗi lần bản thân nhận sát thương, nhận thêm <span style=\"color: #ff9900\">1</span> tầng Tích Phong. Trước khi đánh thường, tăng Tấn công của bản thân bằng <span style=\"color: #ff9900\">30%</span> Phòng thủ của bản thân.</td>\n<td>Bản thân miễn nhiễm giảm hiệu quả hồi máu, không thể được hồi máu và hiệu ứng chuyển hồi máu thành sát thương. Khi bắt đầu chiến đấu, Phòng thủ và HP tối đa tăng <span style=\"color: #ff9900\">30%</span>, giới hạn Chỉ số ổn định tăng lên <span style=\"color: #ff9900\">16 điểm</span>, sát thương phải nhận giảm <span style=\"color: #ff9900\">50%</span>. Khi bắt đầu hiệp, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, hồi <span style=\"color: #ff9900\">25%</span> HP tối đa và xua tan mọi debuff. Mỗi lần bản thân nhận sát thương, nhận <span style=\"color: #ff9900\">2 tầng</span> Tích Phong; khi có Tích Phong, hệ số sát thương của đánh thường tăng lên <span style=\"color: #ff9900\">180%</span>. Trước khi đánh thường, tăng Tấn công của bản thân bằng <span style=\"color: #ff9900\">30%</span> Phòng thủ của bản thân.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Canh Giữ Cờ Hiệu Lv.2</strong></td>\n<td>Giảm <span style=\"color: #ff9900\">2 hiệp</span> hồi chiêu. Bản thân nhận Tăng tấn công III và Tăng phòng thủ III duy trì <span style=\"color: #ff9900\">2 hiệp</span>; nhận <span style=\"color: #ff9900\">10 tầng</span> Tích Phong. Giảm <span style=\"color: #ff9900\">1 hiệp</span> hồi chiêu kỹ năng Quyết thắng của nhân vật hệ Freeze.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong bán kính <span style=\"color: #ff9900\">6 ô</span> xung quanh, gây lên họ và bản thân Tăng tấn công III và Tăng phòng thủ III duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Bản thân nhận <span style=\"color: #ff9900\">10 tầng</span> Tích Phong. Đồng thời giảm <span style=\"color: #ff9900\">2 hiệp</span> hồi chiêu kỹ năng Quyết thắng của mọi nhân vật hệ Freeze trên sân (trừ bản thân). Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Hiệu Lệnh Che Chở Lv.2</strong></td>\n<td>Gỡ thêm hiệu ứng dụ dẫn, choáng. Khi chia sẻ sát thương, nếu nhận sát thương chí mạng sẽ không chết và hồi lượng HP bằng <span style=\"color: #ff9900\">150%</span> Phòng thủ, kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp lớn. Sát thương Freeze của đồng minh có Che Chở tăng <span style=\"color: #ff9900\">30%</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây Che Chở chia sẻ sát thương lên họ và gỡ hiệu ứng khiêu khích, né tránh, dụ dẫn, choáng; Che Chở tồn tại tối đa 1. Khi chia sẻ sát thương, nếu nhận sát thương chí mạng sẽ không chết và hồi lượng HP bằng <span style=\"color: #ff9900\">150%</span> Phòng thủ, kích hoạt tối đa <span style=\"color: #ff9900\">1</span> lần mỗi hiệp lớn. Sau kỹ năng bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Xung Phong Yểm Hộ Lv.3</strong></td>\n<td>Cứ mỗi đồng minh (trừ bản thân) trên đường đi, hồi thêm <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định và nhận số tầng Sương Hàn Dẫn Động tương ứng.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong phạm vi chữ thập <span style=\"color: #ff9900\">4</span> đến 8 ô xung quanh, hạ xuống ô đó, xua tan <span style=\"color: #ff9900\">3</span> debuff và gây Tăng sát thương chí mạng II cùng Khiên Băng duy trì <span style=\"color: #ff9900\">2 hiệp</span> lên mọi kẻ địch trong bề rộng <span style=\"color: #ff9900\">7 ô</span> trên đường đi; Khiên Băng hấp thụ bằng <span style=\"color: #ff9900\">100%</span> Tấn công ban đầu của Helen, tối đa không quá <span style=\"color: #ff9900\">100%</span> HP tối đa của mục tiêu; tạo ô địa hình Sương Giá trong phạm vi đường đi, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cứ mỗi đồng minh (trừ bản thân) trên đường đi, hiệu suất tạo khiên của kỹ năng này tăng <span style=\"color: #ff9900\">30%</span>, hồi <span style=\"color: #ff9900\">4 điểm</span> Chỉ số ổn định cho bản thân và nhận số tầng Sương Hàn Dẫn Động tương ứng, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Sau kỹ năng nhận <span style=\"color: #ff9900\">6 ô</span> di chuyển thêm và có thể dùng đánh thường.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Chiến Cơ Vô Úy Lv.3</strong></td>\n<td>Khi đồng minh nhận sát thương, bản thân nhận <span style=\"color: #ff9900\">2 tầng</span> Tích Phong. Khi có Tích Phong, hệ số sát thương của đánh thường tăng lên <span style=\"color: #ff9900\">300%</span>. Trước khi đánh thường, mức tăng Tấn công nâng lên <span style=\"color: #ff9900\">70%</span> Phòng thủ của bản thân.</td>\n<td>Bản thân miễn nhiễm giảm hiệu quả hồi máu, không thể được hồi máu và hiệu ứng chuyển hồi máu thành sát thương. Khi bắt đầu chiến đấu, Phòng thủ và HP tối đa tăng <span style=\"color: #ff9900\">30%</span>, giới hạn Chỉ số ổn định tăng lên <span style=\"color: #ff9900\">16 điểm</span>, sát thương phải nhận giảm <span style=\"color: #ff9900\">50%</span>. Khi bắt đầu hiệp, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, hồi <span style=\"color: #ff9900\">25%</span> HP tối đa và xua tan mọi debuff. Mỗi lần bản thân và đồng minh nhận sát thương, nhận <span style=\"color: #ff9900\">2 tầng</span> Tích Phong; khi có Tích Phong, hệ số sát thương của đánh thường tăng lên <span style=\"color: #ff9900\">300%</span>. Trước khi đánh thường, tăng Tấn công của bản thân bằng <span style=\"color: #ff9900\">70%</span> Phòng thủ của bản thân.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn 1</td>\n<td style=\"text-align: center\">Xung Phong Yểm Hộ Lv.2</td>\n<td>Bề rộng tăng thêm 2 ô, xua tan thêm 2 debuff, đồng thời gây Tăng sát thương Chí mạng II, duy trì 2 hiệp.</td>\n<td>Chọn 1 ô địa hình trong phạm vi chữ thập 4 đến 8 ô xung quanh, hạ xuống ô địa hình đó, xua tan 3 debuff và gây Tăng sát thương Chí mạng II và Khiên Băng duy trì 2 hiệp lên mọi kẻ địch trong bề rộng 7 ô trên đường đi, lượng hấp thụ của Khiên Băng bằng 100% Tấn Công ban đầu của Helen, tối đa không quá 100% HP tối đa của mục tiêu; tạo ô địa hình Sương Giá trong phạm vi đường đi, duy trì 2 hiệp. Cứ mỗi 1 đồng minh trên đường đi (không bao gồm bản thân), hiệu suất gây khiên của kỹ năng này tăng 30% và hồi 2 điểm Chỉ số ổn định cho bản thân. Sau kỹ năng nhận Thêm di chuyển và có thể dùng đánh thường.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân đoạn 2</td>\n<td style=\"text-align: center\">Chiến Cơ Vô Úy Lv.2</td>\n<td>Giới hạn Chỉ số ổn định tăng lên 16 điểm, sát thương nhận vào giảm 50%. Cứ mỗi 1 lần bản thân nhận sát thương, nhận thêm 1 tầng Tích Phong. Trước khi đánh thường, tăng Tấn Công của bản thân, lượng tăng bằng 30% Phòng Thủ của bản thân.</td>\n<td>Bản thân miễn nhiễm hiệu ứng giảm hiệu quả hồi máu phải nhận, không thể được hồi máu và hồi máu chuyển thành sát thương. Khi bắt đầu chiến đấu, Phòng Thủ và HP tối đa tăng 30%, giới hạn Chỉ số ổn định tăng lên 16 điểm, sát thương nhận vào giảm 50%. Khi bắt đầu hiệp, bản thân nhận 2 điểm Infection Index, hồi HP bằng 25% HP tối đa và xua tan mọi debuff. Cứ mỗi 1 lần bản thân nhận sát thương, nhận 2 tầng Tích Phong, khi có Tích Phong hệ số sát thương của đánh thường tăng lên 180%. Trước khi đánh thường, tăng Tấn Công của bản thân, lượng tăng bằng 30% Phòng Thủ của bản thân.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn 3</td>\n<td style=\"text-align: center\">Canh Giữ Xoay Cờ Lv.2</td>\n<td>Hồi chiêu giảm 2 hiệp. Bản thân nhận Tăng tấn công III và Tăng phòng thủ III, duy trì 2 hiệp; nhận 10 tầng Tích Phong. Hồi chiêu kỹ năng Quyết thắng của T-Doll hệ Freeze giảm 1 hiệp.</td>\n<td>Chọn 1 đồng minh trong bán kính 6 ô xung quanh, gây Tăng tấn công III và Tăng phòng thủ III lên họ và bản thân, duy trì 2 hiệp. Bản thân nhận 10 tầng Tích Phong. Đồng thời giảm 2 hiệp hồi chiêu kỹ năng Quyết thắng của mọi T-Doll hệ Freeze trên sân (không bao gồm bản thân). Sau kỹ năng nhận Chỉ lệnh thêm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân đoạn 4</td>\n<td style=\"text-align: center\">Hiệu Lệnh Che Chở Lv.2</td>\n<td>Gỡ thêm hiệu ứng Dụ Dẫn, choáng. Khi chia sẻ sát thương, nếu nhận sát thương chí tử sẽ không chết, đồng thời hồi HP bằng 150% Phòng Thủ, mỗi hiệp lớn kích hoạt tối đa 1 lần. Sát thương Freeze đồng minh có Che Chở gây ra tăng 30%.</td>\n<td>Chọn 1 đồng minh trong bán kính 6 ô xung quanh, gây Che Chở chia sẻ sát thương lên họ và gỡ hiệu ứng Khiêu khích, né tránh, Dụ Dẫn, choáng, Che Chở tồn tại tối đa 1. Khi chia sẻ sát thương, nếu nhận sát thương chí tử sẽ không chết, đồng thời hồi HP bằng 150% Phòng Thủ, mỗi hiệp lớn kích hoạt tối đa 1 lần. Sau kỹ năng bản thân nhận Chỉ lệnh thêm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân đoạn 5</td>\n<td style=\"text-align: center\">Xung Phong Yểm Hộ Lv.3</td>\n<td>Cứ mỗi 1 đồng minh trên đường đi (không bao gồm bản thân), hồi thêm 2 điểm Chỉ số ổn định, đồng thời nhận số tầng Động Cơ Sương Hàn tương ứng.</td>\n<td>Chọn 1 ô địa hình trong phạm vi chữ thập 4 đến 8 ô xung quanh, hạ xuống ô địa hình đó, xua tan 3 debuff và gây Tăng sát thương Chí mạng II và Khiên Băng duy trì 2 hiệp lên mọi kẻ địch trong bề rộng 7 ô trên đường đi, lượng hấp thụ của Khiên Băng bằng 100% Tấn Công ban đầu của Helen, tối đa không quá 100% HP tối đa của mục tiêu; tạo ô địa hình Sương Giá trong phạm vi đường đi, duy trì 2 hiệp. Cứ mỗi 1 đồng minh trên đường đi (không bao gồm bản thân), hiệu suất gây khiên của kỹ năng này tăng 30%, hồi 4 điểm Chỉ số ổn định cho bản thân và nhận số tầng Động Cơ Sương Hàn tương ứng, duy trì 2 hiệp. Sau kỹ năng nhận 6 ô Thêm di chuyển và có thể dùng đánh thường.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn 6</td>\n<td style=\"text-align: center\">Chiến Cơ Vô Úy Lv.3</td>\n<td>Khi đồng minh nhận sát thương, bản thân nhận 2 tầng Tích Phong. Khi có Tích Phong hệ số sát thương của đánh thường tăng lên 300%. Trước khi đánh thường, tăng Tấn Công của bản thân, lượng tăng tăng lên 70% Phòng Thủ của bản thân.</td>\n<td>Bản thân miễn nhiễm hiệu ứng giảm hiệu quả hồi máu phải nhận, không thể được hồi máu và hồi máu chuyển thành sát thương. Khi bắt đầu chiến đấu, Phòng Thủ và HP tối đa tăng 30%, giới hạn Chỉ số ổn định tăng lên 16 điểm, sát thương nhận vào giảm 50%. Khi bắt đầu hiệp, bản thân nhận 2 điểm Infection Index, hồi HP bằng 25% HP tối đa và xua tan mọi debuff. Cứ mỗi 1 lần bản thân và đồng minh nhận sát thương, nhận 2 tầng Tích Phong, khi có Tích Phong hệ số sát thương của đánh thường tăng lên 300%. Trước khi đánh thường, tăng Tấn Công của bản thân, lượng tăng bằng 70% Phòng Thủ của bản thân.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -76,7 +76,7 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545620416.png\"></td>\n<td>\n<h2>Khóa cố định·Bóng Gián Điệp Hai Mặt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bắt đầu hiệp, bản thân nhận 3 tầng Tích Phong.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545620416.png\"></td>\n<td>\n<h2>Fixed Key-Điệp Ảnh Hai Mặt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bắt đầu hiệp，bản thânnhận3 tầng<span style=\"color: #00ccff\">Tích Sức Mạnh</span>。</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
@@ -88,18 +88,18 @@
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545675410.png\"></td>\n<td>\n<h2>Khóa cố định·Quyết Tâm Của Người Bảo Hộ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi kết thúc hành động, gây 2 tầng Yểm Hộ lên bản thân và mục tiêu có Che Chở.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545675410.png\"></td>\n<td>\n<h2>Fixed Key-Quyết Tâm Người Bảo Vệ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi kết thúc hành động, gây 2 tầng Yểm Hộ lên bản thân và mục tiêu có Che Chở.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545691233.png\"></td>\n<td>\n<h2>Khóa cố định·Ánh Sáng Tình Mẫu</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bắt đầu hiệp, nếu HP bản thân ≥ 30%, nhận Ánh Sáng Tình Mẫu.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545691233.png\"></td>\n<td>\n<h2>Fixed Key-Ánh Sáng Mẫu Tử</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bắt đầu hiệp, nếu HP của bản thân lớn hơn hoặc bằng 30% thì nhận Hào Quang Mẫu Tính.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545704668.png\"></td>\n<td>\n<h2>Khóa cố định·Người Vận Dụng Quy Tắc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sát thương ổn định phải nhận giảm 2 điểm, và miễn nhiễm hiệu ứng choáng, né tránh.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545704668.png\"></td>\n<td>\n<h2>Fixed Key-Người Vận Dụng Quy Tắc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sát thương ổn định phải nhận giảm 2 điểm, đồng thời miễn nhiễm hiệu ứng choáng, né tránh.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545717772.png\"></td>\n<td>\n<h2>Khóa chung·Phòng Tuyến Bất Động</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><img src=\"https://community-cdn.exiliumgf.com/prod/1764260232450.png\">Phòng thủ +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Nếu Phòng thủ của bản thân ≥ Phòng thủ của mục tiêu, sát thương gây ra tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
@@ -127,8 +127,8 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221689444.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221689323.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
-      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221711260.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221711261.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221711284.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221737408.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221737379.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221737383.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221737418.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782786842200.png\"></p>"
+      "name": "Avatar",
+      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221711260.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221711261.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221711284.png\" style=\"max-width: 150px\"><img><img src=\"https://community-cdn.exiliumgf.com/prod/1778221737408.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221737379.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221737383.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221737418.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1782786842200.png\"></p>"
     },
     {
       "name": "Biểu cảm",
@@ -142,68 +142,68 @@
   "voices": [
     {
       "id": 369,
-      "title": "Thường ngày-01",
-      "text": "Elmo như một đại gia đình, và Chỉ huy chính là người đứng đầu nơi này. Dạo này ngài áp lực lắm sao? Hay là dựa vào tôi nhiều hơn nhé?",
+      "title": "Nhật ký-01",
+      "text": "Elmo như một gia đình, còn Chỉ Huy là trụ cột. Dạo này ngài áp lực lớn quá, muốn dựa vào tôi nhiều hơn không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Daily_001.wav"
     },
     {
       "id": 370,
-      "title": "Thường ngày-02",
-      "text": "Tôi đọc được vài câu chuyện thú vị, có thể kể ngài nghe trước khi ngủ. Yên tâm, đó là chuyện dân gian của nhiều vùng, không phải chuyện ma đâu~",
+      "title": "Nhật ký-02",
+      "text": "Tôi có đọc được vài câu chuyện thú vị, có thể kể cho ngài nghe trước khi đi ngủ. Câu chuyện phong tục dân gian của các vùng miền khác nhau, không phải truyện ma~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Daily_002.wav"
     },
     {
       "id": 371,
-      "title": "Thường ngày-03",
-      "text": "Có tôi bên cạnh, ngài cứ yên tâm giao hết mọi việc cho tôi. Còn về thù lao… tôi muốn tham lam một chút, mong Chỉ huy ở bên tôi nhiều hơn, được không?",
+      "title": "Nhật ký-03",
+      "text": "Có tôi ở bên cạnh, ngài có thể giao phó mọi thứ cho tôi. Về thù lao... tôi hơi tham lam, muốn Chỉ Huy ngài ở bên tôi nhiều hơn, được không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Daily_003.wav"
     },
     {
       "id": 372,
-      "title": "Thường ngày-04",
-      "text": "Những ngày được ở bên ngài lúc này khiến tôi thấy hạnh phúc. Dù ngài định đi đâu, nơi có ngài chính là \"chốn về\" của tôi.",
+      "title": "Nhật ký-04",
+      "text": "Những ngày ở bên cạnh ngài khiến tôi cảm thấy hạnh phúc. Dù ngài dự định đi đâu, nơi nào có ngài, nơi đó là “chốn về” của tôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Daily_004.wav"
     },
     {
       "id": 373,
-      "title": "Thường ngày-05",
-      "text": "Ôi, Chỉ huy, tóc ngài hình như hơi rối rồi. Để tôi chải lại cho ngài nhé, tôi sẽ làm thật tốt～",
+      "title": "Nhật ký-05",
+      "text": "Ái chà, Chỉ Huy, kiểu tóc của ngài hơi rối. Để tôi giúp ngài chải lại cho gọn gàng nhé, tôi sẽ phát huy tốt~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Daily_005.wav"
     },
     {
       "id": 374,
-      "title": "Nâng cấp-01",
-      "text": "Ừm, cứ làm vậy.",
+      "title": "Thăng cấp-01",
+      "text": "Ừm, cứ làm vậy đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Up_001.wav"
     },
     {
       "id": 375,
-      "title": "Nâng cấp-02",
+      "title": "Thăng cấp-02",
       "text": "Tăng cường phòng thủ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Up_002.wav"
     },
     {
       "id": 376,
-      "title": "Nâng cấp-03",
+      "title": "Thăng cấp-03",
       "text": "Năng lực tính toán tăng.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Up_003.wav"
     },
     {
       "id": 377,
-      "title": "Nâng cấp-04",
-      "text": "Hì hì, thuận lợi quá nhỉ.",
+      "title": "Thăng cấp-04",
+      "text": "Hehe, rất suôn sẻ nhỉ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Up_004.wav"
     },
     {
       "id": 378,
-      "title": "Nâng cấp-05",
+      "title": "Thăng cấp-05",
       "text": "Chỉ cần anh muốn, tôi đều làm được.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Up_005.wav"
     },
     {
       "id": 379,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Title_001.wav"
     },
     {
@@ -221,7 +221,7 @@
     {
       "id": 382,
       "title": "Tâm sự-02",
-      "text": "Tình báo ngài muốn, tôi đương nhiên sẽ dốc toàn lực thu thập theo cách làm của ngài… Hửm? Mọi điều về ngài, tôi đều ghi nhớ trọn vẹn đấy.",
+      "text": "Thông tin ngài muốn, tôi sẽ dùng cách xử lý của ngài dốc sức để lấy... ừm? Tất cả những gì liên quan đến ngài, tôi đều ghi nhớ rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Friendliness_002.wav"
     },
     {
@@ -233,37 +233,37 @@
     {
       "id": 384,
       "title": "Tâm sự-04",
-      "text": "Trong lòng tôi, ngài khác với những con người khác. Tôi nguyện bảo vệ lý tưởng của ngài. Bất cứ thứ gì cản trở mục tiêu của ngài, tôi sẽ… giúp ngài xử lý chúng.",
+      "text": "Trong lòng tôi, ngài khác với những người khác. Tôi nguyện bảo vệ lý tưởng của ngài. Điều gì cản trở mục tiêu của ngài, tôi đều... xử lý.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Friendliness_004.wav"
     },
     {
       "id": 385,
       "title": "Tâm sự-05",
-      "text": "Tôi như vừa trải qua một giấc mơ rất dài… Được sống cùng ngài là tương lai tôi mong muốn, và cũng là mục tiêu tôi sẽ tự tay thực hiện.",
+      "text": "Tôi vừa mơ một giấc mơ thật dài... chung sống cùng ngài chính là tương lai tôi khao khát, là mục tiêu tôi sẽ thực hiện.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Friendliness_005.wav"
     },
     {
       "id": 386,
       "title": "Tâm sự-06",
-      "text": "Nghe nói khi buồn, con người khao khát được ôm. Chỉ huy hiếm khi biểu lộ nỗi buồn, nhưng nếu ngài cần… hì hì, hãy đến vòng tay tôi nhé.",
+      "text": "Nghe nói con người khi buồn sẽ khao khát được ôm. Chỉ Huy rất ít khi biểu lộ cảm xúc buồn bã, nhưng nếu ngài cần... hì hì, hãy đến ôm tôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Friendliness_006.wav"
     },
     {
       "id": 387,
       "title": "Tâm sự-07",
-      "text": "Dù chuyện gì tôi cũng sẽ bao dung, đáp ứng ngài… Thỉnh thoảng, tôi cũng muốn xin ngài vài yêu cầu nho nhỏ không quá đáng～ Hì hì, đừng sợ, Chỉ huy.",
+      "text": "Dù chuyện gì, tôi cũng sẽ bao dung, đáp ứng cho ngài... đôi khi, tôi cũng muốn đưa ra vài yêu cầu nhỏ không quá đáng với ngài~ Hì hì, đừng sợ nhé, Chỉ Huy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Friendliness_007.wav"
     },
     {
       "id": 388,
       "title": "Tâm sự-08",
-      "text": "Từ khi gặp ngài, tôi càng ngày càng muốn có một mái nhà thuộc về chúng ta… Tôi sẽ dốc hết sức tạo ra nó, đây là lời thề giữa tôi và ngài.",
+      "text": "Sau khi gặp được Chỉ Huy, tôi muốn có một ngôi nhà của riêng chúng ta... tôi sẽ dốc sức tạo ra nó, đây là lời thề giữa tôi và ngài.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Friendliness_008.wav"
     },
     {
       "id": 390,
       "title": "Vào đội",
-      "text": "Cuối cùng cũng được gặp lại ngài, xin cho tôi mãi đi theo bên ngài. Lần này, tôi nhất định sẽ bảo vệ ngài thật tốt.",
+      "text": "Cuối cùng cũng gặp ngài, hãy để tôi mãi mãi bên cạnh ngài. Lần này, tôi nhất định sẽ bảo vệ ngài thật tốt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -289,78 +289,78 @@
     {
       "id": 235,
       "title": "Ngữ khí-04",
-      "text": "Đã nắm được tình báo.",
+      "text": "Tình báo đã nắm được.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Tone_Positive_004.wav"
     },
     {
       "id": 236,
       "title": "Ngữ khí-05",
-      "text": "Đã đến điểm hành động.",
+      "text": "Đã đến địa điểm hành động.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Tone_Positive_005.wav"
     },
     {
       "id": 237,
       "title": "Ngữ khí-06",
-      "text": "Giao cho tôi～",
+      "text": "Cứ giao cho ta nhé~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Tone_Positive_006.wav"
     },
     {
       "id": 238,
       "title": "Ngữ khí-07",
-      "text": "Đã nhận～",
+      "text": "Đã nhận được rồi~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Tone_Positive_007.wav"
     },
     {
       "id": 239,
       "title": "Ngữ khí-08",
-      "text": "Lại… phải ngủ say sao?",
+      "text": "Lại phải... ngủ sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Tone_Negative_001.wav"
     },
     {
       "id": 240,
       "title": "Ngữ khí-09",
-      "text": "Tôi sẽ không lùi bước!",
+      "text": "Ta sẽ không lùi bước!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Tone_Negative_002.wav"
     },
     {
       "id": 241,
       "title": "Ngữ khí-10",
-      "text": "Ư, phòng thủ bị…",
+      "text": "Ư, phòng thủ bị...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Series_Tone_Negative_003.wav"
     },
     {
       "id": 242,
       "title": "Kỹ năng-01",
-      "text": "Chỗ này không qua được đâu.",
+      "text": "Chỗ này không thông được.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Skill_001.wav"
     },
     {
       "id": 243,
       "title": "Kỹ năng-02",
-      "text": "Tất cả im miệng cho tôi.",
+      "text": "Tất cả im lặng cho ta.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Skill_002.wav"
     },
     {
       "id": 244,
       "title": "Kỹ năng-03",
-      "text": "Gửi tặng \"bất ngờ\"～",
+      "text": "Tặng một \"bất ngờ\"～",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Hit_001.wav"
     },
     {
       "id": 249,
       "title": "Kỹ năng-04",
-      "text": "Hì hì, ngây thơ.",
+      "text": "Ha ha, ngây thơ quá.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Passive_SSR_001.wav"
     },
     {
       "id": 248,
-      "title": "Kỹ năng Quyết thắng",
+      "title": "Kỹ năng chí mạng",
       "text": "Đừng sợ, tôi luôn… ở bên cạnh anh!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 245,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Thật đáng thương～",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Kill_001.wav"
     },
@@ -373,7 +373,7 @@
     {
       "id": 247,
       "title": "Kết thúc trận-Thua",
-      "text": "Phải… sắp xếp lại tình báo. Đừng từ bỏ hy vọng…",
+      "text": "Phải... sắp xếp lại tình báo. Đừng từ bỏ hy vọng...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/HelenCV/VO_Helen_Single_Lose_001.wav"
     }
   ]

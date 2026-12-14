@@ -3,7 +3,7 @@
   "name": "Lewis",
   "en_name": "",
   "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1766044649346.png",
-  "icon": 2,
+  "icon": 0,
   "sort": 0,
   "attr_id": 2,
   "role_id": 4,
@@ -16,7 +16,7 @@
   "weapon": "Súng Lewis",
   "model": "SSD-62D",
   "ammo_model": "MG",
-  "desc": "T-Doll chiến thuật kiêm nhà thiết kế đồ chơi, thuần khiết vô tư, mãi giữ trái tim trẻ thơ. Sức mạnh phi thường, say mê những thứ đáng yêu. Là người có tiếng trong giới sưu tầm đồ chơi, Lewis không để tâm danh tiếng, cũng không cầu hồi đáp, cô chỉ quan tâm việc mang niềm vui đến cho người khác, và bảo vệ nụ cười của lũ trẻ khi có đồ chơi. Là nhà thiết kế đồ chơi, cô sẽ tiếp tục thiết kế đồ chơi cho tương lai để truyền đi điều tốt đẹp, còn là T-Doll chiến thuật, cô sẽ dùng vũ khí đảm bảo tương lai ấy đến.",
+  "desc": "Một T-Doll thuần khiết, ngây thơ, luôn giữ mãi trái tim trẻ thơ trong mình. Cô có sức mạnh đáng kinh ngạc và không thể rời mắt khỏi những thứ dễ thương. Dù là một ngôi sao nổi tiếng trong giới đồ chơi và vật sưu tầm, Lewis không hề khao khát danh vọng hay lợi ích cá nhân; cô chỉ quan tâm đến việc mang lại niềm vui cho người khác và bảo vệ nụ cười của trẻ thơ. Với tư cách một nhà thiết kế đồ chơi, cô muốn truyền tải hạnh phúc đến tương lai thông qua từng món đồ chơi mình tạo ra, còn với tư cách một T-Doll, cô dùng vũ khí để bảo vệ chính tương lai đó.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/刘易斯pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/刘易斯移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 7,
       "name": "Đại Chiến Chống Nắng",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/刘易斯pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Lewispc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/刘易斯移动.png"
     },
     {
@@ -49,26 +49,26 @@
   "skills": [
     {
       "name": "Thường·Giờ Vui Chơi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://gf2.mcc.wiki/image/skill/Skill_Attack_MachineGun.png\"></p>\n</td>\n<td>\n<p>Giờ Vui Chơi Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261107194.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://gf2.mcc.wiki/image/skill/Skill_Attack_MachineGun.png\"></p>\n</td>\n<td>\n<p>Giờ Chơi Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261107194.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Đại Quét Dọn Kẻ Xấu",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Lewis_Active_1.png\"></p>\n</td>\n<td>\n<p>Đại Tổng Vệ Sinh Kẻ Xấu Lv.1</p>\n<p>Chủ động/Diện rộng/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261222770.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây sát thương Burn diện rộng bằng 80% Tấn công lên mọi kẻ địch trong 3×5 ô phía trước, đồng thời gây <span style=\"color: #00ccff\">Overflow Fire</span>, duy trì 2 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 68px\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Lewis_Active_1.png\"></p>\n</td>\n<td>\n<p>Tổng Vệ Sinh Kẻ Xấu Lv.1</p>\n<p>Chủ động/diện rộng/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261222770.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây sát thương Burn diện rộng bằng 80% Tấn Công lên mọi mục tiêu kẻ địch trong phạm vi 3×5 ô phía trước, đồng thời gây Overflow Fire, duy trì 2 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Quả Bóng Bất Ngờ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Lewis_Active_2.png\"></p>\n</td>\n<td>\n<p>Quả Cầu Bất Ngờ Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261289517.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Burn bằng 140% Tấn công lên chúng, đồng thời gây sát thương cố định bằng 30% Tấn công lên chúng và mọi kẻ địch trong bán kính 3 ô quanh chúng. Bản thân nhận 2 tầng Hiệu Lệnh Lính Thiếc.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Lewis_Active_2.png\"></p>\n</td>\n<td>\n<p>Bóng Kỳ Thú Bất Ngờ Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261289517.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Burn bằng 140% Tấn Công lên nó, đồng thời gây sát thương cố định bằng 30% Tấn Công lên nó và mọi mục tiêu kẻ địch trong bán kính 3 ô quanh nó. Bản thân nhận 2 tầng Hiệu Lệnh Lính Thiếc.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết Thắng·Lễ Hội Đồ Chơi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Lewis_Active_3.png\"></p>\n</td>\n<td>\n<p>Lễ Hội Đồ Chơi Lv.1</p>\n<p>Quyết thắng/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261371935.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Burn lên chúng. Cứ mỗi 1 Đội Lính Thiếc trên sân, sát thương của đòn tấn công này tăng <span style=\"color: #ff9900\">15%</span> × cấp quân hàm của nó; Tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">5%</span> cấp quân hàm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 6 Sát thương ổn định: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto\" src=\"https://gf2.mcc.wiki/image/skill/Skill_Lewis_Active_3.png\"></p>\n</td>\n<td>\n<p>Lễ Hội Đồ Chơi Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261371935.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Burn bằng 180% Tấn Công lên nó. Mỗi 1 Đội Vệ Binh Lính Thiếc trên sân, sát thương đòn tấn công này gây ra tăng 15%×cấp quân hàm của nó; tỉ lệ chí mạng tăng 5% cấp quân hàm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 6  Sát thương ổn định: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Tập Hợp Lính Thiếc",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://gf2.mcc.wiki/image/skill/Skill_Lewis_Passive_4.png\"></p>\n</td>\n<td>\n<p>Lính Thiếc Tập Kết Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261502875.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>, đồng thời tiêu hao toàn bộ Infection Index, chọn <span style=\"color: #ff9900\">2</span> T-Doll đồng minh hệ Burn gần nhất (trừ bản thân) và gây <span style=\"color: #ff9900\">1</span> Đội Lính Thiếc quân hàm cấp 1.<br>Khi đơn vị có Đội Lính Thiếc dùng kỹ năng chủ động hoặc đánh thường gây sát thương Burn, Lewis chỉ huy Đội Lính Thiếc của nó tung loạt xạ lên mục tiêu bị thương, bản thân nhận <span style=\"color: #ff9900\">3 điểm</span> <span style=\"color: #00ccff\">Scorch</span> và <span style=\"color: #ff9900\">1 điểm</span> Infection Index, mỗi Đội Lính Thiếc kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Khi đơn vị đó gây sát thương Burn, nhận <span style=\"color: #ff9900\">1 tầng</span> Công Huân; Khi kết thúc hiệp lớn, tiêu hao <span style=\"color: #ff9900\">4 tầng</span> Công Huân để nâng cấp quân hàm của Đội Lính Thiếc của nó, mỗi hiệp lớn nâng tối đa <span style=\"color: #ff9900\">1 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://gf2.mcc.wiki/image/skill/Skill_Lewis_Passive_4.png\"></p>\n</td>\n<td>\n<p>Tập Hợp Lính Thiếc Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764261502875.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu nhận Thermal Conduction, đồng thời tiêu hao mọi Infection Index, chọn 2 T-Doll đồng minh thuộc tính Burn gần nhất (không bao gồm bản thân) gây 1 Đội Vệ Binh Lính Thiếc quân hàm cấp 1. Khi đơn vị sở hữu Đội Vệ Binh Lính Thiếc dùng kỹ năng chủ động hoặc Đánh thường gây sát thương Burn, Lewis chỉ huy Đội Vệ Binh Lính Thiếc của nó tung Bắn Loạt lên mục tiêu nhận sát thương, bản thân nhận 3 điểm Scorch và 1 điểm Infection Index, mỗi hiệp mỗi Đội Vệ Binh Lính Thiếc tối đa kích hoạt 1 lần. Khi đơn vị đó gây sát thương Burn, nhận 1 tầng Công Huân; khi kết thúc hiệp lớn, tiêu hao 4 tầng Công Huân nâng cấp quân hàm của Đội Vệ Binh Lính Thiếc của nó, mỗi hiệp lớn tối đa nâng 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Lính Thiếc Tập Kết Lv.2</strong></td>\n<td>Hệ số sát thương cơ bản của loạt xạ tăng lên <span style=\"color: #ff9900\">120%</span> Tấn công. Khi tung loạt xạ, nếu mục tiêu kẻ địch có Overflow Fire, kích hoạt hiệu ứng Overflow Fire số lần tương ứng theo cấp quân hàm.</td>\n<td>Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>, đồng thời nhận <span style=\"color: #ff9900\">1</span> Đội Lính Thiếc quân hàm cấp 1. Khi đơn vị có Đội Lính Thiếc dùng kỹ năng chủ động hoặc cải tạo gây sát thương Burn, Lewis chỉ huy Đội Lính Thiếc của nó tung loạt xạ lên mục tiêu bị thương, bản thân nhận <span style=\"color: #ff9900\">3 điểm</span> <span style=\"color: #00ccff\">Scorch</span> và <span style=\"color: #ff9900\">1 điểm</span> Infection Index, mỗi Đội Lính Thiếc kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Khi đơn vị đó gây sát thương Burn, nhận <span style=\"color: #ff9900\">1 tầng</span> Công Huân; Khi kết thúc hiệp lớn, tiêu hao <span style=\"color: #ff9900\">4 tầng</span> Công Huân để nâng cấp quân hàm của Đội Lính Thiếc của nó, mỗi hiệp lớn nâng tối đa <span style=\"color: #ff9900\">1 lần</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Lễ Hội Đồ Chơi Lv.2</strong></td>\n<td>Tiêu hao Infection giảm <span style=\"color: #ff9900\">2 điểm</span>. Nhận hiệu ứng bổ sung theo cấp quân hàm cao nhất hiện tại, hiệu ứng cấp cao bao gồm hiệu ứng cấp thấp: Cấp <span style=\"color: #ff9900\">1</span>: trước khi tấn công nhận Tăng sát thương II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cấp <span style=\"color: #ff9900\">2</span>: đòn tấn công này đổi thành gây sát thương Burn bỏ qua vật cản. Cấp <span style=\"color: #ff9900\">3</span>: hệ số sát thương tăng lên <span style=\"color: #ff9900\">200%</span> Tấn công.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong bán kính <span style=\"color: #ff9900\">8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Burn lên chúng. Cứ mỗi <span style=\"color: #ff9900\">1</span> Đội Lính Thiếc trên sân, sát thương của đòn tấn công này tăng <span style=\"color: #ff9900\">15%</span> × cấp quân hàm của nó; Tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">5%</span> × cấp quân hàm. Nhận hiệu ứng bổ sung theo cấp quân hàm cao nhất hiện tại, hiệu ứng cấp cao bao gồm hiệu ứng cấp thấp: Cấp 1: trước khi tấn công nhận Tăng sát thương II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cấp <span style=\"color: #ff9900\">2</span>: đòn tấn công này đổi thành gây sát thương Burn bỏ qua vật cản. Cấp <span style=\"color: #ff9900\">3</span>: hệ số sát thương tăng lên <span style=\"color: #ff9900\">200%</span> Tấn công.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Quả Cầu Bất Ngờ Lv.2</strong></td>\n<td>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">160%</span>, hệ số sát thương cố định tăng lên <span style=\"color: #ff9900\">50%</span>. Hiệu Lệnh Lính Thiếc duy trì <span style=\"color: #ff9900\">3 hiệp lớn</span>, hiệu ứng đổi thành sát thương do loạt xạ gây ra tăng <span style=\"color: #ff9900\">50%</span>.</td>\n<td>Chọn 1 kẻ địch trong bán kính <span style=\"color: #ff9900\">8 ô</span> xung quanh, gây sát thương Burn bằng <span style=\"color: #ff9900\">160%</span> Tấn công lên chúng, đồng thời gây sát thương cố định bằng <span style=\"color: #ff9900\">50%</span> Tấn công lên chúng và mọi kẻ địch trong bán kính <span style=\"color: #ff9900\">3 ô</span> quanh chúng. Bản thân nhận Hiệu Lệnh Lính Thiếc, duy trì <span style=\"color: #ff9900\">3 hiệp lớn</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Đại Tổng Vệ Sinh Kẻ Xấu Lv.2</strong></td>\n<td>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>. Cứ mỗi <span style=\"color: #ff9900\">1</span> debuff loại Burn trên mục tiêu, sát thương của đòn tấn công này tăng <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">30%</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây sát thương Burn diện rộng bằng <span style=\"color: #ff9900\">120%</span> Tấn công lên mọi kẻ địch trong <span style=\"color: #ff9900\">3</span>×5 ô phía trước, đồng thời gây <span style=\"color: #00ccff\">Overflow Fire</span>, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cứ mỗi <span style=\"color: #ff9900\">1</span> debuff loại Burn trên mục tiêu, sát thương của đòn tấn công này tăng <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">30%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Lễ Hội Đồ Chơi Lv.3</strong></td>\n<td>Cứ mỗi <span style=\"color: #ff9900\">1</span> Đội Lính Thiếc trên sân, hệ số sát thương của đòn tấn công này tăng <span style=\"color: #ff9900\">10%</span> × cấp quân hàm của nó; Sát thương chí mạng tăng <span style=\"color: #ff9900\">5%</span> × cấp quân hàm của nó.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong bán kính <span style=\"color: #ff9900\">8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">180%</span> Tấn công sát thương Burn lên chúng. Cứ mỗi <span style=\"color: #ff9900\">1</span> Đội Lính Thiếc trên sân, hệ số sát thương của đòn tấn công này tăng <span style=\"color: #ff9900\">10%</span> × cấp quân hàm của nó; Sát thương gây ra tăng <span style=\"color: #ff9900\">15%</span> × cấp quân hàm&gt; của nó. Tỉ lệ chí mạng và sát thương chí mạng tăng <span style=\"color: #ff9900\">5%</span> × cấp quân hàm của nó. Nhận hiệu ứng bổ sung theo cấp quân hàm cao nhất hiện tại, hiệu ứng cấp cao bao gồm hiệu ứng cấp thấp: Cấp 1: trước khi tấn công nhận Tăng sát thương II, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cấp <span style=\"color: #ff9900\">2</span>: đòn tấn công này đổi thành gây sát thương Burn bỏ qua vật cản. Cấp <span style=\"color: #ff9900\">3</span>: hệ số sát thương tăng lên <span style=\"color: #ff9900\">200%</span> Tấn công.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Lính Thiếc Tập Kết Lv.3</strong></td>\n<td>Cấp quân hàm được gây tăng lên cấp 2. Tăng hiệu quả quân hàm: Cấp <span style=\"color: #ff9900\">2</span>: sát thương chí mạng tăng <span style=\"color: #ff9900\">15%</span>, Cấp 3: khi bản thân kết thúc hành động, tung 1 lần loạt xạ lên 1 kẻ địch gần nhất, không tiêu hao số lần và không hồi Infection Index.</td>\n<td>Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>, đồng thời tiêu hao toàn bộ Infection Index, chọn <span style=\"color: #ff9900\">2</span> T-Doll đồng minh hệ Burn gần nhất (trừ bản thân) và gây <span style=\"color: #ff9900\">1</span> Đội Lính Thiếc quân hàm cấp 2. Khi đơn vị có Đội Lính Thiếc dùng kỹ năng chủ động hoặc cải tạo gây sát thương Burn, Lewis chỉ huy Đội Lính Thiếc của nó tung loạt xạ lên mục tiêu bị thương, bản thân nhận <span style=\"color: #ff9900\">3 điểm</span> <span style=\"color: #00ccff\">Scorch</span> và <span style=\"color: #ff9900\">1 điểm</span> Infection Index, mỗi Đội Lính Thiếc kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi hiệp. Khi đơn vị đó gây sát thương Burn, nhận <span style=\"color: #ff9900\">1 tầng</span> Công Huân; Khi kết thúc hiệp lớn, tiêu hao <span style=\"color: #ff9900\">4 tầng</span> Công Huân để nâng cấp quân hàm của Đội Lính Thiếc của nó, mỗi hiệp lớn nâng tối đa <span style=\"color: #ff9900\">1 lần</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Tập Hợp Lính Thiếc Lv.2</td>\n<td>Hệ số sát thương cơ bản của Bắn Loạt tăng lên 120% Tấn Công. Khi tung Bắn Loạt, nếu mục tiêu kẻ địch sở hữu Overflow Fire, dựa theo cấp quân hàm, kích hoạt hiệu ứng Overflow Fire số lần tương ứng.</td>\n<td>Khi bắt đầu chiến đấu nhận Thermal Conduction, đồng thời nhận 1 Đội Vệ Binh Lính Thiếc quân hàm cấp 1. Khi đơn vị sở hữu Đội Vệ Binh Lính Thiếc dùng kỹ năng chủ động hoặc Đánh thường gây sát thương Burn, Lewis chỉ huy Đội Vệ Binh Lính Thiếc của nó tung Bắn Loạt lên mục tiêu nhận sát thương, bản thân nhận 3 điểm Scorch và 1 điểm Infection Index, mỗi hiệp mỗi Đội Vệ Binh Lính Thiếc tối đa kích hoạt 1 lần. Khi đơn vị đó gây sát thương Burn, nhận 1 tầng Công Huân; khi kết thúc hiệp lớn, tiêu hao 4 tầng Công Huân nâng cấp quân hàm của Đội Vệ Binh Lính Thiếc của nó, mỗi hiệp lớn tối đa nâng 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Lễ Hội Đồ Chơi Lv.2</td>\n<td>Tiêu hao Infection giảm 2 điểm. Dựa theo cấp quân hàm cao nhất hiện tại, kèm thêm hiệu ứng bổ sung, hiệu ứng cấp cao bao gồm hiệu ứng cấp thấp: Cấp 1: Trước khi tấn công nhận Tăng Sát Thương II, duy trì 2 hiệp. Cấp 2: Đòn tấn công này đổi thành gây sát thương Burn bỏ qua vật cản. Cấp 3: Hệ số sát thương tăng lên 200% Tấn Công.</td>\n<td>Chọn 1 mục tiêu kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Burn bằng 180% Tấn Công lên nó. Mỗi 1 Đội Vệ Binh Lính Thiếc trên sân, sát thương đòn tấn công này gây ra tăng 15%×cấp quân hàm của nó; tỉ lệ chí mạng tăng 5%×cấp quân hàm. Dựa theo cấp quân hàm cao nhất hiện tại, kèm thêm hiệu ứng bổ sung, hiệu ứng cấp cao bao gồm hiệu ứng cấp thấp: Cấp 1: Trước khi tấn công nhận Tăng Sát Thương II, duy trì 2 hiệp. Cấp 2: Đòn tấn công này đổi thành gây sát thương Burn bỏ qua vật cản. Cấp 3: Hệ số sát thương tăng lên 200% Tấn Công.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Bóng Kỳ Thú Bất Ngờ Lv.2</td>\n<td>Hệ số sát thương tăng lên 160%, hệ số sát thương cố định tăng lên 50%. Hiệu Lệnh Lính Thiếc duy trì 3 hiệp lớn, hiệu ứng được sửa thành sát thương Bắn Loạt gây ra tăng 50%.</td>\n<td>Chọn 1 mục tiêu kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Burn bằng 160% Tấn Công lên nó, đồng thời gây sát thương cố định bằng 50% Tấn Công lên nó và mọi mục tiêu kẻ địch trong bán kính 3 ô quanh nó. Bản thân nhận Hiệu Lệnh Lính Thiếc, duy trì 3 hiệp lớn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Tổng Vệ Sinh Kẻ Xấu Lv.2</td>\n<td>Hệ số Sát Thương tăng lên <span style=\"color:#f26c1c\">120%</span>. Mục tiêu cứ có <span style=\"color:#f26c1c\">1</span> hiệu ứng Debuff loại Burn, Sát Thương của lần tấn công này tăng <span style=\"color:#f26c1c\">10%</span>, tối đa tăng <span style=\"color:#f26c1c\">30%</span>.</td>\n<td>Chọn 1 hướng xung quanh, gây sát thương Burn diện rộng bằng 120% Tấn Công lên mọi mục tiêu kẻ địch trong phạm vi 3×5 ô phía trước, đồng thời gây Overflow Fire, duy trì 2 hiệp. Mỗi 1 debuff loại Burn mục tiêu có, sát thương đòn tấn công này gây ra tăng 10%, tối đa tăng 30%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Lễ Hội Đồ Chơi Lv.3</td>\n<td>Cứ có <span style=\"color:#f26c1c\">1</span> <span style=\"color:#3487e0\">Đội Binh Lính Chì</span> trên trận, hệ số Sát Thương lần tấn công này tăng <span style=\"color:#f26c1c\">10%</span>× cấp <span style=\"color:#3487e0\">quân hàm</span> của nó; Sát Thương Bạo Kích tăng <span style=\"color:#f26c1c\">5%</span>× cấp <span style=\"color:#3487e0\">quân hàm</span> của nó.</td>\n<td>Chọn 1 mục tiêu kẻ địch trong bán kính 8 ô xung quanh, gây sát thương Burn bằng 180% Tấn Công lên nó. Mỗi 1 Đội Vệ Binh Lính Thiếc trên sân, hệ số sát thương của đòn tấn công này tăng 10%×cấp quân hàm của nó; sát thương gây ra tăng 15%×cấp quân hàm của nó; tỉ lệ chí mạng và sát thương chí mạng tăng 5%×cấp quân hàm của nó. Dựa theo cấp quân hàm cao nhất hiện tại, kèm thêm hiệu ứng bổ sung, hiệu ứng cấp cao bao gồm hiệu ứng cấp thấp: Cấp 1: Trước khi tấn công nhận Tăng Sát Thương II, duy trì 2 hiệp. Cấp 2: Đòn tấn công này đổi thành gây sát thương Burn bỏ qua vật cản. Cấp 3: Hệ số sát thương tăng lên 200% Tấn Công.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Tập Hợp Lính Thiếc Lv.3</td>\n<td>Cấp quân hàm gây ra tăng lên cấp 2. Hiệu ứng quân hàm được nâng cao: Cấp 2: Sát thương chí mạng tăng 15%, Cấp 3: Khi bản thân kết thúc hành động, tung 1 lần Bắn Loạt không tiêu hao số lần và không hồi Infection Index lên 1 mục tiêu kẻ địch gần nhất.</td>\n<td>Khi bắt đầu chiến đấu nhận Thermal Conduction, đồng thời tiêu hao mọi Infection Index, chọn 2 T-Doll đồng minh thuộc tính Burn gần nhất (không bao gồm bản thân) gây 1 Đội Vệ Binh Lính Thiếc quân hàm cấp 2. Khi đơn vị sở hữu Đội Vệ Binh Lính Thiếc dùng kỹ năng chủ động hoặc Đánh thường gây sát thương Burn, Lewis chỉ huy Đội Vệ Binh Lính Thiếc của nó tung Bắn Loạt lên mục tiêu nhận sát thương, bản thân nhận 3 điểm Scorch và 1 điểm Infection Index, mỗi hiệp mỗi Đội Vệ Binh Lính Thiếc tối đa kích hoạt 1 lần. Khi đơn vị đó gây sát thương Burn, nhận 1 tầng Công Huân; khi kết thúc hiệp lớn, tiêu hao 4 tầng Công Huân nâng cấp quân hàm của Đội Vệ Binh Lính Thiếc của nó, mỗi hiệp lớn tối đa nâng 1 lần.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -92,10 +92,10 @@
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto\" src=\"https://gf2.mcc.wiki/image/key/Skill_Chrtalent_Lewis06.png\"></td>\n<td>\n<h2>Fixed Key·Dõi Theo Từ Tầng Mây</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi chủ sở hữu Đội Lính Thiếc kết thúc hành động, nhận 2 tầng Công Huân.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto\" src=\"https://gf2.mcc.wiki/image/key/Skill_Chrtalent_Lewis06.png\"></td>\n<td>\n<h2>Fixed Key-Canh Gác Từ Đỉnh Mây</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi người sở hữu Đội Vệ Binh Lính Thiếc kết thúc hành động, nhận 2 tầng Công Huân.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto\" src=\"https://gf2.mcc.wiki/image/key/Skill_Chrtalent_LewisSSR.png\"></td>\n<td>\n<h2>Common Key·Sức Mạnh Tạo Phép Màu</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><img src=\"https://community-cdn.exiliumgf.com/prod/1764262399038.png\">Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sát thương kỹ năng Quyết thắng tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
@@ -127,7 +127,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221789230.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221789225.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1790046733336.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221814965.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221814974.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221814964.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221949624.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221949394.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221949622.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221949623.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1790046750679.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1790046750686.png\"></p>"
     },
     {
@@ -142,74 +142,74 @@
   "voices": [
     {
       "id": 712,
-      "title": "Thường ngày-01",
-      "text": "Việc xử lý tài liệu cứ giao cho tôi đi…… Ế…… Tài liệu hôm qua sắp xếp biến mất rồi?!",
+      "title": "Nhật ký-01",
+      "text": "Việc xử lý tài liệu cứ giao cho tôi... ơ... tài liệu hôm qua tôi sắp xếp đâu mất rồi?!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Daily_001.wav"
     },
     {
       "id": 713,
-      "title": "Thường ngày-02",
-      "text": "Nói về sức mạnh thì tôi không thua đâu nhé! Chỉ huy có muốn vật tay với tôi không~",
+      "title": "Nhật ký-02",
+      "text": "Nếu so sức mạnh thì ta sẽ không thua! Chỉ Huy có muốn đấu vật tay với ta không~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Daily_002.wav"
     },
     {
       "id": 714,
-      "title": "Thường ngày-03",
+      "title": "Nhật ký-03",
       "text": "Lính Thiếc số 1 có đó không? \"Báo cáo! Đảm bảo hoàn thành nhiệm vụ!\"",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Daily_003.wav"
     },
     {
       "id": 715,
-      "title": "Thường ngày-04",
-      "text": "Bộ đồ này là do tôi tự thiết kế lại dựa trên dữ liệu đám mây đấy! Chỉ huy, anh/chị thích không?",
+      "title": "Nhật ký-04",
+      "text": "Bộ đồ này là do tự ta thiết kế lại dựa trên dữ liệu đám mây! Chỉ Huy, có thích không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Daily_004.wav"
     },
     {
       "id": 716,
-      "title": "Thường ngày-05",
-      "text": "Chỉ huy, uống trà chiều không~ Có Darjeeling, Assam và Earl Grey…… À tôi còn chuẩn bị cà phê độ ngọt kiểu Pascal nữa, uống một ly nhé?",
+      "title": "Nhật ký-05",
+      "text": "Chỉ Huy, ngài muốn dùng trà chiều không~ Có trà Darjeeling, Assam và Earl Grey... à tôi còn chuẩn bị cả cà phê độ ngọt kiểu Persicaria nữa, ngài có muốn một ly không.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Daily_005.wav"
     },
     {
       "id": 717,
-      "title": "Nâng cấp-01",
-      "text": "Ehehe~ Tuyệt quá!",
+      "title": "Thăng cấp-01",
+      "text": "Ai hì hì~ Tuyệt quá!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Up_001.wav"
     },
     {
       "id": 718,
-      "title": "Nâng cấp-02",
-      "text": "Không hổ là tôi!",
+      "title": "Thăng cấp-02",
+      "text": "Không hổ danh là ta!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Up_002.wav"
     },
     {
       "id": 719,
-      "title": "Nâng cấp-03",
-      "text": "Lại có cảm hứng thiết kế đồ chơi mới rồi!",
+      "title": "Thăng cấp-03",
+      "text": "Lại có thêm cảm hứng thiết kế đồ chơi mới rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Up_003.wav"
     },
     {
       "id": 720,
-      "title": "Nâng cấp-04",
-      "text": "Sức mạnh…… hình như lại tăng lên rồi?",
+      "title": "Thăng cấp-04",
+      "text": "Sức mạnh... hình như lại lớn hơn rồi?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Up_004.wav"
     },
     {
       "id": 721,
-      "title": "Nâng cấp-05",
-      "text": "Có đáng yêu hơn chút nào chưa nhỉ?",
+      "title": "Thăng cấp-05",
+      "text": "Có trở nên đáng yêu hơn chút nào không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Up_005.wav"
     },
     {
       "id": 722,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Title_001.wav"
     },
     {
       "id": 723,
       "title": "Đăng nhập",
-      "text": "Hôm nay Chỉ huy chơi đồ chơi mới với tôi nhé~",
+      "text": "Hôm nay Chỉ Huy muốn cùng ta chơi đồ chơi mới không nào~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Login_001.wav"
     },
     {
@@ -221,7 +221,7 @@
     {
       "id": 725,
       "title": "Tâm sự-02",
-      "text": "Đồ chơi là báu vật của trẻ em, cũng là quà của người lớn. Đây là đồ chơi tôi mới thiết kế đấy! Chỉ huy, tặng anh/chị~",
+      "text": "Đồ chơi là báu vật của trẻ con, cũng là quà của người lớn. Đây là món đồ chơi tôi mới thiết kế! Chỉ Huy, tặng cho ngài~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Friendliness_002.wav"
     },
     {
@@ -233,25 +233,25 @@
     {
       "id": 727,
       "title": "Tâm sự-04",
-      "text": "Ehehehe, đồ chơi mới tôi thiết kế đáng yêu chứ? À, cơ hội hiếm có, Chỉ huy có muốn chơi trò nhập vai với tôi không?",
+      "text": "Hi hi hi, đồ chơi mới ta thiết kế rất dễ thương đúng không? Chỉ Huy có muốn cùng ta chơi game nhập vai không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Friendliness_004.wav"
     },
     {
       "id": 728,
       "title": "Tâm sự-05",
-      "text": "Giáo sư! Hehehe, không có gì, chỉ là muốn lâu lâu gọi ngài bằng xưng hô này thôi!",
+      "text": "Giáo Sư! Hi hi hi, không có gì, tôi muốn gọi ngài bằng danh xưng này thôi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Friendliness_005.wav"
     },
     {
       "id": 729,
       "title": "Tâm sự-06",
-      "text": "Chỉ huy, anh/chị có muốn thử món ăn mới của tôi không? Tôi làm món ăn nổi tiếng truyền thống Ngắm Sao thành hình ngôi nhà bánh gừng…… Ế? Chỉ huy? Chỉ huy!!!!",
+      "text": "Chỉ Huy, nếm thử món mới không? Tôi đã làm món truyền thống Ngắm Nhìn Trời Sao thành hình dáng ngôi nhà bánh gừng... ế? Chỉ Huy?! Chỉ Huy!!!!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Friendliness_006.wav"
     },
     {
       "id": 730,
       "title": "Tâm sự-07",
-      "text": "Tôi đang làm búp bê Chỉ huy đấy, áo blouse trắng và quân phục cái nào đẹp hơn nhỉ…… Hay là làm bản có thể thay đổi cho rồi~",
+      "text": "Tôi đang làm Búp Bê hình Chỉ Huy, giữa áo blouse trắng và quân phục thì cái nào đẹp hơn... hay là làm phiên bản thay đồ được~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Friendliness_007.wav"
     },
     {
@@ -271,19 +271,19 @@
     {
       "id": 434,
       "title": "Ngữ khí-01",
-      "text": "Hehehe, thế nào, đáng yêu không?",
+      "text": "Hi hi hi, thế nào, đáng yêu không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Tone_Positive_001.wav"
     },
     {
       "id": 435,
       "title": "Ngữ khí-02",
-      "text": "Diệt sạch kẻ xấu!",
+      "text": "Diệt sạch bọn người xấu!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Tone_Positive_002.wav"
     },
     {
       "id": 436,
       "title": "Ngữ khí-03",
-      "text": "Phải trúng nhé!",
+      "text": "Phải đánh trúng đấy!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Tone_Positive_003.wav"
     },
     {
@@ -301,79 +301,79 @@
     {
       "id": 439,
       "title": "Ngữ khí-06",
-      "text": "Tôi đây nè.",
+      "text": "Ta ở đây.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Tone_Positive_006.wav"
     },
     {
       "id": 440,
       "title": "Ngữ khí-07",
-      "text": "Gọi tôi à?",
+      "text": "Gọi ta sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Tone_Positive_007.wav"
     },
     {
       "id": 441,
       "title": "Ngữ khí-08",
-      "text": "Đồ chơi…… lại hỏng rồi……",
+      "text": "Đồ chơi... lại hỏng rồi...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Tone_Negative_001.wav"
     },
     {
       "id": 442,
       "title": "Ngữ khí-09",
-      "text": "Chẳng đáng yêu chút nào!",
+      "text": "Không đáng yêu chút nào!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Tone_Negative_002.wav"
     },
     {
       "id": 443,
       "title": "Ngữ khí-10",
-      "text": "Oaa!",
+      "text": "U oa!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Series_Tone_Negative_003.wav"
     },
     {
       "id": 444,
       "title": "Kỹ năng-01",
-      "text": "Để tôi tiếp đãi các người thật chu đáo!",
+      "text": "Để ta chiêu đãi các ngươi chu đáo!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Skill_001.wav"
     },
     {
       "id": 445,
       "title": "Kỹ năng-02",
-      "text": "Cùng chơi nào!",
+      "text": "Đến đây cùng chơi nào!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Skill_002.wav"
     },
     {
       "id": 446,
       "title": "Kỹ năng-03",
-      "text": "Tôi sẽ nghiêm túc đấy nhé!",
+      "text": "Ta nghiêm túc đấy nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Hit_001.wav"
     },
     {
       "id": 451,
       "title": "Kỹ năng-04",
-      "text": "Lễ hội đồ chơi, bắt đầu!",
+      "text": "Dạ Tiệc Đồ Chơi, bắt đầu!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Passive_SSR_001.wav"
     },
     {
       "id": 450,
-      "title": "Kỹ năng Quyết thắng",
+      "title": "Kỹ năng chí mạng",
       "text": "Hãy để lịch sử ghi nhớ vinh quang chiến thắng của chúng ta!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 447,
-      "title": "Hạ gục",
-      "text": "Tuyệt!",
+      "title": "Diệt",
+      "text": "Tuyệt quá!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Kill_001.wav"
     },
     {
       "id": 448,
       "title": "Kết thúc trận-Thắng",
-      "text": "Đừng coi thường sức mạnh của nhà thiết kế đồ chơi nhé!",
+      "text": "Đừng coi thường sức mạnh của Nhà Thiết Kế Đồ Chơi nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Win_001.wav"
     },
     {
       "id": 449,
       "title": "Kết thúc trận-Thua",
-      "text": "Hu…… Mấy tên này xấu hơn vẻ ngoài nhiều…… Đại ác nhân!",
+      "text": "Hu... bọn này xấu xa hơn vẻ bề ngoài nhiều... đồ xấu xa!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LewisCV/VO_Lewis_Single_Lose_001.wav"
     }
   ]

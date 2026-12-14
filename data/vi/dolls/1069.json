@@ -16,7 +16,7 @@
   "weapon": "Ingolf 50",
   "model": "SSD-62D",
   "ammo_model": "RF",
-  "desc": "Dưới vẻ ngoài bí ẩn thanh nhã là dục vọng sâu thẳm, táo bạo như sóng ngầm. Không ai đoán được suy nghĩ của cô, có lẽ trái tim thật của cô chỉ dừng lại vì một người. \"Hì hì hì, Chỉ Huy xem hồ sơ của tôi là có hứng thú với tôi sao? Nếu ngài muốn biết nhiều hơn thì nên đích thân đến tìm tôi. Tôi sẽ từng chút một, không giấu giếm... kể hết mọi thứ của tôi cho ngài nghe nhé. ”",
+  "desc": "Ẩn sau vẻ ngoài bí ẩn và thanh lịch là một khát khao sâu thẳm và táo bạo. Không ai có thể đoán được cô ấy đang nghĩ gì; hoặc có lẽ những cảm xúc thật của cô chỉ dành riêng cho một người nào đó. \"Hehehe, Chỉ Huy thật sự hứng thú với việc dò xét hồ sơ cá nhân của tôi đến vậy sao? Nếu muốn biết thêm về tôi, thì hãy đến hỏi trực tiếp tôi là được. Tôi sẽ phơi bày mọi thứ cho ngài, tỉ mỉ và chi tiết đến từng chân tơ kẽ tóc... không giữ lại gì cả.\"",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1764340582832.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1764561871352.png"
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Đánh thường · Khúc Dạo Đầu Trừng Phạt",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544785598.png\"></p>\n</td>\n<td>\n<p>Khúc Dạo Trừng Phạt Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052299909.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544785598.png\"></p>\n</td>\n<td>\n<p>Khúc Dạo Trừng Phạt Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052299909.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 9 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Dấu Ấn Nung Đỏ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544811378.png\"></p>\n</td>\n<td>\n<p>Dấu Ấn Nóng Bỏng Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052317274.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương Burn lên chúng. Nếu bản thân có Tro Lửa Rực, nhân đôi hệ số sát thương, và nhận Thấu Thị, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544811378.png\"></p>\n</td>\n<td>\n<p>Dấu Ấn Nóng Bỏng Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052317274.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong bán kính 9 ô xung quanh, gây sát thương Burn bằng 130% Tấn Công lên chúng. Nếu bản thân có Tro Lửa Rực, hệ số sát thương nhân đôi, đồng thời nhận Thấu Thị, duy trì 2 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Tuyên Cáo Trói Đỏ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544826257.png\"></p>\n</td>\n<td>\n<p>Tuyên Cáo Trói Đỏ Lv.1</p>\n<p>Chủ động / Diện rộng / Ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052351287.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 4 ô</span> xung quanh, gây <span style=\"color: #ff9900\">120%</span> sát thương Burn theo ATK, lượng sát thương này được chia đều cho mọi mục tiêu trong phạm vi. Nếu bản thân có Tro Lửa Rực, lượng sát thương không chia đều và tạo ô Incineration Tile, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544826257.png\"></p>\n</td>\n<td>\n<p>Tuyên Cáo Trói Đỏ Lv.1</p>\n<p>Chủ động/diện rộng/ô địa hình</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052351287.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn mọi kẻ địch trong bán kính 4 ô xung quanh, gây sát thương Burn bằng 120% Tấn Công lên chúng, lượng sát thương này được chia đều cho mọi mục tiêu trong phạm vi. Nếu bản thân có Tro Lửa Rực thì lượng sát thương không chia đều và tạo ô Incineration Tile, duy trì 3 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 1</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Ân Huệ Đau Đớn",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544841018.png\"></p>\n</td>\n<td>\n<p>Ân Điển Đau Đớn Lv.1</p>\n<p>Quyết thắng/Diện rộng/Buff/Ô địa hình/Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052368679.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong <span style=\"color: #ff9900\">bán kính 5 ô</span> xung quanh, gây 3% sát thương Burn diện rộng theo ATK lên mọi kẻ địch trong bán kính <span style=\"color: #ff9900\">90</span> ô quanh đó, tạo ô Incineration Tile trong phạm vi và triệu hồi Tuần Liệp Giả Type II; nếu Tuần Liệp Giả Type II đã tồn tại, triệu hồi lại ở vị trí mới. Gây Điệp Vũ Cộng Sinh lên bản thân và đồng minh T-Doll gần bản thân nhất, đồng thời gỡ hiệu ứng dụ dẫn cho toàn thể đồng minh.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<div>\n<p>&nbsp;Sát thương ổn định: 2</p>\n</div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544841018.png\"></p>\n</td>\n<td>\n<p>Ân Điển Đau Đớn Lv.1</p>\n<p>Quyết thắng / Diện Rộng / Buff / Ô địa hình / Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052368679.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong bán kính 5 ô xung quanh, gây sát thương Burn diện rộng bằng 90% Tấn Công lên mọi kẻ địch trong bán kính 3 ô quanh ô đó, tạo ô Incineration Tile trong phạm vi và triệu hồi Tuần Liệp Giả Type II, nếu Tuần Liệp Giả Type II đã tồn tại thì triệu hồi lại ở vị trí mới. Gây Điệp Vũ Cộng Sinh lên bản thân và T-Doll đồng minh gần bản thân nhất, đồng thời gỡ hiệu ứng Dụ Dẫn cho toàn thể đồng minh.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<div>\n<p>Sát Thương Ổn Định: 2</p>\n</div>\n</div>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Ân Ban Của Nữ Vương",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544856016.png\"></p>\n</td>\n<td>\n<p>Người Bảo Hộ Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052385188.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương của mọi T-Doll dùng súng bắn tỉa tăng <span style=\"color: #ff9900\">10%</span>.<br>Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>, và khi Loreley có mặt, hiệu ứng Tàn tro của Thermal Conduction được nâng thành Tro Lửa Rực, duy trì <span style=\"color: #ff9900\">2 hiệp lớn</span>.<br>Khi bắt đầu hiệp lớn, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index; Khi kết thúc hành động, nếu trên chiến trường có Tuần Liệp Giả Type II, bản thân nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>, mỗi hiệp kích hoạt <span style=\"color: #ff9900\">1 lần</span>.<br>Trước khi đồng minh chịu sát thương, gây Hỏa Diễm Vô Khuyết lên họ, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544856016.png\"></p>\n</td>\n<td>\n<p>Người Bảo Vệ Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1766052385188.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương mọi T-Doll dùng súng bắn tỉa gây ra tăng 10%. Khi bắt đầu chiến đấu nhận Thermal Conduction, đồng thời khi Loreley có mặt, hiệu ứng Tàn Tro của Thermal Conduction được nâng thành Tro Lửa Rực, duy trì 2 hiệp lớn. Khi bắt đầu hiệp lớn, bản thân nhận 2 điểm Infection Index; khi kết thúc hành động, nếu trên chiến trường có Tuần Liệp Giả Type II, bản thân nhận Chỉ lệnh thêm, mỗi hiệp kích hoạt 1 lần. Trước khi đồng minh nhận sát thương, gây Hỏa Diễm Vô Khuyết lên họ, mỗi hiệp kích hoạt tối đa 3 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Ân Điển Đau Đớn Lv.2</strong></td>\n<td style=\"text-align: center\">Hiệu ứng Điệp Vũ Cộng Sinh có thêm: khi chịu sát thương chí tử, hồi <span style=\"color: #ff9900\">25%</span> HP tối đa cho bản thân và <span style=\"color: #ff9900\">5 điểm</span> Chỉ số ổn định, xua tan mọi debuff và sát thương nhận vào giảm <span style=\"color: #ff9900\">60%</span> trong <span style=\"color: #ff9900\">1 hiệp</span>.<br>Sau khi dùng đánh thường hoặc kỹ năng chủ động, Tuần Liệp Giả Type II tung thêm 1 lần Xung Lân Hỏa.<br>Gỡ thêm hiệu ứng Choáng cho toàn thể đồng minh.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong <span style=\"color: #ff9900\">bán kính 5 ô</span> xung quanh, gây <span style=\"color: #ff9900\">3%</span> sát thương Burn diện rộng theo ATK lên mọi kẻ địch trong bán kính <span style=\"color: #ff9900\">90</span> ô quanh đó, tạo ô Incineration Tile trong phạm vi và triệu hồi Tuần Liệp Giả Type II; nếu Tuần Liệp Giả Type II đã tồn tại, triệu hồi lại ở vị trí mới. Gây Điệp Vũ Cộng Sinh lên bản thân và đồng minh T-Doll gần bản thân nhất, đồng thời gỡ hiệu ứng dụ dẫn và Choáng cho toàn thể đồng minh.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 2</strong></td>\n<td><strong>Ân Huệ Của Nữ Vương Lv.2</strong></td>\n<td>Số lần gây Hỏa Diễm Vô Khuyết tăng lên 5.<br><span style=\"color: #00ccff\">Thêm chỉ lệnh</span> được thay bằng Thêm hành động.<br>Tro Lửa Rực không còn tăng sát thương Burn, đổi thành sát thương gây ra tăng <span style=\"color: #ff9900\">45%</span>.</td>\n<td>Sát thương của mọi T-Doll dùng súng bắn tỉa tăng <span style=\"color: #ff9900\">10%</span>.<br>Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>, và khi Loreley có mặt, hiệu ứng Tàn tro của <span style=\"color: #00ccff\">Thermal Conduction</span> được nâng thành Tro Lửa Rực, duy trì <span style=\"color: #ff9900\">2</span> <span style=\"color: #ff9900\">hiệp</span> lớn.<br>Khi bắt đầu hiệp lớn, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index; Khi kết thúc hành động, nếu trên chiến trường có Tuần Liệp Giả Type II, bản thân nhận Thêm hành động, mỗi hiệp kích hoạt 1 lần.<br>Trước khi đồng minh chịu sát thương, gây Hỏa Diễm Vô Khuyết lên họ, mỗi hiệp kích hoạt tối đa 5 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Ân Điển Đau Đớn Lv.3</strong></td>\n<td>Khi Tuần Liệp Giả Type II xuất hiện, nhận thêm <span style=\"color: #ff9900\">4 điểm</span> Scorch.<br>Hệ số sát thương của Xung Lân Hỏa nhân đôi, và mỗi 1 lần tung Xung Lân Hỏa, sát thương Loreley gây ra tăng <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">60%</span>; Sát thương chí mạng tăng <span style=\"color: #ff9900\">2%</span>, tối đa tăng <span style=\"color: #ff9900\">12%</span>.<br>Gây Hỏa Diễm Vô Khuyết lên toàn thể đồng minh.</td>\n<td>Chọn 1 ô trống trong <span style=\"color: #ff9900\">bán kính 5 ô</span> xung quanh, gây 3% sát thương Burn diện rộng theo ATK lên mọi kẻ địch trong bán kính <span style=\"color: #ff9900\">90</span> ô quanh đó, tạo ô Incineration Tile trong phạm vi và triệu hồi Tuần Liệp Giả Type II; nếu Tuần Liệp Giả Type II đã tồn tại, triệu hồi lại ở vị trí mới. Gây Điệp Vũ Cộng Sinh lên bản thân và đồng minh T-Doll gần bản thân nhất, đồng thời gỡ hiệu ứng dụ dẫn và Choáng cho toàn thể đồng minh, và gây Hỏa Diễm Vô Khuyết.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 4</strong></td>\n<td><strong>Tuyên Cáo Trói Đỏ Lv.2</strong></td>\n<td>Hệ số sát thương tăng <span style=\"color: #ff9900\">30%</span>, phạm vi hiệu lực tăng 1 ô.<br>Mỗi <span style=\"color: #ff9900\">1</span> buff hệ <span style=\"color: #ff9900\">Burn</span> bản thân có, sát thương gây ra tăng <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">40%</span>.</td>\n<td>Chọn mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span> xung quanh, gây <span style=\"color: #ff9900\">150%</span> sát thương Burn theo ATK, lượng sát thương này được chia đều cho mọi mục tiêu trong phạm vi. Nếu bản thân có Tro Lửa Rực, lượng sát thương không chia đều và tạo ô Incineration Tile, duy trì <span style=\"color: #ff9900\">3 hiệp</span>. Mỗi <span style=\"color: #ff9900\">1</span> buff hệ Burn bản thân có, sát thương gây ra tăng <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">40%</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Dấu Ấn Nóng Bỏng Lv.2</strong></td>\n<td>Khi gây sát thương, bỏ qua <span style=\"color: #ff9900\">30%</span> phòng thủ của mục tiêu. Nếu mục tiêu đứng trên <span style=\"color: #ff9900\">Burn</span> Tile, sát thương gây ra tăng <span style=\"color: #ff9900\">60%</span>.</td>\n<td>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> Tấn công sát thương <span style=\"color: #ff9900\">Burn</span> lên chúng. Nếu bản thân có Tro Lửa Rực, nhân đôi hệ số sát thương, và nhận Thấu Thị, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Khi gây sát thương, bỏ qua <span style=\"color: #ff9900\">30%</span> phòng thủ của mục tiêu. Nếu mục tiêu đứng trên Burn Tile, sát thương gây ra tăng <span style=\"color: #ff9900\">60%</span>.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Ân Huệ Của Nữ Vương Lv.3</strong></td>\n<td>Khi Loreley có mặt, điểm <span style=\"color: #00ccff\">Scorch</span> mà mọi đồng minh (không gồm bản thân) nhận được tăng thêm <span style=\"color: #ff9900\">1 điểm</span>. Mỗi <span style=\"color: #ff9900\">1</span> T-Doll hệ Burn trên chiến trường, ATK bản thân tăng <span style=\"color: #ff9900\">6%</span>.<br>ATK của Thủy Triều Nóng Rực do Tuần Liệp Giả Type II gây ra tăng lên <span style=\"color: #ff9900\">12%</span>.<br>Tăng hiệu quả Tro Lửa Rực: mức giảm sát thương nhận vào tăng lên <span style=\"color: #ff9900\">30%</span></td>\n<td>Sát thương của mọi T-Doll dùng súng bắn tỉa tăng <span style=\"color: #ff9900\">10%</span>. Mỗi <span style=\"color: #ff9900\">1</span> T-Doll hệ <span style=\"color: #ff9900\">Burn</span> trên chiến trường, ATK bản thân tăng <span style=\"color: #ff9900\">6%</span>.<br>Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>, và khi Loreley có mặt, hiệu ứng Tàn tro của Thermal Conduction được nâng thành Tro Lửa Rực, duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn; Điểm Scorch mà mọi đồng minh (không gồm bản thân) nhận được tăng thêm <span style=\"color: #ff9900\">1 điểm</span>.<br>Khi bắt đầu hiệp lớn, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index; Khi kết thúc hành động, nếu trên chiến trường có Tuần Liệp Giả Type II, bản thân nhận Thêm hành động, mỗi hiệp kích hoạt 1 lần.<br>Trước khi đồng minh chịu sát thương, gây Hỏa Diễm Vô Khuyết lên họ, mỗi hiệp kích hoạt tối đa 5 lần.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Ân Điển Đau Đớn Lv.2</td>\n<td style=\"text-align: center\">Hiệu ứng Điệp Vũ Cộng Sinh thêm: khi nhận sát thương chí tử, hồi HP bằng 25% HP tối đa của bản thân và 5 điểm Chỉ số ổn định, xua tan mọi debuff đồng thời trong 1 hiệp sát thương nhận vào giảm 60%. Sau khi dùng đánh thường hoặc kỹ năng chủ động, Tuần Liệp Giả Type II tung thêm 1 lần Xung Lân Hỏa. Gỡ thêm hiệu ứng choáng cho toàn thể đồng minh.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong bán kính 5 ô xung quanh, gây sát thương Burn diện rộng bằng 90% Tấn Công lên mọi kẻ địch trong bán kính 3 ô quanh ô đó, tạo ô Incineration Tile trong phạm vi và triệu hồi Tuần Liệp Giả Type II, nếu Tuần Liệp Giả Type II đã tồn tại thì triệu hồi lại ở vị trí mới. Gây Điệp Vũ Cộng Sinh lên bản thân và T-Doll đồng minh gần bản thân nhất, đồng thời gỡ hiệu ứng Dụ Dẫn và choáng cho toàn thể đồng minh.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-2</td>\n<td>Ân Ban Của Nữ Vương Lv.2</td>\n<td>Số lần gây Hỏa Diễm Vô Khuyết tăng lên 5 lần. Chỉ lệnh thêm được thay bằng Thêm hành động. Tro Lửa Rực không còn tăng sát thương Burn, đổi thành sát thương gây ra tăng 45%</td>\n<td>Sát thương mọi T-Doll dùng súng bắn tỉa gây ra tăng 10%. Khi bắt đầu chiến đấu nhận Thermal Conduction, đồng thời khi Loreley có mặt, hiệu ứng Tàn Tro của Thermal Conduction được nâng thành Tro Lửa Rực, duy trì 2 hiệp lớn. Khi bắt đầu hiệp lớn, bản thân nhận 2 điểm Infection Index; khi kết thúc hành động, nếu trên chiến trường có Tuần Liệp Giả Type II, bản thân nhận Thêm hành động, mỗi hiệp kích hoạt 1 lần. Trước khi đồng minh nhận sát thương, gây Hỏa Diễm Vô Khuyết lên họ, mỗi hiệp kích hoạt tối đa 5 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Ân Điển Đau Đớn Lv.3</td>\n<td>Khi Tuần Liệp Giả Type II xuất hiện, nhận thêm 4 điểm Scorch. Hệ số sát thương của Xung Lân Hỏa nhân đôi, đồng thời cứ mỗi 1 lần tung Xung Lân Hỏa, sát thương Loreley gây ra tăng 10%, tối đa tăng 60%; sát thương Chí mạng tăng 2%, tối đa tăng 12%. Gây Hỏa Diễm Vô Khuyết lên toàn thể đồng minh.</td>\n<td>Chọn 1 ô trống trong bán kính 5 ô xung quanh, gây sát thương Burn diện rộng bằng 90% Tấn Công lên mọi kẻ địch trong bán kính 3 ô quanh ô đó, tạo ô Incineration Tile trong phạm vi và triệu hồi Tuần Liệp Giả Type II, nếu Tuần Liệp Giả Type II đã tồn tại thì triệu hồi lại ở vị trí mới. Gây Điệp Vũ Cộng Sinh lên bản thân và T-Doll đồng minh gần bản thân nhất, đồng thời gỡ hiệu ứng Dụ Dẫn và choáng cho toàn thể đồng minh, đồng thời gây Hỏa Diễm Vô Khuyết.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-4</td>\n<td>Tuyên Cáo Trói Đỏ Lv.2</td>\n<td>Hệ số sát thương tăng 30%, phạm vi tác dụng tăng thêm 1 ô. Cứ mỗi 1 hiệu ứng buff hệ Burn bản thân có, sát thương gây ra tăng 10%, tối đa tăng 40%.</td>\n<td>Chọn mọi kẻ địch trong bán kính 5 ô xung quanh, gây sát thương Burn bằng 150% Tấn Công lên chúng, lượng sát thương này được chia đều cho mọi mục tiêu trong phạm vi. Nếu bản thân có Tro Lửa Rực thì lượng sát thương không chia đều và tạo ô Incineration Tile, duy trì 3 hiệp. Cứ mỗi 1 hiệu ứng buff hệ Burn bản thân có, sát thương gây ra tăng 10%, tối đa tăng 40%.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Dấu Ấn Nóng Bỏng Lv.2</td>\n<td>Khi gây Sát Thương bỏ qua <span style=\"color:#f26c1c\">30%</span> Phòng Thủ của mục tiêu. Nếu mục tiêu ở trên ô địa hình loại Burn, Sát Thương gây ra sẽ tăng <span style=\"color:#f26c1c\">60%</span>.</td>\n<td>Chọn 1 kẻ địch trong bán kính 9 ô xung quanh, gây sát thương Burn bằng 130% Tấn Công lên chúng. Nếu bản thân có Tro Lửa Rực, hệ số sát thương nhân đôi, đồng thời nhận Thấu Thị, duy trì 2 hiệp. Khi gây sát thương, bỏ qua 30% Phòng Thủ của mục tiêu. Nếu mục tiêu đứng trên ô Burn Tile thì sát thương gây ra tăng 60%.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Ân Ban Của Nữ Vương Lv.3</td>\n<td>Khi Loreley có mặt, số điểm Scorch mà toàn bộ đơn vị đồng minh (không gồm bản thân) nhận được tăng thêm 1 điểm. Cứ mỗi 1 T-Doll loại Đốt Cháy trên sân, Tấn Công của bản thân tăng 6%. Tấn Công của Thủy Triều Rực Lửa do Tuần Liệp Giả Type II gây ra tăng lên 12%. Hiệu quả Tro Lửa Rực được nâng cấp: sát thương phải nhận giảm tăng lên 30%</td>\n<td>Sát thương do toàn bộ T-Doll dùng súng bắn tỉa gây ra tăng 10%. Cứ mỗi 1 T-Doll loại Đốt Cháy trên sân, Tấn Công của bản thân tăng 6%. Khi bắt đầu chiến đấu, nhận Thermal Conduction, và khi Loreley có mặt, hiệu quả Tàn Tro của Thermal Conduction được nâng cấp thành Tro Lửa Rực, duy trì 2 hiệp lớn; số điểm Scorch mà toàn bộ đơn vị đồng minh (không gồm bản thân) nhận được tăng thêm 1 điểm. Khi bắt đầu hiệp lớn, bản thân nhận 2 điểm Infection Index; khi kết thúc hành động, nếu trên sân có Tuần Liệp Giả Type II, bản thân nhận hành động thêm, mỗi hiệp kích hoạt 1 lần. Trước khi đơn vị đồng minh chịu sát thương, gây Hỏa Diễm Vô Khuyết lên họ, mỗi hiệp kích hoạt tối đa 5 lần.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -74,11 +74,11 @@
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544915221.png\"></td>\n<td>\n<h2>Fixed Key·Ngưỡng Đau</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bị động Xung Lân Hỏa của Tuần Liệp Giả Type II gây sát thương, gây <span style=\"color: #00ccff\">Overflow Fire</span> lên mục tiêu, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544915221.png\"></td>\n<td>\n<h2>Fixed Key-Ngưỡng Đau Đớn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kỹ năng bị động Xung Lân Hỏa của Tuần Liệp Giả Type II gây sát thương, gây Overflow Fire lên mục tiêu, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544927213.png\"></td>\n<td>\n<h2>Fixed Key·Giấc Mơ Vương Vấn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi trên chiến trường có Tuần Liệp Giả Type II, sát thương Burn của toàn thể đồng minh tăng 7%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544927213.png\"></td>\n<td>\n<h2>Fixed Key-Mộng Quấn Quanh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi trên sân có Tuần Liệp Giả Type II, sát thương Burn do toàn bộ đơn vị đồng minh gây ra tăng 7%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
@@ -86,18 +86,22 @@
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544955196.png\"></td>\n<td>\n<h2>Fixed Key·Nhịp Bước Của Ác Quỷ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu chiến đấu, nhận Tăng di chuyển III, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544955196.png\"></td>\n<td>\n<h2>Fixed Key-Bước Đi Ác Quỷ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu chiến đấu, nhận Tăng Di Chuyển III, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544967745.png\"></td>\n<td>\n<h2>Fixed Key·Kẻ Thống Trị Tuyệt Đối</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi quái thường hệ Sinh Hài kết thúc hành động mà đứng trong bán kính 3 ô quanh Tuần Liệp Giả Type II, tiêu diệt thẳng mục tiêu đó. (Hạ gục bằng cơ chế không gây sát thương)</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544967745.png\"></td>\n<td>\n<h2>Fixed Key-Kẻ Chi Phối Tuyệt Đối</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi quái thường loại ELID kết thúc hành động, nếu dừng lại trong bán kính 3 ô quanh Tuần Liệp Giả Type II thì tiêu diệt thẳng mục tiêu đó. (Hạ gục bằng cơ chế không gây sát thương)</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784544980813.png\"></td>\n<td>\n<h2>Common Key·Tiếng Thở Dài Thỏa Mãn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764405202464.png\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bản thân có buff hệ Burn, tỷ lệ chí mạng tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Expansion Key",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\">\n<table>\n<tbody>\n<tr>\n<td><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://wdcdn.qpic.cn/MTY4ODg1MTEyMTAwODUwNg_205902_cxioIb003X7-komH_1791617284?w=256&amp;h=256\"></td>\n</tr>\n</tbody>\n</table>\n</td>\n<td>\n<h2>Expansion Key · Đặc quyền của nữ chủ nhân</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Tấn Công của bản thân tăng 30%. Cứ mỗi 1 lần Tuần Liệp Giả Type II tung Xung Lân Hỏa, hệ số sát thương của kỹ năng chủ động Vết Sẹo Rực Cháy và Xung Lân Hỏa ở hiệp sau tăng 12%. Khi bắt đầu hiệp, cứ mỗi 1 T-Doll súng bắn tỉa trên sân, sát thương do T-Doll súng bắn tỉa gây ra tăng 5%, duy trì 1 hiệp lớn. Nếu đơn vị đồng minh có Tro Lửa Rực, sát thương Burn của họ tăng thêm 30%. Khi bắt đầu chiến đấu, nếu số T-Doll đồng minh loại Đốt Cháy từ 3 trở lên, gây Tăng Tấn Công II lên toàn bộ đơn vị đồng minh trong phạm vi toàn sân, duy trì 2 hiệp, và Tăng Tấn Công II duy trì 2 hiệp mà Loreley gây ra về sau được thay bằng Thế Công Nóng Bỏng II.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">Support*5 Sentinel*1</td>\n<td style=\"text-align: center\">Mỗi 1 lần bản thân gây sát thương Burn, sát thương Burn của mọi đồng minh tăng 1%, tối đa tăng 3%. Không cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">Bulwark*1 Support*7 Sentinel*2</td>\n<td style=\"text-align: center\">Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">Bulwark*2 Support*8 Sentinel*3</td>\n<td style=\"text-align: center\">Sát thương Burn gây ra tăng 5%</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">Bulwark*3 Support*11 Sentinel*4</td>\n<td style=\"text-align: center\">Sát thương mọi đồng minh gây ra tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">Bulwark*4 Support*15 Sentinel*4</td>\n<td style=\"text-align: center\">Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">Bulwark*5 Support*18 Sentinel*6</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, tăng 3% ATK cho 2 đồng minh có ATK ban đầu cao nhất, không thể cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
+  "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Hình Thái Hiển Thị</td>\n<td style=\"text-align: center\">Cấp mở khóa</td>\n<td style=\"text-align: center\">Nhân tố hiển thị</td>\n<td style=\"text-align: center\">Hiệu ứng</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Sống</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">Support*5Sentinel1</td>\n<td style=\"text-align: center\">Mỗi lần gây <span style=\"color:#e67129\">Sát Thương Burn</span>, <span style=\"color:#e67129\">Sát Thương Burn</span> tất cả đơn vị đồng minh gây ra tăng <span style=\"color:#f26c1c\">1%</span>, tối đa tăng <span style=\"color:#f26c1c\">3%</span>. Không thể cộng dồn.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Non</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">Bulwark*1Support*7Sentinel*2</td>\n<td style=\"text-align: center\">Sát Thương Dị Vị và Sát Thương Physical phải chịu giảm <span style=\"color:#f26c1c\">5%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Mầm Hoa</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">Bulwark*2Support*8,Sentinel*3</td>\n<td style=\"text-align: center\">Sát thương Đốt Cháy gây ra tăng 5%</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Nụ Hoa</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">Bulwark*3Support*11Sentinel*4</td>\n<td style=\"text-align: center\">Sát Thương tất cả đơn vị đồng minh gây ra tăng <span style=\"color:#f26c1c\">4%</span>, tối đa cộng dồn <span style=\"color:#f26c1c\">3 lớp</span>, khi cộng dồn, hiệu ứng lần lượt giảm <span style=\"color:#f26c1c\">1%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Đài Hoa</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">Bulwark*4Support*15Sentinel*4</td>\n<td style=\"text-align: center\">Tấn Công và HP tối đa tăng <span style=\"color:#f26c1c\">4%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Đóa Hoa</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">Bulwark*5Support*18Sentinel*6</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, tăng Tấn Công của <span style=\"color:#f26c1c\">2</span> đơn vị đồng minh có Tấn Công ban đầu cao nhất thêm <span style=\"color:#f26c1c\">3%</span>, không thể cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
   "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1765007545830.png\"></td>\n<td>\n<h1><strong>Dạ Khúc Thủy Triều &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; <a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10693\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng bắn tỉa/Heavy Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Mẫu súng trường chống vật liệu đặc chế riêng cho Loreley, nòng được đúc lại bằng công nghệ tiên tiến, tích hợp bộ hãm thanh hiệu suất cao thế hệ mới. Bộ cải tạo này giúp súng có độ chính xác tầm xa tối đa, đồng thời tiếng nổ và lửa đầu nòng khi khai hỏa giảm đến mức thấp nhất, có thể lặng lẽ hạ mục tiêu chỉ một phát trong đêm tối.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶ Nâng cấp quân bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
   "development": "<table>\n<tbody>\n<tr>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=106398&amp;hash_flag=2\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1764753479809.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=106393&amp;hash_flag=2\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1764754416361.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=107716&amp;hash_flag=2\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1765781235243.png\"></a></td>\n<td><a href=\"https://gf2-bbs.exiliumgf.com/threadInfo?id=106210&amp;hash_flag=2\"><img src=\"https://community-cdn.exiliumgf.com/prod/image/1764754169682.png\"></a></td>\n</tr>\n</tbody>\n</table>",
   "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>&nbsp; Dưới vẻ ngoài bí ẩn thanh nhã là dục vọng sâu thẳm, táo bạo như sóng ngầm. Không ai đoán được suy nghĩ của cô, có lẽ trái tim thật của cô chỉ dừng lại vì một người.<br>\"Hì hì hì, Chỉ Huy xem hồ sơ của tôi là có hứng thú với tôi sao? Nếu ngài muốn biết nhiều hơn thì nên đích thân đến tìm tôi. Tôi sẽ từng chút một, không giấu giếm... kể hết mọi thứ của tôi cho ngài nghe nhé. ”</p>\n</td>\n</tr>\n</tbody>\n</table>",
@@ -121,7 +125,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221283710.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221298432.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221323904.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221324013.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221323965.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221351338.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221361641.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221361638.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221361644.png\"></p>"
     },
     {
@@ -136,68 +140,68 @@
   "voices": [
     {
       "id": 1493,
-      "title": "Thường ngày-01",
-      "text": "Chán lắm sao? Chỉ huy, tôi biết khá nhiều chuyện thú vị đấy, muốn nghe thì lại gần thêm chút nữa nhé……",
+      "title": "Nhật ký-01",
+      "text": "Chán à? Tôi biết nhiều chuyện hay, lại gần nghe đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Daily_001.wav"
     },
     {
       "id": 1494,
-      "title": "Thường ngày-02",
-      "text": "Vài ngày nữa có tiệc rượu, tôi còn thiếu một người đi cùng…… Chỉ huy, ngài có hứng thú không? Ừm, tôi muốn ngài đi cùng tôi.",
+      "title": "Nhật ký-02",
+      "text": "Buổi tiệc rượu vài ngày tới, tôi thiếu một người đồng hành... Chỉ Huy, ngài có hứng thú không? Tôi muốn ngài đi cùng tôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Daily_002.wav"
     },
     {
       "id": 1495,
-      "title": "Thường ngày-03",
-      "text": "Hì hì…… ác quỷ? Ngài có hiểu lầm tôi không, tôi lại gần ngài chỉ là muốn chỉnh lại cổ áo cho ngài thôi, loại ác quỷ nào lại làm chuyện này chứ?",
+      "title": "Nhật ký-03",
+      "text": "Hì hì... ác quỷ? Có phải ngài hiểu lầm không, tôi tiến lại gần ngài là muốn giúp ngài chỉnh lại cổ áo, loại ác quỷ nào lại làm chuyện đó?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Daily_003.wav"
     },
     {
       "id": 1496,
-      "title": "Thường ngày-04",
+      "title": "Nhật ký-04",
       "text": "Bộ lễ phục mới đến, phần ngực hình như hơi chật nhỉ, Chỉ huy, ngài giúp tôi chỉnh lại được không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Daily_004.wav"
     },
     {
       "id": 1497,
-      "title": "Thường ngày-05",
-      "text": "Nếu cứ tiếp tục chạm vào…… có thể sẽ nguy hiểm hơn đấy? Đừng quên, bây giờ ở đây chỉ có anh và tôi, đúng vậy, chỉ có hai chúng ta……",
+      "title": "Nhật ký-05",
+      "text": "Nếu còn tiếp tục chạm vào nữa... có thể sẽ trở nên nguy hiểm hơn? Đừng quên, bây giờ ở đây chỉ có ngươi và ta, chỉ có hai chúng ta...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Daily_005.wav"
     },
     {
       "id": 1498,
-      "title": "Nâng cấp-01",
-      "text": "Đây mới là điều tôi muốn……",
+      "title": "Thăng cấp-01",
+      "text": "Đây mới là điều ta muốn...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Up_001.wav"
     },
     {
       "id": 1499,
-      "title": "Nâng cấp-02",
-      "text": "Để tôi dạy ngài cách làm nhé?",
+      "title": "Thăng cấp-02",
+      "text": "Để tôi dạy ngài nên làm thế nào nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Up_002.wav"
     },
     {
       "id": 1500,
-      "title": "Nâng cấp-03",
-      "text": "Ôi, Chỉ huy thật xấu bụng.",
+      "title": "Thăng cấp-03",
+      "text": "Ái chà, Chỉ Huy thật là xấu tính.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Up_003.wav"
     },
     {
       "id": 1501,
-      "title": "Nâng cấp-04",
-      "text": "Haa…… Chỉ huy, tôi vẫn chưa thỏa mãn đâu?",
+      "title": "Thăng cấp-04",
+      "text": "Ha... Chỉ Huy, ta vẫn chưa thấy thỏa mãn a?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Up_004.wav"
     },
     {
       "id": 1502,
-      "title": "Nâng cấp-05",
-      "text": "Tôi sẽ không để ngài trốn thoát……",
+      "title": "Thăng cấp-05",
+      "text": "Tôi sẽ không để ngài trốn thoát...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Up_005.wav"
     },
     {
       "id": 1503,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium...",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Title_001.wav"
     },
     {
@@ -209,13 +213,13 @@
     {
       "id": 1505,
       "title": "Tâm sự-01",
-      "text": "Ôi, ngài vẫn đáng yêu như vậy, khiến tôi không khỏi muốn trêu ngài một chút, hì hì……",
+      "text": "Ngài vẫn đáng yêu thật, khiến tôi muốn trêu một chút, hì hì...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Friendliness_001.wav"
     },
     {
       "id": 1506,
       "title": "Tâm sự-02",
-      "text": "Tôi thích ánh mắt hiện giờ của ngài…… Có điều, có thể thẳng thắn hơn nữa chứ?",
+      "text": "Tôi thích ánh mắt hiện tại của ngài... nhưng, có thể thẳng thắn hơn chút nữa, đúng không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Friendliness_002.wav"
     },
     {
@@ -227,13 +231,13 @@
     {
       "id": 1508,
       "title": "Tâm sự-04",
-      "text": "Chỉ huy cần thì lúc nào cũng có thể đến phòng tôi, tôi sẽ cho ngài những gì tốt nhất……",
+      "text": "Nếu Chỉ Huy cần, lúc nào cũng có thể đến phòng tôi, tôi sẽ dành cho ngài những điều tốt nhất...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Friendliness_004.wav"
     },
     {
       "id": 1509,
       "title": "Tâm sự-05",
-      "text": "Dù là T-Doll cũng cần được bảo dưỡng và nâng niu. Chỉ huy, ngài có nên chạm vào tôi thật —— cẩn thận hơn không?",
+      "text": "Ngay cả là Doll, cũng cần được bảo dưỡng và chăm sóc. Chỉ Huy, chẳng phải ngài nên chạm vào tôi kỹ... lưỡng hơn sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Friendliness_005.wav"
     },
     {
@@ -245,7 +249,7 @@
     {
       "id": 1511,
       "title": "Tâm sự-07",
-      "text": "Tôi có thể trở thành bất cứ thân phận nào, chỉ cần ngài cần. Hì hì…… Chỉ huy, phải tận dụng tôi cho tốt nhé?",
+      "text": "Tôi có thể trở thành bất cứ thân phận nào, chỉ cần ngài muốn. Ha ha... Chỉ Huy, tận dụng tôi thật tốt nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Friendliness_007.wav"
     },
     {
@@ -257,7 +261,7 @@
     {
       "id": 1514,
       "title": "Vào đội",
-      "text": "Lâu rồi không gặp, Chỉ huy, ngài vẫn như xưa nhỉ, hì hì…… Nào, thử gọi cái tên mới của tôi đi…… đúng rồi, là Loreley đấy. Không nhớ cũng không sao, tôi sẽ để ngài dùng cơ thể mà làm quen với cái tên này……",
+      "text": "Đã lâu không gặp, ngài vẫn giống như xưa, hì hì... Nào, thử gọi cái tên mới của tôi xem... Đúng rồi, là Loreley. Không nhớ cũng không sao, tôi sẽ khiến ngài phải ghi nhớ cái tên này...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -265,49 +269,49 @@
     {
       "id": 931,
       "title": "Ngữ khí-01",
-      "text": "Lại bên cạnh tôi đi……",
+      "text": "Đến bên cạnh ta nào...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Tone_Positive_001.wav"
     },
     {
       "id": 932,
       "title": "Ngữ khí-02",
-      "text": "Tôi sẽ tận hưởng trò chơi này……",
+      "text": "Ta sẽ tận hưởng trò chơi này...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Tone_Positive_002.wav"
     },
     {
       "id": 933,
       "title": "Ngữ khí-03",
-      "text": "Đau lắm sao?",
+      "text": "Đau lắm à?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Tone_Positive_003.wav"
     },
     {
       "id": 934,
       "title": "Ngữ khí-04",
-      "text": "Để tôi giúp ngài nhé?",
+      "text": "Tôi giúp ngài nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Tone_Positive_004.wav"
     },
     {
       "id": 935,
       "title": "Ngữ khí-05",
-      "text": "Tuân lệnh.",
+      "text": "Nghe theo chỉ lệnh.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Tone_Positive_005.wav"
     },
     {
       "id": 936,
       "title": "Ngữ khí-06",
-      "text": "Ra lệnh cho tôi đi.",
+      "text": "Hãy ra lệnh cho ta.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Tone_Positive_006.wav"
     },
     {
       "id": 937,
       "title": "Ngữ khí-07",
-      "text": "Hì hì……",
+      "text": "Hừm…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Tone_Positive_007.wav"
     },
     {
       "id": 938,
       "title": "Ngữ khí-08",
-      "text": "Tiếc thật……",
+      "text": "Tiếc quá...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Tone_Negative_001.wav"
     },
     {
@@ -319,55 +323,55 @@
     {
       "id": 940,
       "title": "Ngữ khí-10",
-      "text": "Hừ……",
+      "text": "Hừ...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Series_Tone_Negative_003.wav"
     },
     {
       "id": 941,
       "title": "Kỹ năng-01",
-      "text": "Cẩn thận, tiếp theo mới là phần chính đó.",
+      "text": "Cẩn thận, tiếp theo mới là màn kịch chính.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Skill_001.wav"
     },
     {
       "id": 942,
       "title": "Kỹ năng-02",
-      "text": "Giờ chạy thì không kịp đâu.",
+      "text": "Bây giờ chạy trốn không kịp rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Skill_002.wav"
     },
     {
       "id": 943,
       "title": "Kỹ năng-03",
-      "text": "Chịu đựng một chút nhé?",
+      "text": "Nhẫn nại một chút nào?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Hit_001.wav"
     },
     {
       "id": 948,
       "title": "Kỹ năng-04",
-      "text": "Đây là bí mật……",
+      "text": "Đây là bí mật...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Passive_SSR_001.wav"
     },
     {
       "id": 947,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Đừng đầu hàng nhanh quá nhé?",
+      "title": "Kỹ năng chí mạng",
+      "text": "Đừng đầu hàng quá sớm nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 944,
-      "title": "Hạ gục",
-      "text": "Chúc ngủ ngon.",
+      "title": "Diệt",
+      "text": "Mơ một giấc mơ đẹp.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Kill_001.wav"
     },
     {
       "id": 945,
       "title": "Kết thúc trận-Thắng",
-      "text": "Hì hì, vẻ mặt thỏa mãn của ngài khiến tôi phấn khích hơn bất cứ điều gì.",
+      "text": "Ha ha, biểu cảm thỏa mãn của ngài khiến tôi hưng phấn hơn tất cả.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Win_001.wav"
     },
     {
       "id": 946,
       "title": "Kết thúc trận-Thua",
-      "text": "Xin lỗi, Chỉ huy, lát nữa hãy để tôi an ủi ngài thật tốt nhé?",
+      "text": "Xin lỗi, Chỉ Huy, lát nữa hãy để tôi an ủi ngài nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/VO_Lorelei_Single_Lose_001.wav"
     }
   ]

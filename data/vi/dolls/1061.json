@@ -16,7 +16,7 @@
   "weapon": "Lahti-Saloranta M/26",
   "model": "SSD-62D",
   "ammo_model": "MG",
-  "desc": "Là một T-Doll, ấn tượng đầu tiên cô để lại là người nóng tính, khi giao tiếp dễ bồn chồn, nhất là khi bị hiểu lầm thì sự bồn chồn càng rõ rệt, thậm chí đến mức luống cuống tay chân, cố chấp chui vào ngõ cụt. Nhưng thực ra đó chỉ là vì cô không giỏi biểu đạt bản thân. Tìm hiểu sâu hơn sẽ thấy cô là người nghiêm túc, cẩn thận, làm việc tỉ mỉ không sai một li.\n“...Giữ nụ cười, ánh mắt đừng quá dữ, giữ nụ cười... Trông tôi vẫn còn nghiêm nghị lắm sao? Tôi vẫn đang học cách mỉm cười, bạn kiên nhẫn một chút nhé.”",
+  "desc": "Ấn tượng đầu tiên cô để lại cho người khác là hình ảnh một Doll thiếu kiên nhẫn, thường lo lắng khi giao tiếp với người khác. Điều này càng trở nên rõ ràng hơn mỗi khi lời nói của cô bị hiểu lầm, đôi khi khiến cô rơi vào bế tắc và chăm chú thái quá vào những vấn đề không liên quan. Tuy nhiên, đó chỉ đơn giản là vì cô không biết bày tỏ bản thân đúng cách. Những ai dành thời gian thấu hiểu cô sẽ nhận ra cô nhạy cảm và cẩn trọng đến mức nào, cũng như tinh thần cầu toàn của cô trong công việc. \"...Cứ cười lên, đừng nhìn chằm chằm vào người ta, cứ cười lên... Chắc giờ ta trông dữ dằn lắm phải không? Ta vẫn còn đang học cách cười, nên xin hãy kiên nhẫn nhé.\"",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1764140502768.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1764140541241.png"
@@ -36,26 +36,26 @@
   "skills": [
     {
       "name": "Thường·Đập Tôi Lạnh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546511422.png\"></p>\n</td>\n<td>\n<p>Đả Kích Lạnh Tôi Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764399309416.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546511422.png\"></p>\n</td>\n<td>\n<p>Đòn Đánh Tôi Lạnh Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764399309416.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Giao Thức Gia Cố",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546541558.png\"></p>\n</td>\n<td>\n<p>Giao Thức Gia Cố Lv.1</p>\n<p>Chủ động / Triệu hồi / Phòng hộ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764399412455.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong bán kính 8 ô xung quanh, triệu hồi Cấu Trang Hiệp Phòng. Nếu Cấu Trang Hiệp Phòng tồn tại, chuyển nó đến ô địa hình đã chọn. Nếu hiệp này chưa dùng kỹ năng chủ động Giao Thức Phá Dỡ, có thể dùng một lần Giao Thức Phá Dỡ. Sau khi Cấu Trang Hiệp Phòng chết, kỹ năng vào hồi chiêu 3 hiệp.</p>\n<p><br>Sau khi Cấu Trang Hiệp Phòng chết, kỹ năng vào hồi chiêu <span style=\"color: #ff9900\">3 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546541558.png\"></p>\n</td>\n<td>\n<p>Giao Thức Gia Cố Lv.1</p>\n<p>Chủ động/Triệu hồi/Phòng Hộ</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764399412455.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong bán kính 8 ô xung quanh, triệu hồi Cấu Trang Hỗ Trợ Phòng Thủ. Nếu Cấu Trang Hỗ Trợ Phòng Thủ tồn tại, chuyển nó lên ô địa hình đã chọn. Nếu trong hiệp này chưa dùng kỹ năng chủ động Giao Thức Phá Dỡ, có thể dùng 1 lần Giao Thức Phá Dỡ. Sau khi Cấu Trang Hỗ Trợ Phòng Thủ chết, kỹ năng vào hồi chiêu 3 hiệp.</p>\n<p>Sau khi Cấu Trang Hỗ Trợ Phòng Thủ chết, kỹ năng vào hồi chiêu 3 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Giao Thức Phá Dỡ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546559402.png\"></p>\n</td>\n<td>\n<p>Giao Thức Phá Dỡ Lv.1</p>\n<p>Chủ động / Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764399487667.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong bán kính 8 ô xung quanh, triệu hồi Cấu Trang Hiệp Chiến. Nếu Cấu Trang Hiệp Chiến tồn tại, chuyển nó đến ô địa hình đã chọn. Nếu hiệp này chưa dùng kỹ năng chủ động Giao Thức Gia Cố, có thể dùng một lần Giao Thức Gia Cố. Sau khi Cấu Trang Hiệp Chiến chết, kỹ năng vào hồi chiêu 3 hiệp.</p>\n<p><br>Sau khi Cấu Trang Hiệp Chiến chết, kỹ năng vào hồi chiêu <span style=\"color: #ff9900\">3 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546559402.png\"></p>\n</td>\n<td>\n<p>Giao Thức Phá Dỡ Lv.1</p>\n<p>Chủ động / Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764399487667.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong bán kính 8 ô xung quanh, triệu hồi Cấu Trang Hỗ Trợ Chiến Đấu. Nếu Cấu Trang Hỗ Trợ Chiến Đấu tồn tại, chuyển nó lên ô địa hình đã chọn. Nếu trong hiệp này chưa dùng kỹ năng chủ động Giao Thức Gia Cố, có thể dùng 1 lần Giao Thức Gia Cố. Sau khi Cấu Trang Hỗ Trợ Chiến Đấu chết, kỹ năng vào hồi chiêu 3 hiệp.</p>\n<p>Sau khi Cấu Trang Hỗ Trợ Chiến Đấu chết, kỹ năng vào hồi chiêu 3 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết Thắng·Sóng Giận Liên Hoàn",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546574296.png\"></p>\n</td>\n<td>\n<p>Sóng Dữ Nổ Chuỗi Lv.1</p>\n<p>Quyết thắng/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1764399593592.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây sát thương Physical diện rộng bằng <span style=\"color: #ff9900\">100%</span> Tấn công lên mọi kẻ địch trong hình quạt <span style=\"color: #ff9900\">6 ô</span> phía trước.<br>Thời gian hồi chiêu của kỹ năng chủ động Giao Thức Gia Cố và kỹ năng chủ động Giao Thức Phá Dỡ giảm <span style=\"color: #ff9900\">1 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3 Tiêu hao Infection: 6</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546574296.png\"></p>\n</td>\n<td>\n<p>Sóng Nộ Nổ Dây Chuyền Lv.1</p>\n<p>Quyết thắng/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1764399593592.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây sát thương Physical diện rộng bằng 100% Tấn Công lên mọi đơn vị kẻ địch trong phạm vi hình quạt 6 ô phía trước. Thời gian hồi chiêu của kỹ năng chủ động Giao Thức Gia Cố và kỹ năng chủ động Giao Thức Phá Dỡ giảm 1 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3  Tiêu hao Infection: 6</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Hiệu Chỉnh Cờ Lê",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546586346.png\"></p>\n</td>\n<td>\n<p>Hiệu Chỉnh Cờ Lê Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764399662076.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sau đánh thường, nhận 1 điểm Infection Index. Khi đồng minh (trừ bản thân) tấn công Physical chủ động, bản thân nhận 1 điểm Infection Index, tối đa 2 điểm mỗi hiệp. Cứ mỗi 1 điểm Infection Index nhận được, gây 1 tầng Đột Phá Hiệu Năng lên mọi Cấu Trang. Khi Cấu Trang có 10 tầng Đột Phá Hiệu Năng chết, kẻ địch trong bán kính 3 ô quanh nó chịu sát thương Physical bằng 100% Phòng thủ của Cấu Trang (không kích hoạt tấn công chi viện, phục kích và phản công).</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546586346.png\"></p>\n</td>\n<td>\n<p>Hiệu Chỉnh Cờ Lê Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764399662076.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sau Đánh thường, nhận 1 điểm Infection Index. Khi đơn vị đồng minh (không bao gồm bản thân) tấn công chủ động bằng Physical, bản thân nhận 1 điểm Infection Index, mỗi hiệp tối đa 2 điểm. Mỗi khi nhận 1 điểm Infection Index, gây 1 tầng Đột Phá Hiệu Năng lên mọi Cấu Trang. Khi Cấu Trang có 10 tầng Đột Phá Hiệu Năng chết, mục tiêu kẻ địch trong bán kính 3 ô xung quanh nhận sát thương Physical bằng 100% Phòng Thủ của Cấu Trang (không kích hoạt tấn công chi viện, phục kích và phản công).</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Giao Thức Phá Dỡ Lv.2</strong></td>\n<td style=\"text-align: center\">Tầm bắn của đánh thường Kỹ Xảo Tháo Dỡ của Cấu Trang Hiệp Chiến mở rộng đến <span style=\"color: #ff9900\">5 ô</span>, đồng thời khi tấn công gây Khe Nứt Ứng Lực lên mục tiêu, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Cấu Trang Hiệp Chiến thêm kỹ năng bị động Cải Tạo Bổ Sung, khi xuất hiện gây <span style=\"color: #ff9900\">4 điểm</span> sát thương ổn định lên kẻ địch trong <span style=\"color: #ff9900\">bán kính 5 ô</span> xung quanh, và gây Khe Nứt Ứng Lực, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, triệu hồi Cấu Trang Hiệp Chiến. Nếu Cấu Trang Hiệp Chiến tồn tại, chuyển nó đến ô địa hình đã chọn. Nếu hiệp này chưa dùng kỹ năng chủ động Giao Thức Gia Cố, có thể dùng một lần Giao Thức Gia Cố. Sau khi Cấu Trang Hiệp Chiến chết, kỹ năng vào hồi chiêu <span style=\"color: #ff9900\">3 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Giao Thức Gia Cố Lv.2</strong></td>\n<td style=\"text-align: center\">Phạm vi hiệu lực kỹ năng của Cấu Trang Hiệp Chiến mở rộng đến <span style=\"color: #ff9900\">5 ô</span>. Kỹ năng bị động Tập Trung Sửa Chữa thêm hiệu ứng: hồi HP bằng <span style=\"color: #ff9900\">100%</span> Phòng thủ và <span style=\"color: #ff9900\">2 điểm</span> Chỉ số ổn định cho đồng minh kết thúc hành động trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh bản thân, đồng thời gây Khế Ước Bảo Hộ, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Kỹ năng bị động Ý Thức An Toàn thêm hiệu ứng: khi xuất hiện, phục hồi độ bền của mọi vật cản trong <span style=\"color: #ff9900\">bán kính 5 ô</span> quanh bản thân.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, triệu hồi Cấu Trang Hiệp Phòng. Nếu Cấu Trang Hiệp Phòng tồn tại, chuyển nó đến ô địa hình đã chọn. Nếu hiệp này chưa dùng kỹ năng chủ động Giao Thức Phá Dỡ, có thể dùng một lần Giao Thức Phá Dỡ. Sau khi Cấu Trang Hiệp Phòng chết, kỹ năng vào hồi chiêu <span style=\"color: #ff9900\">3 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Sóng Dữ Nổ Chuỗi Lv.2</strong></td>\n<td style=\"text-align: center\">Xóa thời gian hồi chiêu của kỹ năng chủ động Giao Thức Gia Cố và kỹ năng chủ động Giao Thức Phá Dỡ. Hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công cho toàn thể đồng minh, đồng thời gây Cấu Kiện Chịu Lực, duy trì <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây sát thương Physical diện rộng bằng <span style=\"color: #ff9900\">100%</span> Tấn công lên mọi kẻ địch trong hình quạt <span style=\"color: #ff9900\">6 ô</span> phía trước, đồng thời gây Cấu Kiện Chịu Lực, duy trì <span style=\"color: #ff9900\">2 hiệp</span>. Xóa thời gian hồi chiêu của kỹ năng chủ động Giao Thức Gia Cố và kỹ năng chủ động Giao Thức Phá Dỡ.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Giao Thức Phá Dỡ Lv.3</strong></td>\n<td style=\"text-align: center\">Thời gian hồi chiêu kỹ năng giảm <span style=\"color: #ff9900\">1 hiệp</span>. Tấn công và Phòng thủ kế thừa của Cấu Trang Hiệp Chiến lần lượt tăng lên <span style=\"color: #ff9900\">100%</span>. Số lần tấn công của đánh thường Cấu Trang Hiệp Chiến tăng <span style=\"color: #ff9900\">1 lần</span>.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, triệu hồi Cấu Trang Hiệp Chiến. Nếu Cấu Trang Hiệp Chiến tồn tại, chuyển nó đến ô địa hình đã chọn. Nếu hiệp này chưa dùng kỹ năng chủ động Giao Thức Gia Cố, có thể dùng một lần Giao Thức Gia Cố. Sau khi Cấu Trang Hiệp Chiến chết, kỹ năng vào hồi chiêu <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Giao Thức Gia Cố Lv.3</strong></td>\n<td style=\"text-align: center\">Thời gian hồi chiêu kỹ năng giảm <span style=\"color: #ff9900\">1 hiệp</span>. Tấn công và Phòng thủ kế thừa của Cấu Trang Hiệp Phòng lần lượt tăng lên <span style=\"color: #ff9900\">100%</span>. Tăng hiệu quả kỹ năng bị động Ý Thức An Toàn, HP hồi khi xuất hiện tăng lên <span style=\"color: #ff9900\">200%</span>, Chỉ số ổn định tăng lên <span style=\"color: #ff9900\">4 điểm</span>. Tăng hiệu quả kỹ năng bị động Tập Trung Sửa Chữa, không còn giới hạn ở đồng minh không được giảm sát thương từ vật cản, mọi đồng minh trong phạm vi đều giảm <span style=\"color: #ff9900\">30%</span> sát thương nhận vào.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, triệu hồi Cấu Trang Hiệp Phòng. Nếu Cấu Trang Hiệp Phòng tồn tại, chuyển nó đến ô địa hình đã chọn. Nếu hiệp này chưa dùng kỹ năng chủ động Giao Thức Phá Dỡ, có thể dùng một lần Giao Thức Phá Dỡ. Sau khi Cấu Trang Hiệp Phòng chết, kỹ năng vào hồi chiêu <span style=\"color: #ff9900\">2 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Hiệu Chỉnh Cờ Lê Lv.2</strong></td>\n<td style=\"text-align: center\">Cứ mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index có, hệ số sát thương của đánh thường Đả Kích Lạnh Tôi tăng <span style=\"color: #ff9900\">5%</span>. Tăng hiệu quả Đột Phá Hiệu Năng, Tấn công và Phòng thủ đều tăng lên <span style=\"color: #ff9900\">5%</span>.</td>\n<td style=\"text-align: center\">Sau đánh thường, nhận <span style=\"color: #ff9900\">1 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>. Khi đồng minh (trừ bản thân) tấn công Physical chủ động, bản thân nhận <span style=\"color: #ff9900\">1 điểm</span> Infection Index, tối đa <span style=\"color: #ff9900\">2 điểm</span> mỗi hiệp. Cứ mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index nhận được, khi Cấu Trang bị gây <span style=\"color: #ff9900\">1 tầng</span> Đột Phá Hiệu Năng chết, kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh nó chịu sát thương Physical bằng <span style=\"color: #ff9900\">100%</span> Phòng thủ của Cấu Trang (không kích hoạt tấn công chi viện, phục kích và phản công). Cứ mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index có, hệ số sát thương của đánh thường Đả Kích Lạnh Tôi tăng <span style=\"color: #ff9900\">5%</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn 1</td>\n<td style=\"text-align: center\">Giao Thức Phá Dỡ Lv.2</td>\n<td style=\"text-align: center\">Tầm bắn của Đánh thường Kỹ Thuật Tháo Dỡ của Cấu Trang Hỗ Trợ Chiến Đấu mở rộng lên 5 ô, đồng thời khi tấn công gây Khe Nứt Ứng Suất lên mục tiêu, duy trì 2 hiệp. Cấu Trang Hỗ Trợ Chiến Đấu có thêm kỹ năng bị động Cải Tạo Bổ Sung, khi xuất hiện gây 4 điểm sát thương ổn định lên đơn vị kẻ địch trong bán kính 5 ô xung quanh, đồng thời gây Khe Nứt Ứng Suất, duy trì 2 hiệp.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong bán kính 8 ô xung quanh, triệu hồi Cấu Trang Hỗ Trợ Chiến Đấu. Nếu Cấu Trang Hỗ Trợ Chiến Đấu tồn tại, chuyển nó lên ô địa hình đã chọn. Nếu trong hiệp này chưa dùng kỹ năng chủ động Giao Thức Gia Cố, có thể dùng 1 lần Giao Thức Gia Cố. Sau khi Cấu Trang Hỗ Trợ Chiến Đấu chết, kỹ năng vào hồi chiêu 3 hiệp.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân đoạn 2</td>\n<td style=\"text-align: center\">Giao Thức Gia Cố Lv.2</td>\n<td style=\"text-align: center\">Phạm vi hiệu lực kỹ năng của Cấu Trang Hỗ Trợ Chiến Đấu mở rộng lên 5 ô. Kỹ năng bị động Bảo Trì Tập Trung có thêm hiệu ứng, hồi HP bằng 100% Phòng Thủ và 2 điểm chỉ số ổn định cho đơn vị đồng minh kết thúc hành động trong bán kính 5 ô quanh bản thân, đồng thời gây Khế Ước Bảo Hộ, duy trì 2 hiệp. Kỹ năng bị động Ý Thức An Toàn có thêm hiệu ứng, khi xuất hiện hồi độ bền của mọi vật cản trong bán kính 5 ô quanh bản thân.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong bán kính 8 ô xung quanh, triệu hồi Cấu Trang Hỗ Trợ Phòng Thủ. Nếu Cấu Trang Hỗ Trợ Phòng Thủ tồn tại, chuyển nó lên ô địa hình đã chọn. Nếu trong hiệp này chưa dùng kỹ năng chủ động Giao Thức Phá Dỡ, có thể dùng 1 lần Giao Thức Phá Dỡ. Sau khi Cấu Trang Hỗ Trợ Phòng Thủ chết, kỹ năng vào hồi chiêu 3 hiệp.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn 3</td>\n<td style=\"text-align: center\">Sóng Nộ Nổ Dây Chuyền Lv.2</td>\n<td style=\"text-align: center\">Xóa thời gian hồi chiêu của kỹ năng chủ động Giao Thức Gia Cố và kỹ năng chủ động Giao Thức Phá Dỡ. Hồi HP bằng 100% Tấn Công cho mọi đơn vị đồng minh, đồng thời gây Bộ Phận Chịu Lực, duy trì 2 hiệp.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây sát thương Physical diện rộng bằng 100% Tấn Công lên mọi đơn vị kẻ địch trong phạm vi hình quạt 6 ô phía trước, đồng thời gây Bộ Phận Chịu Lực, duy trì 2 hiệp. Xóa thời gian hồi chiêu của kỹ năng chủ động Giao Thức Gia Cố và kỹ năng chủ động Giao Thức Phá Dỡ.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân đoạn 4</td>\n<td style=\"text-align: center\">Giao Thức Phá Dỡ Lv.3</td>\n<td style=\"text-align: center\">Thời gian hồi chiêu của kỹ năng giảm 1 hiệp. Tấn Công và Phòng Thủ mà Cấu Trang Hỗ Trợ Chiến Đấu kế thừa lần lượt tăng lên 100%. Số lần tấn công của Đánh thường của Cấu Trang Hỗ Trợ Chiến Đấu tăng 1 lần.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong bán kính 8 ô xung quanh, triệu hồi Cấu Trang Hỗ Trợ Chiến Đấu. Nếu Cấu Trang Hỗ Trợ Chiến Đấu tồn tại, chuyển nó lên ô địa hình đã chọn. Nếu trong hiệp này chưa dùng kỹ năng chủ động Giao Thức Gia Cố, có thể dùng 1 lần Giao Thức Gia Cố. Sau khi Cấu Trang Hỗ Trợ Chiến Đấu chết, kỹ năng vào hồi chiêu 2 hiệp.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân đoạn 5</td>\n<td style=\"text-align: center\">Giao Thức Gia Cố Lv.3</td>\n<td style=\"text-align: center\">Thời gian hồi chiêu của kỹ năng giảm 1 hiệp. Tấn Công và Phòng Thủ mà Cấu Trang Hỗ Trợ Phòng Thủ kế thừa lần lượt tăng lên 100%. Hiệu ứng kỹ năng bị động Ý Thức An Toàn được nâng cao, HP hồi khi xuất hiện tăng lên 200%, chỉ số ổn định tăng lên 4 điểm. Hiệu ứng kỹ năng bị động Bảo Trì Tập Trung được nâng cao, không còn giới hạn ở đơn vị đồng minh không được hưởng giảm sát thương từ vật cản, sát thương mọi đơn vị đồng minh trong phạm vi nhận đều giảm 30%.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong bán kính 8 ô xung quanh, triệu hồi Cấu Trang Hỗ Trợ Phòng Thủ. Nếu Cấu Trang Hỗ Trợ Phòng Thủ tồn tại, chuyển nó lên ô địa hình đã chọn. Nếu trong hiệp này chưa dùng kỹ năng chủ động Giao Thức Phá Dỡ, có thể dùng 1 lần Giao Thức Phá Dỡ. Sau khi Cấu Trang Hỗ Trợ Phòng Thủ chết, kỹ năng vào hồi chiêu 2 hiệp.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn 6</td>\n<td style=\"text-align: center\">Hiệu Chỉnh Cờ Lê Lv.2</td>\n<td style=\"text-align: center\">Mỗi 1 điểm Infection Index sở hữu, hệ số sát thương của Đánh thường Đòn Đánh Tôi Lạnh tăng 5%. Hiệu ứng Đột Phá Hiệu Năng được nâng cao, Tấn Công và Phòng Thủ đều tăng lên 5%.</td>\n<td style=\"text-align: center\">Sau Đánh thường, nhận 1 điểm Infection Index. Khi đơn vị đồng minh (không bao gồm bản thân) tấn công chủ động bằng Physical, bản thân nhận 1 điểm Infection Index, mỗi hiệp tối đa 2 điểm. Mỗi khi nhận 1 điểm Infection Index, gây 1 tầng Đột Phá Hiệu Năng lên mọi Cấu Trang; khi Cấu Trang có 10 tầng Đột Phá Hiệu Năng chết, mục tiêu kẻ địch trong bán kính 3 ô xung quanh nhận sát thương Physical bằng 100% Phòng Thủ của Cấu Trang (không kích hoạt tấn công chi viện, phục kích và phản công). Mỗi 1 điểm Infection Index sở hữu, hệ số sát thương của Đánh thường Đòn Đánh Tôi Lạnh tăng 5%.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -63,7 +63,7 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546614222.png\"></td>\n<td>\n<h2>Fixed Key·Vụng Về Ăn Nói</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi tấn công chủ động, gây Khe Nứt Ứng Lực lên mục tiêu kẻ địch, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546614222.png\"></td>\n<td>\n<h2>Fixed Key-Vụng Về Ngôn Từ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi tấn công chủ động, gây Khe Nứt Ứng Suất lên mục tiêu kẻ địch, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
@@ -71,7 +71,7 @@
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546641272.png\"></td>\n<td>\n<h2>Fixed Key·Tấm Lòng Bị Hiểu Lầm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kết thúc hành động, gây Giảm sát thương II lên các đơn vị phe ta gần đó không có vật cản trong toàn sân, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546641272.png\"></td>\n<td>\n<h2>Fixed Key-Tấm Lòng Bị Hiểu Lầm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kết thúc hành động, gây Giảm Sát Thương II lên đơn vị phe ta trên toàn bản đồ không có vật cản ở gần, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
@@ -86,7 +86,7 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546681210.png\"></td>\n<td>\n<h2>Fixed Key·Điều Khiển Cơ Khí</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi có Cấu Trang trên sân, sát thương ổn định bản thân gây ra tăng 3 điểm.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546692962.png\"></td>\n<td>\n<h2>Common Key·Thợ Khéo Tay</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764400274309.png\" width=\"20\"></sub>HP +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Phòng thủ của vật triệu hồi thực thể của bản thân tăng 7%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
@@ -114,7 +114,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778228116573.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778234378954.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778234379083.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778234426794.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778234426948.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778234426795.png\"></p>"
     },
     {
@@ -125,80 +125,80 @@
   "voices": [
     {
       "id": 58,
-      "title": "Thường ngày-01",
+      "title": "Nhật ký-01",
       "text": "……Giữ nụ cười, ánh mắt đừng dữ quá, giữ nụ cười…… Trông tôi vẫn còn nghiêm nghị à? Tôi vẫn đang học cách cười, anh/chị kiên nhẫn một chút.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Daily_001.wav"
     },
     {
       "id": 59,
-      "title": "Thường ngày-02",
+      "title": "Nhật ký-02",
       "text": "Thợ máy ở khu cộng đồng T-Doll áp lực không nhỏ, nhưng cô Mayling vẫn nhỉnh hơn một bậc.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Daily_002.wav"
     },
     {
       "id": 60,
-      "title": "Thường ngày-03",
+      "title": "Nhật ký-03",
       "text": "Tôi đang nghĩ gì ư? Không có gì, ngày tháng ở chỗ anh/chị dễ chịu quá, tôi hơi chưa quen, không biết cảm ơn anh/chị thế nào.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Daily_003.wav"
     },
     {
       "id": 61,
-      "title": "Thường ngày-04",
-      "text": "Anh/chị có món nào không cần không? Tôi nhận hết cũng được. Không chỉ để sưu tầm kỷ niệm đâu, tiềm năng của những món đồ cũ đó, anh/chị còn chưa biết đâu.",
+      "title": "Nhật ký-04",
+      "text": "Ngươi có thứ gì không cần không? Ta có thể nhận hết. Không chỉ để lưu giữ kỷ niệm đâu, tiềm năng của những thứ cũ đó, ngươi vẫn chưa biết hết được đâu.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Daily_004.wav"
     },
     {
       "id": 62,
-      "title": "Thường ngày-05",
+      "title": "Nhật ký-05",
       "text": "Trước kia ở thành phố vệ tinh, tôi toàn nói sai lời làm phật lòng khách đến sửa đồ, giờ thì tốt rồi, chẳng còn khách nào nữa.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Daily_005.wav"
     },
     {
       "id": 63,
-      "title": "Nâng cấp-01",
-      "text": "Thế này là xong rồi sao?",
+      "title": "Thăng cấp-01",
+      "text": "Như vậy coi như hoàn thành rồi?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Up_001.wav"
     },
     {
       "id": 64,
-      "title": "Nâng cấp-02",
-      "text": "Tạm chấp nhận được.",
+      "title": "Thăng cấp-02",
+      "text": "Miễn cưỡng tạm chấp nhận.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Up_002.wav"
     },
     {
       "id": 65,
-      "title": "Nâng cấp-03",
-      "text": "Tiếp đi, vẫn chưa đủ mạnh.",
+      "title": "Thăng cấp-03",
+      "text": "Tiếp tục đi, chưa đủ mạnh.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Up_003.wav"
     },
     {
       "id": 66,
-      "title": "Nâng cấp-04",
+      "title": "Thăng cấp-04",
       "text": "Có thể cải tạo tốt hơn, để tôi tự làm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Up_004.wav"
     },
     {
       "id": 67,
-      "title": "Nâng cấp-05",
-      "text": "……Cảm giác này, cũng không tệ.",
+      "title": "Thăng cấp-05",
+      "text": "...Cảm giác này, cũng không tệ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Up_005.wav"
     },
     {
       "id": 68,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium",
+      "title": "Tiêu đề",
+      "text": "GFL2: Exilium",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Title_001.wav"
     },
     {
       "id": 69,
       "title": "Đăng nhập",
-      "text": "Này, anh/chị đến làm gì…… Ờ, ý tôi là, anh/chị có gì cần tôi giúp thì cứ nói thẳng, không cần khách sáo với tôi.",
+      "text": "Này, ngươi đến làm gì... ừm, ý ta là, có việc gì cần ta giúp thì cứ nói với ta, không cần khách sáo.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Login_001.wav"
     },
     {
       "id": 70,
       "title": "Tâm sự-01",
-      "text": "Anh/chị có đồ cần sửa không? Để ở đây đi.",
+      "text": "Ngài có đồ cần sửa không? Đặt ở đây đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Friendliness_001.wav"
     },
     {
@@ -210,43 +210,43 @@
     {
       "id": 72,
       "title": "Tâm sự-03",
-      "text": "Nghe nói hôm qua anh/chị tìm máy sấy tóc khắp nơi, tôi làm cho anh/chị một cái rồi.",
+      "text": "Nghe nói hôm qua ngươi tìm máy sấy tóc khắp nơi, ta đã làm một cái cho ngươi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Friendliness_003.wav"
     },
     {
       "id": 73,
       "title": "Tâm sự-04",
-      "text": "Tôi chỉ sửa được máy móc, cơ thể anh/chị thì anh/chị phải tự bảo vệ cho tốt.",
+      "text": "Ta chỉ sửa chữa máy móc, còn cơ thể của ngươi, ngươi tự bảo vệ cho tốt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Friendliness_004.wav"
     },
     {
       "id": 74,
       "title": "Tâm sự-05",
-      "text": "Xin chào, rất vui được gặp…… Không, tỏ ý tôn trọng phải dùng \"ngài\". Chào ngài, gặp được vui rất hôm nay tôi…… Không không không……",
+      "text": "Xin chào, rất vui được gặp... không, biểu thị tôn trọng phải dùng “Ngài”. Chào ngài, rất vui gặp được hôm nay tôi... không không không...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Friendliness_005.wav"
     },
     {
       "id": 75,
       "title": "Tâm sự-06",
-      "text": "Kiểm tra bảo dưỡng ư? Tôi cũng tự làm được, nhưng anh/chị làm giúp tôi…… cũng được.",
+      "text": "Kiểm tra bảo dưỡng? Ta cũng tự làm được, nhưng, ngươi giúp ta làm... cũng tốt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Friendliness_006.wav"
     },
     {
       "id": 76,
       "title": "Tâm sự-07",
-      "text": "Hửm? Dạo này tôi nói chuyện dễ nghe hơn à? Vì, vì không muốn bị anh/chị ghét, nếu dịu dàng hơn nữa thì anh/chị sẽ thích tôi hơn chứ?",
+      "text": "Ưm? Gần đây ta nói chuyện dễ nghe hơn? Vì không muốn bị ngươi ghét, nếu ta dịu dàng hơn, ngươi thích ta hơn chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Friendliness_007.wav"
     },
     {
       "id": 77,
       "title": "Tâm sự-08",
-      "text": "Có chỗ nào gần anh/chị hơn phòng nghỉ không? Gầm bàn? Hay nhà chứa máy bay? Nói đi, chỗ nào tôi cũng đến.",
+      "text": "Có nơi nào gần ngài hơn Ký Túc Xá không? Dưới gầm bàn? Hay là kho cơ giới? Nói đi, tôi đều sẽ đến.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Friendliness_008.wav"
     },
     {
       "id": 79,
       "title": "Vào đội",
-      "text": "Thứ mà anh/chị coi là đồng nát sắt vụn, với tôi không phải rác mà là báu vật.",
+      "text": "Sắt vụn trong mắt ngươi, đối với ta không phải rác rưởi, mà là kho báu.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -254,7 +254,7 @@
     {
       "id": 39,
       "title": "Ngữ khí-01",
-      "text": "Anh/chị gọi tôi à?",
+      "text": "Ngươi gọi ta?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Tone_Positive_001.wav"
     },
     {
@@ -278,13 +278,13 @@
     {
       "id": 43,
       "title": "Ngữ khí-05",
-      "text": "Đến rồi.",
+      "text": "Đến đây.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Tone_Positive_005.wav"
     },
     {
       "id": 44,
       "title": "Ngữ khí-06",
-      "text": "Làm gì?",
+      "text": "Làm gì thế?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Tone_Positive_006.wav"
     },
     {
@@ -296,67 +296,67 @@
     {
       "id": 46,
       "title": "Ngữ khí-08",
-      "text": "……Quả nhiên tôi ghét tranh đấu.",
+      "text": "...Quả nhiên ta, ghét tranh chấp.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Tone_Negative_001.wav"
     },
     {
       "id": 47,
       "title": "Ngữ khí-09",
-      "text": "Hự! Tạm thời rút lui.",
+      "text": "Ưm! Tạm thời rút lui.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Tone_Negative_002.wav"
     },
     {
       "id": 48,
       "title": "Ngữ khí-10",
-      "text": "Yêu cầu sửa chữa khẩn cấp.",
+      "text": "Xin tu sửa khẩn cấp.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Series_Tone_Negative_003.wav"
     },
     {
       "id": 49,
       "title": "Kỹ năng-01",
-      "text": "Linh kiện khá đấy.",
+      "text": "Linh kiện tốt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Skill_001.wav"
     },
     {
       "id": 50,
       "title": "Kỹ năng-02",
-      "text": "Cần sửa phải không?",
+      "text": "Thiếu sửa chữa phải không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Skill_002.wav"
     },
     {
       "id": 51,
       "title": "Kỹ năng-03",
-      "text": "Chỉ cần là để bảo vệ……",
+      "text": "Chỉ cần là để bảo vệ...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Hit_001.wav"
     },
     {
       "id": 56,
       "title": "Kỹ năng-04",
-      "text": "Bảo dưỡng hoàn tất.",
+      "text": "Bảo trì hoàn thành.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Passive_SSR_001.wav"
     },
     {
       "id": 55,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Yên tâm, tôi giỏi tận dụng mọi thứ.",
+      "title": "Kỹ năng chí mạng",
+      "text": "Yên tâm, ta rất biết tận dụng triệt để.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 52,
-      "title": "Hạ gục",
-      "text": "Phần còn lại tôi nhặt được không?",
+      "title": "Diệt",
+      "text": "Số còn lại ta có thể nhặt lấy không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Kill_001.wav"
     },
     {
       "id": 53,
       "title": "Kết thúc trận-Thắng",
-      "text": "Đôi tay thợ sửa chữa này cũng có thể bảo vệ mọi người.",
+      "text": "Đôi bàn tay của thợ sửa chữa này, cũng có thể bảo vệ mọi người.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Win_001.wav"
     },
     {
       "id": 54,
       "title": "Kết thúc trận-Thua",
-      "text": "Chậc! Tôi sẽ không bỏ cuộc.",
+      "text": "Chậc! Ta sẽ không bỏ cuộc đâu.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/BalthildCV/VO_Balthild_Single_Lose_001.wav"
     }
   ]

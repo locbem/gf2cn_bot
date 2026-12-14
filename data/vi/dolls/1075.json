@@ -16,7 +16,7 @@
   "weapon": ".50 Nemesis",
   "model": "OBSRV-PRT-00",
   "ammo_model": "RF",
-  "desc": "Nemesis trở về với thân thể ban đầu không chỉ thức tỉnh sức mạnh mới liên quan đến tương lai mà còn khôi phục chức năng giao tiếp bình thường — những lời nói tối nghĩa khó hiểu ngày trước, nay rốt cuộc không còn là rào cản.\n“...Ánh sáng tĩnh lặng, làn gió nhẹ gọi mời... Chỉ huy, ngài có muốn nghe lời bói hôm nay không?”",
+  "desc": "Nemesis trở về cơ thể ban đầu, không chỉ thức tỉnh sức mạnh mới liên quan đến tương lai, mà còn phục hồi chức năng giao tiếp bình thường——những lời nói khó hiểu ngày nào, cuối cùng đã không còn là trở ngại nữa.\n“...Ánh sáng huyền ảo tĩnh lặng, làn gió hòa quyện gọi mời... Chỉ Huy, ngài có muốn nghe bói toán hôm nay không?“",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1773382029789.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1773382036018.png"
@@ -36,26 +36,26 @@
   "skills": [
     {
       "name": "Đánh thường·Sao Rơi",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773705679457.png\"></p>\n</td>\n<td>\n<p>Sao Rơi Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773629358701.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773705679457.png\"></p>\n</td>\n<td>\n<p>Sao Rơi Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773629358701.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 9 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Cộng Hưởng Tai Ương",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773456481471.png\" style=\"max-width: 75px\"></p>\n</td>\n<td>\n<p>Cộng Hưởng Tai Ương Lv.1</p>\n<p>Chủ động / Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629358701.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch mục tiêu trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Corrosion lên chúng, bản thân nhận Dấu Dẫn Vận Rủi duy trì <span style=\"color: #ff9900\">2 hiệp lớn</span>, Thấu Thị duy trì <span style=\"color: #ff9900\">2 hiệp</span> và <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.<br>Nếu có Tiên Tri Thứ Năm: Tinh Quỹ, tầm chi viện hành động của Dấu Dẫn Vận Rủi đổi thành toàn chiến trường.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Hồi chiêu (hiệp): 1 Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773456481471.png\" style=\"max-width: 75px\"></p>\n</td>\n<td>\n<p>Cộng Hưởng Tai Ương Lv.1</p>\n<p>Chủ động / Chuẩn xác</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629358701.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 9 ô xung quanh, gây sát thương Corrosion bằng 100% Tấn Công lên nó, bản thân nhận Dấu Dẫn Vận Rủi duy trì 2 hiệp lớn, Thấu Thị duy trì 2 hiệp và Chỉ lệnh thêm. Nếu có Tiên Tri Thứ Năm: Tinh Quỹ, tầm chi viện hành động của Dấu Dẫn Vận Rủi đổi thành phạm vi toàn sân.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Số hiệp hồi chiêu: 1   Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Khúc Xạ Trong Lăng Kính",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773456583164.png\" style=\"max-width: 76px\"></p>\n</td>\n<td>\n<p>Lăng Kính Khúc Xạ Lv.1</p>\n<p>Chủ động / Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629358701.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span>, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Corrosion.<br>Nếu có Tiên Tri Thứ Nhất: Cộng Hưởng, hệ số sát thương tăng <span style=\"color: #ff9900\">20%</span>, trước kỹ năng nhận <span style=\"color: #ff9900\">1 tầng</span> Ngưng Thần.<br>Nếu có Tiên Tri Thứ Hai: Cô Ngạo, khi không có đồng minh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>. Sau kỹ năng hồi cho bản thân HP bằng <span style=\"color: #ff9900\">15%</span> HP tối đa.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Hồi chiêu (hiệp): 1 Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773456583164.png\" style=\"max-width: 76px\"></p>\n</td>\n<td>\n<p>Khúc Xạ Trong Lăng Kính Lv.1</p>\n<p>Chủ động / Chuẩn xác</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629358701.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 9 ô xung quanh, gây sát thương Corrosion bằng 120% Tấn Công lên nó. Nếu có Tiên Tri Thứ Nhất: Cộng Hưởng, hệ số sát thương tăng 20%, trước kỹ năng nhận 1 tầng Ngưng Thần. Nếu có Tiên Tri Thứ Hai: Cô Ngạo, khi không có đơn vị đồng minh trong bán kính 4 ô quanh bản thân, sát thương gây ra tăng 20%. Sau kỹ năng, hồi cho bản thân HP bằng 15% HP tối đa.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Số hiệp hồi chiêu: 1   Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng·Diễn Lại Vận Mệnh",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773456731387.png\" style=\"max-width: 75px\"></p>\n</td>\n<td>\n<p>Mệnh Đồ Diễn Lại Lv.1</p>\n<p>Quyết thắng / Diện rộng </p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629504344.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch mục tiêu trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, gây <span style=\"color: #ff9900\">140%</span> Tấn công sát thương Corrosion diện rộng lên nó và mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh nó, đồng thời tiêu hao toàn bộ Infection Index; mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tiêu hao, hệ số sát thương tăng <span style=\"color: #ff9900\">10%</span>, và gây 1 sát thương ổn định.<br>Nếu có Tiên Tri Thứ Sáu: Tầm Nhìn, mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tiêu hao, sát thương gây ra tăng <span style=\"color: #ff9900\">10%</span>, và gây thêm <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Corrosion diện rộng cùng <span style=\"color: #ff9900\">1</span> sát thương ổn định lên mọi kẻ địch trong bán kính 3 ô quanh mục tiêu.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>Hồi chiêu (hiệp): 1 Tiêu hao Infection: 1</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773456731387.png\" style=\"max-width: 75px\"></p>\n</td>\n<td>\n<p>Diễn Lại Vận Mệnh Lv.1</p>\n<p>Quyết thắng / Diện Rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629504344.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 9 ô xung quanh, gây sát thương Corrosion diện rộng bằng 140% Tấn Công lên nó và toàn bộ đơn vị kẻ địch trong bán kính 1 ô quanh nó, đồng thời tiêu hao toàn bộ Infection Index, cứ mỗi 1 điểm Infection Index tiêu hao, hệ số sát thương tăng 10%, đồng thời gây 1 điểm sát thương ổn định. Nếu có Tiên Tri Thứ Sáu: Tầm Nhìn, cứ mỗi 1 điểm Infection Index tiêu hao, sát thương gây ra tăng 10%, đồng thời gây thêm sát thương Corrosion diện rộng bằng 100% Tấn Công và 1 điểm sát thương ổn định lên toàn bộ mục tiêu kẻ địch trong bán kính 3 ô quanh mục tiêu.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>Số hiệp hồi chiêu: 1  Tiêu hao Infection: 1</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Lời Thì Thầm Của Hi Ngạn",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773456817040.png\" style=\"max-width: 75px\"></p>\n</td>\n<td>\n<p>Lời Thì Thầm Của Hy Ngạn Lv.1</p>\n<p>Bị động </p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629523654.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương bản thân gây lên Paradeus tăng <span style=\"color: #ff9900\">20%</span>.<br>Lần đầu dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu có đồng minh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân thì nhận Tiên Tri Thứ Nhất: Cộng Hưởng; Nếu không có đồng minh trong bán kính 4 ô quanh bản thân thì nhận Tiên Tri Thứ Hai: Cô Ngạo.<br>Khi bắt đầu chiến đấu, nếu trên sân có kẻ địch thường thì nhận Tiên Tri Thứ Ba: Tai Biến; Nếu trên sân không có kẻ địch thường thì nhận Tiên Tri Thứ Tư: Phán Quyết; Nếu trên sân có <span style=\"color: #ff9900\">2</span> T-Doll đồng minh dùng súng bắn tỉa hoặc <span style=\"color: #ff9900\">2</span> T-Doll đồng minh loại Corrosion thì bản thân nhận Tiên Tri Thứ Năm: Tinh Quỹ; Nếu trên sân có <span style=\"color: #ff9900\">4</span> T-Doll đồng minh dùng súng bắn tỉa thì mọi T-Doll đồng minh dùng súng bắn tỉa nhận Tiên Tri Thứ Sáu: Tầm Nhìn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773456817040.png\" style=\"max-width: 75px\"></p>\n</td>\n<td>\n<p>Lời Thì Thầm Của Hi Ngạn Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629523654.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương bản thân gây cho Paradeus tăng 20%. Lần đầu dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu trong phạm vi 4 ô xung quanh bản thân có đơn vị đồng minh thì nhận Dự Ngôn Thứ Nhất: Cộng Hưởng; nếu trong phạm vi 4 ô xung quanh bản thân không có đơn vị đồng minh thì nhận Dự Ngôn Thứ Hai: Cô Cao. Khi bắt đầu chiến đấu, nếu trên sân có đơn vị địch thường thì nhận Dự Ngôn Thứ Ba: Tai Biến; nếu trên sân không có đơn vị địch thường thì nhận Dự Ngôn Thứ Tư: Phán Quyết; nếu trên sân có 2 T-Doll đồng minh dùng RF hoặc 2 T-Doll đồng minh hệ Corrosion thì bản thân nhận Dự Ngôn Thứ Năm: Quỹ Đạo Sao; nếu trên sân có 4 T-Doll đồng minh dùng RF thì tất cả T-Doll đồng minh dùng RF nhận Dự Ngôn Thứ Sáu: Tầm Nhìn.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Cộng Hưởng Tai Ương Lv.2</strong></td>\n<td style=\"text-align: center\">\n<p>Tăng hiệu quả Dấu Dẫn Vận Rủi, hệ số sát thương nâng lên <span style=\"color: #ff9900\">110%</span>, số lần chi viện hành động tăng 1, và hồi thêm <span style=\"color: #ff9900\">1 điểm</span> Infection Index.</p>\n</td>\n<td style=\"text-align: center\">\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch mục tiêu trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, gây <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Corrosion lên chúng, bản thân nhận Dấu Dẫn Vận Rủi duy trì <span style=\"color: #ff9900\">2</span> hiệp lớn, Thấu Thị duy trì <span style=\"color: #ff9900\">2 hiệp</span> và <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.<br>Nếu có Tiên Tri Thứ Năm: Tinh Quỹ, tầm chi viện hành động của Dấu Dẫn Vận Rủi đổi thành toàn chiến trường.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 2</strong></td>\n<td><strong>Mệnh Đồ Diễn Lại Lv.2</strong></td>\n<td>Thời gian hồi chiêu giảm <span style=\"color: #ff9900\">1 hiệp</span>, hệ số sát thương nâng lên <span style=\"color: #ff9900\">200%</span>. Nếu có Tiên Tri Thứ Năm: Tinh Quỹ, sát thương gây ra tăng <span style=\"color: #ff9900\">50%</span>.</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch mục tiêu trong <span style=\"color: #ff9900\">bán kính 9 ô</span> xung quanh, gây <span style=\"color: #ff9900\">200%</span> Tấn công sát thương Corrosion diện rộng lên nó và mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh nó, đồng thời tiêu hao toàn bộ Infection Index; mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tiêu hao, hệ số sát thương tăng <span style=\"color: #ff9900\">10%</span>, và gây <span style=\"color: #ff9900\">1</span> sát thương ổn định.</p>\n<p>Nếu có Tiên Tri Thứ Năm: Tinh Quỹ, sát thương gây ra tăng <span style=\"color: #ff9900\">50%</span>.<br>Nếu có Tiên Tri Thứ Sáu, mỗi <span style=\"color: #ff9900\">1 điểm</span> Infection Index tiêu hao, sát thương gây ra tăng <span style=\"color: #ff9900\">10%</span>;, và gây thêm <span style=\"color: #ff9900\">100%</span> Tấn công sát thương Corrosion diện rộng cùng <span style=\"color: #ff9900\">1</span> sát thương ổn định lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh mục tiêu.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Lời Thì Thầm Của Hy Ngạn Lv.2</strong></td>\n<td>Tăng hiệu quả Tiên Tri Thứ Nhất: Cộng Hưởng: Ngưng Thần có thể cộng dồn vô hạn và không bị gỡ khi tiêu hao Điểm hành động.<br>Tăng hiệu quả Tiên Tri Thứ Hai: Cô Ngạo: Điềm Báo được thay bằng Tiên Tri.</td>\n<td>Sát thương bản thân gây lên Paradeus tăng <span style=\"color: #ff9900\">20%</span>.<br>Lần đầu dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu có đồng minh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân thì nhận Tiên Tri Thứ Nhất: Cộng Hưởng; Nếu không có đồng minh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân thì nhận Tiên Tri Thứ Hai: Cô Ngạo.<br>Khi bắt đầu chiến đấu, nếu trên sân có kẻ địch thường thì nhận Tiên Tri Thứ Ba: Tai Biến; Nếu trên sân không có kẻ địch thường thì nhận Tiên Tri Thứ Tư: Phán Quyết; Nếu trên sân có <span style=\"color: #ff9900\">2</span> T-Doll đồng minh dùng súng bắn tỉa hoặc <span style=\"color: #ff9900\">2</span> T-Doll đồng minh loại Corrosion thì bản thân nhận Tiên Tri Thứ Năm: Tinh Quỹ; Nếu trên sân có <span style=\"color: #ff9900\">4</span> T-Doll đồng minh dùng súng bắn tỉa thì mọi T-Doll đồng minh dùng súng bắn tỉa nhận Tiên Tri Thứ Sáu: Tầm Nhìn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 4</strong></td>\n<td><strong>Lăng Kính Khúc Xạ Lv.2</strong></td>\n<td>Khi có Tiên Tri Thứ Nhất: Cộng Hưởng, hệ số sát thương nâng lên <span style=\"color: #ff9900\">40%</span>.<br>Khi có Tiên Tri Thứ Hai: Cô Ngạo và không có đồng minh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân, sát thương gây ra nâng lên <span style=\"color: #ff9900\">40%</span>, lượng HP hồi sau kỹ năng nâng lên <span style=\"color: #ff9900\">30%</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 9 ô</span>, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Corrosion.<br>Nếu có Tiên Tri Thứ Nhất: Cộng Hưởng, hệ số sát thương tăng <span style=\"color: #ff9900\">40%</span>, trước kỹ năng nhận <span style=\"color: #ff9900\">1 tầng</span> Ngưng Thần.<br>Nếu có Tiên Tri Thứ Hai: Cô Ngạo, khi không có đồng minh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân, sát thương gây ra tăng <span style=\"color: #ff9900\">40%</span>. Sau kỹ năng hồi cho bản thân HP bằng <span style=\"color: #ff9900\">30%</span> HP tối đa.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Lời Thì Thầm Của Hy Ngạn Lv.3</strong></td>\n<td>Tăng hiệu quả Tiên Tri Thứ Ba: Tai Biến: hệ số sát thương tăng lên <span style=\"color: #ff9900\">80%</span>, phạm vi hiệu lực mở rộng <span style=\"color: #ff9900\">1 ô</span>.<br>Tăng hiệu quả Tiên Tri Thứ Tư: Phán Quyết: mức tăng hệ số sát thương của Đặc Quyền Phán Quyết nâng lên <span style=\"color: #ff9900\">40%</span>. Khi tấn công đơn vị tinh anh hoặc thủ lĩnh, mức bỏ qua phòng thủ mục tiêu của Đặc Quyền Phán Quyết nâng lên <span style=\"color: #ff9900\">35%</span>, mức tăng sát thương chí mạng của bản thân nâng lên <span style=\"color: #ff9900\">40%</span>, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>.</td>\n<td>Sát thương bản thân gây lên Paradeus tăng <span style=\"color: #ff9900\">20%</span>.<br>Lần đầu dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu có đồng minh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân thì nhận Tiên Tri Thứ Nhất: Cộng Hưởng; Nếu không có đồng minh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân thì nhận Tiên Tri Thứ Hai: Cô Ngạo.<br>Khi bắt đầu chiến đấu, nếu trên sân có kẻ địch thường thì nhận Tiên Tri Thứ Ba: Tai Biến; Nếu trên sân không có kẻ địch thường thì nhận Tiên Tri Thứ Tư: Phán Quyết; Nếu trên sân có <span style=\"color: #ff9900\">2</span> T-Doll đồng minh dùng súng bắn tỉa hoặc <span style=\"color: #ff9900\">2</span> T-Doll đồng minh loại Corrosion thì bản thân nhận Tiên Tri Thứ Năm: Tinh Quỹ; Nếu trên sân có <span style=\"color: #ff9900\">4</span> T-Doll đồng minh dùng súng bắn tỉa thì mọi T-Doll đồng minh dùng súng bắn tỉa nhận Tiên Tri Thứ Sáu: Tầm Nhìn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Lời Thì Thầm Của Hy Ngạn Lv.4</strong></td>\n<td>Tăng hiệu quả Tiên Tri Thứ Năm: Tinh Quỹ: khi Thấu Thị Tinh Quỹ gây sát thương đơn mục tiêu, bỏ qua giảm sát thương của vật cản, bỏ yêu cầu phạm vi hiệu lực. Mỗi 1 ô cách mục tiêu, sát thương gây ra tăng thêm nâng lên <span style=\"color: #ff9900\">10%</span>, tối đa tăng <span style=\"color: #ff9900\">60%</span>. Tăng hiệu quả Tiên Tri Thứ Sáu: Tầm Nhìn: chi viện hành động Dấu Dẫn Vận Rủi kích hoạt lần đầu mỗi hiệp của bản thân được thay bằng việc dùng kỹ năng Quyết thắng Mệnh Đồ Diễn Lại, và coi như tiêu hao toàn bộ Infection Index.</td>\n<td>Sát thương bản thân gây lên Paradeus tăng <span style=\"color: #ff9900\">20%</span>.<br>Lần đầu dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu có đồng minh trong <span style=\"color: #ff9900\">bán kính 4 ô</span> quanh bản thân thì nhận Tiên Tri Thứ Nhất: Cộng Hưởng; Nếu không có đồng minh trong bán kính 4 ô quanh bản thân thì nhận Tiên Tri Thứ Hai: Cô Ngạo.<br>Khi bắt đầu chiến đấu, nếu trên sân có kẻ địch thường thì nhận Tiên Tri Thứ Ba: Tai Biến; Nếu trên sân không có kẻ địch thường thì nhận Tiên Tri Thứ Tư: Phán Quyết; Nếu trên sân có <span style=\"color: #ff9900\">2</span> T-Doll đồng minh dùng súng bắn tỉa hoặc <span style=\"color: #ff9900\">2</span> T-Doll đồng minh loại Corrosion thì bản thân nhận Tiên Tri Thứ Năm: Tinh Quỹ; Nếu trên sân có <span style=\"color: #ff9900\">4</span> T-Doll đồng minh dùng súng bắn tỉa thì mọi T-Doll đồng minh dùng súng bắn tỉa nhận Tiên Tri Thứ Sáu: Tầm Nhìn, chi viện hành động kích hoạt lần đầu mỗi hiệp của bản thân được thay bằng dùng kỹ năng chủ động Mệnh Đồ Diễn Lại, và coi như tiêu hao toàn bộ Infection Index.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Cộng Hưởng Tai Ương Lv.2</td>\n<td style=\"text-align: center\">\n<p>Hiệu quả Dấu Dẫn Vận Rủi được nâng cấp, hệ số sát thương tăng lên 110%, số lần chi viện hành động tăng 1 lần, đồng thời hồi thêm 1 điểm Infection Index.</p>\n</td>\n<td style=\"text-align: center\">\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 9 ô xung quanh, gây sát thương Corrosion bằng 100% Tấn Công lên nó, bản thân nhận Dấu Dẫn Vận Rủi duy trì 2 hiệp lớn, Thấu Thị duy trì 2 hiệp và Chỉ lệnh thêm. Nếu có Tiên Tri Thứ Năm: Tinh Quỹ, tầm chi viện hành động của Dấu Dẫn Vận Rủi đổi thành phạm vi toàn sân.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-2</td>\n<td>Diễn Lại Vận Mệnh Lv.2</td>\n<td>Thời gian hồi chiêu giảm 1 hiệp, hệ số sát thương tăng lên 200%. Nếu có Tiên Tri Thứ Năm: Tinh Quỹ, sát thương gây ra tăng 50%.</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 9 ô xung quanh, gây sát thương Corrosion diện rộng bằng 200% Tấn Công lên nó và toàn bộ đơn vị kẻ địch trong bán kính 1 ô quanh nó, đồng thời tiêu hao toàn bộ Infection Index, cứ mỗi 1 điểm Infection Index tiêu hao, hệ số sát thương tăng 10%, đồng thời gây 1 điểm sát thương ổn định.</p>\n<p>Nếu có Tiên Tri Thứ Năm: Tinh Quỹ, sát thương gây ra tăng 50%. Nếu có Tiên Tri Thứ Sáu, cứ mỗi 1 điểm Infection Index tiêu hao, sát thương gây ra tăng 10%, đồng thời gây thêm sát thương Corrosion diện rộng bằng 100% Tấn Công và 1 điểm sát thương ổn định lên toàn bộ mục tiêu kẻ địch trong bán kính 3 ô quanh mục tiêu.</p>\n</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Lời Thì Thầm Của Hi Ngạn Lv.2</td>\n<td>Hiệu quả Tiên Tri Thứ Nhất: Cộng Hưởng được nâng cấp: Ngưng Thần có thể cộng dồn vô hạn, đồng thời không bị gỡ do tiêu hao Điểm hành động. Hiệu quả Tiên Tri Thứ Hai: Cô Ngạo được nâng cấp: Điềm Báo được thay bằng Tiên Tri.</td>\n<td>Sát thương bản thân gây cho Paradeus tăng 20%. Lần đầu dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu trong phạm vi 4 ô xung quanh bản thân có đơn vị đồng minh thì nhận Dự Ngôn Thứ Nhất: Cộng Hưởng; nếu trong phạm vi 4 ô xung quanh bản thân không có đơn vị đồng minh thì nhận Dự Ngôn Thứ Hai: Cô Cao. Khi bắt đầu chiến đấu, nếu trên sân có đơn vị địch thường thì nhận Dự Ngôn Thứ Ba: Tai Biến; nếu trên sân không có đơn vị địch thường thì nhận Dự Ngôn Thứ Tư: Phán Quyết; nếu trên sân có 2 T-Doll đồng minh dùng RF hoặc 2 T-Doll đồng minh hệ Corrosion thì bản thân nhận Dự Ngôn Thứ Năm: Quỹ Đạo Sao; nếu trên sân có 4 T-Doll đồng minh dùng RF thì tất cả T-Doll đồng minh dùng RF nhận Dự Ngôn Thứ Sáu: Tầm Nhìn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-4</td>\n<td>Khúc Xạ Trong Lăng Kính Lv.2</td>\n<td>Khi có Tiên Tri Thứ Nhất: Cộng Hưởng, hệ số sát thương tăng lên 40%. Khi có Tiên Tri Thứ Hai: Cô Ngạo, và không có đơn vị đồng minh trong bán kính 4 ô quanh bản thân, sát thương gây ra tăng lên 40%, HP hồi sau kỹ năng tăng lên 30%.</td>\n<td>Chọn 1 mục tiêu kẻ địch trong bán kính 9 ô xung quanh, gây sát thương Corrosion bằng 120% Tấn Công lên nó. Nếu có Tiên Tri Thứ Nhất: Cộng Hưởng, hệ số sát thương tăng 40%, trước kỹ năng nhận 1 tầng Ngưng Thần. Nếu có Tiên Tri Thứ Hai: Cô Ngạo, khi không có đơn vị đồng minh trong bán kính 4 ô quanh bản thân, sát thương gây ra tăng 40%. Sau kỹ năng, hồi cho bản thân HP bằng 30% HP tối đa.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Lời Thì Thầm Của Hi Ngạn Lv.3</td>\n<td>Hiệu quả Tiên Tri Thứ Ba: Tai Biến được nâng cấp: hệ số sát thương tăng lên 80%, phạm vi hiệu lực mở rộng 1 ô. Hiệu quả Tiên Tri Thứ Tư: Phán Quyết được nâng cấp: hệ số sát thương của Đặc Quyền Phán Quyết tăng tăng lên 40%. Khi tấn công đơn vị tinh anh hoặc Thủ lĩnh, Đặc Quyền Phán Quyết bỏ qua Phòng Thủ của mục tiêu tăng lên 35%, sát thương chí mạng của bản thân tăng tăng lên 40%, sát thương gây ra tăng 20%.</td>\n<td>Sát thương bản thân gây cho Paradeus tăng 20%. Lần đầu dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu trong phạm vi 4 ô xung quanh bản thân có đơn vị đồng minh thì nhận Dự Ngôn Thứ Nhất: Cộng Hưởng; nếu trong phạm vi 4 ô xung quanh bản thân không có đơn vị đồng minh thì nhận Dự Ngôn Thứ Hai: Cô Cao. Khi bắt đầu chiến đấu, nếu trên sân có đơn vị địch thường thì nhận Dự Ngôn Thứ Ba: Tai Biến; nếu trên sân không có đơn vị địch thường thì nhận Dự Ngôn Thứ Tư: Phán Quyết; nếu trên sân có 2 T-Doll đồng minh dùng RF hoặc 2 T-Doll đồng minh hệ Corrosion thì bản thân nhận Dự Ngôn Thứ Năm: Quỹ Đạo Sao; nếu trên sân có 4 T-Doll đồng minh dùng RF thì tất cả T-Doll đồng minh dùng RF nhận Dự Ngôn Thứ Sáu: Tầm Nhìn.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Lời Thì Thầm Của Hi Ngạn Lv.4</td>\n<td>Lời Tiên Tri Thứ Năm: Quỹ Đạo Sao hiệu ứng tăng cường: Khi Thấu Thị Quỹ Đạo Sao gây Sát Thương Đơn Mục Tiêu, bỏ qua giảm sát thương từ vật cản và loại bỏ yêu cầu phạm vi tác dụng. Mỗi 1 ô cách mục tiêu, sát thương gây ra tăng thêm lên 10%, tối đa tăng 60%. Lời Tiên Tri Thứ Sáu: Tầm Nhìn hiệu ứng tăng cường: Chi viện hành động đầu tiên của Dấu Dẫn Vận Xui kích hoạt mỗi hiệp của bản thân được thay bằng Diễn Lại Mệnh Đồ của kỹ năng Quyết thắng, và được tính là tiêu hao toàn bộ Infection Index.</td>\n<td>Sát thương bản thân gây ra cho Paradeus tăng 20%. Lần đầu dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu trong bán kính 4 ô xung quanh bản thân có đơn vị đồng minh thì nhận Lời Tiên Tri Thứ Nhất: Cộng Hưởng; nếu trong bán kính 4 ô xung quanh bản thân không có đơn vị đồng minh thì nhận Lời Tiên Tri Thứ Hai: Cô Cao. Khi bắt đầu chiến đấu, nếu trên sân có đơn vị kẻ địch thường thì nhận Lời Tiên Tri Thứ Ba: Tai Biến; nếu trên sân không có đơn vị kẻ địch thường thì nhận Lời Tiên Tri Thứ Tư: Phán Quyết; nếu trên sân có 2 T-Doll đồng minh dùng súng bắn tỉa hoặc 2 T-Doll đồng minh hệ Ăn Mòn thì bản thân nhận Lời Tiên Tri Thứ Năm: Quỹ Đạo Sao; nếu trên sân có 4 T-Doll đồng minh dùng súng bắn tỉa thì toàn bộ T-Doll đồng minh dùng súng bắn tỉa nhận Lời Tiên Tri Thứ Sáu: Tầm Nhìn, chi viện hành động đầu tiên kích hoạt mỗi hiệp của bản thân được thay bằng kỹ năng chủ động Diễn Lại Mệnh Đồ, và được tính là tiêu hao toàn bộ Infection Index.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -67,26 +67,26 @@
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395716990.png\"></td>\n<td>\n<h2>Fixed Key·Phán Đoán Sáng Suốt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Nhận Tiên Tri Thứ Nhất: Cộng Hưởng: khi Cộng Hưởng, tầm bắn của đánh thường Sao Rơi, kỹ năng chủ động Cộng Hưởng Tai Ương, kỹ năng chủ động Lăng Kính Khúc Xạ, kỹ năng Quyết thắng Mệnh Đồ Diễn Lại tăng 1 ô.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395716990.png\"></td>\n<td>\n<h2>Fixed Key-Phán Đoán Sáng Suốt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Lời Tiên Tri Thứ Nhất: Cộng Hưởng: Khi cộng hưởng, tầm bắn của đánh thường Sao Rơi, kỹ năng chủ động Cộng Hưởng Tai Ương, kỹ năng chủ động Khúc Xạ Trong Lăng Kính và kỹ năng Quyết thắng Diễn Lại Mệnh Đồ tăng 1 ô.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395755347.png\"></td>\n<td>\n<h2>Fixed Key·Bản Năng Kẻ Lang Thang</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Tiên Tri Thứ Hai: Cô Ngạo, nếu bản thân hạ gục thì nhận Ẩn Nấp, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395755347.png\"></td>\n<td>\n<h2>Fixed Key-Bản Năng Kẻ Lãng Du</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Lời Tiên Tri Thứ Hai: Cô Cao, nếu bản thân gây hạ gục thì nhận Ẩn Nấp, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395788697.png\"></td>\n<td>\n<h2>Fixed Key·Huyết Mạch Thể Miễn Dịch</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Tiên Tri Thứ Nhất: Cộng Hưởng, sau khi bản thân chi viện hành động, xua tan 1 buff của mục tiêu.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395788697.png\"></td>\n<td>\n<h2>Fixed Key-Huyết Mạch Miễn Nhiễm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Lời Tiên Tri Thứ Nhất: Cộng Hưởng, sau khi bản thân chi viện hành động, xua tan 1 hiệu ứng buff của mục tiêu.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395820816.png\"></td>\n<td>\n<h2>Fixed Key·Độc Thoại Của Tiên Tri</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Tiên Tri Thứ Hai: Cô Ngạo, Điểm hành động tăng 2 ô. Sau khi dùng kỹ năng chủ động Lăng Kính Khúc Xạ, nhận 4 ô di chuyển thêm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395820816.png\"></td>\n<td>\n<h2>Fixed Key-Độc Thoại Của Nhà Tiên Tri</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Lời Tiên Tri Thứ Hai: Cô Cao, Điểm hành động tăng 2 ô. Sau khi dùng kỹ năng chủ động Khúc Xạ Trong Lăng Kính, nhận 4 ô Di chuyển thêm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395863754.png\"></td>\n<td>\n<h2>Fixed Key·Ban Phước Của Hy Ngạn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu có đồng minh trong bán kính 4 ô quanh bản thân thì nhận Tiên Tri Thứ Nhất: Cộng Hưởng; Nếu không có đồng minh trong bán kính 4 ô quanh bản thân thì nhận Tiên Tri Thứ Hai: Cô Ngạo. Tiên Tri Thứ Nhất: Cộng Hưởng và Tiên Tri Thứ Hai: Cô Ngạo chỉ tồn tại 1 cái cùng lúc.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395863754.png\"></td>\n<td>\n<h2>Fixed Key-Ban Phước Của Nirvana</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi dùng kỹ năng chủ động Cộng Hưởng Tai Ương, nếu trong bán kính 4 ô xung quanh bản thân có đơn vị đồng minh thì nhận Lời Tiên Tri Thứ Nhất: Cộng Hưởng; nếu trong bán kính 4 ô xung quanh bản thân không có đơn vị đồng minh thì nhận Lời Tiên Tri Thứ Hai: Cô Cao. Lời Tiên Tri Thứ Nhất: Cộng Hưởng và Lời Tiên Tri Thứ Hai: Cô Cao cùng lúc chỉ tồn tại 1 cái.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395893678.png\"></td>\n<td>\n<h2>Common Key·Ý Chí Báo Thù</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1773395965487.png\" width=\"20\" height=\"20\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu chiến đấu, nếu trên sân có 2 T-Doll đồng minh dùng súng bắn tỉa hoặc 2 T-Doll đồng minh loại Corrosion, sát thương bản thân gây ra tăng 10%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
@@ -114,7 +114,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778145647960.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778145670712.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145670700.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145670701.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145670710.png\"></p>"
     },
     {
@@ -129,74 +129,74 @@
   "voices": [
     {
       "id": 1675,
-      "title": "Thường ngày-01",
-      "text": "Chỉ huy, chào buổi sáng. Ừm…… quả nhiên ngài vẫn chưa quen phong cách ngôn ngữ hiện giờ của tôi. Không sao, tôi hoàn toàn hiểu phản ứng của ngài. Nếu Krolik đột nhiên biết suy nghĩ, tôi cũng sẽ ngạc nhiên.",
+      "title": "Nhật ký-01",
+      "text": "Chỉ Huy, chào buổi sáng. Ừm... quả nhiên ngài vẫn chưa quen với cách nói chuyện hiện tại của tôi. Không sao, tôi hoàn toàn hiểu phản ứng của ngài. Nếu Krolik đột nhiên biết suy nghĩ, tôi cũng sẽ rất kinh ngạc.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698024745.wav"
     },
     {
       "id": 1676,
-      "title": "Thường ngày-02",
-      "text": "Tôi luôn như lạc giữa màn sương xám chỉ có cái chết và không khí, cho đến khi tôi thấy ngọn hải đăng của riêng mình. Chỉ huy, anh có biết đó là ai không……? Hề hề, bí mật.",
+      "title": "Nhật ký-02",
+      "text": "Tôi vẫn luôn như lạc lối trong màn sương xám chỉ có tử vong và không khí, cho đến khi nhìn thấy ngọn hải đăng của riêng mình. Chỉ Huy, ngài có biết đó là ai không...? Hehe, bí mật.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698044905.wav"
     },
     {
       "id": 1677,
-      "title": "Thường ngày-03",
-      "text": "Qua những lỗ hổng, tôi vẫn còn thấy……tia sáng sót lại của quá khứ. Trong tòa cổ bảo ấy, thân tộc của tôi, bạn bè của tôi……họ từng ở bên tôi. Bóng hình xưa đã khuất, quanh quẩn……",
+      "title": "Nhật ký-03",
+      "text": "Qua những lỗ hổng, ta vẫn thấy ánh sáng tàn dư của quá khứ. Trong tòa lâu đài cổ ấy, tộc nhân và bằng hữu từng kề cận bên ta. Bóng hình đã khuất, nay vẫn lượn lờ quanh đây...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698059241.wav"
     },
     {
       "id": 1678,
-      "title": "Thường ngày-04",
-      "text": "……Cơn gió dữ bất chợt nổi lên……than thở……tĩnh lặng cuộn trào……",
+      "title": "Nhật ký-04",
+      "text": "...Cơn cuồng phong đột ngột nổi lên... than thở... sóng dâng tĩnh lặng...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698261866.wav"
     },
     {
       "id": 1679,
-      "title": "Thường ngày-05",
-      "text": "……Trong suốt thuần khiết……yên bình sáng tỏ……phòng gương……tảng đá vững chắc……nương tựa trong nghịch cảnh……",
+      "title": "Nhật ký-05",
+      "text": "...Thuần khiết xuyên thấu... an tĩnh sáng sủa... phòng gương... nham thạch kiên cố... tồn tại trong khó khăn...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698304080.wav"
     },
     {
       "id": 1680,
-      "title": "Nâng cấp-01",
+      "title": "Thăng cấp-01",
       "text": "……patefactast……",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698323580.wav"
     },
     {
       "id": 1681,
-      "title": "Nâng cấp-02",
-      "text": "……Lời gọi……",
+      "title": "Thăng cấp-02",
+      "text": "...Hô hoán...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698345223.wav"
     },
     {
       "id": 1682,
-      "title": "Nâng cấp-03",
+      "title": "Thăng cấp-03",
       "text": "……nusquam……",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698367389.wav"
     },
     {
       "id": 1683,
-      "title": "Nâng cấp-04",
+      "title": "Thăng cấp-04",
       "text": "Kết nối chính xác.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698385776.wav"
     },
     {
       "id": 1684,
-      "title": "Nâng cấp-05",
-      "text": "Noi theo……khải thị của ánh sáng.",
+      "title": "Thăng cấp-05",
+      "text": "Bước theo... chỉ dẫn của ánh sáng.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698404498.wav"
     },
     {
       "id": 1685,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698418397.wav"
     },
     {
       "id": 1686,
       "title": "Đăng nhập",
-      "text": "……Ánh sáng tĩnh lặng, gió nhẹ gọi mời……Chỉ huy, hôm nay anh có muốn nghe lời bói toán không?",
+      "text": "...Hào quang tĩnh mịch, gió lành vẫy gọi... Chỉ Huy, muốn lắng nghe quẻ bói của ngày hôm nay không?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698433275.wav"
     }
   ],
@@ -204,7 +204,7 @@
     {
       "id": 1090,
       "title": "Ngữ khí-01",
-      "text": "Lắng nghe……lời cầu nguyện của trí tuệ……",
+      "text": "Lắng nghe... lời cầu nguyện trí tuệ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773709521070.wav"
     },
     {
@@ -216,7 +216,7 @@
     {
       "id": 1092,
       "title": "Ngữ khí-03",
-      "text": "……Tan biến……",
+      "text": "…Biến mất...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773709734885.wav"
     },
     {
@@ -228,43 +228,43 @@
     {
       "id": 1094,
       "title": "Ngữ khí-05",
-      "text": "Lời tiên tri xác định.",
+      "text": "Lời tiên tri đã định.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698519587.wav"
     },
     {
       "id": 1095,
       "title": "Ngữ khí-06",
-      "text": "Xin anh chỉ thị.",
+      "text": "Xin ngài chỉ thị.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698535149.wav"
     },
     {
       "id": 1096,
       "title": "Ngữ khí-07",
-      "text": "……Ánh lửa, gọi mời……",
+      "text": "...Ánh lửa, đang vẫy gọi...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698548310.wav"
     },
     {
       "id": 1097,
       "title": "Ngữ khí-08",
-      "text": "Ưm……!",
+      "text": "Ưm...!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698560290.wav"
     },
     {
       "id": 1098,
       "title": "Ngữ khí-09",
-      "text": "……Hà……",
+      "text": "...Hừ...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698574153.wav"
     },
     {
       "id": 1099,
       "title": "Ngữ khí-10",
-      "text": "……Khụ!",
+      "text": "...Khụ!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698589902.wav"
     },
     {
       "id": 1100,
       "title": "Kỹ năng-01",
-      "text": "……Nhân danh chân lý và trang nghiêm……xin dâng……!",
+      "text": "...Bằng chân lý và trang nghiêm... dâng lên...!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698606275.wav"
     },
     {
@@ -276,37 +276,37 @@
     {
       "id": 1102,
       "title": "Kỹ năng-03",
-      "text": "Chỉ dẫn, neo định.",
+      "text": "Chỉ dẫn, cố định.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698641024.wav"
     },
     {
       "id": 1103,
       "title": "Kỹ năng-04",
-      "text": "Nhìn trộm……",
+      "text": "Nhìn trộm...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698658532.wav"
     },
     {
       "id": 1104,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Vận mệnh, giáng tội nơi đây……!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Vận mệnh, giáng tội xuống nơi này...!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698673654.wav"
     },
     {
       "id": 1105,
-      "title": "Hạ gục",
-      "text": "……Tịch diệt……!",
+      "title": "Diệt",
+      "text": "...Tan biến...!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698689266.wav"
     },
     {
       "id": 1106,
       "title": "Kết thúc trận-Thắng",
-      "text": "Khải thị đến từ bờ bên kia, soi sáng……chân lý và lạc lối.",
+      "text": "Chỉ dẫn từ cõi bờ xa thẳm, soi tỏ cả chân lý lẫn... lầm lạc.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698703742.wav"
     },
     {
       "id": 1107,
       "title": "Kết thúc trận-Thua",
-      "text": "……Con đường đọc sai……chìm đắm……xâm nhập……bóng tối của màn đêm……",
+      "text": "...Con đường sai lệch... chìm đắm... xâm nhập... bóng tối của màn đêm...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773698719174.wav"
     }
   ]

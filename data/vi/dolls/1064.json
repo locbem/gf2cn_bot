@@ -15,8 +15,8 @@
   "team": "Elmo - Combined Echelon",
   "weapon": "Pistolet 15",
   "model": "SSD-62D",
-  "ammo_model": "HG",
-  "desc": "T-Doll y tế đam mê theo đuổi kích thích và khoái cảm, tính cách thẳng thắn lại giỏi quyến rũ. Vừa có y thuật cao siêu, vừa nhiệt huyết với việc pha chế thuốc, chỉ có điều do tính cách, sự nhiệt huyết này thường khiến người ta khó lòng chịu nổi. \"Viên thuốc này, ống tiêm này, hay hình phạt của tôi, bạn muốn chọn cái nào đây? Cái nào cũng sẽ rất dễ chịu đấy nhé. ”",
+  "ammo_model": "Súng Lục",
+  "desc": "Một Doll y tế luôn khao khát sự kích thích và vui thú, cô vô cùng chủ động và thích thả thính. Cả tay nghề y học và dược học của cô đều ở trình độ đỉnh cao, nhưng chính tính cách của cô lại thường khiến người khác khó mà chịu đựng nổi. \"Nào, ngài thích loại nào hơn? Viên thuốc này, ống tiêm này, hay là sự trừng phạt của tôi? Tất cả đều sẽ khiến ngài thấy thật là... khoan khoái~\"",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/芙洛伦pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/芙洛伦移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 12,
       "name": "Bánh Khoai Mài Kỳ Diệu",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/芙洛伦pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Florencepc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/芙洛伦移动.png"
     },
     {
@@ -49,26 +49,26 @@
   "skills": [
     {
       "name": "Thường·Tiêm Cưỡng Chế",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546010121.png\"></p>\n</td>\n<td>\n<p>Tiêm Cưỡng Chế Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402153040.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, gây sát thương Physical bằng <span style=\"color: #ff9900\">80%</span> Tấn công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546010121.png\"></p>\n</td>\n<td>\n<p>Tiêm Cưỡng Chế Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402153040.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Chăm Sóc Đặc Biệt",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546032483.png\"></p>\n</td>\n<td>\n<p>Chăm Sóc Đặc Biệt Lv.1</p>\n<p>Chủ động / Hồi máu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402227867.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 6 ô</span> xung quanh, xua tan <span style=\"color: #ff9900\">2</span> debuff cho nó và mọi đồng minh trong <span style=\"color: #ff9900\">bán kính 2 ô</span> quanh đó, đồng thời hồi HP bằng <span style=\"color: #ff9900\">120%</span> Tấn công.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546032483.png\"></p>\n</td>\n<td>\n<p>Chăm Sóc Đặc Biệt Lv.1</p>\n<p>Chủ động/Trị Liệu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402227867.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<div>\n<p>Chọn 1 ô địa hình <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, giải trừ <span style=\"color:#f26c1c\">2</span> hiệu ứng Debuff. Hồi phục HP bằng <span style=\"color:#f26c1c\">120%</span> Tấn Công cho tất cả đơn vị đồng minh <span style=\"color:#f26c1c\">trong phạm vi 2 ô xung quanh</span> ô mục tiêu.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Kích Hoạt Khoái Cảm",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546050187.png\"></p>\n</td>\n<td>\n<p>Kích Hoạt Khoái Cảm Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402296241.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 đồng minh trong bán kính 6 ô xung quanh, gỡ Khiêu khích, né tránh của họ, gây Chất Kích Thích duy trì 1 hiệp lớn, đồng thời trừ HP bằng 20% HP ban đầu.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546050187.png\"></p>\n</td>\n<td>\n<p>Kích Hoạt Khoái Cảm Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402296241.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 đồng minh trong bán kính 6 ô xung quanh, gỡ Khiêu khích, né tránh của họ, gây Chất Kích Thích, duy trì 1 hiệp lớn, đồng thời trừ HP bằng 20% HP ban đầu.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết Thắng·Ảo Giác Yêu Đau",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546072198.png\"></p>\n</td>\n<td>\n<p>Ảo Giác Yêu Đau Lv.1</p>\n<p>Quyết thắng / Diện rộng / Triệu hồi / Khống chế</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402381606.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây Chất Rối Loạn duy trì 2 hiệp và Dụ Dẫn duy trì 1 hiệp lên mọi kẻ địch trong 3×5 ô phía trước, đồng thời gây sát thương Hydro diện rộng bằng 80% Tấn công. Sau kỹ năng, bản thân nhận 6 điểm Infection Index, đồng thời dịch chuyển Alios đến gần bản thân. Nếu trên sân không có Alios, sau kỹ năng triệu hồi một Alios.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546072198.png\"></p>\n</td>\n<td>\n<p>Ảo Giác Yêu Đau Lv.1</p>\n<p>Quyết thắng / Diện Rộng / Triệu hồi / Khống chế</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402381606.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây Chất Rối Loạn duy trì 2 hiệp và Dụ Dẫn duy trì 1 hiệp lên mọi kẻ địch trong 3×5 ô phía trước, đồng thời gây sát thương Hydro diện rộng bằng 80% Tấn Công. Sau kỹ năng nhận 6 điểm Infection Index, đồng thời dịch chuyển Alios đến gần bản thân. Nếu trên sân không có Alios, sau kỹ năng triệu hồi một Alios.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Chuẩn Bị Trước Phẫu Thuật",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546107378.png\"></p>\n</td>\n<td>\n<p>Chuẩn Bị Trước Phẫu Thuật Lv.1</p>\n<p>Bị động/Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402446390.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, triệu hồi Alios gần bản thân; khi bắt đầu hiệp phe ta, tiêu hao 3 điểm Infection Index, khi Infection Index không đủ, Alios biến mất. Khi kết thúc hành động, gỡ Khiêu khích, né tránh, Dụ Dẫn, choáng của Alios.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546107378.png\"></p>\n</td>\n<td>\n<p>Chuẩn Bị Trước Phẫu Thuật Lv.1</p>\n<p>Bị động/Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764402446390.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, triệu hồi Alios gần bản thân; khi bắt đầu hiệp phe ta, tiêu hao 3 điểm Infection Index, khi Infection Index không đủ, Alios biến mất. Khi kết thúc hành động, gỡ hiệu ứng Khiêu khích, né tránh, Dụ Dẫn, choáng của Alios.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Chuẩn Bị Trước Phẫu Thuật Lv.2</strong></td>\n<td style=\"text-align: center\">Khi bắt đầu hiệp phe ta, Infection Index tiêu hao giảm <span style=\"color: #ff9900\">1 điểm</span>. Số lần phản công của kỹ năng bị động Trợ Thủ Số Một của Alios tăng <span style=\"color: #ff9900\">2 lần</span>.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, triệu hồi Alios gần bản thân; khi bắt đầu hiệp phe ta, tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Infection Index, khi Infection Index không đủ, Alios biến mất. Khi kết thúc hành động, gỡ Khiêu khích, né tránh, Dụ Dẫn, choáng của Alios.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Ảo Giác Yêu Đau Lv.2</strong></td>\n<td style=\"text-align: center\">Sửa hiệu quả Chất Rối Loạn: sát thương Hydro nhận vào tăng thêm lên <span style=\"color: #ff9900\">15%</span>; Thêm hiệu ứng: khi bắt đầu hiệp cũng gây sát thương Physical lên mọi đơn vị xung quanh.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây Chất Rối Loạn duy trì <span style=\"color: #ff9900\">2 hiệp</span> và Dụ Dẫn duy trì <span style=\"color: #ff9900\">1 hiệp</span> lên mọi kẻ địch trong <span style=\"color: #ff9900\">3</span>×5 ô phía trước, đồng thời gây sát thương Hydro diện rộng bằng <span style=\"color: #ff9900\">80%</span> Tấn công. Sau kỹ năng, bản thân nhận <span style=\"color: #ff9900\">6 điểm</span> Infection Index, đồng thời dịch chuyển Alios đến gần bản thân. Nếu trên sân không có Alios, sau kỹ năng triệu hồi một Alios.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Kích Hoạt Khoái Cảm Lv.2</strong></td>\n<td style=\"text-align: center\">Chất Kích Thích tăng thời gian duy trì <span style=\"color: #ff9900\">1 hiệp lớn</span>, đồng thời thêm hiệu ứng: khi kết thúc hành động, nếu HP thấp hơn <span style=\"color: #ff9900\">30%</span>, hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công của Florence, có hiệu lực <span style=\"color: #ff9900\">1 lần</span> trong thời gian hiệu ứng duy trì.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong bán kính <span style=\"color: #ff9900\">6 ô</span> xung quanh, gỡ Khiêu khích, né tránh của họ, gây Chất Kích Thích duy trì <span style=\"color: #ff9900\">2 hiệp lớn</span>, đồng thời trừ HP bằng <span style=\"color: #ff9900\">20%</span> HP ban đầu.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Ảo Giác Yêu Đau Lv.3</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng <span style=\"color: #ff9900\">20%</span>. Nếu Alios tồn tại, hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công của Florence cho nó và gây Adrenaline. Duy trì <span style=\"color: #ff9900\">1 hiệp lớn</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây Chất Rối Loạn duy trì <span style=\"color: #ff9900\">2 hiệp</span> và Dụ Dẫn duy trì <span style=\"color: #ff9900\">1 hiệp</span> lên mọi kẻ địch trong <span style=\"color: #ff9900\">3</span>×5 ô phía trước, đồng thời gây sát thương Hydro diện rộng bằng <span style=\"color: #ff9900\">100%</span> Tấn công. Sau kỹ năng, bản thân nhận <span style=\"color: #ff9900\">6 điểm</span> Infection Index, đồng thời dịch chuyển Alios đến gần bản thân. Nếu Alios tồn tại, hồi HP bằng <span style=\"color: #ff9900\">100%</span> Tấn công của Florence cho nó và gây Adrenaline. Duy trì <span style=\"color: #ff9900\">1 hiệp lớn</span>. Nếu trên sân không có Alios, sau kỹ năng triệu hồi một Alios.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Kích Hoạt Khoái Cảm Lv.3</strong></td>\n<td style=\"text-align: center\">Hiệu ứng được gỡ thêm Dụ Dẫn, choáng. Kỹ năng có thể đồng thời có hiệu lực lên Alios.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> đồng minh trong bán kính <span style=\"color: #ff9900\">6 ô</span> xung quanh, gỡ Khiêu khích, né tránh, Dụ Dẫn, choáng của họ, gây Chất Kích Thích duy trì <span style=\"color: #ff9900\">2 hiệp lớn</span>, đồng thời trừ HP bằng <span style=\"color: #ff9900\">20%</span> HP ban đầu. Có thể đồng thời có hiệu lực lên Alios.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Chuẩn Bị Trước Phẫu Thuật Lv.3</strong></td>\n<td style=\"text-align: center\">Sát thương Alios nhận vào giảm <span style=\"color: #ff9900\">30%</span>. Sửa hiệu quả Run Rẩy Tuyệt Vọng: Tấn công tăng thêm lên <span style=\"color: #ff9900\">35%</span>, hệ số sát thương phản công cũng nhân đôi, đồng thời sau khi gây sát thương, hồi HP bằng <span style=\"color: #ff9900\">30%</span> sát thương lần này của bản thân.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, triệu hồi Alios gần bản thân; khi bắt đầu hiệp phe ta, tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Infection Index, khi Infection Index không đủ, Alios biến mất. Khi kết thúc hành động, gỡ Khiêu khích, né tránh, Dụ Dẫn, choáng của Alios.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Chuẩn Bị Trước Phẫu Thuật Lv.2</td>\n<td style=\"text-align: center\">Khi bắt đầu hiệp phe ta, Infection Index tiêu hao giảm 1 điểm. Số lần phản công của kỹ năng bị động Trợ Thủ Số Một của Alios tăng thêm 2 lần.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, triệu hồi Alios ở gần bản thân, khi bắt đầu lượt của phe ta, tiêu hao 2 điểm Infection Index, khi Infection Index không đủ, Alios biến mất. Khi kết thúc hành động, giải trừ hiệu ứng Khiêu Khích, Né Tránh, Dụ Dẫn, Choáng của Alios.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Ảo Giác Yêu Đau Lv.2</td>\n<td style=\"text-align: center\">Hiệu ứng Chất Rối Loạn được sửa đổi, mức tăng sát thương Hydro phải nhận tăng lên 15%; thêm hiệu ứng mới, khi bắt đầu hiệp cũng gây sát thương Physical lên mọi đơn vị xung quanh.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây Chất Rối Loạn duy trì 2 hiệp và Dụ Dẫn duy trì 1 hiệp lên mọi kẻ địch trong 3×5 ô phía trước, đồng thời gây sát thương Hydro diện rộng bằng 80% Tấn Công. Sau kỹ năng nhận 6 điểm Infection Index, đồng thời dịch chuyển Alios đến gần bản thân. Nếu trên sân không có Alios, sau kỹ năng triệu hồi một Alios.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Kích Hoạt Khoái Cảm Lv.2</td>\n<td style=\"text-align: center\">Thời gian duy trì của Chất Kích Thích tăng thêm 1 hiệp lớn, đồng thời thêm hiệu ứng: khi kết thúc hành động, nếu HP thấp hơn 30% thì hồi HP bằng 100% Tấn Công của Florence, trong thời gian hiệu ứng duy trì chỉ kích hoạt 1 lần.</td>\n<td style=\"text-align: center\">Chọn 1 đồng minh trong bán kính 6 ô xung quanh, gỡ Khiêu khích, né tránh của họ, gây Chất Kích Thích, duy trì 2 hiệp lớn, đồng thời trừ HP bằng 20% HP ban đầu.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Ảo Giác Yêu Đau Lv.3</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng 20%. Nếu Alios tồn tại, hồi HP cho Alios bằng 100% Tấn Công của Florence, đồng thời gây Adrenaline, duy trì 1 hiệp lớn.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây Chất Rối Loạn duy trì 2 hiệp và Dụ Dẫn duy trì 1 hiệp lên mọi kẻ địch trong 3×5 ô phía trước, đồng thời gây sát thương Hydro diện rộng bằng 100% Tấn Công. Sau kỹ năng nhận 6 điểm Infection Index, đồng thời dịch chuyển Alios đến gần bản thân. Nếu Alios tồn tại, hồi HP cho Alios bằng 100% Tấn Công của Florence, đồng thời gây Adrenaline, duy trì 1 hiệp lớn. Nếu trên sân không có Alios, sau kỹ năng triệu hồi một Alios.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Kích Hoạt Khoái Cảm Lv.3</td>\n<td style=\"text-align: center\">Hiệu ứng gỡ bỏ thêm Dụ Dẫn, choáng. Kỹ năng có thể đồng thời tác dụng lên Alios.</td>\n<td style=\"text-align: center\">Chọn 1 đồng minh trong bán kính 6 ô xung quanh, gỡ Khiêu khích, né tránh, Dụ Dẫn, choáng của họ, gây Chất Kích Thích, duy trì 2 hiệp lớn, đồng thời trừ HP bằng 20% HP ban đầu. Có thể đồng thời tác dụng lên Alios.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Chuẩn Bị Trước Phẫu Thuật Lv.3</td>\n<td style=\"text-align: center\">Sát thương Alios nhận vào giảm 30%. Hiệu ứng Rung Động Tuyệt Vọng được sửa đổi, mức tăng Tấn Công tăng lên 35%, hệ số sát thương phản công cũng được nhân đôi, đồng thời sau khi gây sát thương, hồi HP bằng 30% sát thương lần này gây ra cho bản thân.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, triệu hồi Alios ở gần bản thân, khi bắt đầu lượt của phe ta, tiêu hao 2 điểm Infection Index, khi Infection Index không đủ, Alios biến mất. Khi kết thúc hành động, giải trừ hiệu ứng Khiêu Khích, Né Tránh, Dụ Dẫn, Choáng của Alios.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -80,15 +80,15 @@
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546161447.png\"></td>\n<td>\n<h2>Fixed Key·Tự Mình Vui Thích</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động, hồi HP bằng 80% Tấn công của bản thân cho bản thân và Alios</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546161447.png\"></td>\n<td>\n<h2>Fixed Key-Tự Thỏa Mãn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động, hồi HP cho bản thân và Alios bằng 80% Tấn Công của bản thân</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546175676.png\"></td>\n<td>\n<h2>Fixed Key·Độ Nhạy Cảm Tăng Lên</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi bản thân và Alios tấn công, gây Giảm phòng thủ II lên kẻ địch, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546175676.png\"></td>\n<td>\n<h2>Fixed Key-Tăng Độ Nhạy Cảm</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi bản thân và Alios tấn công, sẽ gây Giảm phòng thủ II lên đơn vị kẻ địch, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546189719.png\"></td>\n<td>\n<h2>Fixed Key·Phần Thưởng Phản Công</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi Alios phản công, nhận Tăng tấn công II, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546189719.png\"></td>\n<td>\n<h2>Fixed Key-Thưởng Phản Công</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi Alios phản công, nhận Tăng tấn công II, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 5",
@@ -99,12 +99,12 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546216249.png\"></td>\n<td>\n<h2>Fixed Key·Cám Dỗ Ngọt Ngào</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Kỹ năng chủ động Chăm Sóc Đặc Biệt không còn hồi máu và xua tan, đổi thành gây sát thương Physical diện rộng bằng 30% Tấn công lên mọi mục tiêu trong phạm vi (trừ bản thân).</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546229127.png\"></td>\n<td>\n<h2>Common Key·Mệnh Lệnh Của Chủ Nhân</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764402893640.png\" width=\"20\"></sub>HP +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Tấn công của vật triệu hồi thực thể của bản thân tăng 7%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1770081523800.png\"></td>\n<td>\n<h2>Expansion Key·Nhà Thám Hiểm Kích Thích</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Kích Hoạt Khoái Cảm, tung Kích Hoạt Khoái Cảm lên mọi vật triệu hồi thực thể của đồng minh. Khi đồng minh nhận Chất Kích Thích, Alios nhận 1 tầng Hưng Phấn Cuồng Loạn, duy trì 3 hiệp, cộng dồn tối đa 6 tầng. Sau khi đồng minh có Chất Kích Thích được hồi máu, gây Thấm Nhuần I lên họ, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1770081523800.png\"></td>\n<td>\n<h2>Expansion Key · Nhà Thăm Dò Kích Thích</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Kích Hoạt Khoái Cảm, tung Kích Hoạt Khoái Cảm lên mọi vật triệu hồi thực thể đồng minh. Khi đồng minh nhận Chất Kích Thích, Alios nhận 1 tầng Cuồng Hỉ, duy trì 3 hiệp, tối đa cộng dồn 6 tầng. Sau khi đồng minh có Chất Kích Thích được hồi máu, gây Thẩm Thấu I lên họ, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Support*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương của mọi vật triệu hồi thực thể của đồng minh trên sân tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Support*6 Sentinel*1&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Support*7 Sentinel*2&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Hydro gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*9 Sentinel*3&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra của toàn bộ đồng minh tăng 4%, cộng dồn tối đa 3 tầng, khi cộng dồn, hiệu quả lần lượt giảm 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*6 Support*13 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công và HP tối đa tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*9 Support*15 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi bắt đầu chiến đấu, 2 đồng minh có Tấn công ban đầu cao nhất nhận Tấn công tăng 3%, không cộng dồn.</td>\n</tr>\n</tbody>\n</table>",
@@ -131,7 +131,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778222535113.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222535114.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222534996.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778222583644.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222583637.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222583643.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222583710.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222621590.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222621827.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222621826.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222648894.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778222648900.png\"></p>"
     },
     {
@@ -146,128 +146,128 @@
   "voices": [
     {
       "id": 347,
-      "title": "Thường ngày-01",
-      "text": "Ôi chao, Chỉ huy, có chỗ nào khó chịu không? Hay để tôi kiểm tra cho anh/chị nhé?",
+      "title": "Nhật ký-01",
+      "text": "Ôi chà, Chỉ Huy, ngài thấy không khỏe ở đâu sao? Hay để tôi kiểm tra cho ngài nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Daily_001.wav"
     },
     {
       "id": 348,
-      "title": "Thường ngày-02",
-      "text": "Tôi hiểu mà! Thời gian nhàm chán luôn khó chịu đựng, Chỉ huy, hay là thử ống thuốc trong tay tôi đi, chỉ cần tiêm vào cơ thể anh/chị…… anh/chị sẽ dễ chịu hơn nhiều đấy?",
+      "title": "Nhật ký-02",
+      "text": "Tôi hiểu mà! Khoảng thời gian nhàm chán luôn khó chịu đựng, Chỉ Huy, có muốn thử một liều thuốc trong tay tôi không, chỉ cần đưa nó vào cơ thể ngài... ngài sẽ thấy dễ chịu hơn nhiều đấy?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Daily_002.wav"
     },
     {
       "id": 349,
-      "title": "Thường ngày-03",
+      "title": "Nhật ký-03",
       "text": "Khi pha chế thuốc, luôn có vô vàn khả năng chưa biết. Chính là cảm giác này…… A…… thật khiến người ta đắm chìm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Daily_003.wav"
     },
     {
       "id": 350,
-      "title": "Thường ngày-04",
-      "text": "Uwa! Chỉ huy, đột ngột lại gần như vậy làm tôi giật mình đấy, haha.",
+      "title": "Nhật ký-04",
+      "text": "Ôi! Chỉ Huy, tự nhiên lại gần ta thế này, làm ta giật cả mình đấy, ha ha ha.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Daily_004.wav"
     },
     {
       "id": 351,
-      "title": "Thường ngày-05",
-      "text": "Chỉ huy, lần sau lại cùng đi công viên giải trí nhé! Tôi còn muốn trải nghiệm thêm lần nữa, cùng Chỉ huy lao hết tốc độ lên điểm cao nhất, hết lần này đến lần khác!",
+      "title": "Nhật ký-05",
+      "text": "Chỉ Huy, lần sau lại cùng đi công viên nhé! Tôi còn muốn trải nghiệm lại cảm giác đó, cùng Chỉ Huy với tốc độ nhanh nhất, lần này đến lần khác lao lên điểm cao nhất!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Daily_005.wav"
     },
     {
       "id": 352,
-      "title": "Nâng cấp-01",
-      "text": "A…… hơi ngứa nhỉ.",
+      "title": "Thăng cấp-01",
+      "text": "Ah... hơi ngứa.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Up_001.wav"
     },
     {
       "id": 353,
-      "title": "Nâng cấp-02",
-      "text": "Tôi thích cảm giác này, tiếp đi tiếp đi.",
+      "title": "Thăng cấp-02",
+      "text": "Ta thích cảm giác này, tiếp tục tiếp tục.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Up_002.wav"
     },
     {
       "id": 354,
-      "title": "Nâng cấp-03",
-      "text": "Sướng thật……",
+      "title": "Thăng cấp-03",
+      "text": "Thoải mái quá.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Up_003.wav"
     },
     {
       "id": 355,
-      "title": "Nâng cấp-04",
-      "text": "Tuyệt quá, ahaha, tôi hưng phấn lên rồi.",
+      "title": "Thăng cấp-04",
+      "text": "Tuyệt vời, ha ha ha, ta phấn khích rồi đây.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Up_004.wav"
     },
     {
       "id": 356,
-      "title": "Nâng cấp-05",
-      "text": "A…… Tiếp theo, thử thách thứ gì kích thích hơn nhé?",
+      "title": "Thăng cấp-05",
+      "text": "À... tiếp theo, hãy khiêu chiến những thứ kích thích hơn nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Up_005.wav"
     },
     {
       "id": 357,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium~",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Title_001.wav"
     },
     {
       "id": 358,
       "title": "Đăng nhập",
-      "text": "A, Chỉ huy! Tôi nghĩ ra một cách chơi mới, cùng thử không?",
+      "text": "Chỉ Huy! Tôi nghĩ ra một cách chơi mới rồi, muốn cùng thử không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Login_001.wav"
     },
     {
       "id": 359,
       "title": "Tâm sự-01",
-      "text": "Hửm? Chỉ huy, anh/chị khá hứng thú với tôi nhỉ~",
+      "text": "Hử? Chỉ Huy, ngài có hứng thú với tôi nhỉ~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Friendliness_001.wav"
     },
     {
       "id": 360,
       "title": "Tâm sự-02",
-      "text": "Quả nhiên, Chỉ huy luôn mang lại cho tôi những bất ngờ không tưởng.",
+      "text": "Quả nhiên, Chỉ Huy luôn mang đến cho ta những bất ngờ ngoài mong đợi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Friendliness_002.wav"
     },
     {
       "id": 361,
       "title": "Tâm sự-03",
-      "text": "Ế? Chỉ huy đều nghe nói rồi? Haha, xem ra tôi khá nổi tiếng nhỉ. Đúng là có một phương pháp trị liệu khiến bệnh nhân nghiện đấy, Chỉ huy cũng muốn thử không?",
+      "text": "Ể? Chỉ Huy đều đã nghe nói qua à? Ha ha ha, có vẻ ta khá nổi tiếng nhỉ. Quả thực có một phương pháp điều trị, khiến bệnh nhân bị nghiện đấy, Chỉ Huy có muốn thử không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Friendliness_003.wav"
     },
     {
       "id": 362,
       "title": "Tâm sự-04",
-      "text": "Thí nghiệm tối nay đã chuẩn bị xong rồi đấy, Chỉ huy, anh/chị lộ ra vẻ mặt thế này chỉ khiến tôi càng muốn tiếp tục thôi.",
+      "text": "Thí nghiệm tối nay đã chuẩn bị sẵn sàng rồi đấy, Chỉ Huy, ngài lộ ra vẻ mặt như vậy, chỉ khiến tôi càng muốn tiếp tục hơn thôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Friendliness_004.wav"
     },
     {
       "id": 363,
       "title": "Tâm sự-05",
-      "text": "Xin lỗi! Chỉ huy, lần trước làm anh/chị ngất đi là lỗi của tôi! Anh/chị sẽ phạt tôi chứ? Tôi sẵn lòng—— chịu mọi hình phạt.",
+      "text": "Xin lỗi! Chỉ Huy, hôm trước để ngài ngất đi là lỗi của tôi! Ngài sẽ trừng phạt tôi chứ? Tôi sẵn sàng——chấp nhận mọi hình phạt đấy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Friendliness_005.wav"
     },
     {
       "id": 364,
       "title": "Tâm sự-06",
-      "text": "Giờ thì cuối cùng anh/chị cũng tin rồi, thuốc thử tôi dùng đều vô hại. Còn những tác dụng phụ nho nhỏ kia, chỉ là gia vị bất ngờ thôi.",
+      "text": "Rốt cuộc ngài đã tin rồi đấy, tôi đều dùng thuốc thử vô hại. Còn về những tác dụng phụ nhỏ nhặt đó, chỉ là một thứ gia vị bất ngờ thôi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Friendliness_006.wav"
     },
     {
       "id": 365,
       "title": "Tâm sự-07",
-      "text": "Không gì khiến tôi hưng phấn hơn được ở bên cạnh Chỉ huy, haha, vẻ mặt hiện giờ của anh/chị làm tôi thèm ăn quá, Chỉ huy~",
+      "text": "Không gì có thể khiến tôi phấn khích hơn việc được ở bên cạnh Chỉ Huy, ha ha, vẻ mặt của ngài lúc này, làm tôi thèm thuồng quá đấy, Chỉ Huy ~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Friendliness_007.wav"
     },
     {
       "id": 366,
       "title": "Tâm sự-08",
-      "text": "Đồng ý với tôi nhé, Chỉ huy? Mãi mãi chơi những trò thế này với tôi…… Nếu không đồng ý—— chúng ta vẫn đang trong thí nghiệm nhỉ? Tay tôi đâu dễ dừng lại như vậy đâu?",
+      "text": "Hãy đồng ý với ta đi, Chỉ Huy? Hãy mãi mãi chơi trò chơi này với ta, cho đến mãi mãi... nếu không đồng ý——chúng ta vẫn đang trong thí nghiệm mà nhỉ? Động tác của ta, đâu có dễ dàng dừng lại đâu nhỉ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Friendliness_008.wav"
     },
     {
       "id": 368,
       "title": "Vào đội",
-      "text": "Hello, Chỉ huy! Florence đến báo danh, tôi sẽ mang đến cho anh/chị trải nghiệm kích thích và sung sướng nhất, nên, hưng phấn thêm chút nữa nhé?",
+      "text": "Hê lô, Chỉ Huy! Florence đến báo danh, tôi sẽ mang lại cho ngài những trải nghiệm kích thích và hân hoan nhất, thế nên, phấn khích thêm chút nữa?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -275,25 +275,25 @@
     {
       "id": 214,
       "title": "Ngữ khí-01",
-      "text": "Chơi gì đó không?",
+      "text": "Chơi gì nào?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Tone_Positive_001.wav"
     },
     {
       "id": 215,
       "title": "Ngữ khí-02",
-      "text": "Trò chơi trừng phạt, sắp bắt đầu!",
+      "text": "Trò trừng phạt, bắt đầu!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Tone_Positive_002.wav"
     },
     {
       "id": 216,
       "title": "Ngữ khí-03",
-      "text": "Tôi lên đây!",
+      "text": "Ta lên đây!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Tone_Positive_003.wav"
     },
     {
       "id": 217,
       "title": "Ngữ khí-04",
-      "text": "Chọn tôi nhé?",
+      "text": "Chọn ta đi?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Tone_Positive_004.wav"
     },
     {
@@ -305,79 +305,79 @@
     {
       "id": 219,
       "title": "Ngữ khí-06",
-      "text": "Còn muốn nhịn nữa sao?",
+      "text": "Còn phải nhịn thêm nữa sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Tone_Positive_006.wav"
     },
     {
       "id": 220,
       "title": "Ngữ khí-07",
-      "text": "Tôi không đợi nổi nữa.",
+      "text": "Ta nóng lòng rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Tone_Positive_007.wav"
     },
     {
       "id": 221,
       "title": "Ngữ khí-08",
-      "text": "Chán……",
+      "text": "Chán thật...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Tone_Negative_001.wav"
     },
     {
       "id": 222,
       "title": "Ngữ khí-09",
-      "text": "Cảm giác không tệ……",
+      "text": "Cảm giác không tệ.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Tone_Negative_002.wav"
     },
     {
       "id": 223,
       "title": "Ngữ khí-10",
-      "text": "Ahaha……",
+      "text": "À ha ha…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Series_Tone_Negative_003.wav"
     },
     {
       "id": 224,
       "title": "Kỹ năng-01",
-      "text": "Thử chút kích thích nho nhỏ nhé?",
+      "text": "Thử chút kích thích không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Skill_001.wav"
     },
     {
       "id": 225,
       "title": "Kỹ năng-02",
-      "text": "Đừng đắm chìm quá nhé.",
+      "text": "Đừng quá đắm chìm nhé.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Skill_002.wav"
     },
     {
       "id": 226,
       "title": "Kỹ năng-03",
-      "text": "Là thuốc đặc chế, nhớ chú ý liều lượng nhé.",
+      "text": "Đây là thuốc đặc chế, chú ý liều lượng nhé.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Hit_001.wav"
     },
     {
       "id": 231,
       "title": "Kỹ năng-04",
-      "text": "Chỉ là chút tác dụng phụ thôi mà.",
+      "text": "Chỉ là một chút tác dụng phụ thôi mà.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Passive_SSR_001.wav"
     },
     {
       "id": 230,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Tiêm—— hết vào rồi!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Toàn bộ——tiêm hết vào rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 227,
-      "title": "Hạ gục",
-      "text": "Xong rồi!",
+      "title": "Diệt",
+      "text": "Kết thúc rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Kill_001.wav"
     },
     {
       "id": 228,
       "title": "Kết thúc trận-Thắng",
-      "text": "Kết quả đương nhiên, có điều vẫn hơi thiếu kích thích nhỉ.",
+      "text": "Kết quả đương nhiên, nhưng vẫn hơi thiếu kích thích.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Win_001.wav"
     },
     {
       "id": 229,
       "title": "Kết thúc trận-Thua",
-      "text": "Thế này mới có thử thách chứ, Chỉ huy.",
+      "text": "Thế mới có tính thử thách chứ, Chỉ Huy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/FlorenceCV/VO_Florence_Single_Lose_001.wav"
     }
   ]

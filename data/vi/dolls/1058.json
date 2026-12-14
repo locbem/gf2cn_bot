@@ -16,7 +16,7 @@
   "weapon": "UMP40",
   "model": "PPD-02",
   "ammo_model": "SMG",
-  "desc": "T-Doll được “tái sinh” từ bản ghi tâm trí, là một mặt trời nhỏ hoạt bát vui vẻ, đồng thời cũng là chiến binh kiên cường quyết đoán. Dù ngoại hình và tính cách trông chẳng khác gì trước kia, Lainie hiểu rõ quá khứ được mô phỏng không phải là tất cả của cô, tương lai trước mắt còn vô vàn khả năng. Phần lớn khoảng trống trong tâm trí đang chờ cô lấp đầy bằng những trải nghiệm mới; còn phần dữ liệu đã được ghi vào, cô cẩn thận lưu giữ những sợi dây gắn kết giữa cô với Leva, với bạn và với mọi người.\n“Chỉ huy, hôm nay cũng cùng phơi nắng nhé~”",
+  "desc": "Một Doll được \"tái sinh\" từ hồ sơ tâm trí của Leva, cô là một tia nắng nhỏ bé, đồng thời là một chiến binh quyết đoán và kiên cường. Tuy ngoại hình và tính cách gần như giống hệt Doll nguyên bản, Lainie hiểu rằng quá khứ mô phỏng ấy không định nghĩa được con người cô, và tương lai của cô vẫn còn vô vàn những khả năng vô tận. Trong tâm trí của cô vẫn còn rất nhiều khoảng trống, chỉ đang chờ được lấp đầy bằng những trải nghiệm mới. Cô muốn trân trọng mối liên kết với Leva, với Chỉ Huy, và với tất cả mọi người. \"Chỉ Huy, hôm nay chúng ta ra ngoài tắm nắng đi.\"",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莱妮pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莱妮移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 10,
       "name": "Chiến Dịch Bươm Bướm",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莱妮pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Lainiepc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/莱妮移动.png"
     }
   ],
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Thường·Giao Thức Quyết Thắng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555885703.png\"></p>\n</td>\n<td>\n<p>Hiệp Ước Quyết Thắng Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403018602.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong bán kính 7 ô, gây 80% Tấn công sát thương Physical. Nếu Tâm Tượng tồn tại, sau kỹ năng Tâm Tượng dùng đánh thường Ảnh Xạ Mê Mang lên mục tiêu đó.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555885703.png\"></p>\n</td>\n<td>\n<p>Giao Thức Quyết Thắng Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403018602.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 7 ô xung quanh, gây sát thương Physical bằng 80% Tấn Công lên nó. Nếu Tâm Ảnh tồn tại, sau khi dùng kỹ năng, Tâm Ảnh tung Đánh thường Bắn Bóng Mê Muội lên mục tiêu đó.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Diễn Toán Công Phòng",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555914871.png\"></p>\n</td>\n<td>\n<p>Diễn Toán Công Thủ Lv.1</p>\n<p>Chủ động/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403086515.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong bán kính 7 ô, gây 140% Tấn công sát thương Physical. Sau kỹ năng không thể dùng kỹ năng này, kéo dài đến hết hiệp phe ta kế tiếp. Nếu Tâm Tượng tồn tại, sau kỹ năng Tâm Tượng lấy bản thân làm trung tâm tung kỹ năng chủ động Suy Diễn Tiến Công, nếu không trúng mục tiêu của Diễn Toán Công Thủ, bỏ qua 30% Phòng thủ của mục tiêu.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555914871.png\"></p>\n</td>\n<td>\n<p>Tính Toán Công Thủ Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403086515.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu kẻ địch trong bán kính 7 ô xung quanh, gây sát thương Physical bằng 140% Tấn Công lên nó. Sau khi dùng kỹ năng, không thể dùng kỹ năng này cho đến khi kết thúc hiệp phe ta tiếp theo. Nếu Tâm Ảnh tồn tại, sau khi dùng kỹ năng, Tâm Ảnh lấy bản thân làm trung tâm tung kỹ năng chủ động Suy Diễn Tiến Công; nếu không trúng mục tiêu của Tính Toán Công Thủ, bỏ qua 30% Phòng Thủ của mục tiêu.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Áp Đảo Sức Tính",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555940402.png\"></p>\n</td>\n<td>\n<p>Áp Chế Sức Tính Lv.1</p>\n<p>Chủ động/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403155445.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong bán kính 7 ô xung quanh, gây 120% Tấn công sát thương Physical diện rộng lên mọi mục tiêu kẻ địch trong bán kính 3 ô xung quanh. Sau kỹ năng không thể dùng kỹ năng này, kéo dài đến hết hiệp phe ta kế tiếp. Nếu Tâm Tượng tồn tại, sau kỹ năng Tâm Tượng lấy bản thân làm trung tâm tung kỹ năng chủ động Siêu Xung Sức Tính, và gây Giảm di chuyển I lên mục tiêu, duy trì 2 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555940402.png\"></p>\n</td>\n<td>\n<p>Áp Lực Tính Toán Lv.1</p>\n<p>Chủ động/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403155445.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong bán kính 7 ô xung quanh, gây sát thương Physical diện rộng bằng 120% Tấn Công lên mọi mục tiêu kẻ địch trong bán kính 3 ô xung quanh. Sau khi dùng kỹ năng, không thể dùng kỹ năng này cho đến khi kết thúc hiệp phe ta tiếp theo. Nếu Tâm Ảnh tồn tại, sau khi dùng kỹ năng, Tâm Ảnh lấy bản thân làm trung tâm tung kỹ năng chủ động Siêu Tần Tính Toán, đồng thời gây Giảm Lực Di Chuyển I lên mục tiêu, duy trì 2 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết Thắng·Bạn Đồng Hành Giả Lập",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555958375.png\"></p>\n</td>\n<td>\n<p>Tạo Bạn Đồng Hành Lv.1</p>\n<p>Quyết thắng/Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403242951.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong bán kính 7 ô xung quanh, triệu hồi 1 Tâm Tượng. Gây Khả Năng Gắn Kết lên bản thân và Tâm Tượng, duy trì 1 hiệp lớn. Khi kết thúc hiệp lớn, bản thân tiêu hao 3 điểm Infection Index, khi Infection Index không đủ Tâm Tượng biến mất. Khi Tâm Tượng tồn tại không thể dùng kỹ năng này.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555958375.png\"></p>\n</td>\n<td>\n<p>Đồng Hành Mô Phỏng Lv.1</p>\n<p>Quyết thắng/Triệu hồi</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403242951.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô trống trong bán kính 7 ô xung quanh, triệu hồi 1 Tâm Ảnh. Gây Khả Năng Gắn Kết lên bản thân và Tâm Ảnh, duy trì 1 hiệp lớn. Khi kết thúc hiệp lớn, bản thân tiêu hao 3 điểm Infection Index; nếu Infection Index không đủ, Tâm Ảnh biến mất. Khi Tâm Ảnh tồn tại, không thể dùng kỹ năng này.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Dò Biết Tiên Cơ",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555983363.png\"></p>\n</td>\n<td>\n<p>Dò Biết Tiên Cơ Lv.1</p>\n<p>Bị động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403312155.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Mỗi 12 điểm HP tối đa ban đầu đang có, tỉ lệ chí mạng tăng 0.1%, tối đa tăng 30%. Gây Dò Biết Tiên Cơ lên mọi kẻ địch trong bán kính 7 ô xung quanh bản thân. Trước khi chủ động tấn công, gây 1 tầng Chiếu Cố Dưới Ô lên mục tiêu, và sau khi tấn công nhận 2 điểm Infection Index. Nếu Phòng thủ của mục tiêu nhỏ hơn hoặc bằng 0, hệ số sát thương tăng, lượng tăng bằng 10% HP tối đa ban đầu của bản thân, và nhận thêm 1 điểm Infection Index. Sau khi chủ động tấn công, trong hiệp phe ta không thể dùng thêm bất kỳ đòn chủ động tấn công nào.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784555983363.png\"></p>\n</td>\n<td>\n<p>Thăm Dò Tiên Cơ Lv.1</p>\n<p>Bị động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403312155.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Mỗi 12 điểm HP tối đa ban đầu sở hữu, tỉ lệ chí mạng tăng 0.1%, tối đa tăng 30%. Gây Thăm Dò Tiên Cơ lên mọi đơn vị kẻ địch trong bán kính 7 ô quanh bản thân. Trước khi tấn công chủ động, gây 1 tầng Chăm Sóc Dưới Ô lên mục tiêu, và sau khi tấn công nhận 2 điểm Infection Index. Nếu Phòng Thủ của mục tiêu đó nhỏ hơn hoặc bằng 0, hệ số sát thương tăng, lượng tăng bằng 10% HP tối đa ban đầu của bản thân, đồng thời nhận thêm 1 điểm Infection Index. Sau khi tấn công chủ động, trong hiệp phe ta không thể dùng bất kỳ đòn tấn công chủ động nào nữa.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Tạo Bạn Đồng Hành Lv.2</strong></td>\n<td style=\"text-align: center\">Thời gian hồi giảm <span style=\"color: #ff9900\">1 hiệp</span>, Infection Index Tâm Tượng tiêu hao giảm <span style=\"color: #ff9900\">1 điểm</span>. Giới hạn cộng dồn của Chiếu Cố Dưới Ô tăng lên <span style=\"color: #ff9900\">6 tầng</span>. Gây <span style=\"color: #ff9900\">3</span> tầng Chiếu Cố Dưới Ô lên mọi mục tiêu kẻ địch trong bán kính <span style=\"color: #ff9900\">2</span> ô quanh mục tiêu, và hồi <span style=\"color: #ff9900\">3 điểm</span> Infection Index.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> ô trống trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, triệu hồi <span style=\"color: #ff9900\">1</span> Tâm Tượng, gây <span style=\"color: #ff9900\">2 tầng</span> Chiếu Cố Dưới Ô lên mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh nó, và hồi <span style=\"color: #ff9900\">3 điểm</span> Infection Index cho bản thân. Gây Khả Năng Gắn Kết lên bản thân và Tâm Tượng, duy trì <span style=\"color: #ff9900\">1 hiệp lớn</span>. Khi kết thúc hiệp lớn, bản thân tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Infection Index, khi Infection Index không đủ Tâm Tượng biến mất. Khi Tâm Tượng tồn tại không thể dùng kỹ năng này.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Diễn Toán Công Thủ Lv.2</strong></td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng tương ứng của Lainie và Tâm Tượng được sửa đồng bộ, Phòng thủ bỏ qua tăng lên <span style=\"color: #ff9900\">50%</span>, và sát thương chí mạng lên mục tiêu có Phòng thủ nhỏ hơn hoặc bằng <span style=\"color: #ff9900\">0</span> tăng <span style=\"color: #ff9900\">10%</span>. Trước khi tấn công, gây thêm <span style=\"color: #ff9900\">1 tầng</span> Chiếu Cố Dưới Ô lên mục tiêu.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">140%</span> Tấn công sát thương Physical. Sát thương chí mạng lên mục tiêu có Phòng thủ nhỏ hơn hoặc bằng <span style=\"color: #ff9900\">0</span> tăng <span style=\"color: #ff9900\">10%</span>. Trước khi tấn công gây thêm <span style=\"color: #ff9900\">1 tầng</span> Chiếu Cố Dưới Ô lên mục tiêu. Sau kỹ năng không thể dùng kỹ năng này, kéo dài đến hết hiệp phe ta kế tiếp. Nếu Tâm Tượng tồn tại, sau kỹ năng Tâm Tượng lấy bản thân làm trung tâm tung kỹ năng chủ động Suy Diễn Tiến Công, nếu không trúng mục tiêu của Diễn Toán Công Thủ, bỏ qua <span style=\"color: #ff9900\">50%</span> Phòng thủ của mục tiêu.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Dò Biết Tiên Cơ Lv.2</strong></td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng của Lainie và Tâm Tượng được sửa đồng bộ, mỗi <span style=\"color: #ff9900\">6 điểm</span> HP tối đa ban đầu đang có, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">0.1%</span>, tối đa tăng <span style=\"color: #ff9900\">60%</span>. Với mục tiêu có Phòng thủ nhỏ hơn hoặc bằng <span style=\"color: #ff9900\">0</span>, hệ số sát thương tăng thêm lên <span style=\"color: #ff9900\">20%</span> HP tối đa ban đầu. Phòng thủ giảm trong Dò Biết Tiên Cơ và Nhận Biết Tiên Cơ tăng lên <span style=\"color: #ff9900\">20%</span>.</td>\n<td style=\"text-align: center\">Mỗi <span style=\"color: #ff9900\">6 điểm</span> HP tối đa ban đầu đang có, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">0.1%</span>, tối đa tăng <span style=\"color: #ff9900\">60%</span>. Gây Dò Biết Tiên Cơ lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh bản thân. Trước khi chủ động tấn công, gây <span style=\"color: #ff9900\">1 tầng</span> Chiếu Cố Dưới Ô lên mục tiêu, và sau khi tấn công nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index. Nếu Phòng thủ của mục tiêu nhỏ hơn hoặc bằng <span style=\"color: #ff9900\">0</span>, hệ số sát thương tăng, lượng tăng bằng <span style=\"color: #ff9900\">20%</span> HP tối đa ban đầu của bản thân, và nhận thêm <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Sau khi chủ động tấn công, trong hiệp phe ta không thể dùng thêm bất kỳ đòn chủ động tấn công nào.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Tạo Bạn Đồng Hành Lv.3</strong></td>\n<td style=\"text-align: center\">Khi Lainie hoặc Tâm Tượng gây sát thương lên mục tiêu có Phòng thủ nhỏ hơn hoặc bằng <span style=\"color: #ff9900\">0</span>, bên còn lại nhận Sức Mạnh Gắn Kết. Sửa hiệu ứng Khả Năng Gắn Kết: sát thương ổn định gây ra tăng thêm lên <span style=\"color: #ff9900\">6 điểm</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> ô trống trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, triệu hồi <span style=\"color: #ff9900\">1</span> Tâm Tượng, gây <span style=\"color: #ff9900\">2 tầng</span> Chiếu Cố Dưới Ô lên mọi mục tiêu kẻ địch trong <span style=\"color: #ff9900\">bán kính 3 ô</span> quanh nó, và hồi <span style=\"color: #ff9900\">3 điểm</span> Infection Index cho bản thân. Gây Khả Năng Gắn Kết lên bản thân và Tâm Tượng, duy trì <span style=\"color: #ff9900\">1 hiệp lớn</span>. Khi Lainie hoặc Tâm Tượng gây sát thương lên mục tiêu có Phòng thủ nhỏ hơn hoặc bằng <span style=\"color: #ff9900\">0</span>, bên còn lại nhận Sức Mạnh Gắn Kết. Khi kết thúc hiệp lớn, bản thân tiêu hao <span style=\"color: #ff9900\">2 điểm</span> Infection Index, khi Infection Index không đủ Tâm Tượng biến mất. Khi Tâm Tượng tồn tại không thể dùng kỹ năng này.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Dò Biết Tiên Cơ Lv.3</strong></td>\n<td style=\"text-align: center\">Hiệu quả kỹ năng của Lainie và Tâm Tượng được sửa đổi đồng bộ: với mục tiêu có Phòng thủ ≤ <span style=\"color: #ff9900\">0</span>, hệ số sát thương tăng thêm lên <span style=\"color: #ff9900\">30%</span> HP tối đa ban đầu. Khi có Tâm Tượng trên sân, Lainie nhận sát thương chí tử sẽ không chết và hồi HP bằng <span style=\"color: #ff9900\">100%</span> HP tối đa, kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi trận; sau khi kích hoạt, Tâm Tượng biến mất.</td>\n<td style=\"text-align: center\">Mỗi <span style=\"color: #ff9900\">6 điểm</span> HP tối đa ban đầu đang có, tỉ lệ chí mạng tăng <span style=\"color: #ff9900\">0.1%</span>, tối đa tăng <span style=\"color: #ff9900\">60%</span>. Gây Dò Biết Tiên Cơ lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh bản thân. Trước khi chủ động tấn công, gây <span style=\"color: #ff9900\">1 tầng</span> Chiếu Cố Dưới Ô lên mục tiêu, và sau khi tấn công nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index. Nếu Phòng thủ của mục tiêu nhỏ hơn hoặc bằng <span style=\"color: #ff9900\">0</span>, hệ số sát thương tăng, lượng tăng bằng <span style=\"color: #ff9900\">30%</span> HP tối đa ban đầu của bản thân, và nhận thêm <span style=\"color: #ff9900\">1 điểm</span> Infection Index. Sau khi chủ động tấn công, trong hiệp phe ta không thể dùng thêm bất kỳ đòn chủ động tấn công nào. Khi có Tâm Tượng trên sân, Lainie nhận sát thương chí tử sẽ không chết và hồi HP bằng <span style=\"color: #ff9900\">100%</span> HP tối đa, kích hoạt tối đa <span style=\"color: #ff9900\">1 lần</span> mỗi trận; sau khi kích hoạt, Tâm Tượng biến mất.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Diễn Toán Công Thủ Lv.3</strong></td>\n<td style=\"text-align: center\">Hiệu quả kỹ năng tương ứng của Lainie và Tâm Tượng được sửa đổi đồng bộ: hệ số sát thương tăng lên <span style=\"color: #ff9900\">160%</span> Tấn công, hệ số sát thương tối thiểu của kỹ năng chủ động Suy Diễn Tiến Công tăng lên <span style=\"color: #ff9900\">100%</span>. Gỡ bỏ hiệu ứng cấm sử dụng kéo dài đến hết hiệp phe ta kế tiếp.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">160%</span> Tấn công sát thương Physical. Sát thương chí mạng lên mục tiêu có Phòng thủ nhỏ hơn hoặc bằng <span style=\"color: #ff9900\">0</span> tăng <span style=\"color: #ff9900\">10%</span>. Trước khi tấn công gây thêm <span style=\"color: #ff9900\">1 tầng</span> Chiếu Cố Dưới Ô lên mục tiêu. Nếu Tâm Tượng tồn tại, sau kỹ năng Tâm Tượng lấy bản thân làm trung tâm tung kỹ năng chủ động Suy Diễn Tiến Công, nếu không trúng mục tiêu của Diễn Toán Công Thủ, bỏ qua <span style=\"color: #ff9900\">50%</span> Phòng thủ của mục tiêu.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Đồng Hành Mô Phỏng Lv.2</td>\n<td style=\"text-align: center\">Thời gian hồi chiêu giảm 1 hiệp, Infection Index mà Tâm Ảnh tiêu hao giảm 1 điểm. Giới hạn cộng dồn của Chăm Sóc Dưới Ô tăng lên 6 tầng. Gây 2 tầng Chăm Sóc Dưới Ô lên mọi mục tiêu kẻ địch trong bán kính 3 ô quanh mục tiêu, đồng thời hồi 3 điểm Infection Index.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong bán kính 7 ô xung quanh, triệu hồi 1 Tâm Ảnh, gây 2 tầng Chăm Sóc Dưới Ô lên mọi mục tiêu kẻ địch trong bán kính 3 ô quanh nó, đồng thời hồi cho bản thân 3 điểm Infection Index. Gây Khả Năng Gắn Kết lên bản thân và Tâm Ảnh, duy trì 1 hiệp lớn. Khi kết thúc hiệp lớn, bản thân tiêu hao 2 điểm Infection Index; nếu Infection Index không đủ, Tâm Ảnh biến mất. Khi Tâm Ảnh tồn tại, không thể dùng kỹ năng này.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Tính Toán Công Thủ Lv.2</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng tương ứng của Lainie và Tâm Ảnh được sửa đồng bộ, Phòng Thủ bị bỏ qua tăng lên 50%, đồng thời sát thương chí mạng gây lên mục tiêu có Phòng Thủ nhỏ hơn hoặc bằng 0 tăng 10%. Trước khi tấn công, gây thêm 1 tầng Chăm Sóc Dưới Ô lên mục tiêu.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong bán kính 7 ô xung quanh, gây sát thương Physical bằng 140% Tấn Công lên nó. Sát thương chí mạng gây lên mục tiêu có Phòng Thủ nhỏ hơn hoặc bằng 0 tăng 10%. Trước khi tấn công, gây thêm 1 tầng Chăm Sóc Dưới Ô lên mục tiêu. Sau khi dùng kỹ năng, không thể dùng kỹ năng này cho đến khi kết thúc hiệp phe ta tiếp theo. Nếu Tâm Ảnh tồn tại, sau khi dùng kỹ năng, Tâm Ảnh lấy bản thân làm trung tâm tung kỹ năng chủ động Suy Diễn Tiến Công; nếu không trúng mục tiêu của Tính Toán Công Thủ, bỏ qua 50% Phòng Thủ của mục tiêu.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Thăm Dò Tiên Cơ Lv.2</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng của Lainie và Tâm Ảnh được sửa đồng bộ, mỗi 6 điểm HP tối đa ban đầu sở hữu, tỉ lệ chí mạng tăng 0.1%, tối đa tăng 60%. Đối với mục tiêu có Phòng Thủ nhỏ hơn hoặc bằng 0, lượng tăng hệ số sát thương tăng lên 20% HP tối đa ban đầu. Phòng Thủ bị giảm trong Thăm Dò Tiên Cơ và Nhận Biết Tiên Cơ tăng lên 20%.</td>\n<td style=\"text-align: center\">Mỗi 6 điểm HP tối đa ban đầu sở hữu, tỉ lệ chí mạng tăng 0.1%, tối đa tăng 60%. Gây Thăm Dò Tiên Cơ lên mọi đơn vị kẻ địch trong bán kính 7 ô quanh bản thân. Trước khi tấn công chủ động, gây 1 tầng Chăm Sóc Dưới Ô lên mục tiêu, và sau khi tấn công nhận 2 điểm Infection Index. Nếu Phòng Thủ của mục tiêu đó nhỏ hơn hoặc bằng 0, hệ số sát thương tăng, lượng tăng bằng 20% HP tối đa ban đầu của bản thân, đồng thời nhận thêm 1 điểm Infection Index. Sau khi tấn công chủ động, trong hiệp phe ta không thể dùng bất kỳ đòn tấn công chủ động nào nữa.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Đồng Hành Mô Phỏng Lv.3</td>\n<td style=\"text-align: center\">Khi Lainie hoặc Tâm Ảnh gây sát thương lên mục tiêu có Phòng Thủ nhỏ hơn hoặc bằng 0, phía còn lại nhận Sức Mạnh Gắn Kết. Hiệu ứng Khả Năng Gắn Kết được sửa, lượng tăng sát thương ổn định gây ra tăng lên 6 điểm.</td>\n<td style=\"text-align: center\">Chọn 1 ô trống trong bán kính 7 ô xung quanh, triệu hồi 1 Tâm Ảnh, gây 2 tầng Chăm Sóc Dưới Ô lên mọi mục tiêu kẻ địch trong bán kính 3 ô quanh nó, đồng thời hồi cho bản thân 3 điểm Infection Index. Gây Khả Năng Gắn Kết lên bản thân và Tâm Ảnh, duy trì 1 hiệp lớn. Khi Lainie hoặc Tâm Ảnh gây sát thương lên mục tiêu có Phòng Thủ nhỏ hơn hoặc bằng 0, phía còn lại nhận Sức Mạnh Gắn Kết. Khi kết thúc hiệp lớn, bản thân tiêu hao 2 điểm Infection Index; nếu Infection Index không đủ, Tâm Ảnh biến mất. Khi Tâm Ảnh tồn tại, không thể dùng kỹ năng này.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Thăm Dò Tiên Cơ Lv.3</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng của Lainie và Tâm Ảnh được sửa đồng bộ, đối với mục tiêu có Phòng Thủ nhỏ hơn hoặc bằng 0, lượng tăng hệ số sát thương tăng lên 30% HP tối đa ban đầu. Khi Tâm Ảnh tồn tại trên sân, khi Lainie nhận sát thương chí tử sẽ không chết, đồng thời hồi HP bằng 100% HP tối đa, mỗi trận chiến tối đa kích hoạt 1 lần, sau khi kích hoạt Tâm Ảnh biến mất.</td>\n<td style=\"text-align: center\">Mỗi 6 điểm HP tối đa ban đầu sở hữu, tỉ lệ chí mạng tăng 0.1%, tối đa tăng 60%. Gây Thăm Dò Tiên Cơ lên mọi đơn vị kẻ địch trong bán kính 7 ô quanh bản thân. Trước khi tấn công chủ động, gây 1 tầng Chăm Sóc Dưới Ô lên mục tiêu, và sau khi tấn công nhận 2 điểm Infection Index. Nếu Phòng Thủ của mục tiêu đó nhỏ hơn hoặc bằng 0, hệ số sát thương tăng, lượng tăng bằng 30% HP tối đa ban đầu của bản thân, đồng thời nhận thêm 1 điểm Infection Index. Sau khi tấn công chủ động, trong hiệp phe ta không thể dùng bất kỳ đòn tấn công chủ động nào nữa. Khi Tâm Ảnh tồn tại trên sân, khi Lainie nhận sát thương chí tử sẽ không chết, đồng thời hồi HP bằng 100% HP tối đa, mỗi trận chiến tối đa kích hoạt 1 lần, sau khi kích hoạt Tâm Ảnh biến mất.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Tính Toán Công Thủ Lv.3</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng tương ứng của Lainie và Tâm Ảnh được sửa đồng bộ, hệ số sát thương tăng lên 160% Tấn Công, hệ số sát thương tối thiểu của kỹ năng chủ động Suy Diễn Tiến Công tăng lên 100%. Loại bỏ hiệu ứng cấm dùng cho đến khi kết thúc hiệp phe ta tiếp theo.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu kẻ địch trong bán kính 7 ô xung quanh, gây sát thương Physical bằng 160% Tấn Công lên nó. Sát thương chí mạng gây lên mục tiêu có Phòng Thủ nhỏ hơn hoặc bằng 0 tăng 10%. Trước khi tấn công, gây thêm 1 tầng Chăm Sóc Dưới Ô lên mục tiêu. Nếu Tâm Ảnh tồn tại, sau khi dùng kỹ năng, Tâm Ảnh lấy bản thân làm trung tâm tung kỹ năng chủ động Suy Diễn Tiến Công; nếu không trúng mục tiêu của Tính Toán Công Thủ, bỏ qua 50% Phòng Thủ của mục tiêu.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -78,7 +78,7 @@
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556071173.png\"></td>\n<td>\n<h2>Fixed Key·Che Ô Bảo Vệ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kết thúc hiệp phe ta, nếu khoảng cách giữa Lainie và Tâm Tượng ≥ 3 ô, cả hai nhận Phòng thủ diện rộng II, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556071173.png\"></td>\n<td>\n<h2>Fixed Key-Cầm Ô Bảo Vệ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi kết thúc hiệp phe ta, nếu khoảng cách giữa Lainie và Tâm Ảnh lớn hơn hoặc bằng 3 ô, cả hai nhận Phòng Ngự Diện Rộng II, duy trì 1 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
@@ -93,12 +93,12 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556144699.png\"></td>\n<td>\n<h2>Fixed Key·Thực Lực Của OGAS</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương chí mạng lên kẻ địch có Phòng thủ ≤ 0 tăng 5%.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556160564.png\"></td>\n<td>\n<h2>Common Key·Giải Phóng Hoàn Toàn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764403692377.png\" width=\"20\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Sát thương lên kẻ địch có Phòng thủ ≤ 0 tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1766457588129.png\"></td>\n<td>\n<h2>Expansion Key·Diễn Dịch Thuật Toán Chồng Chất</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>[Bậc <span style=\"color: #00ccff\">1</span>] Tăng hiệu quả Chiếu Cố Dưới Ô: Giảm Phòng thủ tăng thêm 6%. Khi Lainie dùng Giao Thức Quyết Thắng, Diễn Toán Công Phòng hoặc Áp Đảo Sức Tính, hoặc Tâm Tượng dùng Ảnh Chiếu Mê Lạc, Suy Diễn Tiến Công hoặc Siêu Tần Sức Tính, cứ mỗi 1 điểm Infection Index Lainie có, sát thương chí mạng của Lainie và Tâm Tượng tăng 15%. Khi Tâm Tượng còn sống, Điểm hành động của Lainie và Tâm Tượng tăng 2 ô.</p>\n<p>[Bậc <span style=\"color: #00ccff\">2</span>] Khi Tâm Tượng kết thúc hành động, kéo kẻ địch trong toàn sân về phía bản thân 1 ô và gây 2 điểm sát thương ổn định.<br>Sau khi Lainie hoặc Tâm Tượng tấn công chủ động, nếu mục tiêu kẻ địch có 3 tầng Chiếu Cố Dưới Ô, gây lên nó Bộ Nhớ Đệm Gương; Nếu mục tiêu kẻ địch có 6 tầng Chiếu Cố Dưới Ô, sát thương cuối cùng tích lũy của Bộ Nhớ Đệm Gương tăng lên 25%, đồng thời sát thương của đòn tấn công chủ động kế tiếp mà Lainie hoặc Tâm Tượng dùng trong hiệp này tăng 30%, sát thương chí mạng tăng 30%.<br>Trước khi Lainie hoặc Tâm Tượng tấn công chủ động, nếu mục tiêu kẻ địch có Bộ Nhớ Đệm Gương thì kích hoạt hiệu ứng này, đồng thời hệ số sát thương tấn công chủ động của bản thân tăng vĩnh viễn 15%, tối đa tăng 90%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1766457588129.png\"></td>\n<td>\n<h2>Expansion Key · Diễn Giải Thuật Toán Cộng Dồn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>【Cấp 1】Hiệu ứng Chăm Sóc Dưới Ô được nâng cao: Phòng Thủ giảm thêm 6%. Khi Lainie dùng Giao Thức Quyết Thắng, Tính Toán Công Thủ hoặc Áp Lực Tính Toán, hoặc khi Tâm Ảnh dùng Bắn Bóng Mê Muội, Suy Diễn Tiến Công hoặc Siêu Tần Tính Toán, mỗi 1 điểm Infection Index Lainie sở hữu, sát thương chí mạng của Lainie và Tâm Ảnh tăng 15%. Khi Tâm Ảnh còn sống, Điểm hành động của Lainie và Tâm Ảnh tăng 2 ô.</p>\n<p>【Cấp 2】Khi Tâm Ảnh kết thúc hành động, kéo mọi đơn vị kẻ địch trên toàn bản đồ về phía bản thân 1 ô, đồng thời gây 2 điểm sát thương ổn định. Sau khi Lainie hoặc Tâm Ảnh tấn công chủ động, nếu mục tiêu kẻ địch có 3 tầng Chăm Sóc Dưới Ô, gây Bộ Đệm Ảnh Gương lên nó; nếu mục tiêu kẻ địch có 6 tầng Chăm Sóc Dưới Ô, sát thương cuối cùng mà Bộ Đệm Ảnh Gương tích lũy tăng lên 25%, đồng thời khiến sát thương do đòn tấn công chủ động tiếp theo của Lainie hoặc Tâm Ảnh trong hiệp này tăng 30%, sát thương chí mạng tăng 30%. Trước khi Lainie hoặc Tâm Ảnh tấn công chủ động, nếu mục tiêu kẻ địch có Bộ Đệm Ảnh Gương, kích hoạt hiệu ứng đó, đồng thời hệ số sát thương tấn công chủ động của bản thân tăng vĩnh viễn 15%, tối đa tăng 90%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*2 Sentinel*4&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương do vật triệu hồi thực thể của bản thân gây ra tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*3 Sentinel*6&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*5 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*6 Sentinel*9&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Vanguard*6 Sentinel*13&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Vanguard*9 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương gây ra khi tấn công chỉ trúng 1 kẻ địch tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
@@ -125,7 +125,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778237954777.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237954657.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778237973015.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237973034.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237972981.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778238005253.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778238030632.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778238005124.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778238005292.png\"></p>"
     },
     {
@@ -140,128 +140,128 @@
   "voices": [
     {
       "id": 601,
-      "title": "Thường ngày-01",
-      "text": "Oa——ghế của Chỉ huy ngồi mềm mềm, thoải mái quá~ Ây da, rốt cuộc là chất liệu gì vậy, để tôi sờ thêm chút~",
+      "title": "Nhật ký-01",
+      "text": "Wow——ghế của Chỉ Huy mềm thật, thoải mái quá~ chất liệu gì vậy nhỉ, để tôi sờ thêm chút~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Daily_001.wav"
     },
     {
       "id": 602,
-      "title": "Thường ngày-02",
-      "text": "Ưm……mấy năm nay Elmo đã đi nhiều nơi nhỉ! Ghen tị ghê, bạn chắc đã thấy nhiều cảnh sắc khác nhau……trong đó có biển không nhỉ?",
+      "title": "Nhật ký-02",
+      "text": "Ừm... những năm qua Elmo đã đi nhiều nơi nhỉ! Ghen tị thật, chắc hẳn ngài đã thấy nhiều cảnh sắc khác nhau... trong số đó, có biển không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Daily_002.wav"
     },
     {
       "id": 603,
-      "title": "Thường ngày-03",
-      "text": "Trước đây tôi thường trò chuyện với Leva trong không gian tâm trí, xung quanh tối đen một màu, cảm giác như bịt mắt nói chuyện vậy đó! Chỉ huy, bạn muốn thử không?",
+      "title": "Nhật ký-03",
+      "text": "Trước đây tôi thường trò chuyện với Leva trong không gian tâm trí, xung quanh tối đen như bưng, giống như nói chuyện khi bịt mắt ấy! Chỉ Huy, ngài muốn trải nghiệm thử không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Daily_003.wav"
     },
     {
       "id": 604,
-      "title": "Thường ngày-04",
-      "text": "Hình nền——chuyển! Ôi chao, lại quên đây không phải không gian tâm trí rồi~",
+      "title": "Nhật ký-04",
+      "text": "Hình nền——chuyển đổi! Trời ạ, lại quên mất đây không phải không gian tâm trí rồi ~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Daily_004.wav"
     },
     {
       "id": 605,
-      "title": "Thường ngày-05",
-      "text": "Có thân thể rồi, làm gì cũng phải tự tay làm, cũng khá phiền nhỉ. Giá như như trong không gian tâm trí, thứ muốn tự bay đến thì tốt……",
+      "title": "Nhật ký-05",
+      "text": "Có cơ thể rồi, làm gì cũng phải tự tay, cũng khá phiền phức nhỉ. Giá mà như trong không gian tâm trí, thứ gì muốn cũng tự bay đến thì tốt biết mấy...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Daily_005.wav"
     },
     {
       "id": 606,
-      "title": "Nâng cấp-01",
-      "text": "Ồ~ khá nhỉ!",
+      "title": "Thăng cấp-01",
+      "text": "Ồ ~ Tốt đấy chứ!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Up_001.wav"
     },
     {
       "id": 607,
-      "title": "Nâng cấp-02",
-      "text": "Ừm, tiếp tục cố lên!",
+      "title": "Thăng cấp-02",
+      "text": "Ừ, cố gắng lên nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Up_002.wav"
     },
     {
       "id": 608,
-      "title": "Nâng cấp-03",
-      "text": "Cải tạo thành công đấy!",
+      "title": "Thăng cấp-03",
+      "text": "Việc cải tạo rất thành công!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Up_003.wav"
     },
     {
       "id": 609,
-      "title": "Nâng cấp-04",
-      "text": "Cảm giác được phơi nắng——",
+      "title": "Thăng cấp-04",
+      "text": "Cảm giác phơi nắng xong——",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Up_004.wav"
     },
     {
       "id": 610,
-      "title": "Nâng cấp-05",
-      "text": "Hừ hừ, hoàn·toàn·giải·phóng~",
+      "title": "Thăng cấp-05",
+      "text": "Hừ hừ, giải phóng hoàn toàn~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Series_Up_005.wav"
     },
     {
       "id": 611,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium~",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Title_001.wav"
     },
     {
       "id": 612,
       "title": "Đăng nhập",
-      "text": "Hừ hừ, hôm nay nắng đẹp nhỉ~ Chỉ huy, bạn cũng thấy vậy chứ?",
+      "text": "Hừ hừ, hôm nay nắng đẹp quá ~ Chỉ Huy, ngài cũng thấy thế đúng không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Login_001.wav"
     },
     {
       "id": 613,
       "title": "Tâm sự-01",
-      "text": "Chỉ huy! Tôi định lên sân thượng trên nóc xe phơi nắng, bạn giúp tôi chọn mấy cặp kính râm này nhé? Tất nhiên, bạn cùng đến thì càng tốt!",
+      "text": "Chỉ Huy! Tôi định lên tầng trên phơi nắng, giúp tôi chọn mấy chiếc kính râm đi... nếu ngài đi cùng thì càng tốt!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Friendliness_001.wav"
     },
     {
       "id": 614,
       "title": "Tâm sự-02",
-      "text": "Hả? Bạn thấy tôi hơi thân quen quá? Đương nhiên rồi, mấy năm nay tôi đã nghe nhiều về sự tích của bạn mà♪",
+      "text": "Ể? Ngài thấy tôi hơi thân thiện tự nhiên à? Đương nhiên rồi, những năm qua, tôi đã thấm nhuần nhiều việc làm của ngài mà ♪",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Friendliness_002.wav"
     },
     {
       "id": 615,
       "title": "Tâm sự-03",
-      "text": "Dù là Leva hay Pascal, đều đánh giá Chỉ huy rất cao……đến khi thật sự ở bên mới biết——Chỉ huy quả nhiên rất đáng tin!",
+      "text": "Dù là Leva hay Persica, đều đánh giá Chỉ Huy rất cao... thế mà đợi đến khi thực sự ở bên cạnh mới nhận ra——Chỉ Huy quả nhiên rất đáng tin cậy!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Friendliness_003.wav"
     },
     {
       "id": 616,
       "title": "Tâm sự-04",
-      "text": "Chỉ huy, bạn từng gặp tình huống đó chưa——đưa tay không thấy năm ngón, không tìm thấy quá khứ, cũng không biết tương lai? Những lúc đó, phải vượt qua thế nào?",
+      "text": "Chỉ Huy, ngài đã từng gặp tình huống như vậy chưa——tối đen như mực, không thấy quá khứ, cũng chẳng biết tương lai? Những lúc đó, phải vượt qua bằng cách nào ạ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Friendliness_004.wav"
     },
     {
       "id": 617,
       "title": "Tâm sự-05",
-      "text": "Chỉ cần một ngọn lửa nhỏ, là có thể chiếu sáng thế giới tối đen đấy. Chỉ huy, bạn biết không? Có lúc bạn giống như ngọn lửa, vèo một cái là soi sáng xung quanh!",
+      "text": "Chỉ cần một ngọn lửa nhỏ thôi, cũng có thể soi sáng cả thế giới tối tăm. Chỉ Huy, ngài có biết không? Đôi khi ngài giống như ngọn lửa vậy, chớp một cái đã soi sáng hết thảy mọi thứ xung quanh!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Friendliness_005.wav"
     },
     {
       "id": 618,
       "title": "Tâm sự-06",
-      "text": "Chỉ huy, chúng ta chơi trò nhắm mắt nhé? Nhắm mắt lại, xúc giác sẽ nhạy bén lạ thường……trước đây trong không gian tâm trí tôi hay chơi vậy đó! Dù khi đó xúc giác đều là mô phỏng thôi……",
+      "text": "Chỉ Huy, chúng ta chơi trò nhắm mắt đi? Nhắm mắt lại, xúc giác sẽ trở nên cực kỳ nhạy bén... Trước đây trong không gian tâm trí ta thường chơi trò này lắm! Dù lúc đó xúc giác đều là mô phỏng...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Friendliness_006.wav"
     },
     {
       "id": 619,
       "title": "Tâm sự-07",
-      "text": "Hửm? Sao lại mặc thế này? Ôi chao, đương nhiên vì đổi đồ bơi mới có cảm giác nghi thức tắm nắng chứ! Ở đây còn có dầu chống nắng nữa, Chỉ huy, nhờ bạn thoa giúp tôi nhé!",
+      "text": "Ừm? Sao mặc thế này? Trời ơi, tất nhiên là vì mặt đồ bơi mới có cảm giác được tắm nắng chứ! Ở đây còn có dầu chống nắng, Chỉ Huy, phiền ngài bôi giúp tôi nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Friendliness_007.wav"
     },
     {
       "id": 620,
       "title": "Tâm sự-08",
-      "text": "Chỉ huy, tôi rất nghiêm túc, rất nghiêm túc hẹn ước với bạn đấy! Khi mọi chuyện bạn muốn giải quyết xong xuôi, chúng ta cùng đi du lịch, cùng ngắm hết những cảnh muốn ngắm nhé!",
+      "text": "Chỉ Huy, tôi đang rất nghiêm túc, rất nghiêm túc hứa với ngài đấy! Khi nào mọi việc ngài muốn kết thúc đều kết thúc hết, chúng ta cùng đi du lịch nhé, cùng nhau đi xem khắp những cảnh đẹp mà mình muốn thấy!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Friendliness_008.wav"
     },
     {
       "id": 622,
       "title": "Vào đội",
-      "text": "Chỉ huy, đây là lần đầu tôi gia nhập đội của con người, những ngày tới, xin bạn chiếu cố nhiều nhé!",
+      "text": "Đây là lần đầu tôi gia nhập đội ngũ của nhân loại, những ngày tháng sắp tới, mong ngài giúp đỡ nhiều hơn!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -269,19 +269,19 @@
     {
       "id": 987,
       "title": "Ngữ khí-01",
-      "text": "Mọi thứ sẵn sàng~",
+      "text": "Mọi thứ đã sẵn sàng ~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765948649877.wav"
     },
     {
       "id": 988,
       "title": "Ngữ khí-02",
-      "text": "Xuất phát nào!",
+      "text": "Xuất phát thôi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765948669695.wav"
     },
     {
       "id": 989,
       "title": "Ngữ khí-03",
-      "text": "Trúng rồi!",
+      "text": "Bắn trúng rồi!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765948685825.wav"
     },
     {
@@ -293,79 +293,79 @@
     {
       "id": 991,
       "title": "Ngữ khí-05",
-      "text": "Là ở đây à?",
+      "text": "Ở đây à?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765948722313.wav"
     },
     {
       "id": 992,
       "title": "Ngữ khí-06",
-      "text": "Hành động thôi~",
+      "text": "Sắp hành động rồi à~",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765948739333.wav"
     },
     {
       "id": 993,
       "title": "Ngữ khí-07",
-      "text": "Giao cho tôi là được!",
+      "text": "Cứ giao cho ta!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765948757971.wav"
     },
     {
       "id": 994,
       "title": "Ngữ khí-08",
-      "text": "Trước mắt……tối quá……",
+      "text": "Trước mắt... tối quá...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765948767963.wav"
     },
     {
       "id": 995,
       "title": "Ngữ khí-09",
-      "text": "Phải trụ vững……!",
+      "text": "Phải cố gắng...!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765948789339.wav"
     },
     {
       "id": 996,
       "title": "Ngữ khí-10",
-      "text": "Oa, không ổn!",
+      "text": "Ụa, không ổn!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765948804486.wav"
     },
     {
       "id": 372,
       "title": "Kỹ năng-01",
-      "text": "Đừng hòng chạy trốn!",
+      "text": "Đừng hòng chạy!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Skill_002.wav"
     },
     {
       "id": 373,
       "title": "Kỹ năng-02",
-      "text": "Thử trang bị mới nào!",
+      "text": "Thử đồ mới rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Hit_001.wav"
     },
     {
       "id": 378,
       "title": "Kỹ năng-03",
-      "text": "Tuyệt chiêu của tôi vẫn còn giấu phía sau đấy~",
+      "text": "Tuyệt chiêu của ta còn giấu ở phía sau cơ~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Passive_SSR_001.wav"
     },
     {
       "id": 377,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "OGAS đâu có bị đào thải đâu nhé!",
+      "title": "Kỹ năng chí mạng",
+      "text": "OGAS chưa bị đào thải đâu nhé!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 374,
-      "title": "Hạ gục",
-      "text": "Hừ hừ, xong việc~",
+      "title": "Diệt",
+      "text": "Hừ hừ, xong rồi ~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Kill_001.wav"
     },
     {
       "id": 375,
       "title": "Kết thúc trận-Thắng",
-      "text": "Đây chính là cảm giác chiến đấu à, hoàn toàn là chuyện nhỏ mà~",
+      "text": "Đây là cảm giác khi chiến đấu sao, hoàn toàn là chuyện nhỏ thôi mà~",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Win_001.wav"
     },
     {
       "id": 376,
       "title": "Kết thúc trận-Thua",
-      "text": "Ưm……lần này, gặp đối thủ mạnh rồi……",
+      "text": "Ư... lần này, gặp đối thủ xứng tầm rồi...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LeneCV/VO_Lene_Single_Lose_001.wav"
     }
   ]

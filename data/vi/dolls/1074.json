@@ -16,7 +16,7 @@
   "weapon": "Groza-3",
   "model": "SST-05A2-X",
   "ammo_model": "AR",
-  "desc": "T-Doll thế hệ thứ ba điềm tĩnh nghiêm nghị, kiêu hãnh tự tin. Cải tạo mang lại cho cô sức mạnh vô song, cũng khiến cô cứng rắn hơn trước kia — đủ để giấu kín nỗi bất an và yếu đuối mong manh thấp thoáng trong lòng.\n“Kế hoạch hôm nay lập thế nào rồi? Chỉ huy, cũng cho tôi nghe một chút chứ?”",
+  "desc": "Doll Đời 3, nghiêm túc, lạnh lùng, kiêu hãnh và tự tin. Việc cải tạo đã mang lại cho cô sức mạnh to lớn vô song, cũng khiến cô cứng rắn hơn trước——điều đó đủ để che giấu sự bất an và yếu đuối mơ hồ của mình.\n“Kế hoạch hôm nay thế nào rồi? Chỉ Huy, cho tôi nghe với được không?“",
   "portrait": {
     "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1773381988810.png",
     "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1773382000057.png"
@@ -31,6 +31,12 @@
       "name": "Giai Nhân Thiên Ý",
       "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1773703832586.png",
       "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1773703838525.png"
+    },
+    {
+      "id": 93,
+      "name": "Bình minh đêm trắng",
+      "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1791859464615.png",
+      "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1791859469273.png"
     }
   ],
   "gifs": [
@@ -43,26 +49,26 @@
   "skills": [
     {
       "name": "Đánh thường · Bản Năng Xạ Kích",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773628647201.png\"></p>\n</td>\n<td>\n<p>Bản Năng Xạ Kích Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773629200064.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch mục tiêu trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh, gây <span style=\"color: #ff9900\">90%</span> Tấn công sát thương Nguyên Hài lên chúng.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773628647201.png\"></p>\n</td>\n<td>\n<p>Bản Năng Xạ Kích Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773629200064.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây <span style=\"color:#e52955FF\">Sát Thương Resonance</span> bằng <span style=\"color:#f26c1c\">90%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Áp Chế Toàn Diện",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773704904239.png\"></p>\n</td>\n<td>\n<p>Áp Chế Toàn Diện Lv.1</p>\n<p>Chủ động/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773629222887.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh để phóng đạn, gây <span style=\"color: #ff9900\">120%</span> Tấn công sát thương Nguyên Hài diện rộng lên mọi kẻ địch trong 3×<span style=\"color: #ff9900\">3 ô</span> xung quanh. Nếu bản thân đang ở trạng thái Chỉ lệnh Yểm hộ, sau kỹ năng lượng sát thương tích lũy của chế độ chỉ huy tăng <span style=\"color: #ff9900\">25%</span>. Nếu bản thân đang ở trạng thái Chỉ lệnh Phá nổ, cứ mỗi <span style=\"color: #ff9900\">15%</span> sát thương chí mạng gốc, sát thương gây ra tăng <span style=\"color: #ff9900\">15%</span>, và hệ số sát thương nhân đôi.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Hồi chiêu (hiệp): 1 Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p> <img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1773704904239.png\"></p>\n</td>\n<td>\n<p>Áp Chế Toàn Diện Lv.1</p>\n<p>Chủ động/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773629222887.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 ô địa hình trong bán kính 8 ô xung quanh để phóng đạn, gây sát thương Resonance diện rộng bằng 120% Tấn Công lên toàn bộ mục tiêu kẻ địch trong phạm vi 3×3 ô xung quanh. Nếu bản thân đang ở trạng thái Chỉ Lệnh Yểm Hộ, sau kỹ năng lượng sát thương tích lũy của chế độ chỉ huy tăng 25%. Nếu bản thân đang ở trạng thái Chỉ Lệnh Phá Nổ, cứ mỗi 15% sát thương chí mạng gốc đang có, sát thương gây ra tăng 15%, đồng thời hệ số sát thương nhân đôi.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Số hiệp hồi chiêu: 1  Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Ứng Biến Hoàn Hảo",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773704986211.png\" style=\"max-width: 75px\"></p>\n</td>\n<td>\n<p>Ứng Biến Hoàn Hảo Lv.1</p>\n<p>Chủ động&nbsp;</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629238813.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chuyển chế độ chỉ huy. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Kỹ năng này dùng tối đa <span style=\"color: #ff9900\">3 lần</span> mỗi hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773704986211.png\" style=\"max-width: 75px\"></p>\n</td>\n<td>\n<p>Ứng Biến Hoàn Hảo Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629238813.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chuyển chế độ chỉ huy. Sau kỹ năng nhận Chỉ lệnh thêm. Kỹ năng này dùng tối đa 3 lần mỗi hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Phán Xử Phá Hủy",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773628996248.png\" style=\"max-width: 76px\"></p>\n</td>\n<td>\n<p>Phán Quyết Phá Nổ Lv.1</p>\n<p>Quyết thắng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773705031019.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây Giảm di chuyển III lên mọi kẻ địch trong bán kính <span style=\"color: #ff9900\">3</span> đến 10 ô phía trước, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, chuyển lượng sát thương tích lũy của chế độ chỉ huy thành <span style=\"color: #ff9900\">1 điểm</span> Xung Quá Tải và nhận Đồng Hóa Nghịch, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Có thể dùng kỹ năng này khi đang ở trạng thái Chỉ lệnh Phá nổ và có Xung Quá Tải hoặc sát thương tích lũy của chế độ chỉ huy lớn hơn 0.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773628996248.png\" style=\"max-width: 76px\"></p>\n</td>\n<td>\n<p>Phán Xử Phá Hủy Lv.1</p>\n<p>Quyết thắng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773705031019.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây Giảm Di Chuyển III lên toàn bộ mục tiêu kẻ địch trong bán kính 3 đến 10 ô phía trước, duy trì 2 hiệp, chuyển lượng sát thương tích lũy của chế độ chỉ huy thành 1 điểm Xung Quá Tải và nhận Đồng Hóa Nghịch, duy trì 1 hiệp. Có thể dùng kỹ năng này khi đang ở trạng thái Chỉ Lệnh Phá Nổ và có Xung Quá Tải hoặc sát thương tích lũy của chế độ chỉ huy lớn hơn 0.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Hiệu Ứng Böhm",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773629070342.png\" style=\"max-width: 76px\"></p>\n</td>\n<td>\n<p>Hiệu Ứng Bojim Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629238813.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, tiến hành Tái Cấu Trúc Tế Bào và vào trạng thái Chỉ lệnh Yểm hộ.<br>Khi kết thúc hiệp lớn, nếu hiệp này chưa dùng kỹ năng Quyết thắng Phán Quyết Phá Nổ, chuyển lượng sát thương tích lũy của chế độ chỉ huy thành <span style=\"color: #ff9900\">1 điểm</span> Xung Quá Tải.<br>Khi kết thúc hành động, nếu đang ở trạng thái Chỉ lệnh Phá nổ, chuyển sang trạng thái Chỉ lệnh Yểm hộ.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1773629070342.png\" style=\"max-width: 76px\"></p>\n</td>\n<td>\n<p>Hiệu Ứng Böhm Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1773629238813.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu, thực hiện Tái Cấu Trúc Tế Bào và vào trạng thái Chỉ Lệnh Yểm Hộ. Khi kết thúc hiệp lớn, nếu trong lượt này chưa dùng kỹ năng tất sát Phá Nổ Phán Quyết thì giá trị sát thương tích lũy của Chế Độ Chỉ Huy chuyển hóa thành 1 điểm Xung Quá Tải. Khi kết thúc hành động, nếu đang ở trạng thái Chỉ Lệnh Phá Nổ thì chuyển sang trạng thái Chỉ Lệnh Yểm Hộ.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Ứng Biến Hoàn Hảo Lv.2</strong></td>\n<td style=\"text-align: center\">Tăng hiệu quả Chỉ lệnh Yểm hộ: mức tăng sát thương chí mạng của mọi đơn vị đồng minh (trừ bản thân) nâng lên <span style=\"color: #ff9900\">15%</span> sát thương chí mạng gốc của bản thân.<br>Tăng hiệu quả Chỉ lệnh Phá nổ: mức tăng Tấn công của bản thân nâng lên <span style=\"color: #ff9900\">15%</span> Tấn công gốc của mọi T-Doll đồng minh (trừ bản thân).</td>\n<td style=\"text-align: center\">Chuyển chế độ chỉ huy. Sau kỹ năng nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>. Kỹ năng này dùng tối đa 3 lần mỗi hiệp.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 2</strong></td>\n<td><strong>Áp Chế Toàn Diện Lv.2</strong></td>\n<td>Hệ số sát thương tăng lên <span style=\"color: #ff9900\">150%</span>.<br>Phạm vi hiệu lực mở rộng thành 5×<span style=\"color: #ff9900\">5 ô</span>.<br>Thời gian hồi chiêu giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh để phóng đạn, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Nguyên Hài diện rộng lên mọi kẻ địch trong 5×<span style=\"color: #ff9900\">5 ô</span> xung quanh. Nếu bản thân đang ở trạng thái Chỉ lệnh Yểm hộ, sau kỹ năng lượng sát thương tích lũy của chế độ chỉ huy tăng <span style=\"color: #ff9900\">25%</span>. Nếu bản thân đang ở trạng thái Chỉ lệnh Phá nổ, cứ mỗi <span style=\"color: #ff9900\">15%</span> sát thương chí mạng gốc, sát thương gây ra tăng <span style=\"color: #ff9900\">15%</span>, và hệ số sát thương nhân đôi.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 3</strong></td>\n<td><strong>Phán Quyết Phá Nổ Lv.2</strong></td>\n<td>Tăng hiệu quả Đồng Hóa Nghịch: hệ số sát thương của Bắn Tóe Tới Hạn nâng lên <span style=\"color: #ff9900\">200%</span>, phạm vi hiệu lực mở rộng 2 ô.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây Giảm di chuyển III lên mọi kẻ địch trong bán kính <span style=\"color: #ff9900\">3</span> đến 10 ô phía trước, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, chuyển lượng sát thương tích lũy của chế độ chỉ huy thành <span style=\"color: #ff9900\">1 điểm</span> Xung Quá Tải và nhận Đồng Hóa Nghịch, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Có thể dùng kỹ năng này khi đang ở trạng thái Chỉ lệnh Phá nổ và có Xung Quá Tải hoặc lượng sát thương tích lũy của chế độ chỉ huy lớn hơn 0.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 4</strong></td>\n<td><strong>Phán Quyết Phá Nổ Lv.3</strong></td>\n<td>Tăng hiệu quả Đồng Hóa Nghịch: mỗi lần dùng Bắn Tóe Tới Hạn trong hiệp lớn hiện tại, hệ số sát thương của Bắn Tóe Tới Hạn tăng <span style=\"color: #ff9900\">50%</span>, hệ số sát thương cố định khi tiêu hao Xung Quá Tải tăng <span style=\"color: #ff9900\">10%</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây Giảm di chuyển III lên mọi kẻ địch trong bán kính <span style=\"color: #ff9900\">3</span> đến 10 ô phía trước, duy trì <span style=\"color: #ff9900\">2 hiệp</span>, chuyển lượng sát thương tích lũy của chế độ chỉ huy thành <span style=\"color: #ff9900\">1 điểm</span> Xung Quá Tải và nhận Đồng Hóa Nghịch, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Có thể dùng kỹ năng này khi đang ở trạng thái Chỉ lệnh Phá nổ và có Xung Quá Tải hoặc lượng sát thương tích lũy của chế độ chỉ huy lớn hơn 0.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 5</strong></td>\n<td><strong>Áp Chế Toàn Diện Lv.3</strong></td>\n<td>Nếu bản thân đang ở trạng thái Chỉ lệnh Yểm hộ, sau kỹ năng mức tăng lượng sát thương tích lũy của chế độ chỉ huy nâng lên <span style=\"color: #ff9900\">33%</span>.<br>Nếu bản thân đang ở trạng thái Chỉ lệnh Phá nổ, cứ mỗi <span style=\"color: #ff9900\">15%</span> sát thương chí mạng gốc của bản thân, hệ số sát thương tăng <span style=\"color: #ff9900\">15%</span>.</td>\n<td>Chọn <span style=\"color: #ff9900\">1</span> ô địa hình trong <span style=\"color: #ff9900\">bán kính 8 ô</span> xung quanh để phóng đạn, gây <span style=\"color: #ff9900\">150%</span> Tấn công sát thương Nguyên Hài diện rộng lên mọi kẻ địch trong 5×<span style=\"color: #ff9900\">5 ô</span> xung quanh. Nếu bản thân đang ở trạng thái Chỉ lệnh Yểm hộ, sau kỹ năng lượng sát thương tích lũy của chế độ chỉ huy tăng <span style=\"color: #ff9900\">33%</span>. Nếu bản thân đang ở trạng thái Chỉ lệnh Phá nổ, cứ mỗi <span style=\"color: #ff9900\">15%</span> sát thương chí mạng gốc, sát thương gây ra tăng <span style=\"color: #ff9900\">15%</span>, hệ số sát thương tăng <span style=\"color: #ff9900\">15%</span>, và hệ số sát thương nhân đôi.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td><strong>Phân đoạn 6</strong></td>\n<td><strong>Hiệu Ứng Bojim Lv.2</strong></td>\n<td>Tăng hiệu quả Tái Cấu Trúc·Burn, Tái Cấu Trúc·Electric, Tái Cấu Trúc·Freeze, Tái Cấu Trúc·Corrosion, Tái Cấu Trúc·Hydro, Tái Cấu Trúc·Zero của Tái Cấu Trúc Tế Bào.</td>\n<td>Khi bắt đầu chiến đấu, tiến hành Tái Cấu Trúc Tế Bào và vào trạng thái Chỉ lệnh Yểm hộ.<br>Khi kết thúc hiệp lớn, nếu hiệp này chưa dùng kỹ năng Quyết thắng Phán Quyết Phá Nổ, chuyển lượng sát thương tích lũy của chế độ chỉ huy thành <span style=\"color: #ff9900\">1 điểm</span> Xung Quá Tải.<br>Khi kết thúc hành động, nếu đang ở trạng thái Chỉ lệnh Phá nổ, chuyển sang trạng thái Chỉ lệnh Yểm hộ.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Ứng Biến Hoàn Hảo Lv.2</td>\n<td style=\"text-align: center\">Hiệu quả Chỉ Lệnh Yểm Hộ được nâng cấp: sát thương chí mạng của toàn bộ đơn vị đồng minh (không gồm bản thân) tăng tăng lên 15% sát thương chí mạng gốc của bản thân. Hiệu quả Chỉ Lệnh Phá Nổ được nâng cấp: Tấn Công của bản thân tăng tăng lên 15% Tấn Công gốc của toàn bộ T-Doll đồng minh (không gồm bản thân).</td>\n<td style=\"text-align: center\">Chuyển chế độ chỉ huy. Sau kỹ năng nhận Chỉ lệnh thêm. Kỹ năng này dùng tối đa 3 lần mỗi hiệp.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-2</td>\n<td>Áp Chế Toàn Diện Lv.2</td>\n<td>Hệ số sát thương tăng lên 150%. Phạm vi hiệu lực tăng lên 5×5 ô. Thời gian hồi chiêu giảm 1 hiệp.</td>\n<td>Chọn 1 ô địa hình trong bán kính 8 ô xung quanh để phóng đạn, gây sát thương Resonance diện rộng bằng 150% Tấn Công lên toàn bộ mục tiêu kẻ địch trong phạm vi 5×5 ô xung quanh. Nếu bản thân đang ở trạng thái Chỉ Lệnh Yểm Hộ, sau kỹ năng lượng sát thương tích lũy của chế độ chỉ huy tăng 25%. Nếu bản thân đang ở trạng thái Chỉ Lệnh Phá Nổ, cứ mỗi 15% sát thương chí mạng gốc đang có, sát thương gây ra tăng 15%, đồng thời hệ số sát thương nhân đôi.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-3</td>\n<td>Phán Xử Phá Hủy Lv.2</td>\n<td>Hiệu quả Đồng Hóa Nghịch được nâng cấp: hệ số sát thương của Ăn Mòn Giới Hạn tăng lên 200%, phạm vi hiệu lực tăng 2 ô.</td>\n<td>Chọn 1 hướng xung quanh, áp dụng Giảm Di Chuyển III lên tất cả mục tiêu địch trong phạm vi 3 đến 10 ô phía trước, kéo dài 2 lượt, chuyển hóa giá trị sát thương tích lũy của Chế Độ Chỉ Huy thành 1 điểm Xung Quá Tải và nhận Đồng Hóa Nghịch Phản, kéo dài 1 lượt. Có thể dùng kỹ năng này khi đang ở trạng thái Chỉ Lệnh Phá Nổ và có Xung Quá Tải hoặc giá trị sát thương tích lũy của Chế Độ Chỉ Huy lớn hơn 0.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-4</td>\n<td>Phán Xử Phá Hủy Lv.3</td>\n<td>Hiệu quả Đồng Hóa Nghịch được nâng cấp: cứ mỗi lần dùng Ăn Mòn Giới Hạn trong hiệp lớn hiện tại, hệ số sát thương của Ăn Mòn Giới Hạn tăng 50%, hệ số sát thương cố định khi tiêu hao Xung Quá Tải tăng 10%.</td>\n<td>Chọn 1 hướng xung quanh, áp dụng Giảm Di Chuyển III lên tất cả mục tiêu địch trong phạm vi 3 đến 10 ô phía trước, kéo dài 2 lượt, chuyển hóa giá trị sát thương tích lũy của Chế Độ Chỉ Huy thành 1 điểm Xung Quá Tải và nhận Đồng Hóa Nghịch Phản, kéo dài 1 lượt. Có thể dùng kỹ năng này khi đang ở trạng thái Chỉ Lệnh Phá Nổ và có Xung Quá Tải hoặc giá trị sát thương tích lũy của Chế Độ Chỉ Huy lớn hơn 0.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-5</td>\n<td>Áp Chế Toàn Diện Lv.3</td>\n<td>Nếu bản thân đang ở trạng thái Chỉ Lệnh Yểm Hộ, sau kỹ năng lượng sát thương tích lũy của chế độ chỉ huy tăng tăng lên 33%. Nếu bản thân đang ở trạng thái Chỉ Lệnh Phá Nổ, cứ mỗi 15% sát thương chí mạng gốc bản thân đang có, hệ số sát thương tăng 15%.</td>\n<td>Chọn 1 ô địa hình trong bán kính 8 ô xung quanh để phóng đạn, gây sát thương Resonance diện rộng bằng 150% Tấn Công lên toàn bộ mục tiêu kẻ địch trong phạm vi 5×5 ô xung quanh. Nếu bản thân đang ở trạng thái Chỉ Lệnh Yểm Hộ, sau kỹ năng lượng sát thương tích lũy của chế độ chỉ huy tăng 33%. Nếu bản thân đang ở trạng thái Chỉ Lệnh Phá Nổ, cứ mỗi 15% sát thương chí mạng gốc đang có, sát thương gây ra tăng 15%, hệ số sát thương tăng 15%, đồng thời hệ số sát thương nhân đôi.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td>Phân Đoạn-6</td>\n<td>Hiệu Ứng Böhm Lv.2</td>\n<td>Hiệu quả Tái Cấu Trúc · Đốt Cháy, Tái Cấu Trúc · Dẫn Điện, Tái Cấu Trúc · Đóng Băng, Tái Cấu Trúc · Ăn Mòn, Tái Cấu Trúc · Ô Uế, Tái Cấu Trúc · Zero của Tái Cấu Trúc Tế Bào được nâng cấp.</td>\n<td>Khi bắt đầu chiến đấu, thực hiện Tái Cấu Trúc Tế Bào và vào trạng thái Chỉ Lệnh Yểm Hộ. Khi kết thúc hiệp lớn, nếu trong lượt này chưa dùng kỹ năng tất sát Phá Nổ Phán Quyết thì giá trị sát thương tích lũy của Chế Độ Chỉ Huy chuyển hóa thành 1 điểm Xung Quá Tải. Khi kết thúc hành động, nếu đang ở trạng thái Chỉ Lệnh Phá Nổ thì chuyển sang trạng thái Chỉ Lệnh Yểm Hộ.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -70,11 +76,11 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773394996545.png\"></td>\n<td>\n<h2>Fixed Key·Bước Chân Kẻ Cướp Bóc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Áp Chế Toàn Diện hoặc Ứng Biến Hoàn Hảo, nhận 6 ô di chuyển thêm, mỗi hiệp kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773394996545.png\"></td>\n<td>\n<h2>Fixed Key-Bước Chân Kẻ Cướp Đoạt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sau khi dùng kỹ năng chủ động Áp Chế Toàn Diện hoặc Ứng Biến Hoàn Hảo, nhận 6 ô di chuyển thêm, mỗi hiệp kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395043406.png\"></td>\n<td>\n<h2>Fixed Key·Cảm Giác Tự Nhận Thức</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Đồng Hóa Nghịch, xua tan mọi debuff của bản thân.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395043406.png\"></td>\n<td>\n<h2>Fixed Key-Công Nhận Bản Thân</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi nhận Đồng Hóa Nghịch, xua tan toàn bộ debuff của bản thân.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 3",
@@ -86,14 +92,14 @@
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395164753.png\"></td>\n<td>\n<h2>Fixed Key·Bất Kể Giá Nào</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bản thân đang ở trạng thái Chỉ lệnh Yểm hộ, sát thương nhận vào giảm 20%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395164753.png\"></td>\n<td>\n<h2>Fixed Key-Bất Chấp Mọi Giá</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bản thân đang ở trạng thái Chỉ Lệnh Yểm Hộ, sát thương phải nhận giảm 20%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395215827.png\"></td>\n<td>\n<h2>Fixed Key·Khát Vọng Hủy Diệt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Tái Cấu Trúc Tế Bào luôn nhận Tái Cấu Trúc·Zero.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 71px\" src=\"https://community-cdn.exiliumgf.com/prod/1773395249095.png\"></td>\n<td>\n<h2>Common Key·Khởi Nguồn Của Kiêu Hãnh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1771772729888.png\" width=\"20\" height=\"20\"></sub>Sát thương Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Sát thương cố định của bản thân gây ra tăng 10%.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
@@ -121,8 +127,8 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778145523305.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145523257.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
-      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778145540628.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145540503.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145540627.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145562195.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145562322.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145562321.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1780903841806.png\"></p>"
+      "name": "Avatar",
+      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778145540628.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145540503.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145540627.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791864194162.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145562195.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145562322.png\" style=\"max-width: 150px\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778145562321.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1780903841806.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1791864194154.png\"></p>"
     },
     {
       "name": "Biểu cảm",
@@ -136,128 +142,128 @@
   "voices": [
     {
       "id": 1654,
-      "title": "Thường ngày-01",
-      "text": "Kế hoạch hôm nay lập thế nào rồi? Chỉ huy, cũng cho tôi nghe một chút đi?",
+      "title": "Nhật ký-01",
+      "text": "Kế hoạch hôm nay thế nào rồi? Chỉ Huy, cho ta nghe chút đi...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697190980.wav"
     },
     {
       "id": 1655,
-      "title": "Thường ngày-02",
-      "text": "……Hì hì, anh nói nhạc à? Là tôi chuẩn bị đấy, bầu không khí lúc này vừa hợp, nào, nhảy với tôi vài bước nhé……",
+      "title": "Nhật ký-02",
+      "text": "...Ha ha, nhạc sao? Ta chuẩn bị đấy, không khí đang rất hợp, lại đây nhảy vài bước với ta nào...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697208687.wav"
     },
     {
       "id": 1656,
-      "title": "Thường ngày-03",
-      "text": "Chỉ huy, muốn nếm thử không? Ừm, tôi thử vài món mới, yên tâm, tôi nếm rồi, nói không khoác lác, tôi đủ tự tin để anh hài lòng đấy?",
+      "title": "Nhật ký-03",
+      "text": "Chỉ Huy, nếm thử không? Ừ, tôi mới làm vài món mới, yên tâm, tôi thử rồi, không tự cao đâu, nhưng tôi đủ tự tin làm ngài hài lòng.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697222573.wav"
     },
     {
       "id": 1657,
-      "title": "Thường ngày-04",
-      "text": "Lúc diễn tập vừa rồi…… vẻ mặt của Krolik và Nemesis, là tôi lại quên gì sao?…… Hửm? Chỉ huy, anh đến rồi à, không, tôi không sao, vừa nãy chỉ đang nghĩ chuyện của tiểu đội thôi.",
+      "title": "Nhật ký-04",
+      "text": "Lúc diễn tập... biểu cảm của Krolik và Nemesis là sao thế, ta lại quên gì à?...Hửm? Chỉ Huy đến rồi à, ta không sao, chỉ đang nghĩ chuyện tiểu đội thôi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697237649.wav"
     },
     {
       "id": 1658,
-      "title": "Thường ngày-05",
-      "text": "Nhìn vẻ mặt anh, rất thích ly cà phê này sao? Vậy tôi pha thêm ly nữa nhé, lâu như vậy rồi, khẩu vị của Chỉ huy vẫn không đổi chút nào.",
+      "title": "Nhật ký-05",
+      "text": "Nhìn biểu cảm ngài, ngài thích tách cà phê này lắm sao? Để tôi pha thêm ly nữa, lâu vậy rồi mà khẩu vị Chỉ Huy chẳng thay đổi chút nào.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697252081.wav"
     },
     {
       "id": 1659,
-      "title": "Nâng cấp-01",
-      "text": "Cảm giác vừa vặn.",
+      "title": "Thăng cấp-01",
+      "text": "Cảm giác vừa vặn lắm.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697265419.wav"
     },
     {
       "id": 1660,
-      "title": "Nâng cấp-02",
-      "text": "Nâng cấp không tệ.",
+      "title": "Thăng cấp-02",
+      "text": "Sự nâng cấp không tồi.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697279431.wav"
     },
     {
       "id": 1661,
-      "title": "Nâng cấp-03",
-      "text": "Vẫn là tôi mạnh hơn một chút nhỉ?",
+      "title": "Thăng cấp-03",
+      "text": "Xem ra ta vẫn mạnh hơn nhỉ?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697294679.wav"
     },
     {
       "id": 1662,
-      "title": "Nâng cấp-04",
-      "text": "Đừng vì thế mà ghét tôi.",
+      "title": "Thăng cấp-04",
+      "text": "Đừng vì thế mà ghét bỏ ta.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773709280945.wav"
     },
     {
       "id": 1663,
-      "title": "Nâng cấp-05",
-      "text": "Tôi sẽ vô số lần trở về bên anh.",
+      "title": "Thăng cấp-05",
+      "text": "Ta sẽ trở lại bên ngài vô số lần.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773709298236.wav"
     },
     {
       "id": 1664,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium",
+      "title": "Tiêu đề",
+      "text": "GFL2: Exilium",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697337678.wav"
     },
     {
       "id": 1665,
       "title": "Đăng nhập",
-      "text": "Có muốn xem lịch trình hôm nay không? Hay là uống tách trà trước?",
+      "text": "Ngài muốn xem lịch trình hôm nay? Hay muốn dùng một tách trà trước?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697353654.wav"
     },
     {
       "id": 1666,
       "title": "Tâm sự-01",
-      "text": "Gặp rắc rối gì thì cứ nói tôi nghe. Tò mò sao tôi biết à? Chỉ huy, vẻ mặt của anh rất thành thật đó.",
+      "text": "Nếu gặp phiền phức, không ngại thì kể cho tôi nghe thử xem. Tò mò vì sao ta biết à? Chỉ Huy, biểu cảm của ngài rất thành thật đấy.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697369408.wav"
     },
     {
       "id": 1667,
       "title": "Tâm sự-02",
-      "text": "Nến thơm trong phòng anh đã hết, tôi đổi loại chất lượng tốt hơn cho anh, không chỉ để có giấc mơ đẹp, mà tôi còn khá thích ngửi thấy mùi hương của tôi trên người anh.",
+      "text": "Nến thơm phòng ngài hết rồi, tôi đã đổi loại tốt hơn, không chỉ để ngài ngủ ngon, tôi thích ngửi thấy mùi hương của riêng ta trên người ngài hơn.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773709313749.wav"
     },
     {
       "id": 1668,
       "title": "Tâm sự-03",
-      "text": "Xin lỗi Chỉ huy, vừa rồi tôi ngủ quên, may mà anh đến gọi tôi dậy. Hửm? Anh nói…… sau này để \"cô ấy\" gọi tôi sao?…… Không cần đâu.",
+      "text": "Xin lỗi Chỉ Huy, tôi ngủ quên, may có ngài gọi. Hửm? Ngài bảo... sau này để “cô ấy” gọi tôi sao?... Không cần đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697412699.wav"
     },
     {
       "id": 1669,
       "title": "Tâm sự-04",
-      "text": "Bộ đồ hôm nay vẫn hợp với chiếc cà vạt này hơn nhỉ? Nào, để tôi thắt cho anh. Đừng ngại, chẳng phải tôi vẫn luôn làm chuyện này cho anh sao…… Ừm, quả nhiên tôi vẫn thích anh mặc như vậy.",
+      "text": "Bộ đồ hôm nay hợp với chiếc cà vạt này hơn, lại đây tôi thắt cho. Đừng ngại, chẳng phải tôi vẫn luôn làm vậy cho ngài sao... ừm, vẫn thích ngài mặc thế này nhất.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697436751.wav"
     },
     {
       "id": 1670,
       "title": "Tâm sự-05",
-      "text": "Tôi chưa từng thật sự chấp nhận sức mạnh này, nhưng ít nhất bây giờ xem ra, nó giúp tôi lại đứng bên cạnh anh. Cũng không tệ…… ít nhất ở điểm này, tôi thật sự hơn \"cô ấy\"…… không, không có gì.",
+      "text": "Tôi chưa từng đón nhận sức mạnh này, nhưng ít nhất nó giúp tôi lại được đứng bên ngài. Cũng tốt... ít nhất ở mảng này tôi đã thắng “cô ấy”... không, không có gì.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697454094.wav"
     },
     {
       "id": 1671,
       "title": "Tâm sự-06",
-      "text": "Lại gần anh lần nữa, tôi rất vui. Có điều, sự dịu dàng này đã không còn là của riêng tôi nữa nhỉ. Chỉ huy, khoảng cách bây giờ của chúng ta, anh cũng từng cảm nhận gần như vậy với \"cô ấy\" sao? Hì hì, không sao, không cần nói đáp án cho tôi.",
+      "text": "Lại được gần ngài, tôi vui lắm. Nhưng sự dịu dàng này không còn là của riêng tôi nữa rồi nhỉ? Chỉ Huy, khoảng cách này, ngài cũng từng cùng “cô ấy” cảm nhận thế này chưa? Ha ha, không sao, không cần trả lời đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697476796.wav"
     },
     {
       "id": 1672,
       "title": "Tâm sự-07",
-      "text": "Tôi cuối cùng, lại một lần nữa được anh chấp nhận sao, Chỉ huy? Như ngày xưa, sự tàn khuyết của tôi, sự xấu xí của tôi, khả năng tôi trở thành quái vật…… tất cả…… anh đều chấp nhận sao?",
+      "text": "Cuối cùng tôi lại được ngài chấp nhận rồi sao, Chỉ Huy? Sự tan vỡ, xấu xí, và cả... nguy cơ biến thành quái vật của tôi, ngài đều chấp nhận hết rồi ư?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697491456.wav"
     },
     {
       "id": 1673,
       "title": "Tâm sự-08",
-      "text": "Anh vẫn ở bên tôi, không gì quan trọng hơn thế. Tôi không bận tâm kết cục, nhưng tôi sẽ luôn ở bên anh, không bao giờ rời đi. Cho nên, Chỉ huy cũng đừng rời tôi trước nhé?",
+      "text": "Ngài vẫn ở bên tôi, không gì quan trọng hơn thế. Tôi không cần kết cục, tôi sẽ ở bên ngài mãi mãi. Nên Chỉ Huy cũng đừng bỏ tôi đi trước nhé?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697518829.wav"
     },
     {
       "id": 1674,
       "title": "Vào đội",
-      "text": "Cuối cùng cũng trở về bên anh rồi, Chỉ huy, con đường phía trước còn dài, hãy cùng nhau vui vẻ nhé?",
+      "text": "Cuối cùng cũng được trở về bên cạnh ngài, Chỉ Huy, con đường phía trước còn rất dài, hãy cùng nhau vui vẻ nhé?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697538510.wav"
     }
   ],
@@ -265,7 +271,7 @@
     {
       "id": 1071,
       "title": "Ngữ khí-01",
-      "text": "Cạn một ly nhé?",
+      "text": "Cạn ly chứ?",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697565187.wav"
     },
     {
@@ -277,7 +283,7 @@
     {
       "id": 1073,
       "title": "Ngữ khí-03",
-      "text": "Đừng cản đường!",
+      "text": "Đừng ngáng đường!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697600004.wav"
     },
     {
@@ -289,37 +295,37 @@
     {
       "id": 1075,
       "title": "Ngữ khí-05",
-      "text": "Groza, xin tuân lệnh.",
+      "text": "Groza, tuân lệnh.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697635793.wav"
     },
     {
       "id": 1076,
       "title": "Ngữ khí-06",
-      "text": "Xin nghe theo mệnh lệnh.",
+      "text": "Xin tuân lệnh.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697655812.wav"
     },
     {
       "id": 1077,
       "title": "Ngữ khí-07",
-      "text": "Sẵn lòng phục vụ.",
+      "text": "Rất sẵn lòng phục vụ.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697668553.wav"
     },
     {
       "id": 1078,
       "title": "Ngữ khí-08",
-      "text": "Đừng nhìn tôi……",
+      "text": "Đừng nhìn ta...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697683868.wav"
     },
     {
       "id": 1079,
       "title": "Ngữ khí-09",
-      "text": "……Mọi thứ bình thường.",
+      "text": "...Mọi thứ đều bình thường.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697701100.wav"
     },
     {
       "id": 1080,
       "title": "Ngữ khí-10",
-      "text": "Chỉ huy……",
+      "text": "Chỉ Huy…",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697714668.wav"
     },
     {
@@ -337,37 +343,37 @@
     {
       "id": 1084,
       "title": "Kỹ năng-03",
-      "text": "Ngươi không có cơ hội trốn thoát.",
+      "text": "Ngươi không có cơ hội trốn thoát đâu.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697798074.wav"
     },
     {
       "id": 1085,
       "title": "Kỹ năng-04",
-      "text": "Cấm nhìn tôi.",
+      "text": "Đừng... đừng nhìn ta...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697813905.wav"
     },
     {
       "id": 1086,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Kết thúc như vậy đi, lũ giòi bọ!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Kết thúc tại đây thôi, lũ sâu bọ!",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697853552.wav"
     },
     {
       "id": 1087,
-      "title": "Hạ gục",
-      "text": "Đừng giãy giụa nữa.",
+      "title": "Diệt",
+      "text": "Đừng vùng vẫy nữa.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697870768.wav"
     },
     {
       "id": 1088,
       "title": "Kết thúc trận-Thắng",
-      "text": "Kết quả như dự đoán, tôi rất mong chờ bữa tiệc mừng công sau đó.",
+      "text": "Kết quả đúng như dự tính, ta rất mong chờ bữa tiệc mừng công sau đó.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697884747.wav"
     },
     {
       "id": 1089,
       "title": "Kết thúc trận-Thua",
-      "text": "Là do thức đêm quá đà tối qua sao……",
+      "text": "Là vì đêm qua thức khuya quá độ sao...",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1773697899492.wav"
     }
   ]

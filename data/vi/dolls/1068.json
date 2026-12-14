@@ -16,7 +16,7 @@
   "weapon": "Model 100",
   "model": "SSD-62D",
   "ammo_model": "SMG",
-  "desc": "Người sáng lập kiêm nhân viên giao hàng của “Sakura Cát Vận”, hoạt động ở thành vệ tinh và các vùng ô nhiễm lân cận, cùng “người bạn đồng hành” là hệ thống dẫn đường của chiếc xe tải, tận tâm dùng logistics để mang đến trải nghiệm sống tốt đẹp hơn cho cư dân. Dù hướng nội lại hay xui xẻo, thái độ làm việc chăm chỉ nghiêm túc của cô từng giúp cô đạt danh hiệu nhân viên giao hàng xuất sắc nhất đấy. Giờ đây cô đã trưởng thành thành một chuyên gia tự đảm đương được mọi việc, nhưng điều cô thấy may mắn hơn cả là con đường phía trước có thể cùng bạn chứng kiến.\n“Nếu những nỗ lực này đổi lại được lời khen của Chỉ huy... thì cố gắng thêm chút nữa cũng được nhỉ?”",
+  "desc": "Là người sáng lập kiêm nhân viên giao hàng của \"Ouka Kyuso\", cô chủ yếu hoạt động ở các thành phố vệ tinh và vùng ô nhiễm xung quanh đó. Cùng với \"đồng nghiệp\" là hệ thống định vị xe, cô hướng đến mục tiêu cải thiện cuộc sống của người dân địa phương thông qua những chuyến giao hàng nhanh chóng và hiệu quả. Dù có phần hướng nội và kém may mắn, sự chăm chỉ và tận tâm của cô đã giúp cô giành được danh hiệu \"Shipper Siêu Hạng\". Tuy đã trở thành một chuyên gia tài năng, điều thực sự khiến cô hạnh phúc là việc cô sẽ được tiếp tục con đường phía trước cùng bạn.",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/樱花pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/樱花移动端.png"
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Đánh thường · Sakura Bell",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545296517.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Sakura Bell Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764173431614.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545296517.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Sakura Bell Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764173431614.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 7 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Chuyển Thân Tứ Phương",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545324087.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Instant Shift Lv.1</p>\n<p>Chủ động/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764173488285.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn ô trống trong bán kính 2 ô quanh đồng minh T-Doll hoặc kẻ địch có Sakura Mark, hạ xuống ô đó, gây 2% sát thương Burn diện rộng theo ATK lên mọi kẻ địch trong bán kính 60 ô xung quanh, và nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545324087.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Instant Shift Lv.1</p>\n<p>Chủ động/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764173488285.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn ô trống trong bán kính 2 ô quanh T-Doll đồng minh hoặc kẻ địch có Sakura Mark, hạ xuống ô địa hình đó, gây sát thương Burn diện rộng bằng 60% Tấn Công lên mọi kẻ địch trong bán kính 2 ô xung quanh, đồng thời nhận Chỉ lệnh thêm.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Châm Ngôn Cánh Anh Đào",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545340016.png\"></p>\n</td>\n<td>\n<p>Petal Maxim Lv.1</p>\n<p>Chủ động/Đơn mục tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764173648502.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong <span style=\"color: #ff9900\">bán kính 7 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> sát thương Burn theo ATK và gây <span style=\"color: #ff9900\">2 tầng</span> Sakura Mark. Trước khi tấn công, gây thêm <span style=\"color: #00ccff\">Bad Luck</span> lên mục tiêu, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Infection: 2 Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545340016.png\"></p>\n</td>\n<td>\n<p>Petal Maxim Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764173648502.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 kẻ địch trong bán kính 7 ô xung quanh, gây sát thương Burn bằng 130% Tấn Công lên chúng, đồng thời gây 2 tầng Sakura Mark. Trước khi tấn công, gây thêm Bad Luck lên mục tiêu đó, duy trì 3 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao Nhiên Liệu: 2  Sát thương ổn định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết thắng · Lãnh Địa Vận Xui",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545353646.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Domain of Bad Luck Lv.1</p>\n<p>Quyết thắng/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764174799632.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây 3 tầng Sakura Mark lên mọi kẻ địch trong vùng 3x10 ô phía trước, và gây 90% sát thương Burn diện rộng theo ATK. Sau kỹ năng kích hoạt hiệu ứng Sakura Mark, nhận <span style=\"color: #00ccff\">Lucky Fortune</span> duy trì 2 hiệp và 2 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2 Hồi chiêu (hiệp): 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545353646.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Domain of Bad Luck Lv.1</p>\n<p>Quyết thắng/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764174799632.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 hướng xung quanh, gây 3 tầng Sakura Mark lên mọi kẻ địch trong 3x10 ô phía trước, đồng thời gây sát thương Burn diện rộng bằng 90% Tấn Công. Sau kỹ năng kích hoạt hiệu ứng Sakura Mark, đồng thời nhận Lucky Fortune duy trì 2 hiệp và 2 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2  Hồi chiêu (hiệp): 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động · Cầu Chúc Cát Vận",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545368722.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Lucky Fortune Prayer Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764174819622.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>. Khi kích hoạt hiệu ứng Sakura Mark mà chưa dùng kỹ năng Quyết thắng Domain of Bad Luck, nhận 2 điểm <span style=\"color: #00ccff\">Scorch</span>. Khi bắt đầu hiệp, bản thân nhận 2 điểm Infection Index, và gây 2 tầng Sakura Mark lên 3 kẻ địch ngẫu nhiên trên toàn chiến trường. Nếu bản thân có Sakura Mark, sát thương gây ra tăng 20%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784545368722.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Lucky Fortune Prayer Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764174819622.png\" style=\"max-width: 147px\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi bắt đầu chiến đấu nhận Thermal Conduction. Khi kích hoạt hiệu ứng Sakura Mark mà chưa dùng kỹ năng Quyết thắng Domain of Bad Luck, nhận 2 điểm Scorch. Khi bắt đầu hiệp, bản thân nhận 2 điểm Infection Index, đồng thời gây 2 tầng Sakura Mark lên 3 kẻ địch ngẫu nhiên trên toàn chiến trường. Nếu bản thân có Sakura Mark thì sát thương gây ra tăng 20%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Lucky Fortune Prayer Lv.2</strong></td>\n<td style=\"text-align: center\">Số kẻ địch bị gây <span style=\"color: #00ccff\">Sakura Mark</span> ngẫu nhiên tăng lên <span style=\"color: #ff9900\">5</span>; Hệ số sát thương của <span style=\"color: #00ccff\">Sakura Mark</span> tăng lên <span style=\"color: #ff9900\">90%</span>, phạm vi hiệu lực tăng <span style=\"color: #ff9900\">1 ô</span>. Nếu kẻ địch đứng trên Burn Tile, sát thương do <span style=\"color: #00ccff\">Sakura Mark</span> gây ra tăng <span style=\"color: #ff9900\">30%</span>.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>. Khi kích hoạt hiệu ứng <span style=\"color: #00ccff\">Sakura Mark</span> mà chưa dùng kỹ năng Quyết thắng <span style=\"color: #00ccff\">Domain of Bad Luck</span>, nhận <span style=\"color: #ff9900\">2 điểm</span> <span style=\"color: #00ccff\">Scorch</span>. Khi bắt đầu hiệp, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, và gây <span style=\"color: #ff9900\">2 tầng</span> <span style=\"color: #00ccff\">Sakura Mark</span> lên <span style=\"color: #ff9900\">5</span> kẻ địch ngẫu nhiên trên toàn chiến trường. Nếu bản thân có <span style=\"color: #00ccff\">Lucky Fortune</span>, sát thương gây ra tăng <span style=\"color: #ff9900\">20%</span>. Nếu kẻ địch đứng trên Burn Tile, sát thương do Sakura Mark gây ra tăng <span style=\"color: #ff9900\">30%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Instant Shift Lv.2</strong></td>\n<td style=\"text-align: center\">Tầm bắn tăng <span style=\"color: #ff9900\">1 ô</span>; Phạm vi hiệu lực tăng <span style=\"color: #ff9900\">1 ô</span>; Hệ số sát thương tăng <span style=\"color: #ff9900\">15%</span>; Tiêu hao Infection Index giảm <span style=\"color: #ff9900\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Chọn ô trống trong bán kính <span style=\"color: #ff9900\">3 ô</span> quanh đồng minh T-Doll hoặc kẻ địch có <span style=\"color: #00ccff\">Sakura Mark</span>, hạ xuống ô đó, gây <span style=\"color: #ff9900\">3%</span> sát thương Burn diện rộng theo ATK lên mọi kẻ địch trong bán kính <span style=\"color: #ff9900\">75</span> ô xung quanh, và nhận <span style=\"color: #00ccff\">Thêm chỉ lệnh</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Lucky Fortune Prayer Lv.3</strong></td>\n<td style=\"text-align: center\">Nếu bản thân có <span style=\"color: #00ccff\">Lucky Fortune</span>, sát thương gây ra tăng <span style=\"color: #ff9900\">50%</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">25%</span>. Khi kẻ địch nhận <span style=\"color: #00ccff\">Sakura Mark</span>, tạo Incineration Tile trong <span style=\"color: #ff9900\">bán kính 1 ô</span> quanh nó, duy trì <span style=\"color: #ff9900\">3 hiệp</span>; Khi <span style=\"color: #00ccff\">Sakura Mark</span> gây sát thương, bỏ qua <span style=\"color: #ff9900\">15%</span> phòng thủ của mục tiêu.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu nhận <span style=\"color: #00ccff\">Thermal Conduction</span>. Khi kích hoạt hiệu ứng <span style=\"color: #00ccff\">Sakura Mark</span> mà chưa dùng kỹ năng Quyết thắng <span style=\"color: #00ccff\">Domain of Bad Luck</span>, nhận <span style=\"color: #ff9900\">2 điểm</span> <span style=\"color: #00ccff\">Scorch</span>. Khi bắt đầu hiệp, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index, và gây <span style=\"color: #ff9900\">2 tầng</span> Sakura Mark lên <span style=\"color: #ff9900\">5</span> kẻ địch ngẫu nhiên trên toàn chiến trường. Nếu bản thân có <span style=\"color: #00ccff\">Lucky Fortune</span>, sát thương gây ra tăng <span style=\"color: #ff9900\">50%</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">25%</span>.<br>Khi kẻ địch nhận <span style=\"color: #00ccff\">Sakura Mark</span>, tạo Incineration Tile trong bán kính <span style=\"color: #ff9900\">1 ô</span> quanh nó, duy trì <span style=\"color: #ff9900\">3 hiệp</span>; Nếu kẻ địch đứng trên Burn Tile, sát thương do <span style=\"color: #00ccff\">Sakura Mark</span> gây ra tăng <span style=\"color: #ff9900\">30%</span>; khi <span style=\"color: #00ccff\">Sakura Mark</span> gây sát thương, bỏ qua <span style=\"color: #ff9900\">15%</span> phòng thủ của mục tiêu.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Petal Maxim Lv.2</strong></td>\n<td style=\"text-align: center\">Số tầng <span style=\"color: #00ccff\">Sakura Mark</span> gây ra tăng lên <span style=\"color: #ff9900\">3 tầng</span>; mức tăng sát thương của Bad Luck tăng thêm lên <span style=\"color: #ff9900\">30%</span>.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong bán kính <span style=\"color: #ff9900\">7 ô</span> xung quanh, gây <span style=\"color: #ff9900\">130%</span> sát thương Burn theo ATK và gây <span style=\"color: #ff9900\">3 tầng</span> Sakura Mark. Trước khi tấn công, gây thêm <span style=\"color: #00ccff\">Bad Luck</span> lên mục tiêu, duy trì <span style=\"color: #ff9900\">3 hiệp</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Domain of Bad Luck Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng <span style=\"color: #ff9900\">30%</span>; Phạm vi hiệu lực mở rộng lên vùng <span style=\"color: #ff9900\">5x10 ô</span> phía trước; Cộng dồn hiệu ứng này tới giới hạn lên mọi kẻ địch có <span style=\"color: #00ccff\">Sakura Mark</span> trên toàn chiến trường.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây <span style=\"color: #ff9900\">3 tầng</span> <span style=\"color: #00ccff\">Sakura Mark</span> lên mọi kẻ địch trong vùng <span style=\"color: #ff9900\">5x10 ô</span> phía trước, và gây <span style=\"color: #ff9900\">120%</span> sát thương Burn diện rộng theo ATK, cộng dồn hiệu ứng này tới giới hạn lên mọi kẻ địch có <span style=\"color: #00ccff\">Sakura Mark</span> trên toàn chiến trường. Sau kỹ năng kích hoạt hiệu ứng của mọi Sakura Mark, nhận <span style=\"color: #00ccff\">Lucky Fortune</span> duy trì <span style=\"color: #ff9900\">2 hiệp</span> và <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Domain of Bad Luck Lv.3</strong></td>\n<td style=\"text-align: center\"><span style=\"color: #00ccff\">Lucky Fortune</span> có thêm hiệu ứng: trước khi đồng minh (không gồm bản thân) tấn công chủ động hoặc tấn công ngoài hiệp, Sakura gây <span style=\"color: #ff9900\">1 tầng</span> Sakura Mark lên mục tiêu đó, mỗi hiệp kích hoạt tối đa <span style=\"color: #ff9900\">3 lần</span>.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây <span style=\"color: #ff9900\">3 tầng</span> <span style=\"color: #00ccff\">Sakura Mark</span> lên mọi kẻ địch trong vùng <span style=\"color: #ff9900\">5x10 ô</span> phía trước, và gây <span style=\"color: #ff9900\">120%</span> sát thương Burn diện rộng theo ATK, cộng dồn hiệu ứng này tới giới hạn lên mọi kẻ địch có <span style=\"color: #00ccff\">Sakura Mark</span> trên toàn chiến trường. Sau kỹ năng kích hoạt hiệu ứng của mọi Sakura Mark, nhận <span style=\"color: #00ccff\">Lucky Fortune</span> duy trì <span style=\"color: #ff9900\">2 hiệp</span> và <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\"><strong>Lucky Fortune Prayer Lv.2</strong></td>\n<td style=\"text-align: center\">Số kẻ địch bị gây Sakura Mark ngẫu nhiên tăng lên 5; hệ số sát thương của Sakura Mark tăng lên 90%, phạm vi tác dụng tăng thêm 1 ô. Nếu kẻ địch đứng trên ô Burn Tile thì sát thương Sakura Mark gây ra tăng 30%.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu nhận Thermal Conduction. Khi kích hoạt hiệu ứng Sakura Mark mà chưa dùng kỹ năng Quyết thắng Domain of Bad Luck, nhận 2 điểm Scorch. Khi bắt đầu hiệp, bản thân nhận 2 điểm Infection Index, đồng thời gây 2 tầng Sakura Mark lên 5 kẻ địch ngẫu nhiên trên toàn chiến trường. Nếu bản thân có Lucky Fortune thì sát thương gây ra tăng 20%. Nếu kẻ địch đứng trên ô Burn Tile thì sát thương Sakura Mark gây ra tăng 30%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\"><strong>Instant Shift Lv.2</strong></td>\n<td style=\"text-align: center\">Tầm Bắn tăng <span style=\"color:#f26c1c\">1 ô</span>; phạm vi hiệu lực tăng <span style=\"color:#f26c1c\">1 ô</span>; hệ số Sát Thương tăng <span style=\"color:#f26c1c\">15%</span>; Tiêu hao Chỉ Số Nhiên Liệu giảm <span style=\"color:#f26c1c\">1 điểm</span>.</td>\n<td style=\"text-align: center\">Chọn ô trống trong bán kính 3 ô quanh T-Doll đồng minh hoặc kẻ địch có Sakura Mark, hạ xuống ô địa hình đó, gây sát thương Burn diện rộng bằng 75% Tấn Công lên mọi kẻ địch trong bán kính 3 ô xung quanh, đồng thời nhận Chỉ lệnh thêm.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\"><strong>Lucky Fortune Prayer Lv.3</strong></td>\n<td style=\"text-align: center\">Nếu bản thân có Lucky Fortune thì sát thương gây ra tăng 50%, sát thương Chí mạng tăng 25%. Khi kẻ địch nhận Sakura Mark, tạo ô Incineration Tile trong bán kính 1 ô quanh chúng, duy trì 3 hiệp; khi Sakura Mark gây sát thương, bỏ qua 15% Phòng Thủ của mục tiêu.</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu nhận Thermal Conduction. Khi kích hoạt hiệu ứng Sakura Mark mà chưa dùng kỹ năng Quyết thắng Domain of Bad Luck, nhận 2 điểm Scorch. Khi bắt đầu hiệp, bản thân nhận 2 điểm Infection Index, đồng thời gây 2 tầng Sakura Mark lên 5 kẻ địch ngẫu nhiên trên toàn chiến trường. Nếu bản thân có Lucky Fortune thì sát thương gây ra tăng 50%, sát thương Chí mạng tăng 25%. Khi kẻ địch nhận Sakura Mark, tạo ô Incineration Tile trong bán kính 1 ô quanh chúng, duy trì 3 hiệp; nếu kẻ địch đứng trên ô Burn Tile thì sát thương Sakura Mark gây ra tăng 30%, khi Sakura Mark gây sát thương, bỏ qua 15% Phòng Thủ của mục tiêu.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\"><strong>Petal Maxim Lv.2</strong></td>\n<td style=\"text-align: center\">Số tầng Sakura Mark gây ra tăng lên 3 tầng, mức tăng sát thương của Bad Luck tăng lên 30%.</td>\n<td style=\"text-align: center\">Chọn 1 kẻ địch trong bán kính 7 ô xung quanh, gây sát thương Burn bằng 130% Tấn Công lên chúng, đồng thời gây 3 tầng Sakura Mark. Trước khi tấn công, gây thêm Bad Luck lên mục tiêu đó, duy trì 3 hiệp.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\"><strong>Domain of Bad Luck Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng 30%; phạm vi tác dụng mở rộng thành 5x10 ô phía trước; cộng dồn hiệu ứng này đến giới hạn lên mọi kẻ địch có Sakura Mark trên toàn chiến trường.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, áp dụng 3 tầng Sakura Mark lên tất cả mục tiêu địch trong 5x10 ô phía trước, đồng thời gây sát thương Burn diện rộng bằng 120% Tấn Công, chồng hiệu ứng này đến giới hạn cho tất cả đơn vị địch trên toàn sân có Sakura Mark. Sau kỹ năng, kích hoạt hiệu ứng của tất cả Sakura Mark, đồng thời nhận Lucky Fortune kéo dài 2 lượt và 2 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\"><strong>Domain of Bad Luck Lv.3</strong></td>\n<td style=\"text-align: center\">Lucky Fortune thêm hiệu ứng, trước khi đồng minh tấn công chủ động hoặc tấn công ngoài hiệp (không bao gồm bản thân), Sakura gây 1 tầng Sakura Mark lên mục tiêu đó, mỗi hiệp kích hoạt tối đa 3 lần.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, áp dụng 3 tầng Sakura Mark lên tất cả mục tiêu địch trong 5x10 ô phía trước, đồng thời gây sát thương Burn diện rộng bằng 120% Tấn Công, chồng hiệu ứng này đến giới hạn cho tất cả đơn vị địch trên toàn sân có Sakura Mark. Sau kỹ năng, kích hoạt hiệu ứng của tất cả Sakura Mark, đồng thời nhận Lucky Fortune kéo dài 2 lượt và 2 điểm Infection Index.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545399924.png\"></td>\n<td>\n<h2>Fixed Key·Một Lòng Một Dạ</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bắt đầu chiến đấu, gây 1 tầng Sakura Mark lên 3 kẻ địch bất kỳ trên toàn chiến trường.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545399924.png\"></td>\n<td>\n<h2>Fixed Key-Làm Việc Cứng Nhắc</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi bắt đầu chiến đấu, gây 1 tầng Sakura Mark lên 3 kẻ địch bất kỳ trên toàn chiến trường.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
@@ -86,14 +86,14 @@
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545457044.png\"></td>\n<td>\n<h2>Fixed Key·Dũng Khí Đảm Đương Một Mặt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi kết thúc hành động, nếu có kẻ địch trong bán kính 3 ô quanh bản thân, nhận 1 tầng Khiên tác dụng nhanh.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545457044.png\"></td>\n<td>\n<h2>Fixed Key-Dũng Khí Tự Mình Gánh Vác</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi kết thúc hành động, nếu trong bán kính 3 ô quanh bản thân có kẻ địch thì nhận 1 tầng Khiên tác dụng nhanh.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545470851.png\"></td>\n<td>\n<h2>Fixed Key·Mỗi Ngày Tiến Bộ Một Chút</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi kẻ địch có Sakura Mark chết, ATK bản thân tăng 4%, tối đa tăng 20%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784545487027.png\"></td>\n<td>\n<h2>Common Key·Nhân Viên Giao Hàng Chủ Bài</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong>Chí mạng 5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p> Sát thương diện rộng gây lên kẻ địch có debuff tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
@@ -125,7 +125,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221568208.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221580125.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778221612014.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221611889.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221639016.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221612015.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221612016.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221650355.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778221658684.png\"></p>"
     },
     {
@@ -136,116 +136,116 @@
   "voices": [
     {
       "id": 1449,
-      "title": "Thường ngày-01",
-      "text": "Đơn giao hàng hôm nay đều xong rồi, cuối cùng cũng rảnh……Chỉ huy, muốn cùng ra ngoài dạo một vòng không?",
+      "title": "Nhật ký-01",
+      "text": "Đơn hàng hôm nay đã hoàn thành, cuối cùng cũng rảnh rỗi... Chỉ Huy, muốn cùng đi dạo không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Daily_001.wav"
     },
     {
       "id": 1450,
-      "title": "Thường ngày-02",
-      "text": "Ơ, món đồ kỳ lạ nhất từng giao á? Ừm…… chắc là một nắm không khí từ quê nhà.",
+      "title": "Nhật ký-02",
+      "text": "Hả, món đồ kỳ lạ nhất từng được giao sao? Ừm... chắc là một khối không khí đến từ quê hương.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Daily_002.wav"
     },
     {
       "id": 1451,
-      "title": "Thường ngày-03",
-      "text": "Mục tiêu gần đây…… chắc là cùng tiền bối Xe Tải mở thêm nhiều tuyến đường, như vậy có thể giúp mọi người tốt hơn.",
+      "title": "Nhật ký-03",
+      "text": "Mục tiêu gần đây... chắc là cùng với tiền bối xe tải khai thác thêm nhiều tuyến đường, như vậy có thể giúp đỡ mọi người tốt hơn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Daily_003.wav"
     },
     {
       "id": 1452,
-      "title": "Thường ngày-04",
-      "text": "Đừng thấy tiền bối Xe Tải nói chuyện như vậy, thật ra…… anh ấy cũng như em, đều rất quan tâm Chỉ huy đó.",
+      "title": "Nhật ký-04",
+      "text": "Đừng nhìn tiền bối xe tải nói chuyện kiểu đó, thật ra... nó cũng như ta, rất quan tâm đến Chỉ Huy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Daily_004.wav"
     },
     {
       "id": 1453,
-      "title": "Thường ngày-05",
-      "text": "Vùng ô nhiễm thật ra có rất nhiều người và nơi thú vị mà……Giá mà cuộc sống của mọi người nhẹ nhàng hơn một chút thì tốt.",
+      "title": "Nhật ký-05",
+      "text": "Vùng Ô Nhiễm có rất nhiều người và địa điểm thú vị... nếu cuộc sống của mọi người có thể nhẹ nhàng hơn thì tốt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Daily_005.wav"
     },
     {
       "id": 1454,
-      "title": "Nâng cấp-01",
-      "text": "Ừm…… cảm giác còn có thể cố thêm chút nữa.",
+      "title": "Thăng cấp-01",
+      "text": "Ưm... cảm giác còn có thể cố gắng thêm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Up_001.wav"
     },
     {
       "id": 1455,
-      "title": "Nâng cấp-02",
-      "text": "Tuyệt quá, lại tiến bộ thêm một chút rồi!",
+      "title": "Thăng cấp-02",
+      "text": "Tuyệt quá, lại tiến bộ thêm một chút!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Up_002.wav"
     },
     {
       "id": 1456,
-      "title": "Nâng cấp-03",
-      "text": "Chỉ huy…… sẽ nghĩ sao nhỉ?",
+      "title": "Thăng cấp-03",
+      "text": "Chỉ Huy... sẽ nghĩ thế nào nhỉ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Up_003.wav"
     },
     {
       "id": 1457,
-      "title": "Nâng cấp-04",
-      "text": "Đến tiền bối Xe Tải chắc cũng sẽ không cà khịa em nữa đâu nhỉ?",
+      "title": "Thăng cấp-04",
+      "text": "Dù là tiền bối xe tải, cũng không còn phàn nàn ta nữa chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Up_004.wav"
     },
     {
       "id": 1458,
-      "title": "Nâng cấp-05",
-      "text": "Chỉ huy! Ngài…… thấy rồi chứ?",
+      "title": "Thăng cấp-05",
+      "text": "Chỉ Huy! Ngài... có nhìn thấy không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Up_005.wav"
     },
     {
       "id": 1459,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Title_001.wav"
     },
     {
       "id": 1565,
       "title": "Đăng nhập",
-      "text": "Chỉ huy, có món gì cần giao không ạ? Em luôn sẵn sàng đó.",
+      "text": "Chỉ Huy, có món gì cần giao không? Chỉ cần ngài gọi, tôi sẽ có mặt ngay.",
       "url": "https://community-cdn.exiliumgf.com/prod/wiki/1765964540727.wav"
     },
     {
       "id": 1461,
       "title": "Tâm sự-01",
-      "text": "Hiếm khi hôm nay không phải giao hàng…… vậy cùng nghỉ ngơi một chút nhé, Chỉ huy thấy sao?",
+      "text": "Hiếm khi không phải giao hàng... nghỉ ngơi chút nhé, Chỉ Huy thấy sao?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Friendliness_001.wav"
     },
     {
       "id": 1462,
       "title": "Tâm sự-02",
-      "text": "Chỉ huy xem này, đây là bé nhỏ ở khu dân cư tặng em lúc giao đơn hôm nay…… vừa đẹp, vừa kiên cường, đúng không ạ?",
+      "text": "Chỉ Huy xem, đây là quà của một bạn nhỏ ở khu cư trú tặng tôi khi đi giao đơn hàng... một bông hoa nhỏ vừa đẹp, vừa kiên cường, đúng không?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Friendliness_002.wav"
     },
     {
       "id": 1463,
       "title": "Tâm sự-03",
-      "text": "Ơ, Chỉ, Chỉ huy đang lo cho em sao? Không sao đâu ạ! Dù chỉ có em và tiền bối, nhất định cũng sẽ kinh doanh tốt Sakura Cát Vận!",
+      "text": "Hả, Chỉ... Chỉ Huy đang lo lắng cho tôi sao? Không sao đâu! Dù chỉ có tôi và ngài, cũng nhất định kinh doanh Ouka Kyuso thật tốt!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Friendliness_003.wav"
     },
     {
       "id": 1464,
       "title": "Tâm sự-04",
-      "text": "Không biết dạo này biểu hiện của em Chỉ huy có hài lòng không…… Phải cố lên nhé, Sakura…… ơ Chỉ, Chỉ chỉ huy?! Em—không, không nói gì hết!",
+      "text": "Biểu hiện dạo gần đây, không biết Chỉ Huy có hài lòng không... cố lên, Sakura... ơ Chỉ, Chỉ Chỉ Huy?! Ta——không, không có nói gì hết!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Friendliness_004.wav"
     },
     {
       "id": 1465,
       "title": "Tâm sự-05",
-      "text": "Em chủ động hơn trước nhiều lắm sao? Có lẽ do công việc rèn giũa, nhưng quan trọng hơn là vì…… ở trước mặt Chỉ huy……",
+      "text": "Tôi chủ động hơn trước kia... rất nhiều rồi sao? Có lẽ do công việc rèn giũa, nhưng quan trọng nhất là, bởi vì... ở trước mặt Chỉ Huy...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Friendliness_005.wav"
     },
     {
       "id": 1466,
       "title": "Tâm sự-06",
-      "text": "Tiền bối Xe Tải đương nhiên là đồng đội quan trọng, nhưng mà…… người quan trọng nhất…… ở ngay đây……",
+      "text": "Tiền bối xe tải tất nhiên là đồng hành quan trọng, nhưng... người quan trọng nhất... đang ở đây…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Friendliness_006.wav"
     },
     {
       "id": 1467,
       "title": "Tâm sự-07",
-      "text": "Được gặp lại Chỉ huy, chắc em đã dùng hết may mắn cả đời rồi…… A! Em, em không có ý trách móc! Ý em là—nếu may mắn như vậy có thể kéo dài mãi, để em được ở bên ngài mãi…… thì càng tốt……",
+      "text": "Có thể gặp lại Chỉ Huy lần nữa, chắc là đã dùng hết vận may cả đời của tôi... á! Tôi, không có ý oán trách! Ý là... nếu vận may như này kéo dài mãi mãi, tôi có thể mãi ở bên cạnh ngài... thì tốt biết mấy...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Friendliness_007.wav"
     },
     {
@@ -257,7 +257,7 @@
     {
       "id": 1470,
       "title": "Vào đội",
-      "text": "Bưu kiện của ngài đã giao đúng hạn! Nhân viên giao hàng của \"Sakura Cát Vận\" — Sakura, xin báo danh!",
+      "text": "Kiện hàng ngài đã được chuyển đến đúng giờ! Nhân viên giao hàng “Ouka Kyuso”——Sakura, đến báo danh!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Obtain_SSR_001.wav"
     }
   ],
@@ -265,7 +265,7 @@
     {
       "id": 895,
       "title": "Ngữ khí-01",
-      "text": "A, Chỉ huy, hôm nay ngài có dặn dò gì ạ?",
+      "text": "A, Chỉ Huy, hôm nay ngài có gì dặn dò?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Tone_Positive_001.wav"
     },
     {
@@ -283,31 +283,31 @@
     {
       "id": 898,
       "title": "Ngữ khí-04",
-      "text": "Sakura, chuẩn bị xong!",
+      "text": "Sakura, chuẩn bị hoàn tất!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Tone_Positive_004.wav"
     },
     {
       "id": 899,
       "title": "Ngữ khí-05",
-      "text": "Sakura, tham gia tác chiến!",
+      "text": "Sakura, gia nhập chiến đấu!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Tone_Positive_005.wav"
     },
     {
       "id": 900,
       "title": "Ngữ khí-06",
-      "text": "Xin nghe dặn dò!",
+      "text": "Tuân lệnh!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Tone_Positive_006.wav"
     },
     {
       "id": 901,
       "title": "Ngữ khí-07",
-      "text": "Xin cứ yên tâm!",
+      "text": "Xin hãy yên tâm!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Tone_Positive_007.wav"
     },
     {
       "id": 902,
       "title": "Ngữ khí-08",
-      "text": "Đừng mà…… em còn……",
+      "text": "Đừng... ta còn…",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Tone_Negative_001.wav"
     },
     {
@@ -319,7 +319,7 @@
     {
       "id": 904,
       "title": "Ngữ khí-10",
-      "text": "Hu……",
+      "text": "Ư...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Series_Tone_Negative_003.wav"
     },
     {
@@ -337,37 +337,37 @@
     {
       "id": 907,
       "title": "Kỹ năng-03",
-      "text": "Lần này sẽ không làm hỏng đâu!",
+      "text": "Lần này sẽ không thất bại đâu!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Hit_001.wav"
     },
     {
       "id": 912,
       "title": "Kỹ năng-04",
-      "text": "Như vậy là được rồi chứ?",
+      "text": "Như thế này là được rồi chứ?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Passive_SSR_001.wav"
     },
     {
       "id": 911,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Sẽ không để Chỉ huy thất vọng đâu!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Sẽ không để Chỉ Huy thất vọng đâu!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 908,
-      "title": "Hạ gục",
+      "title": "Diệt",
       "text": "Làm được rồi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Kill_001.wav"
     },
     {
       "id": 909,
       "title": "Kết thúc trận-Thắng",
-      "text": "Thắng rồi! Quả nhiên chiến thắng đứng về phía Chỉ huy!",
+      "text": "Thắng rồi! Chiến thắng quả nhiên đứng về Chỉ Huy!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Win_001.wav"
     },
     {
       "id": 910,
       "title": "Kết thúc trận-Thua",
-      "text": "Hu…… lần sau phải cố gắng hơn mới được……",
+      "text": "Ư... lần sau phải nỗ lực hơn mới được...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/SakuraCV/VO_Sakura_Single_Lose_001.wav"
     }
   ]

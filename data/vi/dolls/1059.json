@@ -16,7 +16,7 @@
   "weapon": "Auto-12",
   "model": "SST-05",
   "ammo_model": "SG",
-  "desc": "T-Doll bề ngoài trông nóng nảy nhưng thực chất nội tâm nhạy cảm, thường ép bản thân làm những việc mình không giỏi rồi lại rơi vào tự ghét bỏ. Thích thức khuya nghe đài đêm khuya, nếu không nạp đường kịp thời thì dễ buồn nôn. Rất ghét bạo lực thô bạo, nhưng cô cho rằng vũ khí chỉ là một phương tiện giải quyết văn minh và hiệu quả, nên việc dùng súng không nằm trong phạm vi đó.\n“Nạp quá nhiều đường sẽ bị trục trặc, nhưng không nạp thì tôi sẽ hỏng ngay lập tức, nên vẫn cứ ăn thôi... Ưm. Chỉ huy cũng muốn một miếng không?”",
+  "desc": "Một T-Doll với vẻ ngoài gai góc nhưng lại sở hữu một tâm hồn nhạy cảm. Cô thường ép mình làm những việc mình không giỏi rồi lại tự dằn vặt bản thân. Cô thích nghe các kênh radio lúc đêm khuya, và sẽ trở nên cực kỳ cáu kỉnh nếu không bổ sung lượng đường kịp thời. Cô ghét bạo lực, nhưng coi vũ khí là công cụ giải quyết vấn đề văn minh và hiệu quả, vì vậy việc dùng súng không nằm trong định nghĩa bạo lực đó của cô. \"Nạp nhiều đường quá sẽ làm mình trục trặc đấy, nhưng nếu không nạp chút nào ngay bây giờ thì mình sẽ tự rã ra mất, vậy thôi ăn một chút... Nom. Chỉ Huy, ngài muốn ăn không?\"",
   "portrait": {
     "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/琳德pc端.png",
     "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/琳德移动端.png"
@@ -29,7 +29,7 @@
     {
       "id": 8,
       "name": "Mặt Trời Không Bao Giờ Mọc",
-      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/琳德pc.png",
+      "pc": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/Lindpc.png",
       "mobile": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/琳德移动.png"
     }
   ],
@@ -43,26 +43,26 @@
   "skills": [
     {
       "name": "Thường·Đòn Ghê Tởm",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546747370.png\"></p>\n</td>\n<td>\n<p>Đả Kích Chán Ghét Lv.1</p>\n<p>Đánh thường/Đơn mục tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401326967.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span>, gây <span style=\"color: #ff9900\">80%</span> Tấn công sát thương Physical.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546747370.png\"></p>\n</td>\n<td>\n<p>Đòn Đánh Chán Ghét Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401326967.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Xâm Nhập Cường Thế",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784546771832.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Cường Thế Tẩm Tập Lv.1</p>\n<p>Chủ động/Diện rộng/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401401328.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">100%</span> Tấn công lên mọi mục tiêu trong hình quạt góc nhỏ <span style=\"color: #ff9900\">6 ô</span> phía trước; cứ mỗi <span style=\"color: #ff9900\">1</span> debuff, sát thương gây ra tăng <span style=\"color: #ff9900\">5%</span>, tối đa không quá <span style=\"color: #ff9900\">30%</span>. Trước kỹ năng, gây <span style=\"color: #ff9900\">1</span> debuff mạnh ngẫu nhiên lên kẻ địch trong phạm vi hiệu lực; sau kỹ năng, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img src=\"https://community-cdn.exiliumgf.com/prod/1784546771832.png\" style=\"max-width: 70px\"></p>\n</td>\n<td>\n<p>Xâm Tẩm Áp Đảo Lv.1</p>\n<p>Chủ động/diện rộng/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401401328.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn <span style=\"color:#f26c1c\">1</span> hướng, gây <span style=\"color:#8679e8\">Sát Thương Corrosion</span> Diện Rộng bằng <span style=\"color:#f26c1c\">100%</span> Tấn Công cho tất cả mục tiêu trong phạm vi hình quạt góc nhỏ <span style=\"color:#f26c1c\">dài 6 ô</span> phía trước, cứ mỗi <span style=\"color:#f26c1c\">1</span> hiệu ứng Debuff, Sát Thương gây ra tăng <span style=\"color:#f26c1c\">5%</span>, tối đa không quá <span style=\"color:#f26c1c\">30%</span>. Trước khi dùng kỹ năng, áp dụng <span style=\"color:#f26c1c\">1</span> Debuff cường lực ngẫu nhiên lên mục tiêu địch trong phạm vi hiệu lực. Sau kỹ năng, bản thân nhận <span style=\"color:#f26c1c\">2 điểm</span> Infection Index.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động·Phân Rã Quá Khích",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546788736.png\"></p>\n</td>\n<td>\n<p>Quá Kích Băng Giải Lv.1</p>\n<p>Chủ động/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401479839.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây sát thương Corrosion diện rộng bằng 100% Tấn công lên mọi kẻ địch trong bán kính 6 ô quanh bản thân. Nếu trước kỹ năng bản thân đầy Infection Index, cứ mỗi 1 tầng Ngâm Đường, hệ số sát thương tăng 5%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát thương ổn định: 2 Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546788736.png\"></p>\n</td>\n<td>\n<p>Phân Rã Cực Đoan Lv.1</p>\n<p>Chủ động/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401479839.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây sát thương Corrosion diện rộng bằng 100% Tấn Công lên mọi mục tiêu kẻ địch trong bán kính 6 ô quanh bản thân. Nếu trước khi dùng kỹ năng bản thân đầy Infection Index, mỗi 1 tầng Ngâm Đường sở hữu, hệ số sát thương tăng 5%.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2  Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Quyết Thắng·Quá Tải Đường",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546802992.png\"></p>\n</td>\n<td>\n<p>Quá Tải Đường Phần Lv.1</p>\n<p>Quyết thắng/Diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401565443.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây Nhiễm Toan Ceton lên mọi kẻ địch trong bán kính 8 ô quanh bản thân, duy trì 1 hiệp. Sau kỹ năng, kích hoạt các debuff loại Corrosion mà mọi kẻ địch trong phạm vi hiệu lực đang có. Sau kỹ năng có thể dùng kỹ năng chủ động Cường Thế Tẩm Tập, kỹ năng chủ động Quá Kích Băng Giải hoặc đánh thường Đả Kích Chán Ghét.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546802992.png\"></p>\n</td>\n<td>\n<p>Quá Tải Đường Lv.1</p>\n<p>Quyết thắng/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401565443.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Gây Nhiễm Toan Xeton lên mọi mục tiêu kẻ địch trong bán kính 8 ô quanh bản thân, duy trì 1 hiệp. Sau khi dùng kỹ năng, kích hoạt các debuff loại Corrosion mà mọi đơn vị kẻ địch trong phạm vi hiệu lực sở hữu. Sau khi dùng kỹ năng, có thể dùng kỹ năng chủ động Xâm Tẩm Áp Đảo, kỹ năng chủ động Phân Rã Cực Đoan hoặc Đánh thường Đòn Đánh Chán Ghét.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Bị động·Kho Dự Trữ Đồ Ngọt",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546817206.png\"></p>\n</td>\n<td>\n<p>Dự Trữ Đồ Ngọt Lv.1</p>\n<p>Bị động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401648276.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi kết thúc hành động, nhận 1 điểm Infection Index. Khi bắt đầu hiệp, gây Bẫy Mật Đường lên mọi kẻ địch trong toàn sân, hồi chiêu 1 hiệp. Khi kẻ địch có Bẫy Mật Đường chết hoặc đồng minh gây sát thương Corrosion, bản thân nhận 1 tầng Ngâm Đường. Khi bản thân có ≥ 5 tầng Ngâm Đường, trước khi tấn công kẻ địch có Bẫy Mật Đường, kích hoạt hiệu ứng Bẫy Mật Đường, sau khi kích hoạt Bẫy Mật Đường biến mất.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546817206.png\"></p>\n</td>\n<td>\n<p>Dự Trữ Đồ Ngọt Lv.1</p>\n<p>Bị động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764401648276.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi kết thúc hành động, nhận 1 điểm Infection Index. Khi bắt đầu hiệp, gây Bẫy Mật Đường lên mọi đơn vị kẻ địch trên toàn bản đồ, hồi chiêu 1 hiệp. Khi đơn vị kẻ địch có Bẫy Mật Đường chết hoặc đơn vị đồng minh gây sát thương Corrosion, bản thân nhận 1 tầng Ngâm Đường. Khi số tầng Ngâm Đường của bản thân ≥5 tầng, trước khi tấn công mục tiêu kẻ địch có Bẫy Mật Đường, kích hoạt hiệu ứng Bẫy Mật Đường, sau khi kích hoạt Bẫy Mật Đường biến mất.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
-  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp kỹ năng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng Phân đoạn</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu ứng kỹ năng thêm</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 1</strong></td>\n<td style=\"text-align: center\"><strong>Dự Trữ Đồ Ngọt Lv.2</strong></td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, cứ mỗi <span style=\"color: #ff9900\">1</span> T-Doll đồng minh trên sân, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Ngâm Đường. Giới hạn Ngâm Đường tăng lên <span style=\"color: #ff9900\">30 tầng</span>. Tăng hiệu quả Ngâm Đường, sát thương Corrosion gây ra tăng thêm lên <span style=\"color: #ff9900\">2%</span>.</td>\n<td style=\"text-align: center\">Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">1 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>. Khi bắt đầu hiệp, gây Bẫy Mật Đường lên mọi kẻ địch trong toàn sân, hồi chiêu <span style=\"color: #ff9900\">1 hiệp</span>. Khi bắt đầu chiến đấu, cứ mỗi <span style=\"color: #ff9900\">1</span> T-Doll đồng minh trên sân, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Ngâm Đường; Khi kẻ địch có Bẫy Mật Đường chết hoặc đồng minh gây sát thương Corrosion, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Ngâm Đường. Khi bản thân có ≥ <span style=\"color: #ff9900\">5 tầng</span> Ngâm Đường, trước khi tấn công kẻ địch có Bẫy Mật Đường, kích hoạt hiệu ứng Bẫy Mật Đường, sau khi kích hoạt Bẫy Mật Đường biến mất.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 2</strong></td>\n<td style=\"text-align: center\"><strong>Quá Tải Đường Phần Lv.2</strong></td>\n<td style=\"text-align: center\">Sát thương của lần dùng kỹ năng chủ động kế tiếp tăng <span style=\"color: #ff9900\">15%</span>. Sửa hiệu quả Nhiễm Toan Ceton: sát thương Corrosion nhận từ Lind tăng thêm lên <span style=\"color: #ff9900\">12%</span>, tối đa tăng lên <span style=\"color: #ff9900\">72%</span>.</td>\n<td style=\"text-align: center\">Gây Nhiễm Toan Ceton lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Sau kỹ năng, kích hoạt các debuff loại Corrosion mà mọi kẻ địch trong phạm vi hiệu lực đang có. Sát thương của lần dùng kỹ năng chủ động kế tiếp tăng <span style=\"color: #ff9900\">15%</span>. Sau kỹ năng có thể dùng kỹ năng chủ động Cường Thế Tẩm Tập, kỹ năng chủ động Quá Kích Băng Giải hoặc đánh thường Đả Kích Chán Ghét.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 3</strong></td>\n<td style=\"text-align: center\"><strong>Dự Trữ Đồ Ngọt Lv.3</strong></td>\n<td style=\"text-align: center\">Gây Bẫy Mật Đường khi bắt đầu hiệp, không còn thời gian hồi chiêu. Khi kích hoạt Bẫy Mật Đường, số debuff mạnh ngẫu nhiên được gây tăng thêm <span style=\"color: #ff9900\">3</span>, đồng thời hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">15%</span>.</td>\n<td style=\"text-align: center\">Khi kết thúc hành động, nhận <span style=\"color: #ff9900\">1 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>. Khi bắt đầu hiệp, gây Bẫy Mật Đường lên mọi kẻ địch trong toàn sân. Khi bắt đầu chiến đấu, cứ mỗi <span style=\"color: #ff9900\">1</span> T-Doll đồng minh trên sân, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Ngâm Đường; Khi kẻ địch có Bẫy Mật Đường chết hoặc đồng minh gây sát thương Corrosion, bản thân nhận <span style=\"color: #ff9900\">1 tầng</span> Ngâm Đường. Khi bản thân có ≥ <span style=\"color: #ff9900\">5 tầng</span> Ngâm Đường, trước khi tấn công kẻ địch có Bẫy Mật Đường, kích hoạt hiệu ứng Bẫy Mật Đường, sau khi kích hoạt Bẫy Mật Đường biến mất.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 4</strong></td>\n<td style=\"text-align: center\"><strong>Cường Thế Tẩm Tập Lv.2</strong></td>\n<td style=\"text-align: center\">Gây <span style=\"color: #ff9900\">2 tầng</span> Phụ Thuộc Giải Phóng Chậm lên mục tiêu kẻ địch. Tăng phạm vi hiệu lực của kỹ năng. Cứ mỗi <span style=\"color: #ff9900\">1</span> debuff, sát thương của kỹ năng lần này tăng <span style=\"color: #ff9900\">10%</span>, tối đa không quá <span style=\"color: #ff9900\">60%</span>.</td>\n<td style=\"text-align: center\">Chọn <span style=\"color: #ff9900\">1</span> hướng xung quanh, gây sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">100%</span> Tấn công lên mọi mục tiêu trong hình quạt <span style=\"color: #ff9900\">6 ô</span> phía trước, và gây <span style=\"color: #ff9900\">2 tầng</span> Phụ Thuộc Giải Phóng Chậm. Cứ mỗi <span style=\"color: #ff9900\">1</span> debuff, sát thương gây ra tăng <span style=\"color: #ff9900\">10%</span>, tối đa không quá <span style=\"color: #ff9900\">60%</span>. Trước kỹ năng, gây <span style=\"color: #ff9900\">1</span> debuff mạnh ngẫu nhiên lên kẻ địch trong phạm vi hiệu lực; sau kỹ năng, bản thân nhận <span style=\"color: #ff9900\">2 điểm</span> Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 5</strong></td>\n<td style=\"text-align: center\"><strong>Quá Kích Băng Giải Lv.2</strong></td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên <span style=\"color: #ff9900\">120%</span>, sát thương ổn định gây ra tăng <span style=\"color: #ff9900\">1 điểm</span>. Nếu trước kỹ năng bản thân đầy <span style=\"color: #00ccff\">Infection Index</span>, sát thương chí mạng tăng <span style=\"color: #ff9900\">20%</span>, đồng thời cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> Ngâm Đường của bản thân, hệ số sát thương tăng thêm lên <span style=\"color: #ff9900\">10%</span>.</td>\n<td style=\"text-align: center\">Gây sát thương Corrosion diện rộng bằng <span style=\"color: #ff9900\">120%</span> Tấn công lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 6 ô</span> quanh bản thân. Nếu trước kỹ năng bản thân đầy Infection Index, sát thương chí mạng tăng <span style=\"color: #ff9900\">20%</span>, đồng thời cứ mỗi <span style=\"color: #ff9900\">1 tầng</span> Ngâm Đường có, hệ số sát thương tăng <span style=\"color: #ff9900\">10%</span>.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phân đoạn 6</strong></td>\n<td style=\"text-align: center\"><strong>Quá Tải Đường Phần Lv.3</strong></td>\n<td style=\"text-align: center\">Sau kỹ năng, bản thân nhận <span style=\"color: #ff9900\">3 điểm</span> <span style=\"color: #00ccff\">Infection Index</span>; nếu bản thân có <span style=\"color: #ff9900\">10 tầng</span> Ngâm Đường, thời gian hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n<td style=\"text-align: center\">Gây Nhiễm Toan Ceton lên mọi kẻ địch trong <span style=\"color: #ff9900\">bán kính 8 ô</span> quanh bản thân, duy trì <span style=\"color: #ff9900\">1 hiệp</span>. Sau kỹ năng, kích hoạt các debuff loại Corrosion mà mọi kẻ địch trong phạm vi hiệu lực đang có. Sát thương của lần dùng kỹ năng chủ động kế tiếp tăng <span style=\"color: #ff9900\">15%</span>. Sau kỹ năng có thể dùng kỹ năng chủ động Cường Thế Tẩm Tập, kỹ năng chủ động Quá Kích Băng Giải hoặc đánh thường Đả Kích Chán Ghét, đồng thời bản thân nhận <span style=\"color: #ff9900\">3 điểm</span> Infection Index; nếu bản thân có <span style=\"color: #ff9900\">10 tầng</span> Ngâm Đường, thời gian hồi chiêu của kỹ năng này giảm <span style=\"color: #ff9900\">1 hiệp</span>.</td>\n</tr>\n</tbody>\n</table>",
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Dự Trữ Đồ Ngọt Lv.2</td>\n<td style=\"text-align: center\">Khi bắt đầu chiến đấu, mỗi 1 T-Doll đồng minh trên sân, bản thân nhận 1 tầng Ngâm Đường. Giới hạn Ngâm Đường tăng lên 30 tầng. Hiệu ứng Ngâm Đường được nâng cao, lượng tăng sát thương Corrosion gây ra tăng lên 2%.</td>\n<td style=\"text-align: center\">Khi kết thúc hành động, nhận 1 điểm Infection Index. Khi bắt đầu hiệp, gây Bẫy Mật Đường lên mọi đơn vị kẻ địch trên toàn bản đồ, hồi chiêu 1 hiệp. Khi bắt đầu chiến đấu, mỗi 1 T-Doll đồng minh trên sân, bản thân nhận 1 tầng Ngâm Đường; khi đơn vị kẻ địch có Bẫy Mật Đường chết hoặc đơn vị đồng minh gây sát thương Corrosion, bản thân nhận 1 tầng Ngâm Đường. Khi số tầng Ngâm Đường của bản thân ≥5 tầng, trước khi tấn công mục tiêu kẻ địch có Bẫy Mật Đường, kích hoạt hiệu ứng Bẫy Mật Đường, sau khi kích hoạt Bẫy Mật Đường biến mất.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Quá Tải Đường Lv.2</td>\n<td style=\"text-align: center\">Sát thương gây ra khi dùng kỹ năng chủ động lần tiếp theo tăng 15%. Hiệu ứng Nhiễm Toan Xeton được sửa, lượng tăng sát thương Corrosion nhận từ Lind tăng lên 12%, tối đa tăng lên 72%.</td>\n<td style=\"text-align: center\">Gây Nhiễm Toan Xeton lên mọi mục tiêu kẻ địch trong bán kính 8 ô quanh bản thân, duy trì 1 hiệp. Sau khi dùng kỹ năng, kích hoạt các debuff loại Corrosion mà mọi đơn vị kẻ địch trong phạm vi hiệu lực sở hữu. Sát thương gây ra khi dùng kỹ năng chủ động lần tiếp theo tăng 15%. Sau khi dùng kỹ năng, có thể dùng kỹ năng chủ động Xâm Tẩm Áp Đảo, kỹ năng chủ động Phân Rã Cực Đoan hoặc Đánh thường Đòn Đánh Chán Ghét.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Dự Trữ Đồ Ngọt Lv.3</td>\n<td style=\"text-align: center\">Khi bắt đầu hiệp gây Bẫy Mật Đường, không còn thời gian hồi chiêu. Khi Bẫy Mật Đường kích hoạt, số debuff mạnh ngẫu nhiên gây ra tăng thêm 3, đồng thời hệ số sát thương tăng lên 120%, sát thương chí mạng tăng 15%.</td>\n<td style=\"text-align: center\">Khi kết thúc hành động, nhận 1 điểm Infection Index. Khi bắt đầu hiệp, gây Bẫy Mật Đường lên mọi đơn vị kẻ địch trên toàn bản đồ. Khi bắt đầu chiến đấu, mỗi 1 T-Doll đồng minh trên sân, bản thân nhận 1 tầng Ngâm Đường; khi đơn vị kẻ địch có Bẫy Mật Đường chết hoặc đơn vị đồng minh gây sát thương Corrosion, bản thân nhận 1 tầng Ngâm Đường. Khi số tầng Ngâm Đường của bản thân ≥5 tầng, trước khi tấn công mục tiêu kẻ địch có Bẫy Mật Đường, kích hoạt hiệu ứng Bẫy Mật Đường, sau khi kích hoạt Bẫy Mật Đường biến mất.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Xâm Tẩm Áp Đảo Lv.2</td>\n<td style=\"text-align: center\">Gây 2 tầng Lệ Thuộc Giải Phóng Chậm lên mục tiêu kẻ địch. Phạm vi hiệu lực của kỹ năng tăng. Mỗi 1 debuff, sát thương kỹ năng lần này gây ra tăng 10%, tối đa không quá 60%.</td>\n<td style=\"text-align: center\">Chọn 1 hướng xung quanh, gây sát thương Corrosion diện rộng bằng 100% Tấn Công lên mọi mục tiêu trong phạm vi hình quạt 6 ô phía trước, đồng thời gây 2 tầng Lệ Thuộc Giải Phóng Chậm. Mỗi 1 debuff, sát thương gây ra tăng 10%, tối đa không quá 60%. Trước khi dùng kỹ năng, gây 1 debuff mạnh ngẫu nhiên lên mục tiêu kẻ địch trong phạm vi hiệu lực, sau khi dùng kỹ năng bản thân nhận 2 điểm Infection Index.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Phân Rã Cực Đoan Lv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên 120%, sát thương ổn định gây ra tăng 1 điểm. Nếu trước khi dùng kỹ năng bản thân đầy Infection Index, sát thương chí mạng tăng 20%, đồng thời mỗi 1 tầng Ngâm Đường bản thân có, lượng tăng hệ số sát thương tăng lên 10%.</td>\n<td style=\"text-align: center\">Gây sát thương Corrosion diện rộng bằng 120% Tấn Công lên mọi mục tiêu kẻ địch trong bán kính 6 ô quanh bản thân. Nếu trước khi dùng kỹ năng bản thân đầy Infection Index, sát thương chí mạng tăng 20%, đồng thời mỗi 1 tầng Ngâm Đường sở hữu, hệ số sát thương tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Quá Tải Đường Lv.3</td>\n<td style=\"text-align: center\">Sau khi dùng kỹ năng, bản thân nhận 3 điểm Infection Index, nếu bản thân có 10 tầng Ngâm Đường, thời gian hồi chiêu của kỹ năng này giảm 1 hiệp.</td>\n<td style=\"text-align: center\">Gây Nhiễm Toan Xeton lên mọi mục tiêu kẻ địch trong bán kính 8 ô quanh bản thân, duy trì 1 hiệp. Sau khi dùng kỹ năng, kích hoạt các debuff loại Corrosion mà mọi đơn vị kẻ địch trong phạm vi hiệu lực sở hữu. Sát thương gây ra khi dùng kỹ năng chủ động lần tiếp theo tăng 15%. Sau khi dùng kỹ năng, có thể dùng kỹ năng chủ động Xâm Tẩm Áp Đảo, kỹ năng chủ động Phân Rã Cực Đoan hoặc Đánh thường Đòn Đánh Chán Ghét, đồng thời bản thân nhận 3 điểm Infection Index, nếu bản thân có 10 tầng Ngâm Đường, thời gian hồi chiêu của kỹ năng này giảm 1 hiệp.</td>\n</tr>\n</tbody>\n</table>",
   "talents": [
     {
       "name": "Affinity Key",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Fixed Key 1",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546874198.png\"></td>\n<td>\n<h2>Fixed Key·Cảm Nhận Đau Đớn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu hiệp, nhận Khiên tác dụng nhanh.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546874198.png\"></td>\n<td>\n<h2>Fixed Key-Cảm Thụ Đau Đớn</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu hiệp，Nhận<span style=\"color: #00ccff\">Lá Chắn Tốc Độ</span>。</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 2",
@@ -78,7 +78,7 @@
     },
     {
       "name": "Fixed Key 3",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546901661.png\"></td>\n<td>\n<h2>Fixed Key·Lời Mời Từ Đài Phát Thanh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Chọn 1 T-Doll đồng minh trong toàn sân, trong trận này T-Doll đó không thể di chuyển và dùng kỹ năng chủ động, nhưng Phòng thủ của toàn thể kẻ địch giảm 15%, kéo dài đến khi T-Doll đồng minh đó chết. Bản thân nhận Thêm di chuyển và có thể dùng một lần chỉ lệnh.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546901661.png\"></td>\n<td>\n<h2>Fixed Key-Lời Mời Đài Phát Thanh</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Chọn 1 T-Doll đồng minh trên toàn bản đồ, trong trận chiến này T-Doll đó không thể di chuyển và dùng kỹ năng chủ động, nhưng Phòng Thủ của mọi đơn vị kẻ địch giảm 15%, duy trì cho đến khi T-Doll đồng minh đó chết. Bản thân nhận Di chuyển thêm, đồng thời có thể dùng 1 chỉ lệnh.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 4",
@@ -86,19 +86,19 @@
     },
     {
       "name": "Fixed Key 5",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546927447.png\"></td>\n<td>\n<h2>Fixed Key·Chữa Lành Bằng Đồ Ngọt</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bản thân có Ngâm Đường, trước khi tấn công xua tan 1 debuff của bản thân.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546927447.png\"></td>\n<td>\n<h2>Fixed Key-Đồ Ngọt Chữa Lành</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bản thân có Ngâm Đường, trước khi tấn công xua tan 1 debuff của bản thân.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Fixed Key 6",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546939427.png\"></td>\n<td>\n<h2>Fixed Key·Phản Ứng Cai Nghiện</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi dùng kỹ năng Quyết thắng Quá Tải Đường Phần, nhận Tăng chí mạng II, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546939427.png\"></td>\n<td>\n<h2>Fixed Key-Phản Ứng Cai Nghiện</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<p>Trước khi dùng kỹ năng Quyết thắng Quá Tải Đường, nhận Tăng Chí Mạng II, duy trì 2 hiệp.</p>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Common Key",
+      "name": "Đồng bộ",
       "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784546965535.png\"></td>\n<td>\n<h2>Common Key·Đêm Khuya Không Bao Giờ Hết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1764402040796.png\" width=\"20\"></sub>Tấn công +5%</strong></p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khi tấn công kẻ địch có debuff, sát thương dị vị gây ra tăng 10%.</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Expansion Key",
-      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1779153470719.png\"></td>\n<td>\n<h2>Expansion Key·Đạn Pháo Bọc Đường</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu chiến đấu, nhận 5 tầng Ngâm Đường.<br>Khi kỹ năng Quyết thắng Quá Tải Đường Phần kích hoạt debuff loại Corrosion của kẻ địch, sát thương nó nhận tăng <span style=\"color: #ff9900\">50%</span>.<br>Hệ số sát thương của kỹ năng chủ động Quá Kích Băng Giải tăng thêm <span style=\"color: #ff9900\">65%</span>, sát thương ổn định gây ra tăng thêm <span style=\"color: #ff9900\">2 điểm</span>.<br>Sát thương do Bẫy Mật Đường gây ra tăng <span style=\"color: #ff9900\">100%</span>, sát thương ổn định gây ra tăng lên <span style=\"color: #ff9900\">3 điểm</span>.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1779153470719.png\"></td>\n<td>\n<h2>Expansion Key · Đạn Bọc Đường</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<div>\n<p>Khi bắt đầu chiến đấu, nhận 5 tầng Ngâm Đường. Khi kỹ năng Quyết thắng Quá Tải Đường kích hoạt debuff loại Corrosion mà đơn vị kẻ địch sở hữu, khiến sát thương nó nhận tăng 50%. Hệ số sát thương của kỹ năng chủ động Phân Rã Cực Đoan tăng thêm 65%, sát thương ổn định gây ra tăng thêm 2 điểm. Sát thương Bẫy Mật Đường gây ra tăng 100%, sát thương ổn định gây ra tăng lên 3 điểm.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
   "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hình thái hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Cấp mở khóa</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Nhân tố hiển tượng</span></strong></td>\n<td style=\"text-align: center\"><strong><span style=\"color: #ff6600\">Hiệu quả</span></strong></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Phôi&nbsp;</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">&nbsp;Vanguard*1 Sentinel*5&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch có debuff loại Corrosion tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Mầm non&nbsp;</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*1 Vanguard*2 Sentinel*7&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Physical và dị vị phải nhận giảm 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Chồi&nbsp;</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*2 Vanguard*3 Sentinel*8&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương Corrosion gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Nụ&nbsp;</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*3 Vanguard*4 Sentinel*11&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Sát thương lên kẻ địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Búp&nbsp;</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*4 Vanguard*4 Sentinel*15&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Tấn công tăng 8%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">&nbsp;Hoa&nbsp;</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">&nbsp;Bulwark*5 Vanguard*6 Sentinel*18&nbsp;</td>\n<td style=\"text-align: center\">&nbsp;Khi tấn công trúng từ 2 đơn vị kẻ địch trở lên, sát thương gây ra tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
@@ -125,7 +125,7 @@
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778237509738.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237516780.png\"></p>"
     },
     {
-      "name": "Ảnh đại diện",
+      "name": "Avatar",
       "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1778237530837.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237530810.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237530844.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237750203.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237750325.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237750326.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1778237750327.png\"></p>"
     },
     {
@@ -140,122 +140,122 @@
   "voices": [
     {
       "id": 690,
-      "title": "Thường ngày-01",
-      "text": "Ăn nhiều đường quá thì sẽ hỏng, nhưng không ăn thì giờ tôi sẽ hỏng ngay, nên vẫn cứ ăn thôi…… Ưm.",
+      "title": "Nhật ký-01",
+      "text": "Nạp quá nhiều đường sẽ lỗi, nhưng không nạp thì giờ tôi lập tức báo hỏng, nên vẫn phải ăn thôi... ưm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Daily_001.wav"
     },
     {
       "id": 691,
-      "title": "Thường ngày-02",
-      "text": "Sao cứ nhìn tôi mãi thế…… Chậc, tôi không giỏi mấy chuyện này đâu, đi tìm T-Doll khác đi.",
+      "title": "Nhật ký-02",
+      "text": "Sao cứ nhìn ta chằm chằm thế... chậc, ta không giỏi làm mấy việc này đâu, đi tìm Doll khác ấy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Daily_002.wav"
     },
     {
       "id": 692,
-      "title": "Thường ngày-03",
-      "text": "Sao T-Doll cũng nghĩ lắm thế chứ, tôi giờ lo lắng muốn chết đây này! Hù…… May quá, vẫn còn đường để ăn.",
+      "title": "Nhật ký-03",
+      "text": "Sao Doll cũng nghĩ nhiều thế nhỉ, bây giờ ta lo lắng lắm đây này! Phù... may quá, vẫn còn kẹo để ăn.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Daily_003.wav"
     },
     {
       "id": 693,
-      "title": "Thường ngày-04",
-      "text": "Sao vậy? Nếu tâm trạng không tốt thì thử cái kẹo mút này đi, đây.",
+      "title": "Nhật ký-04",
+      "text": "Sao thế? Nếu tâm trạng không tốt, hãy thử cây kẹo mút này đi, này.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Daily_004.wav"
     },
     {
       "id": 694,
-      "title": "Thường ngày-05",
-      "text": "Đêm qua trên đài phát thanh tôi nghe được không ít chuyện về anh/chị đấy, nào, kể tôi nghe xem, rốt cuộc có bao nhiêu phần là thật……",
+      "title": "Nhật ký-05",
+      "text": "Trên đài phát thanh tối qua, tôi đã nghe được không ít chuyện về ngài đấy, nào, kể tôi nghe đi, rốt cuộc có bao nhiêu cái là thật...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Daily_005.wav"
     },
     {
       "id": 695,
-      "title": "Nâng cấp-01",
-      "text": "Cũng tạm……",
+      "title": "Thăng cấp-01",
+      "text": "Cũng tạm được...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Up_001.wav"
     },
     {
       "id": 696,
-      "title": "Nâng cấp-02",
-      "text": "Tăng chức tăng lương thì tôi vẫn hoan nghênh lắm.",
+      "title": "Thăng cấp-02",
+      "text": "Lên chức tăng lương ta vẫn rất hoan nghênh mà.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Up_002.wav"
     },
     {
       "id": 697,
-      "title": "Nâng cấp-03",
-      "text": "Cậu đang mong đợi gì thế?",
+      "title": "Thăng cấp-03",
+      "text": "Ngài đang mong đợi điều gì thế?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Up_003.wav"
     },
     {
       "id": 698,
-      "title": "Nâng cấp-04",
-      "text": "Tôi cũng khá mạnh đấy?",
+      "title": "Thăng cấp-04",
+      "text": "Ta cũng rất mạnh đấy nhé?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Up_004.wav"
     },
     {
       "id": 699,
-      "title": "Nâng cấp-05",
-      "text": "Tôi sẽ nghiêm túc đây.",
+      "title": "Thăng cấp-05",
+      "text": "Ta sắp ra tay thật rồi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Up_005.wav"
     },
     {
       "id": 700,
-      "title": "Màn hình tiêu đề",
-      "text": "Girls' Frontline 2: Exilium.",
+      "title": "Tiêu đề",
+      "text": "Girls’ Frontline 2: Lưu Đày.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Title_001.wav"
     },
     {
       "id": 701,
       "title": "Đăng nhập",
-      "text": "Haa…… Là Chỉ huy à, anh/chị cũng thức đêm sao?",
+      "text": "Ha... là Chỉ Huy đấy à, ngài cũng thức đêm à?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Login_001.wav"
     },
     {
       "id": 702,
       "title": "Tâm sự-01",
-      "text": "Được rồi…… Tôi thừa nhận, kẹo anh/chị đưa đúng là khá ngọt.",
+      "text": "Được rồi... tôi thừa nhận, kẹo cô cho đúng là khá ngọt.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Friendliness_001.wav"
     },
     {
       "id": 703,
       "title": "Tâm sự-02",
-      "text": "Sao cứ tốt với tôi mãi thế, hơi kỳ…… Anh/chị không có ý đồ gì chứ?",
+      "text": "Sao tự nhiên lại đối xử tốt với tôi thế, hơi kỳ lạ... Chẳng lẽ ngài có mưu đồ gì à?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Friendliness_002.wav"
     },
     {
       "id": 704,
       "title": "Tâm sự-03",
-      "text": "Nói trước nhé, tôi không nói mấy lời sến súa đó đâu, anh/chị có thể sẽ thất vọng đấy.",
+      "text": "Nói trước nhé, tôi sẽ không nói mấy lời kinh tởm đâu đấy, có lẽ ngài sẽ thất vọng đấy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Friendliness_003.wav"
     },
     {
       "id": 705,
       "title": "Tâm sự-04",
-      "text": "Chỉ huy, anh/chị có nghe đài phát thanh đêm khuya không? Ồ…… Không nghe à, không có gì, thật ra anh/chị có thể thử…… nghe một lần.",
+      "text": "Chỉ Huy, ngài có nghe đài phát thanh đêm khuya không? Ồ... không nghe à, không sao, thực ra ngài có thể thử... nghe một chút.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Friendliness_004.wav"
     },
     {
       "id": 706,
       "title": "Tâm sự-05",
-      "text": "Chú ý lời nói và hành động của mình một chút đi, Chỉ huy, đừng làm mấy chuyện khiến tôi nghĩ nhiều nữa.",
+      "text": "Ít nhiều cũng chú ý đến lời nói hành vi của mình đi, Chỉ Huy, đừng làm những việc khiến ta nghĩ nhiều nữa.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Friendliness_005.wav"
     },
     {
       "id": 707,
       "title": "Tâm sự-06",
-      "text": "Sao đêm qua lại không trả lời bài đăng của tôi? Anh/chị nói giờ giấc…… Ồ, giờ đó, hình như đúng là anh/chị đang ngủ.",
+      "text": "Sao tối qua lại không trả lời bài đăng của tôi? Ngài nói thời gian à... ồ, giờ đó, hình như ngài đang ngủ thật.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Friendliness_006.wav"
     },
     {
       "id": 708,
       "title": "Tâm sự-07",
-      "text": "Tôi luôn lệ thuộc vào những thứ có thể làm dịu nỗi lo của mình…… Không, không có gì, ai bảo anh/chị nghe lén……",
+      "text": "Tôi thường nghiện những thứ có thể làm dịu cơn lo âu của mình... không, không có gì, ai bảo ngài nghe trộm làm gì...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Friendliness_007.wav"
     },
     {
       "id": 709,
       "title": "Tâm sự-08",
-      "text": "Anh/chị đi đâu thế? Mau quay lại, không thì tôi sẽ chết mất. Chứng phụ thuộc là như vậy đấy, anh/chị mới quen tôi à?",
+      "text": "Ngài đi đâu đấy? Nhanh quay lại, không thì tôi sẽ toi đời mất. Nghiện ngập là như vậy đấy, ngài mới quen tôi à?",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Friendliness_008.wav"
     },
     {
@@ -275,19 +275,19 @@
     {
       "id": 417,
       "title": "Ngữ khí-02",
-      "text": "Giải quyết một cách văn minh đi.",
+      "text": "Giải quyết một cách văn minh nhé.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Tone_Positive_002.wav"
     },
     {
       "id": 418,
       "title": "Ngữ khí-03",
-      "text": "Kinh quá.",
+      "text": "Thật kinh tởm.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Tone_Positive_003.wav"
     },
     {
       "id": 419,
       "title": "Ngữ khí-04",
-      "text": "Mau chọn đi.",
+      "text": "Chọn nhanh đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Tone_Positive_004.wav"
     },
     {
@@ -305,73 +305,73 @@
     {
       "id": 422,
       "title": "Ngữ khí-07",
-      "text": "Có gì nói nhanh.",
+      "text": "Có gì nói nhanh đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Tone_Positive_007.wav"
     },
     {
       "id": 423,
       "title": "Ngữ khí-08",
-      "text": "Thiếu đường……",
+      "text": "Thiếu đường rồi...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Tone_Negative_001.wav"
     },
     {
       "id": 424,
       "title": "Ngữ khí-09",
-      "text": "Thật tuyệt vọng……",
+      "text": "Thật tuyệt vọng...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Tone_Negative_002.wav"
     },
     {
       "id": 425,
       "title": "Ngữ khí-10",
-      "text": "Man rợ quá……",
+      "text": "Thô bạo quá...",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Series_Tone_Negative_003.wav"
     },
     {
       "id": 426,
       "title": "Kỹ năng-01",
-      "text": "Để tôi cho anh/chị một cái chết nhanh gọn.",
+      "text": "Tôi cho ngài một kết thúc nhanh gọn nhé.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Skill_001.wav"
     },
     {
       "id": 427,
       "title": "Kỹ năng-02",
-      "text": "Chậc, phiền chết đi được.",
+      "text": "Chậc, phiền quá đi được.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Skill_002.wav"
     },
     {
       "id": 428,
       "title": "Kỹ năng-03",
-      "text": "Tôi nghiêm túc đấy.",
+      "text": "Ta đang nghiêm túc đấy.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Hit_001.wav"
     },
     {
       "id": 433,
       "title": "Kỹ năng-04",
-      "text": "Đã bổ sung đủ đường.",
+      "text": "Đã nạp đủ đường.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Passive_SSR_001.wav"
     },
     {
       "id": 432,
-      "title": "Kỹ năng Quyết thắng",
-      "text": "Kinh tởm chết đi được, biến mất vĩnh viễn đi!",
+      "title": "Kỹ năng chí mạng",
+      "text": "Kinh tởm chết đi được, hãy biến mất vĩnh viễn đi!",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Ultimate_SSR_001.wav"
     },
     {
       "id": 429,
-      "title": "Hạ gục",
-      "text": "Chết đi.",
+      "title": "Diệt",
+      "text": "Cút đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Kill_001.wav"
     },
     {
       "id": 430,
       "title": "Kết thúc trận-Thắng",
-      "text": "Hỏa lực dồi dào, đây là một trong số ít ưu điểm của tôi.",
+      "text": "Hỏa lực dồi dào, đó là một trong số ít điểm mạnh của ta.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Win_001.wav"
     },
     {
       "id": 431,
       "title": "Kết thúc trận-Thua",
-      "text": "Có lẽ tôi vốn không hợp với công việc này…… Hay là nghỉ việc luôn cho rồi.",
+      "text": "Có lẽ ta không hề phù hợp với công việc này... thôi nghỉ việc luôn đi.",
       "url": "https://sunborn-community.oss-cn-beijing.aliyuncs.com/prod/wiki/LindCV/VO_Lind_Single_Lose_001.wav"
     }
   ]
