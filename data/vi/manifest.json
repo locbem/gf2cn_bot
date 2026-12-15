@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "lang": "vi",
-  "version": "2026-12-15T03:52:10.644835Z",
+  "version": "2026-12-15T04:06:45.743788Z",
   "files": {
     "category.json": "b231f43daa96bc14431f08f76038aff8",
     "dolls.json": "d256c6ed0a2acc88144973609822a962",
@@ -39,10 +39,10 @@
     "dolls/1049.json": "0ec2cd74ef63a3896be4c982469a33da",
     "dolls/1050.json": "fb0d6f7ca8c2592638304ca9e224a6fd",
     "dolls/1051.json": "c83c413d93f5bd6da88e9ac75b1cc765",
-    "dolls/1052.json": "e3896845fe52fe93e48fcd5a5ac1d083",
+    "dolls/1052.json": "c0ba87fd0f390ed2e261d5bfb763b1f9",
     "dolls/1053.json": "e2cc775933e913968d140a4fa15449ac",
-    "dolls/1054.json": "7803ae384d95eaebc0976e84af8e99e5",
-    "dolls/1055.json": "df6c2123e4e2b2be134bc0c2c598de18",
+    "dolls/1054.json": "427c1a979bb57e6bae7d36b535ea04dd",
+    "dolls/1055.json": "d7bc1a41ecef128ac3da954f977aaaf6",
     "dolls/1056.json": "007a9683ff99abfee0facf0868ec291a",
     "dolls/1057.json": "e4fa199c36101c9d32373279b163a943",
     "dolls/1058.json": "752a77ce3223c537dc680d1de1db9b27",
