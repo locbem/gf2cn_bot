@@ -62,6 +62,27 @@ class _SetupPageState extends State<SetupPage> {
       if (!mounted) return;
       final result = last;
       if (result == null || result.stage != ScrapeStage.done) {
+        // Wiki CN chặn kết nối (vd HTTP 405 trên PC): lần đầu mở app thì
+        // dùng tạm dữ liệu tiếng Việt từ GitHub, không kẹt ở màn hình lỗi.
+        if (!widget.refresh) {
+          setState(() {
+            _wikiState = _StepState.skipped;
+            _phase = _Phase.translation;
+            _viState = _StepState.running;
+          });
+          try {
+            await app.syncTranslations(force: true);
+          } catch (_) {}
+          await app.reloadData();
+          if (!mounted) return;
+          if (app.data.hasData) {
+            setState(() => _viState = _StepState.done);
+            await app.offline.catalog();
+            if (!mounted) return;
+            setState(() => _phase = _Phase.images);
+            return;
+          }
+        }
         setState(() {
           _phase = _Phase.error;
           _wikiState = _StepState.waiting;
