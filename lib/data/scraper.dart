@@ -55,8 +55,8 @@ class ScrapeSummary {
   final int media;
   final List<String> failures;
 
-  /// Số mục chi tiết dùng lại từ dữ liệu cũ (nội dung danh sách không đổi,
-  /// không phải gọi API chi tiết).
+  /// Số mục chi tiết dùng lại từ dữ liệu cũ (nội dung chi tiết không đổi
+  /// sau khi so hash, hoặc lần đầu migrate chưa có mốc so).
   final int reused;
 
   @override
@@ -90,9 +90,14 @@ Future<List<R>> pooledMap<T, R>(
 }
 
 /// Hash nội dung một phần tử danh sách wiki (JSON chuẩn hoá: sắp xếp khoá
-/// đệ quy) để biết mục đó có đổi so với lần tải trước không. Chỉ khi hash
-/// đổi mới gọi API chi tiết; không đổi thì dùng lại file chi tiết cũ.
+/// đệ quy), lưu trong manifest làm mốc đối chiếu.
 String listItemHash(Object? item) => md5Hex(utf8.encode(jsonEncode(_canonical(item))));
+
+/// Hash nội dung chi tiết đã chuẩn hoá của một mục. Mỗi lần cập nhật đều
+/// gọi API chi tiết rồi so hash này với bản đang có: nhân vật cũ được bổ
+/// sung nội dung sâu trong chi tiết (vd thêm Expansion Key) mà phần danh
+/// sách không đổi vẫn bị phát hiện. Hash giống nhau thì giữ nguyên file cũ.
+String detailHash(Object? detail) => listItemHash(detail);
 
 Object? _canonical(Object? v) {
   if (v is Map) {
@@ -136,8 +141,10 @@ Map<String, dynamic>? _oldDetail(String path, int id) {
 }
 
 /// Tải wiki (tiếng Trung) và ghi ra [outDir] theo format chuẩn.
-/// Mục nào nội dung danh sách không đổi so với lần trước (so hash lưu
-/// trong manifest) thì dùng lại file chi tiết cũ, không gọi API chi tiết.
+/// Mỗi lần cập nhật đều gọi API chi tiết từng mục và so hash nội dung
+/// chi tiết với bản đang có, chỉ ghi đè mục nào khác. Lần đầu/migrate
+/// (dữ liệu cũ chưa có hash trong manifest) thì tin file chi tiết đang
+/// có, không tải lại toàn bộ.
 ///
 /// Thuần Dart (không dùng Flutter) → chạy được trong isolate nền của app
 /// lẫn tool dòng lệnh `dart run tool/gf2data.dart scrape`.
@@ -203,15 +210,12 @@ class WikiScraper {
         concurrency,
         (item) async {
           final id = jInt(item['hero_id']);
-          final hash = listItemHash(item);
-          newHashes['dolls']!['$id'] = hash;
-          if (migrate || oldHashes['dolls']?['$id'] == hash) {
-            final old = _oldDetail(p.join(outPath, DatasetFiles.doll(id)), id);
-            if (old != null) {
-              reused++;
-              await writeJsonFile(p.join(tmpDir, DatasetFiles.doll(id)), old);
-              return Normalizer.dollIndexEntry(old);
-            }
+          newHashes['dolls']!['$id'] = listItemHash(item);
+          final old = _oldDetail(p.join(outPath, DatasetFiles.doll(id)), id);
+          if (migrate && old != null) {
+            reused++;
+            await writeJsonFile(p.join(tmpDir, DatasetFiles.doll(id)), old);
+            return Normalizer.dollIndexEntry(old);
           }
           fetched++;
           Map<String, dynamic>? det;
@@ -220,7 +224,18 @@ class WikiScraper {
           } catch (e) {
             failures.add('doll $id: $e');
           }
+          if (det == null && old != null) {
+            // Tải chi tiết lỗi: giữ bản cũ, không ghi đè bằng bản rỗng ruột.
+            reused++;
+            await writeJsonFile(p.join(tmpDir, DatasetFiles.doll(id)), old);
+            return Normalizer.dollIndexEntry(old);
+          }
           final d = Normalizer.doll(item, det);
+          if (old != null && detailHash(d) == detailHash(old)) {
+            reused++;
+            await writeJsonFile(p.join(tmpDir, DatasetFiles.doll(id)), old);
+            return Normalizer.dollIndexEntry(old);
+          }
           await writeJsonFile(p.join(tmpDir, DatasetFiles.doll(id)), d);
           return Normalizer.dollIndexEntry(d);
         },
@@ -248,10 +263,9 @@ class WikiScraper {
         concurrency + 2,
         (item) async {
           final id = jInt(item['weapon_id']);
-          final hash = listItemHash(item);
-          newHashes['weapons']!['$id'] = hash;
+          newHashes['weapons']!['$id'] = listItemHash(item);
           final old = oldWeapons[id];
-          if (old != null && (migrate || oldHashes['weapons']?['$id'] == hash)) {
+          if (migrate && old != null) {
             reused++;
             return old;
           }
@@ -262,7 +276,16 @@ class WikiScraper {
           } catch (e) {
             failures.add('weapon $id: $e');
           }
-          return Normalizer.weapon(item, det);
+          if (det == null && old != null) {
+            reused++;
+            return old;
+          }
+          final w = Normalizer.weapon(item, det);
+          if (old != null && detailHash(w) == detailHash(old)) {
+            reused++;
+            return old;
+          }
+          return w;
         },
         onEach: (n) => report(ScrapeStage.weapons, n, weaponList.length),
       );
@@ -290,15 +313,13 @@ class WikiScraper {
         (ref) async {
           final (cid, item) = ref;
           final id = jInt(item['id']);
-          final hash = listItemHash(item);
-          newHashes['world']!['$id'] = hash;
-          if (migrate || oldHashes['world']?['$id'] == hash) {
-            final old = _oldDetail(p.join(outPath, DatasetFiles.worldItem(id)), id);
-            if (old != null && jInt(old['cid']) == cid) {
-              reused++;
-              await writeJsonFile(p.join(tmpDir, DatasetFiles.worldItem(id)), old);
-              return Normalizer.worldIndexEntry(old);
-            }
+          newHashes['world']!['$id'] = listItemHash(item);
+          var old = _oldDetail(p.join(outPath, DatasetFiles.worldItem(id)), id);
+          if (old != null && jInt(old['cid']) != cid) old = null;
+          if (migrate && old != null) {
+            reused++;
+            await writeJsonFile(p.join(tmpDir, DatasetFiles.worldItem(id)), old);
+            return Normalizer.worldIndexEntry(old);
           }
           fetched++;
           Map<String, dynamic>? det;
@@ -307,7 +328,17 @@ class WikiScraper {
           } catch (e) {
             failures.add('world $id: $e');
           }
+          if (det == null && old != null) {
+            reused++;
+            await writeJsonFile(p.join(tmpDir, DatasetFiles.worldItem(id)), old);
+            return Normalizer.worldIndexEntry(old);
+          }
           final w = Normalizer.world(item, det, cid);
+          if (old != null && detailHash(w) == detailHash(old)) {
+            reused++;
+            await writeJsonFile(p.join(tmpDir, DatasetFiles.worldItem(id)), old);
+            return Normalizer.worldIndexEntry(old);
+          }
           await writeJsonFile(p.join(tmpDir, DatasetFiles.worldItem(id)), w);
           return Normalizer.worldIndexEntry(w);
         },
