@@ -1,0 +1,360 @@
+{
+  "id": 1090,
+  "name": "Lisbeth",
+  "en_name": "",
+  "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1796976356158.png",
+  "icon": 1,
+  "sort": 0,
+  "attr_id": 1,
+  "role_id": 4,
+  "team_id": 14,
+  "rarity_level": 5,
+  "rarity": "T-Doll SSR",
+  "role": "Sentinel",
+  "attr": "Physical",
+  "team": "National Security Bureau",
+  "weapon": "Kar98K",
+  "model": "SST-05",
+  "ammo_model": "RF",
+  "desc": "T-Doll chiến thuật điềm tĩnh, thanh nhã, toàn thân toát lên khí chất quý tộc. Từng lời nói, cử chỉ đều đầy uy áp cao cao tại thượng, trông lạnh lùng khó gần nhưng thực ra được mọi người hết mực tin cậy. Sau khi Griffin giải tán, cô từng lợi dụng lỗ hổng của “Giao thức” để tiếp tục theo Chỉ Huy, vì thế mà chịu phạt, nếu không có Chỉ Huy giải cứu thì thậm chí đã bị loại bỏ. Sau cuộc chia ly đầy áy náy, cô luôn muốn nói lời xin lỗi, và khi ngày tái ngộ đến, nhất định cô sẽ nói với Chỉ Huy câu nói chôn sâu trong lòng ấy.",
+  "portrait": {
+    "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1796976366101.png",
+    "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1796976374516.png"
+  },
+  "modeling": {
+    "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1797297834902.png",
+    "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1797297839986.png"
+  },
+  "skins": [
+    {
+      "id": 97,
+      "name": "Điệu Foxtrot Nơi Góc Phố",
+      "pc": "https://community-cdn.exiliumgf.com/prod/wiki/1796976629206.png",
+      "mobile": "https://community-cdn.exiliumgf.com/prod/wiki/1796976633751.png"
+    }
+  ],
+  "gifs": [
+    "https://community-cdn.exiliumgf.com/prod/wiki/1797233941045.gif",
+    "https://community-cdn.exiliumgf.com/prod/wiki/1797233947828.gif",
+    "https://community-cdn.exiliumgf.com/prod/wiki/1797233954026.gif"
+  ],
+  "cv": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p>CV tiếng Trung</p>\n</td>\n<td style=\"text-align: center\">\n<p>Nhiếp Hy Ánh</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p>CV tiếng Nhật</p>\n</td>\n<td style=\"text-align: center\">\n<p>Nakae Mitsuki</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\" colspan=\"2\"><strong><span style=\"color: #f26c1c\"><a style=\"color: #f26c1c\" href=\"https://gf2-bbs.exiliumgf.com/wiki/plot?id=170\">Xem PV nhân vật</a></span></strong></td>\n</tr>\n</tbody>\n</table>",
+  "prop": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763859677671.png\" width=\"20\" height=\"20\"></sub><strong>Tấn công:</strong>835</td>\n<td style=\"text-align: center\"><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763860031149.png\" width=\"20\" height=\"20\"></sub>Chỉ số ổn định:</strong>9</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763859730621.png\" width=\"20\" height=\"20\"></sub><strong>Phòng Thủ:</strong>519</td>\n<td style=\"text-align: center\"><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763859827989.png\" width=\"20\" height=\"20\"></sub>Điểm hành động:</strong>6</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong><sub><img src=\"https://community-cdn.exiliumgf.com/prod/1763860138667.png\" width=\"21\" height=\"21\"></sub>HP:</strong>1893<sub><br></sub></td>\n<td style=\"text-align: center\"><strong>Weakness:</strong>Light Ammo&nbsp; <span style=\"color: #ff6600\">Burn</span></td>\n</tr>\n</tbody>\n</table>",
+  "skills": [
+    {
+      "name": "Đánh thường · Tĩnh Mặc Thư Sát",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1796984113777.png\"></p>\n</td>\n<td>\n<p>Tĩnh Mặc Thư Sát Lv.1</p>\n<p>Đánh thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1796984126904.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color:#f26c1c\">1 mục tiêu địch</span> trong <span style=\"color:#f26c1c\">bán kính 9 ô xung quanh</span>, gây sát thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Chủ động · Thiết Chú Chi Tâm",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1796984164656.png\"></p>\n</td>\n<td>\n<p>Thiết Chú Chi Tâm Lv.1</p>\n<p>Chủ động/Triệu hồi/Ô địa hình/Dịch chuyển</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1796984143849.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color:#f26c1c\">1 ô địa hình</span> trong <span style=\"color:#f26c1c\">bán kính 12 ô xung quanh</span>, triệu hồi <span style=\"color:#f26c1c\">1</span> Thiết Nguyện Hoành Bi. Giữa Lisbeth và Thiết Nguyện Hoành Bi tạo <span style=\"color:#f26c1c\">1</span> vùng chữ nhật Hắc Sâm Lâm.<br>Nếu Thiết Nguyện Hoành Bi đã tồn tại, khi chọn ô địa hình thì dịch chuyển Thiết Nguyện Hoành Bi tới ô đó; khi chọn bản thân thì đổi vị trí với Thiết Nguyện Hoành Bi.<br>Sau kỹ năng nhận Chỉ lệnh thêm. Kỹ năng này mỗi hiệp dùng tối đa <span style=\"color:#f26c1c\">1 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p></p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Chủ động · Tỏa Liên Xạ Kích",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1796984185887.png\"></p>\n</td>\n<td>\n<p>Tỏa Liên Xạ Kích Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu/Buff/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1796984205231.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân nhận Thấu Thị, duy trì <span style=\"color:#f26c1c\">2 hiệp</span>. Chọn <span style=\"color:#f26c1c\">1 mục tiêu địch</span> trong <span style=\"color:#f26c1c\">bán kính 9 ô xung quanh</span>, gây sát thương Physical bằng <span style=\"color:#f26c1c\">140%</span> Tấn Công và áp Phòng Thủ Giảm II, duy trì <span style=\"color:#f26c1c\">3 hiệp</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3&nbsp; Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Quyết thắng · Ngưng Mâu Nhất Thuấn",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1796984233906.png\"></p>\n</td>\n<td>\n<p>Ngưng Mâu Nhất Thuấn Lv.1</p>\n<p>Quyết thắng/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1796984220863.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn <span style=\"color:#f26c1c\">1 mục tiêu địch</span> trong <span style=\"color:#f26c1c\">bán kính 9 ô xung quanh</span>, gây sát thương Physical bằng <span style=\"color:#f26c1c\">240%</span> Tấn Công. Áp Liên Tỏa Xạ Kích cho mọi T-Doll đồng minh dùng súng bắn tỉa trên sân (không gồm bản thân), duy trì <span style=\"color:#f26c1c\">2 hiệp lớn</span>.<br>Khi kích hoạt Liên Tỏa Xạ Kích, nếu Tấn Công ban đầu của T-Doll đồng minh dùng súng bắn tỉa thấp hơn Lisbeth, Tấn Công ban đầu của họ tăng lên bằng Lisbeth.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 5&nbsp; Hồi chiêu (hiệp): 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Bị động · Gia Tỏa Chi Quan",
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 75px\" src=\"https://community-cdn.exiliumgf.com/prod/1796984260894.png\"></p>\n</td>\n<td>\n<p>Gia Tỏa Chi Quan Lv.1</p>\n<p>Bị động/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1791789232507.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi tấn công mục tiêu địch trong Hắc Sâm Lâm, Tỉ lệ Chí mạng tăng <span style=\"color:#f26c1c\">30%</span>, sát thương gây ra tăng <span style=\"color:#f26c1c\">30%</span>, bỏ qua <span style=\"color:#f26c1c\">80%</span> Phòng Thủ của mục tiêu. Khi đơn vị địch trong Hắc Sâm Lâm bị Đánh thường tấn công, áp <span style=\"color:#f26c1c\">1 tầng</span> Tử Nha Tang Minh lên nó, và Lisbeth nhận <span style=\"color:#f26c1c\">2 điểm</span> Infection Index.<br>Khi kết thúc hiệp, mọi T-Doll đồng minh dùng súng bắn tỉa mỗi người chọn <span style=\"color:#f26c1c\">1 mục tiêu địch</span> trong Hắc Sâm Lâm ở xa bản thân nhất trong <span style=\"color:#f26c1c\">bán kính 9 ô xung quanh</span>, tung <span style=\"color:#f26c1c\">1 lần</span> Đánh thường, mỗi hiệp mỗi T-Doll kích hoạt tối đa <span style=\"color:#f26c1c\">1 lần</span>.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p></p>\n</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "battle_skill": "<table border=\"1\">\n<tbody>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Cấp Phân đoạn</td>\n<td style=\"text-align: center\">Cấp kỹ năng</td>\n<td style=\"text-align: center\">Hiệu ứng Phân đoạn</td>\n<td style=\"text-align: center\">Hiệu ứng kỹ năng thêm</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-1</td>\n<td style=\"text-align: center\">Gia Tỏa Chi QuanLv.2</td>\n<td style=\"text-align: center\">Hiệu quả Tử Nha Tang Minh tăng, không còn bị tiêu hao, và có hiệu lực với mọi sát thương của Lisbeth, khi nhận sát thương của Lisbeth sẽ giảm một phần Phòng Thủ.<br>Sau khi Lisbeth tung Đánh thường vào đơn vị địch trong Hắc Sâm Lâm, nếu mục tiêu đó chết, tung 1 lần Đánh thường vào mục tiêu địch khác trong Hắc Sâm Lâm ở xa bản thân nhất trong bán kính 9 ô xung quanh, mỗi hiệp kích hoạt tối đa 2 lần.</td>\n<td style=\"text-align: center\">Khi tấn công mục tiêu địch trong Hắc Sâm Lâm, Tỉ lệ Chí mạng tăng 30%, sát thương gây ra tăng 30%, bỏ qua 80% Phòng Thủ của mục tiêu. Khi đơn vị địch trong Hắc Sâm Lâm bị Đánh thường tấn công, áp 1 tầng Tử Nha Tang Minh lên nó, và Lisbeth nhận 2 điểm Infection Index.<br>Khi kết thúc hiệp, mọi T-Doll đồng minh dùng súng bắn tỉa mỗi người chọn 1 mục tiêu địch trong Hắc Sâm Lâm ở xa bản thân nhất trong bán kính 9 ô xung quanh, tung 1 lần Đánh thường, mỗi hiệp mỗi T-Doll kích hoạt tối đa 1 lần. Sau khi Lisbeth tung Đánh thường vào mục tiêu địch trong Hắc Sâm Lâm, nếu mục tiêu đó chết, tung 1 lần Đánh thường vào mục tiêu địch khác trong Hắc Sâm Lâm ở xa bản thân nhất trong bán kính 9 ô xung quanh, mỗi hiệp kích hoạt tối đa 2 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-2</td>\n<td style=\"text-align: center\">Gia Tỏa Chi QuanLv.3</td>\n<td style=\"text-align: center\">Hiệu quả Tử Nha Tang Minh tăng, mỗi 1 tầng hiệu quả này, hệ số sát thương của Đánh thường và kỹ năng chủ động tăng 5%.<br>Sau khi dùng kỹ năng chủ động Tỏa Liên Xạ Kích hoặc kỹ năng Quyết thắng Ngưng Mâu Nhất Thuấn, hệ số sát thương cơ bản của Đánh thường trong hiệp này tăng lên bằng kỹ năng đã dùng, ưu tiên tăng lên hệ số của kỹ năng Quyết thắng.<br>Khi gây sát thương cho đơn vị địch trong Hắc Sâm Lâm, sát thương gây ra tăng lên thành 50%, sát thương Chí mạng gây ra tăng 10%.</td>\n<td style=\"text-align: center\">Khi tấn công mục tiêu địch trong Hắc Sâm Lâm, Tỉ lệ Chí mạng tăng 30%, sát thương gây ra tăng 50%, sát thương Chí mạng gây ra tăng 10%, bỏ qua 80% Phòng Thủ của mục tiêu. Khi đơn vị địch trong Hắc Sâm Lâm bị Đánh thường tấn công, áp 1 tầng Tử Nha Tang Minh lên nó, và Lisbeth nhận 2 điểm Infection Index.<br>Khi kết thúc hiệp, mọi T-Doll đồng minh dùng súng bắn tỉa mỗi người chọn 1 mục tiêu địch trong Hắc Sâm Lâm ở xa bản thân nhất trong bán kính 9 ô xung quanh, tung 1 lần Đánh thường, mỗi hiệp mỗi T-Doll kích hoạt tối đa 1 lần. Sau khi Lisbeth tung Đánh thường vào mục tiêu địch trong Hắc Sâm Lâm, nếu mục tiêu đó chết, tung 1 lần Đánh thường vào mục tiêu địch khác trong Hắc Sâm Lâm ở xa bản thân nhất trong bán kính 9 ô xung quanh, mỗi hiệp kích hoạt tối đa 2 lần.<br>Sau khi dùng kỹ năng chủ động Tỏa Liên Xạ Kích hoặc kỹ năng Quyết thắng Ngưng Mâu Nhất Thuấn, hệ số sát thương cơ bản của Đánh thường trong hiệp này tăng lên bằng kỹ năng đã dùng, ưu tiên tăng lên hệ số của kỹ năng Quyết thắng.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-3</td>\n<td style=\"text-align: center\">Ngưng Mâu Nhất ThuấnLv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên 300% Tấn Công.<br>Số lần tung Liên Tỏa Xạ Kích tăng lên 2 lần.<br>Khi kích hoạt Liên Tỏa Xạ Kích, T-Doll đồng minh dùng súng bắn tỉa mỗi lần tung 1 lần Đánh thường, Lisbeth nhận 1 tầng Hỏa Lực Võng Phô Thiết.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong bán kính 9 ô xung quanh, gây sát thương Physical bằng 300% Tấn Công. Áp Liên Tỏa Xạ Kích cho mọi T-Doll đồng minh dùng súng bắn tỉa trên sân (không gồm bản thân), duy trì 2 hiệp lớn.<br>Khi kích hoạt Liên Tỏa Xạ Kích, nếu Tấn Công ban đầu của T-Doll đồng minh dùng súng bắn tỉa thấp hơn Lisbeth, Tấn Công ban đầu của họ tăng lên bằng Lisbeth; T-Doll loại này mỗi lần tung 1 lần Đánh thường, Lisbeth nhận 1 tầng Hỏa Lực Võng Phô Thiết.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-4</td>\n<td style=\"text-align: center\">Thiết Chú Chi TâmLv.2</td>\n<td style=\"text-align: center\">Sát thương đơn vị địch trong Hắc Sâm Lâm phải nhận từ T-Doll đồng minh dùng súng bắn tỉa tăng lên thành 70%.<br>Khi hiệp lớn bắt đầu, xua tan 1 hiệu quả Buff của 3 đơn vị địch trong Hắc Sâm Lâm ở xa bản thân nhất.</td>\n<td style=\"text-align: center\">Chọn 1 ô địa hình trong bán kính 12 ô xung quanh, triệu hồi 1 Thiết Nguyện Hoành Bi. Giữa Lisbeth và Thiết Nguyện Hoành Bi tạo 1 vùng chữ nhật Hắc Sâm Lâm.<br>Nếu Thiết Nguyện Hoành Bi đã tồn tại, khi chọn ô địa hình thì dịch chuyển Thiết Nguyện Hoành Bi tới ô đó; khi chọn bản thân thì đổi vị trí với Thiết Nguyện Hoành Bi.<br>Khi hiệp lớn bắt đầu, xua tan 1 hiệu quả Buff của 3 đơn vị địch trong Hắc Sâm Lâm ở xa bản thân nhất.<br>Sau kỹ năng nhận Chỉ lệnh thêm. Kỹ năng này mỗi hiệp dùng tối đa 1 lần.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-5</td>\n<td style=\"text-align: center\">Tỏa Liên Xạ KíchLv.2</td>\n<td style=\"text-align: center\">Hệ số sát thương tăng lên 160% Tấn Công. Nếu gây Chí mạng, sát thương Đánh thường gây ra trong hiệp này tăng 50%, sát thương Chí mạng gây ra tăng 20%.</td>\n<td style=\"text-align: center\">Bản thân nhận Thấu Thị, duy trì 2 hiệp. Chọn 1 mục tiêu địch trong bán kính 9 ô xung quanh, gây sát thương Physical bằng 160% Tấn Công và áp Phòng Thủ Giảm II, duy trì 3 hiệp. Nếu gây Chí mạng, sát thương Đánh thường gây ra trong hiệp này tăng 50%, sát thương Chí mạng gây ra tăng 20%.</td>\n</tr>\n<tr style=\"text-align: center\">\n<td style=\"text-align: center\">Phân Đoạn-6</td>\n<td style=\"text-align: center\">Ngưng Mâu Nhất ThuấnLv.3</td>\n<td style=\"text-align: center\">Khi kích hoạt Liên Tỏa Xạ Kích, nếu mọi T-Doll đồng minh dùng súng bắn tỉa đang có Liên Tỏa Xạ Kích đều có Thấu Thị, sát thương Chí mạng Liên Tỏa Xạ Kích gây ra tăng 30%.<br>Hệ số sát thương của Liên Tỏa Xạ Kích tăng lên 35%.</td>\n<td style=\"text-align: center\">Chọn 1 mục tiêu địch trong bán kính 9 ô xung quanh, gây sát thương Physical bằng 300% Tấn Công. Áp Liên Tỏa Xạ Kích cho mọi T-Doll đồng minh dùng súng bắn tỉa trên sân (không gồm bản thân), duy trì 2 hiệp lớn.<br>Khi kích hoạt Liên Tỏa Xạ Kích, nếu Tấn Công ban đầu của T-Doll đồng minh dùng súng bắn tỉa thấp hơn Lisbeth, Tấn Công ban đầu của họ tăng lên bằng Lisbeth; T-Doll loại này mỗi lần tung 1 lần Đánh thường, Lisbeth nhận 1 tầng Hỏa Lực Võng Phô Thiết; nếu mọi T-Doll loại này đang có Liên Tỏa Xạ Kích đều có Thấu Thị, sát thương Chí mạng Liên Tỏa Xạ Kích gây ra tăng 30%.</td>\n</tr>\n</tbody>\n</table>",
+  "talents": [
+    {
+      "name": "Affinity Key",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796984387235.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Contract Key·Huyết Dung Vu Thiết</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Sát thương Chí mạng 3% Tấn Công +3% HP +3%</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n<p>▶ Đạt cấp Affinity 5</p>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 1",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796984418134.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Phân Thân Quỷ Kế</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi bắt đầu chiến đấu, nếu trên sân có từ 3 T-Doll đồng minh dùng súng bắn tỉa trở lên, hoặc từ 3 T-Doll đồng minh hệ Physical trở lên, phạm vi chọn của kỹ năng chủ động Thiết Chú Chi Tâm tăng 3 ô.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 2",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796986175152.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Tất Nhiên Đích Trùng Phùng</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Sau khi dùng kỹ năng chủ động Thiết Chú Chi Tâm hoặc khi hiệp lớn bắt đầu, nếu mọi đơn vị địch đều ở trong Hắc Sâm Lâm, áp Ổn Định Mất Cân Bằng I và Sát Thương Giảm II cho chúng, duy trì 1 hiệp.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 3",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796986203840.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Hoàng Hôn Hạ Đích Độc Hành</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi kết thúc hiệp, áp Di Chuyển Giảm II cho mọi mục tiêu địch trong Hắc Sâm Lâm, duy trì 1 hiệp, hồi chiêu 1 hiệp. Khi kết thúc hiệp sau, nếu chúng vẫn ở trong Hắc Sâm Lâm, áp Di Chuyển Vô Hiệu cho chúng, duy trì 1 hiệp, hồi chiêu 1 hiệp.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 4",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796986229283.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Phi Đối Xứng Hợp Ước</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Khi bắt đầu chiến đấu, tạo 1 Cao Đài quanh 2 T-Doll đồng minh dùng súng bắn tỉa ở xa bản thân nhất mà trong bán kính 3 ô xung quanh không có vật che chắn toàn thân, và quanh bản thân. Mỗi trận chiến kích hoạt tối đa 1 lần.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 5",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796986269949.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Bất Hủ Đối Cục</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Hiệu quả tăng sát thương đơn vị địch bay trong Hắc Sâm Lâm phải nhận đổi thành: đơn vị địch trong Hắc Sâm Lâm phải nhận sát thương từ T-Doll đồng minh hệ Physical tăng 10%.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Fixed Key 6",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796986301287.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Fixed Key·Tử Vong Đích Kiểm Sách Nhân</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Sau khi Đánh thường và kỹ năng chủ động gây Sát Thương Đơn Mục Tiêu, đẩy lùi mục tiêu 2 ô; sau khi đẩy mục tiêu ra khỏi Hắc Sâm Lâm, nếu mục tiêu là quái thường và HP hiện tại ≤30%, hoặc mục tiêu là quái tinh anh và HP hiện tại ≤15%, mục tiêu đó chết ngay.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "Đồng bộ",
+      "html": "<table>\n<tbody>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td rowspan=\"3\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796986334509.png\" style=\"max-width: 70px\"></td>\n<td>\n<h2>Common Key·Chính Trị Nghệ Thuật</h2>\n</td>\n</tr>\n<tr>\n<td>\n<div>\n<div>\n<div><hr></div>\n<p>Tấn Công +5%<br>Khi gây sát thương, nếu trên sân có từ 3 T-Doll đồng minh dùng súng bắn tỉa trở lên, sát thương gây ra tăng 10%.</p>\n</div>\n</div>\n</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "remoulding": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Hình Thái Hiển Thị</td>\n<td style=\"text-align: center\">Cấp mở khóa</td>\n<td style=\"text-align: center\">Nhân tố hiển thị</td>\n<td style=\"text-align: center\">Hiệu ứng</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Phôi</td>\n<td style=\"text-align: center\">0</td>\n<td style=\"text-align: center\">Vanguardx2，Sentinelx5</td>\n<td style=\"text-align: center\">Sát thương gây cho đơn vị địch có Debuff loại phòng thủ tăng 5%.</td>\n</tr>\n</tbody>\n</table><tr>\n<td style=\"text-align: center\">Mầm</td>\n<td style=\"text-align: center\">10</td>\n<td style=\"text-align: center\">Vanguardx3，Sentinelx8</td>\n<td style=\"text-align: center\">Sát thương Physical và sát thương dị vị phải nhận giảm 5%.</td>\n</tr>\n</tbody>\n</table><tr>\n<td style=\"text-align: center\">Nụ non</td>\n<td style=\"text-align: center\">20</td>\n<td style=\"text-align: center\">Bulwarkx1，Vanguardx4，Sentinelx9</td>\n<td style=\"text-align: center\">Sát thương Physical gây ra tăng 5%.</td>\n</tr>\n</tbody>\n</table><tr>\n<td style=\"text-align: center\">Nụ</td>\n<td style=\"text-align: center\">30</td>\n<td style=\"text-align: center\">Bulwarkx2，Vanguardx6，Sentinelx11</td>\n<td style=\"text-align: center\">Sát thương gây cho đơn vị địch Sụp Đổ Ổn Định tăng 10%.</td>\n</tr>\n</tbody>\n</table><tr>\n<td style=\"text-align: center\">Đài hoa</td>\n<td style=\"text-align: center\">45</td>\n<td style=\"text-align: center\">Bulwarkx2，Vanguardx7，Sentinelx15</td>\n<td style=\"text-align: center\">Tấn Công tăng 8%.</td>\n</tr>\n</tbody>\n</table><tr>\n<td style=\"text-align: center\">Hoa</td>\n<td style=\"text-align: center\">60</td>\n<td style=\"text-align: center\">Bulwarkx3，Vanguardx8，Sentinelx18</td>\n<td style=\"text-align: center\">Sát thương gây cho đơn vị địch ở ngoài bán kính 5 ô quanh bản thân tăng 12%.</td>\n</tr>\n</tbody>\n</table>",
+  "weapon_desc": "<table>\n<tbody>\n<tr>\n<td rowspan=\"4\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796981840716.png\"></td>\n<td>\n<h1><strong>Cáo Tử Điểu&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href=\"https://gf2-bbs.exiliumgf.com/wiki/weapon?id=10903\"><span style=\"color: #ff6600\">Xem đồ giám vũ khí</span></a></strong></h1>\n<hr></td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #808080\">Súng bắn tỉa/Heavy Ammo</span></strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Khẩu súng trường hiệu năng cao được cấp phát cho Lisbeth, mỗi viên đạn đều bắn trúng vị trí dự kiến, mỗi lần nạp đạn đều là đang hát vang điếu văn của kẻ địch.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong><span style=\"color: #999999\">Cách nhận&nbsp;</span> <span style=\"color: #ff6600\">▶&nbsp; </span><span style=\"color: #ff6600\">Nâng Cấp Quân Bị</span></strong></p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "development": "",
+  "story": "<table>\n<tbody>\n<tr>\n<td>\n<p>T-Doll chiến thuật điềm tĩnh, thanh nhã, toàn thân toát lên khí chất quý tộc. Từng lời nói, cử chỉ đều đầy uy áp cao cao tại thượng, trông lạnh lùng khó gần nhưng thực ra được mọi người hết mực tin cậy. Trên chiến trường, cô là đồng đội đáng tin cậy nhất, còn phía sau vẻ cao ngạo ấy là thực lực tuyệt đối được đồng đội và Chỉ Huy tin cậy.</p>\n<p>「Lisbeth, trở về đội. Xin ngài yên tâm, mọi thứ vẫn như thường lệ, tôi sẽ tiếp tục ở bên ngài, quét sạch mọi chướng ngại trên đường ngài đi.」</p>\n</td>\n</tr>\n</tbody>\n</table>",
+  "gifts": [
+    {
+      "name": "+75% Affinity",
+      "html": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778569640256.png\"></p>\n<p>Succulent Plant Pot</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778569664753.png\"></p>\n<p>Precious Book</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778569681031.png\"></p>\n<p>Classical Record</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778569706769.png\"></p>\n<p>Stone Decoration</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778569748101.png\"></p>\n<p>Simple Photo Frame</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778569759989.png\"></p>\n<p>Obshare Plushie</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778569777567.png\"></p>\n<p>Art Posters</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778569804417.png\"></p>\n<p>Dinergate Model</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "+50% Affinity",
+      "html": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567519530.png\"></p>\n<p>Hot Spring Vacation Voucher</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567551202.png\"></p>\n<p>Exhibition Hall Ticket</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567593548.png\"></p>\n<p>Museum Souvenir</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567620495.png\"></p>\n<p>Theater Discount Coupon</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567645754.png\"></p>\n<p>Concert Ticket</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567671166.png\"></p>\n<p>Camping Gear</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567697219.png\"></p>\n<p>Ceramic Doll</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778567716154.png\"></p>\n<p>Cookie Cutter</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "name": "+25% Affinity",
+      "html": "<table>\n<tbody>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568057253.png\"></p>\n<p>Organic Cat Food</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568081126.png\"></p>\n<p>Refined Tea Set</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568104028.png\"></p>\n<p>Elegant Small Mirror</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568125763.png\"></p>\n<p>Worry-Free Cleaning Kit</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568143710.png\"></p>\n<p>Ultra-Long Life Battery</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568165655.png\"></p>\n<p>Exquisite Pen</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568198913.png\"></p>\n<p>Synthetic Seasoning</p>\n</td>\n<td style=\"text-align: center\">\n<p><img style=\"display: block; margin: 0 auto; max-width: 100px\" src=\"https://community-cdn.exiliumgf.com/prod/1778568215268.png\"></p>\n<p>Body Maintenance Liquid</p>\n</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ],
+  "gallery": [
+    {
+      "name": "Hình vẽ",
+      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1796982804821.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796982816297.png\"></p>"
+    },
+    {
+      "name": "Avatar",
+      "html": "<p><img src=\"https://community-cdn.exiliumgf.com/prod/1796982832889.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796982832877.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796982832852.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796982832845.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796982832849.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796982832855.png\"><img src=\"https://community-cdn.exiliumgf.com/prod/1796982832882.png\"></p>"
+    }
+  ],
+  "voices": [
+    {
+      "id": 1958,
+      "title": "Nhật ký-01",
+      "text": "Chỉ Huy, có gì muốn nói thì xin cứ nhìn thẳng vào tôi. Ngài cứ liếc một cái rồi dời mắt, tôi rất khó đoán ngài rốt cuộc muốn hỏi gì.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796988941942.wav"
+    },
+    {
+      "id": 1959,
+      "title": "Nhật ký-02",
+      "text": "Guten Morgen (chào buổi sáng), cà phê đã chuẩn bị xong. Mời ngồi, Chỉ Huy.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989189567.wav"
+    },
+    {
+      "id": 1960,
+      "title": "Nhật ký-03",
+      "text": "Xem ra tôi cần nhắc ngài lịch trình tiếp theo rồi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989201508.wav"
+    },
+    {
+      "id": 1961,
+      "title": "Nhật ký-04",
+      "text": "Tôi vẫn yêu cầu cao với người mới sao? Sửa sai trên sân huấn luyện vẫn tốt hơn để kẻ địch dạy họ. Bao năm qua rồi, ngài hẳn phải tán thành điều này mới đúng.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989214089.wav"
+    },
+    {
+      "id": 1962,
+      "title": "Nhật ký-05",
+      "text": "Chỉ Huy. Xin ăn sáng trước đã, công việc và tôi đều không chạy mất đâu.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989224226.wav"
+    },
+    {
+      "id": 1963,
+      "title": "Thăng cấp-01",
+      "text": "Không tệ, phán đoán của ngài rất chính xác.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989234643.wav"
+    },
+    {
+      "id": 1964,
+      "title": "Thăng cấp-02",
+      "text": "Thế này mới xứng với yêu cầu của tôi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989245191.wav"
+    },
+    {
+      "id": 1965,
+      "title": "Thăng cấp-03",
+      "text": "Giờ có thể nâng độ khó rồi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989255729.wav"
+    },
+    {
+      "id": 1966,
+      "title": "Thăng cấp-04",
+      "text": "Xem ra còn có thể khiến đối thủ tuyệt vọng hơn nữa.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989265776.wav"
+    },
+    {
+      "id": 1967,
+      "title": "Thăng cấp-05",
+      "text": "Xin cứ kỳ vọng, tôi sẽ không làm ngài thất vọng.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989277317.wav"
+    },
+    {
+      "id": 1968,
+      "title": "Tiêu đề",
+      "text": "Girls' Frontline 2: Exilium.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989480009.wav"
+    },
+    {
+      "id": 1969,
+      "title": "Đăng nhập",
+      "text": "Đã chuẩn bị sẵn sàng cho nhiệm vụ hôm nay, Chỉ Huy, xin hãy ra lệnh.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989491140.wav"
+    },
+    {
+      "id": 1970,
+      "title": "Tâm sự-01",
+      "text": "Muốn biết năng lực hiện tại của tôi sao? Hãy giao cho tôi một công việc khó nhằn nhất đi. Ngài không cần hạ tiêu chuẩn vì tôi, tôi cũng sẽ không dùng chiến tích ngày xưa để qua loa với ngài.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989784448.wav"
+    },
+    {
+      "id": 1971,
+      "title": "Tâm sự-02",
+      "text": "Điểm xuất sắc của Lee và Springfield, tôi cũng hiểu rõ, nhưng nếu phải so sánh, không nghi ngờ gì, tôi mới là người xuất sắc hơn…… Tôi trở về muộn hơn, phần thiếu hụt do thời gian, tôi sẽ bù đắp bằng sự xuất sắc này.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989804619.wav"
+    },
+    {
+      "id": 1972,
+      "title": "Tâm sự-03",
+      "text": "Cái gọi là át chủ bài, là vũ khí phát huy tác dụng trong bất kỳ tình huống nào. Dù trên chiến trường hay ở nơi khác, ngài đều có thể tuyệt đối tin tưởng tôi——tôi không bao giờ phụ lòng kỳ vọng, nhất là kỳ vọng của ngài.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989857809.wav"
+    },
+    {
+      "id": 1973,
+      "title": "Tâm sự-04",
+      "text": "Thân thể đó sao? Tôi vẫn giữ trong phòng, đó là kiệt tác của tiểu thư Persica, với vai trò vũ khí bí mật, sẽ có ngày phát huy tác dụng——huống chi, thỉnh thoảng tôi cũng chuyển tâm trí vào đó để thiền định.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989885301.wav"
+    },
+    {
+      "id": 1974,
+      "title": "Tâm sự-05",
+      "text": "Bộ quần áo mới thay, rất hợp với ngài. ……Đừng tỏ vẻ được sủng mà kinh ngạc như thế, tôi không keo kiệt lời khen. Chỉ là có những lời, tôi muốn nói trực tiếp với ngài, không cần người khác nghe thấy.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989898546.wav"
+    },
+    {
+      "id": 1975,
+      "title": "Tâm sự-06",
+      "text": "Tối nay tới phòng tôi nhé, Chỉ Huy. Tôi sẽ chuẩn bị rượu, ngài chỉ cần để công việc ngoài cửa. ……Yên tâm, mai còn nhiệm vụ, tôi sẽ trông ngài, không để ngài uống quá nhiều.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989910543.wav"
+    },
+    {
+      "id": 1976,
+      "title": "Tâm sự-07",
+      "text": "Đôi khi tôi cũng muốn biết, trong mắt ngài tôi rốt cuộc là người thế nào. ……Xuất sắc, đáng tin cậy? Những điều đó tôi rất rõ. Điều tôi muốn nghe, là ý nghĩ đầu tiên hiện lên trong lòng ngài khi nhìn tôi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989936889.wav"
+    },
+    {
+      "id": 1977,
+      "title": "Tâm sự-08",
+      "text": "Chỉ Huy, tỉnh dậy đi, ngài đè lên tóc tôi rồi. ……Không cần xin lỗi, dựa sang bên này một chút là được. Tôi còn đọc sách một lúc nữa, ngài cứ ngủ tiếp.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796989955061.wav"
+    }
+  ],
+  "battle_voices": [
+    {
+      "id": 1343,
+      "title": "Ngữ khí-01",
+      "text": "Hoàn mỹ không tì vết.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990088276.wav"
+    },
+    {
+      "id": 1344,
+      "title": "Ngữ khí-02",
+      "text": "Mọi người, theo tôi giành lấy thắng lợi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990243227.wav"
+    },
+    {
+      "id": 1345,
+      "title": "Ngữ khí-03",
+      "text": "Trúng đích.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990283808.wav"
+    },
+    {
+      "id": 1346,
+      "title": "Ngữ khí-04",
+      "text": "Xin hãy ra lệnh.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990293637.wav"
+    },
+    {
+      "id": 1347,
+      "title": "Ngữ khí-05",
+      "text": "Đã vào vị trí.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990303499.wav"
+    },
+    {
+      "id": 1348,
+      "title": "Ngữ khí-06",
+      "text": "Lựa chọn sáng suốt.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990314394.wav"
+    },
+    {
+      "id": 1349,
+      "title": "Ngữ khí-07",
+      "text": "Tôi đang nghe.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990324053.wav"
+    },
+    {
+      "id": 1350,
+      "title": "Ngữ khí-08",
+      "text": "……Thất lễ rồi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990334035.wav"
+    },
+    {
+      "id": 1351,
+      "title": "Ngữ khí-09",
+      "text": "Không cần bận tâm, ưu tiên nhiệm vụ.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990343839.wav"
+    },
+    {
+      "id": 1352,
+      "title": "Ngữ khí-10",
+      "text": "Đừng quá đắc ý.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990352557.wav"
+    },
+    {
+      "id": 1353,
+      "title": "Kỹ năng-01",
+      "text": "Tội của ngươi, lấy cái chết mà trả!",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990366797.wav"
+    },
+    {
+      "id": 1354,
+      "title": "Kỹ năng-02",
+      "text": "Sự phản kháng của ngươi hoàn toàn vô nghĩa.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990454771.wav"
+    },
+    {
+      "id": 1355,
+      "title": "Kỹ năng-03",
+      "text": "Đã trốn kỹ chưa?",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990473474.wav"
+    },
+    {
+      "id": 1356,
+      "title": "Kỹ năng-04",
+      "text": "Chưa đến lượt ngươi.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990507001.wav"
+    },
+    {
+      "id": 1357,
+      "title": "Kỹ năng Quyết thắng",
+      "text": "Hãy nhìn cho rõ, thế nào là chênh lệch áp đảo.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990531083.wav"
+    },
+    {
+      "id": 1358,
+      "title": "Hạ gục",
+      "text": "Không đáng nhắc tới.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990543147.wav"
+    },
+    {
+      "id": 1359,
+      "title": "Kết thúc trận-Thắng",
+      "text": "Thắng lợi thuộc về chúng ta. Chỉ Huy, họ xứng đáng được ngài khen thưởng.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990555694.wav"
+    },
+    {
+      "id": 1360,
+      "title": "Kết thúc trận-Thua",
+      "text": "Rút lui. Tôi sẽ chịu trách nhiệm cho thất bại lần này.",
+      "url": "https://community-cdn.exiliumgf.com/prod/wiki/1796990568477.wav"
+    }
+  ]
+}

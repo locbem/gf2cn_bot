@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": 1090,
+      "name": "Lisbeth",
+      "en_name": "",
+      "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1796976356158.png",
+      "icon": 1,
+      "sort": 0,
+      "attr_id": 1,
+      "role_id": 4,
+      "team_id": 14,
+      "rarity_level": 5,
+      "rarity": "T-Doll SSR",
+      "role": "Sentinel",
+      "attr": "Physical",
+      "team": "National Security Bureau",
+      "weapon": "Kar98K"
+    },
+    {
       "id": 1089,
       "name": "Kuro",
       "en_name": "",

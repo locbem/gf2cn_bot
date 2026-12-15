@@ -547,7 +547,10 @@
     "静谧暗河": "Dòng Sông Ngầm Tĩnh Lặng",
     "紫雨心": "Trái Tim Mưa Tím",
     "闪电的训练服": "Đồ huấn luyện của Groza",
-    "黎明战役": "Chiến Dịch Bình Minh"
+    "黎明战役": "Chiến Dịch Bình Minh",
+    "转角狐步舞": "Điệu Foxtrot Nơi Góc Phố",
+    "红心魔法使": "Pháp Sư Trái Tim Đỏ",
+    "胡桃公主": "Công Chúa Hồ Đào"
   },
   "WEAPON_SKIN_THEME": {
     "涂装·交叠舞步": "Ngoại Trang · Giao Điệp Vũ Bộ",
@@ -1226,7 +1229,25 @@
     "上篇": "Thượng",
     "中篇": "Trung",
     "下篇": "Hạ",
-    "精准伤害": "Sát Thương Đơn Mục Tiêu"
+    "精准伤害": "Sát Thương Đơn Mục Tiêu",
+    "洞察": "Thấu Thị",
+    "静默狙杀": "Tĩnh Mặc Thư Sát",
+    "铁铸之心": "Thiết Chú Chi Tâm",
+    "锁链射击": "Tỏa Liên Xạ Kích",
+    "凝眸一瞬": "Ngưng Mâu Nhất Thuấn",
+    "枷锁之冠": "Gia Tỏa Chi Quan",
+    "黑森林": "Hắc Sâm Lâm",
+    "铁愿宏碑": "Thiết Nguyện Hoành Bi",
+    "死鸦丧鸣": "Tử Nha Tang Minh",
+    "连锁射击": "Liên Tỏa Xạ Kích",
+    "火力网铺设": "Hỏa Lực Võng Phô Thiết",
+    "防御降低II": "Phòng Thủ Giảm II",
+    "稳态失衡I": "Ổn Định Mất Cân Bằng I",
+    "伤害降低II": "Sát Thương Giảm II",
+    "移动降低II": "Di Chuyển Giảm II",
+    "移动失效": "Di Chuyển Vô Hiệu",
+    "垂眸的死神": "Tử Thần Rủ Mắt",
+    "凿刻者": "Tạc Khắc Giả"
   },
   "UI_LABEL_MAP": {
     "手枪": "HG",

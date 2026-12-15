@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": 10903,
+      "name": "Cáo Tử Điểu",
+      "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1796978091905.png",
+      "icon": 1,
+      "type": 3,
+      "rarity": 5,
+      "belong_hero": 0,
+      "base_info": "<table border=\"1\">\n<tbody>\n<tr>\n<td colspan=\"2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1796982256028.png\"></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Weapon Name</td>\n<td style=\"text-align: center\">Cáo Tử Điểu</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Thuộc tính</td>\n<td style=\"text-align: center\">Tấn Công 390 【Cấp 60】 / Tấn Công +15%</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Imprint Boost</td>\n<td style=\"text-align: center\">\n<p><span style=\"color: #ff9900\">【Lisbeth·Imprint Boost】</span></p>\n<p>Sát thương gây ra với mục tiêu có Debuff loại phòng thủ tăng 2.5%, sát thương gây ra với P.M.C. tăng 2.5%.</p>\n</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Trait</td>\n<td style=\"text-align: center\">Khi gây sát thương, nếu đang có Thấu Thị, sát thương Chí mạng tăng 10%.</td>\n</tr>\n</tbody>\n</table>",
+      "character": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Tử Thần Rủ Mắt Lv.1</td>\n<td>Trước khi tấn công chủ động, áp Thấu Thị cho mọi T-Doll đồng minh dùng súng bắn tỉa, duy trì 2 hiệp. Sát thương Physical gây ra tăng 20%. Trong hiệp này, sau khi dùng kỹ năng Quyết thắng gây Sát Thương Đơn Mục Tiêu Physical, khi tung Đánh thường, thời gian hồi chiêu của kỹ năng Quyết thắng giảm 1 hiệp, mỗi hiệp kích hoạt tối đa 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tử Thần Rủ Mắt Lv.2</td>\n<td>Trước khi tấn công chủ động, áp Thấu Thị cho mọi T-Doll đồng minh dùng súng bắn tỉa, duy trì 2 hiệp. Sát thương Physical gây ra tăng 25%. Trong hiệp này, sau khi dùng kỹ năng Quyết thắng gây Sát Thương Đơn Mục Tiêu Physical, khi tung Đánh thường, thời gian hồi chiêu của kỹ năng Quyết thắng giảm 1 hiệp, mỗi hiệp kích hoạt tối đa 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tử Thần Rủ Mắt Lv.3</td>\n<td>Trước khi tấn công chủ động, áp Thấu Thị cho mọi T-Doll đồng minh dùng súng bắn tỉa, duy trì 2 hiệp. Sát thương Physical gây ra tăng 30%. Trong hiệp này, sau khi dùng kỹ năng Quyết thắng gây Sát Thương Đơn Mục Tiêu Physical, khi tung Đánh thường, thời gian hồi chiêu của kỹ năng Quyết thắng giảm 1 hiệp, mỗi hiệp kích hoạt tối đa 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tử Thần Rủ Mắt Lv.4</td>\n<td>Trước khi tấn công chủ động, áp Thấu Thị cho mọi T-Doll đồng minh dùng súng bắn tỉa, duy trì 2 hiệp. Sát thương Physical gây ra tăng 35%. Trong hiệp này, sau khi dùng kỹ năng Quyết thắng gây Sát Thương Đơn Mục Tiêu Physical, khi tung Đánh thường, thời gian hồi chiêu của kỹ năng Quyết thắng giảm 1 hiệp, mỗi hiệp kích hoạt tối đa 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tử Thần Rủ Mắt Lv.5</td>\n<td>Trước khi tấn công chủ động, áp Thấu Thị cho mọi T-Doll đồng minh dùng súng bắn tỉa, duy trì 2 hiệp. Sát thương Physical gây ra tăng 40%. Trong hiệp này, sau khi dùng kỹ năng Quyết thắng gây Sát Thương Đơn Mục Tiêu Physical, khi tung Đánh thường, thời gian hồi chiêu của kỹ năng Quyết thắng giảm 1 hiệp, mỗi hiệp kích hoạt tối đa 1 lần.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tử Thần Rủ Mắt Lv.6</td>\n<td>Trước khi tấn công chủ động, áp Thấu Thị cho mọi T-Doll đồng minh dùng súng bắn tỉa, duy trì 2 hiệp. Sát thương Physical gây ra tăng 45%. Trong hiệp này, sau khi dùng kỹ năng Quyết thắng gây Sát Thương Đơn Mục Tiêu Physical, khi tung Đánh thường, thời gian hồi chiêu của kỹ năng Quyết thắng giảm 1 hiệp, mỗi hiệp kích hoạt tối đa 1 lần.</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "id": 10902,
+      "name": "Kar98K",
+      "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1796978072481.png",
+      "icon": 1,
+      "type": 3,
+      "rarity": 4,
+      "belong_hero": 0,
+      "base_info": "<table border=\"1\">\n<tbody>\n<tr>\n<td colspan=\"2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1796982734124.png\"></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Weapon Name</td>\n<td style=\"text-align: center\">Kar98K</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Thuộc tính</td>\n<td style=\"text-align: center\">Tấn Công 278 【Cấp 60】</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Trait</td>\n<td style=\"text-align: center\">Khi gây sát thương, nếu đang có Thấu Thị, sát thương Chí mạng tăng 10%.</td>\n</tr>\n</tbody>\n</table>",
+      "character": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Tạc Khắc Giả Lv.1</td>\n<td>Sau khi dùng Đánh thường, sát thương gây ra trong hiệp này và hiệp sau tăng 10%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tạc Khắc Giả Lv.2</td>\n<td>Sau khi dùng Đánh thường, sát thương gây ra trong hiệp này và hiệp sau tăng 12%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tạc Khắc Giả Lv.3</td>\n<td>Sau khi dùng Đánh thường, sát thương gây ra trong hiệp này và hiệp sau tăng 14%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tạc Khắc Giả Lv.4</td>\n<td>Sau khi dùng Đánh thường, sát thương gây ra trong hiệp này và hiệp sau tăng 16%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tạc Khắc Giả Lv.5</td>\n<td>Sau khi dùng Đánh thường, sát thương gây ra trong hiệp này và hiệp sau tăng 18%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Tạc Khắc Giả Lv.6</td>\n<td>Sau khi dùng Đánh thường, sát thương gây ra trong hiệp này và hiệp sau tăng 20%.</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "id": 10901,
+      "name": "Kar98K Cũ",
+      "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1796978063745.png",
+      "icon": 1,
+      "type": 3,
+      "rarity": 3,
+      "belong_hero": 0,
+      "base_info": "<table border=\"1\">\n<tbody>\n<tr>\n<td colspan=\"2\"><img style=\"display: block; margin: 0 auto\" src=\"https://community-cdn.exiliumgf.com/prod/1796982974984.png\"></td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Weapon Name</td>\n<td style=\"text-align: center\">Kar98K Cũ</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Thuộc tính</td>\n<td style=\"text-align: center\">Tấn Công 195 【Cấp 60】</td>\n</tr>\n</tbody>\n</table>",
+      "character": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\">Vũ trang hỏa lực Lv.1</td>\n<td>Sát thương gây ra tăng 1%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Vũ trang hỏa lực Lv.2</td>\n<td>Sát thương gây ra tăng 2%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Vũ trang hỏa lực Lv.3</td>\n<td>Sát thương gây ra tăng 3%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Vũ trang hỏa lực Lv.4</td>\n<td>Sát thương gây ra tăng 4%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Vũ trang hỏa lực Lv.5</td>\n<td>Sát thương gây ra tăng 5%.</td>\n</tr>\n<tr>\n<td style=\"text-align: center\">Vũ trang hỏa lực Lv.6</td>\n<td>Sát thương gây ra tăng 6%.</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
       "id": 10893,
       "name": "Ngưỡng Hạn Phong Bạo",
       "pic": "https://community-cdn.exiliumgf.com/prod/wiki/1795155424817.png",
