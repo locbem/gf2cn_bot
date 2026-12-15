@@ -282,6 +282,26 @@ void main() {
     });
   });
 
+  group('detailHash', () {
+    test('chi tiết không đổi (khác thứ tự khoá) thì hash giống nhau', () {
+      expect(
+        detailHash({'id': 1066, 'talents': [{'name': 'Affinity Key'}]}),
+        detailHash({'talents': [{'name': 'Affinity Key'}], 'id': 1066}),
+      );
+    });
+    test('thêm Expansion Key vào chi tiết thì hash đổi', () {
+      final old = {'id': 1066, 'talents': [{'name': 'Affinity Key'}]};
+      final updated = {
+        'id': 1066,
+        'talents': [
+          {'name': 'Affinity Key'},
+          {'name': 'Expansion Key'},
+        ],
+      };
+      expect(detailHash(updated), isNot(detailHash(old)));
+    });
+  });
+
   test('GithubSource.normalizeRepo', () {
     expect(GithubSource.normalizeRepo('https://github.com/locbem/gf2cn_bot.git'), 'locbem/gf2cn_bot');
     expect(GithubSource.normalizeRepo('locbem/gf2cn_bot/'), 'locbem/gf2cn_bot');
