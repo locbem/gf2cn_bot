@@ -48,19 +48,19 @@
   "prop": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong>Tấn công：</strong>844</td>\n<td style=\"text-align: center\"><strong>Chỉ số ổn định：</strong>9</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phòng thủ：</strong>504</td>\n<td style=\"text-align: center\"><strong>Điểm hành động：</strong>5</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>HP：</strong>1819</td>\n<td style=\"text-align: center\"><strong>Weakness：</strong>Medium Ammo&nbsp;<span style=\"color: #00ccff\">Hydro</span></td>\n</tr>\n</tbody>\n</table>",
   "skills": [
     {
-      "name": "Đánh thường·Siêu Xạ Kích",
+      "name": "Đánh thường·Bắn Siêu Cấp",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556321942.png\"></p>\n</td>\n<td>\n<p>Bắn Siêu Cấp Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403792167.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Chủ động·Ánh Sáng Gắn Kết",
+      "name": "Chủ động·Ánh Sáng Duyên Phận",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556348505.png\"></p>\n</td>\n<td>\n<p>Ánh Sáng Duyên Phận Lv.1</p>\n<p>Chủ động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403857190.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Chọn 1 mục tiêu đồng minh trong bán kính 8 ô xung quanh (không gồm bản thân), gây Đồng Tâm Liên Kết lên nó, Đồng Tâm Liên Kết tối đa tồn tại 1 cái. Sau kỹ năng bản thân nhận Chỉ lệnh thêm. Mỗi hiệp tối đa dùng 1 lần.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Chủ động·Ký Ức Chói Sáng",
+      "name": "Chủ động·Ký Ức Hào Quang",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556379174.png\"></p>\n</td>\n<td>\n<p>Ký Ức Hào Quang Lv.1</p>\n<p>Chủ động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403924615.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Bản thân nhận Thăng Hoa Diệu Quang, kéo dài 2 hiệp lớn. Sau kỹ năng, bản thân nhận Màn Chắn Sương Lạnh, kéo dài 2 lượt, lượng hấp thụ của Màn Chắn Sương Lạnh bằng 65% Tấn Công ban đầu, tối đa không vượt quá 60% máu tối đa.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Quyết thắng·Gió Dữ Gào Thét",
+      "name": "Quyết thắng·Gió Cuốn Gầm Thét",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784556399099.png\"></p>\n</td>\n<td>\n<p>Gió Cuốn Gầm Thét Lv.1</p>\n<p>Quyết thắng/diện rộng</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764403995268.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 hướng, gây <span style=\"color:#42cce0\">Sát Thương Freeze</span> Diện Rộng bằng <span style=\"color:#f26c1c\">120%</span> Tấn Công lên tất cả mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi hình quạt 4 ô phía trước</span>.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3  Tiêu hao Infection: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
