@@ -1,7 +1,7 @@
 name: gf2_wiki
 description: "GF2 Exilium Wiki - ứng dụng xem wiki offline, hỗ trợ tiếng Trung và tiếng Việt."
 publish_to: 'none'
-version: 1.3.4+10
+version: 1.3.5+11
 
 environment:
   sdk: '>=3.8.0 <4.0.0'
