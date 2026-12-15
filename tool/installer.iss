@@ -30,4 +30,4 @@ Name: "{group}\GF2 Wiki"; Filename: "{app}\gf2_wiki.exe"
 Name: "{autodesktop}\GF2 Wiki"; Filename: "{app}\gf2_wiki.exe"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\gf2_wiki.exe"; Description: "Mở GF2 Wiki"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\gf2_wiki.exe"; Description: "Mở GF2 Wiki"; Flags: nowait postinstall

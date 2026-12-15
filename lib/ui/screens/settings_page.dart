@@ -436,13 +436,6 @@ class _UpdateSectionState extends State<_UpdateSection> {
 
   Future<void> _install() async {
     if (_busy) return;
-    if (!Platform.isAndroid) {
-      await launchUrl(
-        Uri.parse(AppUpdate.releaseUrl),
-        mode: LaunchMode.externalApplication,
-      );
-      return;
-    }
     setState(() {
       _state = _UpdateState.downloading;
       _progress = null;
@@ -508,11 +501,7 @@ class _UpdateSectionState extends State<_UpdateSection> {
                 ? FilledButton.icon(
                     onPressed: _install,
                     icon: const Icon(Icons.download_rounded),
-                    label: Text(
-                      Platform.isAndroid
-                          ? s.t('download_install', {'v': _newVersion})
-                          : s.t('open_release_page'),
-                    ),
+                    label: Text(s.t('download_install', {'v': _newVersion})),
                   )
                 : FilledButton.tonalIcon(
                     onPressed: _busy ? null : _check,

@@ -9,8 +9,8 @@ import 'package:path_provider/path_provider.dart';
 import '../config.dart';
 import '../core/net.dart';
 
-/// Cập nhật app trong app (Android): kiểm tra phiên bản mới trên GitHub,
-/// tải APK từ release "Wiki" rồi mở trình cài đặt của hệ thống.
+/// Cập nhật app trong app: kiểm tra phiên bản mới trên GitHub, tải bản cài
+/// từ release "Wiki" (APK trên Android, bộ cài .exe trên Windows) rồi cài.
 /// Không phải vào GitHub tải thủ công nữa.
 class AppUpdate {
   AppUpdate._();
@@ -19,6 +19,8 @@ class AppUpdate {
       'https://raw.githubusercontent.com/locbem/gf2cn_bot/main/pubspec.yaml';
   static const String apkUrl =
       'https://github.com/locbem/gf2cn_bot/releases/download/Wiki/gf2-wiki.apk';
+  static const String windowsSetupUrl =
+      'https://github.com/locbem/gf2cn_bot/releases/download/Wiki/gf2-wiki-windows-setup.exe';
   static const String releaseUrl =
       'https://github.com/locbem/gf2cn_bot/releases/tag/Wiki';
 
@@ -54,20 +56,26 @@ class AppUpdate {
     return false;
   }
 
-  /// Tải APK (báo tiến trình 0..1, null = không biết tổng dung lượng)
-  /// rồi mở trình cài đặt. Chỉ Android. Ném [NetException] khi lỗi.
+  /// Tải bản cài mới (báo tiến trình 0..1, null = không biết tổng dung
+  /// lượng) rồi cài: Android mở trình cài đặt hệ thống, Windows chạy bộ
+  /// cài im lặng rồi tự đóng app để bộ cài thay file và mở lại bản mới.
+  /// Ném [NetException] khi lỗi.
   static Future<void> downloadAndInstall({
     void Function(double? progress)? onProgress,
   }) async {
-    if (!Platform.isAndroid) {
-      throw NetException('Chỉ hỗ trợ cài trực tiếp trên Android');
+    if (!Platform.isAndroid && !Platform.isWindows) {
+      throw NetException('Chỉ hỗ trợ cài trực tiếp trên Android/Windows');
     }
+    final url = Platform.isWindows ? windowsSetupUrl : apkUrl;
     final dir = await getApplicationSupportDirectory();
-    final file = File(p.join(dir.path, 'gf2-wiki-update.apk'));
+    final file = File(p.join(
+      dir.path,
+      Platform.isWindows ? 'gf2-wiki-update-setup.exe' : 'gf2-wiki-update.apk',
+    ));
     final client = http.Client();
     try {
       final res = await client
-          .send(http.Request('GET', Uri.parse(apkUrl))
+          .send(http.Request('GET', Uri.parse(url))
             ..headers['User-Agent'] = AppConfig.userAgent)
           .timeout(const Duration(seconds: 60));
       if (res.statusCode != 200) {
@@ -85,9 +93,14 @@ class AppUpdate {
       } finally {
         await sink.close();
       }
-      // Kiểm tra file tải về trông giống APK thật (zip, > 1 MB) trước khi cài.
+      // Kiểm tra file tải về trông giống bản cài thật (> 1 MB, đúng chữ ký
+      // đầu file: APK là zip "PK", .exe là "MZ") trước khi cài.
       final head = await file.openRead(0, 2).first;
-      if (received < 1024 * 1024 || head.length < 2 || head[0] != 0x50 || head[1] != 0x4B) {
+      final magic = Platform.isWindows ? const [0x4D, 0x5A] : const [0x50, 0x4B];
+      if (received < 1024 * 1024 ||
+          head.length < 2 ||
+          head[0] != magic[0] ||
+          head[1] != magic[1]) {
         throw NetException('File cập nhật tải về không hợp lệ');
       }
     } catch (e) {
@@ -100,6 +113,21 @@ class AppUpdate {
       client.close();
     }
 
+    if (Platform.isWindows) {
+      // Bộ cài Inno Setup chạy im lặng, tự đóng app đang mở, thay file
+      // rồi mở lại bản mới (mục [Run] trong installer.iss).
+      await Process.start(
+        file.path,
+        const [
+          '/VERYSILENT',
+          '/SUPPRESSMSGBOXES',
+          '/NORESTART',
+          '/CLOSEAPPLICATIONS',
+        ],
+        mode: ProcessStartMode.detached,
+      );
+      exit(0);
+    }
     final result = await OpenFilex.open(
       file.path,
       type: 'application/vnd.android.package-archive',
