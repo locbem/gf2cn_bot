@@ -42,11 +42,11 @@
   "prop": "<table border=\"1\">\n<tbody>\n<tr>\n<td style=\"text-align: center\"><strong>Tấn công：</strong>696</td>\n<td style=\"text-align: center\"><strong>Chỉ số ổn định：</strong>12</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>Phòng thủ：</strong>560</td>\n<td style=\"text-align: center\"><strong>Điểm hành động：</strong>6</td>\n</tr>\n<tr>\n<td style=\"text-align: center\"><strong>HP：</strong>2191</td>\n<td style=\"text-align: center\"><strong>Weakness：</strong>Medium Ammo Freeze</td>\n</tr>\n</tbody>\n</table>",
   "skills": [
     {
-      "name": "Đánh thường·Quà Tặng Nhiệt Tình",
+      "name": "Đánh thường·Tặng Kèm Nhiệt Tình",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784557948303.png\"></p>\n</td>\n<td>\n<p>Tặng Kèm Nhiệt Tình Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764414383123.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 6 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 3</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Chủ động·Đầu Tư Mạo Hiểm",
+      "name": "Chủ động·Đầu Tư Rủi Ro",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784557969591.png\"></p>\n</td>\n<td>\n<p>Đầu Tư Rủi Ro Lv.1</p>\n<p>Chủ động/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764414446187.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao HP bằng 30% HP tối đa của bản thân, nhận 2 tầng Đầu Tư Khuyến Mãi (hiệu ứng này tối đa trừ HP xuống còn 10%). Chọn 1 mục tiêu kẻ địch trong bán kính 6 ô xung quanh, gây cho nó sát thương Burn bằng 120% Tấn Công.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 4</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
@@ -54,11 +54,11 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784557985900.png\"></p>\n</td>\n<td>\n<p>Đơn Hàng Vượt Mức Lv.1</p>\n<p>Chủ động/diện rộng/Debuff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764414517283.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Tiêu hao HP bằng 40% HP tối đa của bản thân, nhận 3 tầng Đầu Tư Khuyến Mãi (hiệu ứng này tối đa trừ HP xuống còn 10%). Chọn 1 ô địa hình trong bán kính 6 ô xung quanh để ném tới, gây sát thương Burn diện rộng bằng 100% Tấn Công lên mọi mục tiêu kẻ địch trong bán kính 2 ô xung quanh, đồng thời gây Overflow Fire, duy trì 2 hiệp.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Quyết thắng·Giá Chốt Cuối",
+      "name": "Quyết thắng·Cái Giá Cuối Cùng",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784558000444.png\"></p>\n</td>\n<td>\n<p>Cái Giá Cuối Cùng Lv.1</p>\n<p>Quyết thắng/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764414593361.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Nhận 6 tầng Đầu Tư Bán Chạy, Mặc Cả và Bảo Hộ Vốn Gốc kéo dài 3 hiệp lớn, lượng hấp thụ của Bảo Hộ Vốn Gốc bằng 50% máu tối đa của bản thân.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Bị động·Lợi Nhuận Tối Đa",
+      "name": "Bị động·Lợi Ích Cực Hạn",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784558016603.png\"></p>\n</td>\n<td>\n<p>Lợi Ích Cực Hạn Lv.1</p>\n<p>Bị động</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764414667558.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Khi kết thúc hành động, nhận 1 điểm Infection Index. Khi đơn vị đồng minh (không gồm bản thân) chi viện hành động gây sát thương Burn, nếu Infection Index của bản thân ít hơn 6 điểm thì nhận 1 điểm Infection Index, mỗi hiệp tối đa kích hoạt 1 lần. Sau khi dùng kỹ năng chủ động, cứ mỗi 3 tầng Đầu Tư Khuyến Mãi bản thân sở hữu có thể dùng 1 lần đánh thường, và hiệu ứng đánh thường này đổi thành: mỗi 1 tầng Đầu Tư Khuyến Mãi sở hữu gây sát thương Burn bằng 12% HP tối đa ban đầu của bản thân lên mục tiêu kẻ địch.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
