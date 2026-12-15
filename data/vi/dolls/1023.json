@@ -43,7 +43,7 @@
   "skills": [
     {
       "name": "Đánh thường · Rạng Đông",
-      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589896283.png\"></p>\n</td>\n<td>\n<p>Bình Minh Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426698327.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
+      "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589896283.png\"></p>\n</td>\n<td>\n<p>Rạng Đông Lv.1</p>\n<p>Đánh Thường/Đơn Mục Tiêu</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426698327.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<div>\n<p>Chọn 1 mục tiêu địch <span style=\"color:#f26c1c\">trong phạm vi 8 ô xung quanh</span>, gây Sát Thương Physical bằng <span style=\"color:#f26c1c\">80%</span> Tấn Công.</p>\n</div>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Sát Thương Ổn Định: 2</p>\n</td>\n</tr>\n</tbody>\n</table>"
     },
     {
       "name": "Chủ động · Quy Tắc Dũng Giả",
@@ -58,7 +58,7 @@
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589980880.png\"></p>\n</td>\n<td>\n<p>Sách Điềm Báo Lv.1</p>\n<p>Quyết thắng/Buff/Support</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764426949248.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Áp dụng 1 tầng Cầu Nguyện Cực Hàn lên mọi đơn vị đồng minh trong phạm vi 7 ô xung quanh. Bản thân nhận 2 điểm Infection Index, đồng thời nhận Lĩnh Vực Cực Hàn, kéo dài 2 lượt. Khi sở hữu Lĩnh Vực Cực Hàn, nếu khi kết thúc hành động Infection Index bằng 0, nhận 2 điểm Infection Index.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     },
     {
-      "name": "Bị động · Bức Họa Được Ban Phúc",
+      "name": "Bị động · Bức Tranh Được Chúc Phúc",
       "html": "<table>\n<tbody>\n<tr>\n<td>\n<p><img style=\"display: block; margin: 0 auto; max-width: 70px\" src=\"https://community-cdn.exiliumgf.com/prod/1784589996177.png\"></p>\n</td>\n<td>\n<p>Bức Tranh Được Chúc Phúc Lv.1</p>\n<p>Bị động/Buff</p>\n<div style=\"text-align: center\"><hr></div>\n</td>\n<td rowspan=\"3\">\n<p> <img src=\"https://community-cdn.exiliumgf.com/prod/1764427013635.png\"><br></p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>\n<p>Toàn thể đơn vị đồng minh gây sát thương tăng 10%, gây sát thương Freeze tăng thêm 10%. Khi kết thúc hành động, nhận 2 điểm Infection Index. Khi máu của bản thân lớn hơn 80%, sát thương Ổn Định phải nhận giảm 1 điểm, đồng thời nhận Thấu Thị, khi sở hữu Thấu Thị, tầm bắn của kỹ năng chủ động ngoài kỹ năng tất sát và đòn tấn công chi viện cũng tăng 1 ô.</p>\n</td>\n</tr>\n<tr>\n<td>\n</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table>"
     }
   ],
