@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../state/app_controller.dart';
+import '../../state/app_update.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import 'section_page.dart';
@@ -26,6 +27,7 @@ class _HomeShellState extends State<HomeShell> {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       final app = AppScope.read(context);
+      _checkAppUpdate();
       app.startBackgroundTasks(onTranslationUpdated: () {
         if (!mounted) return;
         ScaffoldMessenger.of(context).showSnackBar(
@@ -33,6 +35,46 @@ class _HomeShellState extends State<HomeShell> {
         );
       });
     });
+  }
+
+  // Mở app là kiểm tra bản mới một lần, có thì hỏi ngay.
+  static bool _updateChecked = false;
+
+  Future<void> _checkAppUpdate() async {
+    if (_updateChecked) return;
+    _updateChecked = true;
+    String? v;
+    try {
+      v = await AppUpdate.check();
+    } catch (_) {
+      return; // lỗi mạng thì im lặng, vào Cài đặt kiểm tra tay vẫn được
+    }
+    if (v == null || !mounted) return;
+    final s = AppScope.read(context).s;
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        content: Text(s.t('update_dialog')),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: Text(s.t('no')),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: Text(s.t('yes')),
+          ),
+        ],
+      ),
+    );
+    if (ok != true || !mounted) return;
+    try {
+      await AppUpdate.downloadAndInstall();
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text('$e')));
+    }
   }
 
   void _select(int i) {
