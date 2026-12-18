@@ -183,6 +183,9 @@ class UiStrings {
     'about_text': ['Dữ liệu từ wiki chính thức.', '数据来自官方Wiki。'],
     'about_source': ['Nguồn dữ liệu', '数据来源'],
     'repo_hint': ['vd: locbem/gf2cn_bot', '例：locbem/gf2cn_bot'],
+    'update_dialog': ['Có bản cập nhật mới! Có cập nhật không?', '有新版本！要更新吗？'],
+    'yes': ['Có', '是'],
+    'no': ['Không', '否'],
     'translation_updated_snack': ['Đã cập nhật bản dịch mới', '已更新翻译'],
   };
 
