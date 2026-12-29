@@ -1413,6 +1413,31 @@
         "Thiết bị mô phỏng",
         "Lõi Mô Phỏng"
       ]
+    },
+    {
+      "id": 90,
+      "cid": 1,
+      "title": "Phát trực tiếp kết nối lại biển thế giới",
+      "cover": "https://community-cdn.exiliumgf.com/prod/wiki/1797476392355.jpeg",
+      "sort": 0,
+      "chapters": [
+        "Điểm cốt truyện 1",
+        "Điểm cốt truyện 2",
+        "1-1",
+        "Điểm cốt truyện 3",
+        "1-2",
+        "Điểm cốt truyện 4",
+        "1-3",
+        "1-4",
+        "Điểm cốt truyện 5",
+        "1-5",
+        "1-6",
+        "1-7",
+        "Điểm cốt truyện 6",
+        "1-8",
+        "1-9",
+        "Điểm cốt truyện 7"
+      ]
     }
   ]
 }
